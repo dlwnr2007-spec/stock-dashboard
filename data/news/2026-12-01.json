@@ -82,13 +82,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02SUNBV1IweFE3OHRWenVaWnhLMGpuU3duQ0swYmM1RUJwMHdzei1HTXVXS0Utem1JR1F3Z1E0Yzh0Vk9PYVNFWGgwMUZjbkpxM0ZMd05XTUNfUQ?oc=5"
   },
   {
-   "tag": "AI·반도체",
-   "t": "모건스탠리, 최선호주에서 엔비디아 빼고 브로드컴",
-   "d": "12/01 13:16",
-   "s": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LVE5sTHdwVmhjOTBueTVMMEZNdHdrYWFlT2FqZDNFbUlaTlZlWExlM3dpeXhhdVhwYkVneFNEUHNITjEtT1dMZnM2dUxMYXFxNlNWYjYtQTl3VXBPb1dOV2hHbmdLQlBvanVCTEVFc2Y?oc=5"
-  },
-  {
    "tag": "미국 증시",
    "t": "증안펀드 기대감 코스피 5300 터치…AI 훈풍에 뉴욕증시 상승 마감",
    "d": "12/01 11:23",
@@ -115,16 +108,16 @@
    "d": "12/01 09:17",
    "s": "시사뉴스",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBobXhQWTNubnc4cTRMdDlXZk9pUEZ2MHk3UjIwYTZHY25vc1ByVGRWRmx4eVRxZXM1RlVwQUhidEpiRkVFYVBsY2YtTjZQTy1iQm01TGVwb18wX3JqdVN6NXhORQ?oc=5"
+  },
+  {
+   "tag": "미국 증시",
+   "t": "뉴욕증시, AI주 강세에 상승 마감…앤트로픽 상장 후 최고치 기록",
+   "d": "12/01 08:37",
+   "s": "경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPd0kzWWFfbTFsSEU4NGRpaFd0V3RBLWpzbnloUktyd0s2cndlNHdMZ2VJVm96Y1BNS2l2X1ZOYjJ0NEdVcFNGeG4zTXpQbzhZSTM5VlFWdXU1UdIBX0FVX3lxTE0xTWtYSWF4LVNseURlbXFRRzlHU0FWbWswVW9JUDRpV25mM25UaThxNlE1a2NsdUxZTFF4SU5JaEJmb0ZZbjlUUFd0cnRicXM0RlRvV1U3eWZSbGpNcDJz?oc=5"
   }
  ],
  "ec": [
-  {
-   "tag": "경제지표",
-   "t": "[미리보기] 12월 1주차 금융시장 전망",
-   "d": "12/01 13:57",
-   "s": "KB Think",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ISFdfT0ZFYWUtaUpmZi1iYXJxX1pYbVZJa29DQTk0WC1XTGQzR19BdWZTZ3dMUjREZjNtWG1jeXRBLWFCWVF1Q3IxRmljdDhSWV9SemRHY0FvaV9qM25lRURoM1E0NmVVQ3RDcA?oc=5"
-  },
   {
    "tag": "금리·환율",
    "t": "[매일 금리·환율 브리핑] 11월 30일, 원/달러 환율 13.1원 하락",
@@ -173,6 +166,13 @@
    "d": "11/29 12:11",
    "s": "https://www.theconnectmoney.com/",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yWTMxMEFMUjBtcVo2NXNiZTFwdFJaNlNiWmVNUVBidnZFaThFbVNjMDJyTW8yOE14WGwtRGZLMUxnSHllQXYteEczTnN4ekpEeHZ3RmJseE9YeVY5Unl3Yg?oc=5"
+  },
+  {
+   "tag": "금리·환율",
+   "t": "[이번주 환율] 한은 금리 인상에 1330원대로…美 고용·증시 변동성 주목",
+   "d": "11/29 10:28",
+   "s": "오피니언뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3LWJLNGtaTzU0Ni1aWW5LLWpydWgxcnIwLUpPMGh1RGNBYTM1OVg1N2RsQ2c0MDJ6Qk9iQTN4Xy0yUGVZNnJiMVpSYnFGZXBpQjNKTmZ4MVBoLTUwV3dFUDBTZkwySi1wVnlLLUJfaVUwQQ?oc=5"
   }
  ],
  "flash": [
