@@ -78,7 +78,7 @@ def main():
                 value_pool[r["code"]] = r
         except Exception as e:
             print("거래대금 조회 실패:", mk, e)
-    value = sorted(value_pool.values(), key=lambda x: x["amount"], reverse=True)[:15]
+    value = sorted(value_pool.values(), key=lambda x: x["amount"], reverse=True)[:30]
 
     # 상승률 상위 -> 상한가, 10% 이상 (ETF/ETN 제외)
     move_pool = {}
