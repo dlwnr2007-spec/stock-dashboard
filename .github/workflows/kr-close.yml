@@ -20,8 +20,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: 패키지 설치
-        run: pip install pykrx pandas
       - name: 국내 마감 수집
         run: python scripts/fetch_kr_close.py
       - name: 대시보드 데이터 생성
