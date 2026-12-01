@@ -33,6 +33,6 @@ jobs:
             echo "변경 없음"
           else
             git commit -m "KR close $(date +%F)"
-            git pull --rebase
+            git pull --rebase --autostash
             git push
           fi
