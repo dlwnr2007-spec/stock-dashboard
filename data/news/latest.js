@@ -1,144 +1,187 @@
 window.NEWS = {
  "date": "2026-12-01",
  "label": "12/1 장전뉴스",
- "ticker": "12/1 장전 · 나스닥 +1.45% 마감 · 코스피 5,275 갭상승 출발 · 증안펀드 납입 계획 · 원/달러 1,324.8원 · 젠슨 황 12/1 의회 출석",
  "kr": [
   {
    "tag": "국내 증시",
-   "t": "코스피 5,275선 갭상승 출발, 외국인 매수세와 반도체 반등 기대",
-   "d": "12/1 개장",
-   "s": "뉴시스 · 공실뉴스",
-   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306182"
+   "t": "코스피 5284 마감...신한證 “증안펀드 효과에 12월 코스피 4600~6100”",
+   "d": "12/01 17:15",
+   "s": "금융소비자뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhdk5CUHdibDkyQllpS0JLVlhsNGo2MFJxa3NsWUVMUk1ZcU9qUlhUMUFVQkd4aUVnX3JEeVpzOVkyNl9LM2ZyUm5kcExwd0NoUUROY0szWjhpajhRTnJlMmFEMzJLWldwRHc?oc=5"
   },
   {
-   "tag": "정책",
-   "t": "증안펀드 출자금 납입 개시 계획 발표 (금융위 회의자료, 실제 납입은 추후 확인 필요)",
-   "d": "12/1",
-   "s": "장전 브리핑",
-   "url": "https://blog.codencash.com/market-briefing-fund-nvidia-opec/"
+   "tag": "국내 증시",
+   "t": "코스피, 4거래일 연속 상승 마감···5284.58",
+   "d": "12/01 17:08",
+   "s": "더리포트",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxZEZqMThyenlkbUJxSGdybnF6R25Yc2J4SWxqNmFsYTBuWUNJSjNvcW9GRnljSXkwTjFCSGJIeHktTXBMR1labVFDaWg0LWl1OTJpVlBvVjBUS2FwQjJCTG5lTXJNT0ZzNkxVYXR3?oc=5"
   },
   {
    "tag": "반도체",
-   "t": "한은 연구진 추정: 반도체 초과 호황으로 내년 성과급 SK하이닉스 5.7억·삼성 DS 5.1억 원",
-   "d": "12/1",
-   "s": "데일리 브리핑",
-   "url": "https://muren.tistory.com/entry/%EB%AE%A4%EB%9E%9C%EC%9D%98-%EC%98%A4%EB%8A%98%EC%9D%98-%ED%95%AB%EC%9D%B4%EC%8A%88-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%B8%8C%EB%A6%AC%ED%95%91-2026%EB%85%84-12%EC%9B%94-1%EC%9D%BC-%EC%A3%BC%EC%9A%94-%EC%86%8C%EC%8B%9D"
+   "t": "[단독] ELS 위험 알림 첫날 3개사 7개 상품 경보…반도체·코스피200 등 근접",
+   "d": "12/01 17:07",
+   "s": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xbUFGQ3hlM25tclZRM1lfakdEX1ZtS1Bsak1mY2ZtaU1Gd0VjMnp4MzBLV0hOSzFldjNpejVDXzFtN2FReFNPT0lRZGJGMlJ5UE9qMg?oc=5"
   },
   {
-   "tag": "정책",
-   "t": "국회 재경위, 종부세 실거주 14억 기본공제·주가 누르기 방지법(PBR 0.8배) 등 의결",
-   "d": "12/1",
-   "s": "데일리 브리핑",
-   "url": "https://muren.tistory.com/entry/%EB%AE%A4%EB%9E%9C%EC%9D%98-%EC%98%A4%EB%8A%98%EC%9D%98-%ED%95%AB%EC%9D%B4%EC%8A%88-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%B8%8C%EB%A6%AC%ED%95%91-2026%EB%85%84-12%EC%9B%94-1%EC%9D%BC-%EC%A3%BC%EC%9A%94-%EC%86%8C%EC%8B%9D"
+   "tag": "국내 증시",
+   "t": "[마감시황] 외국인 4일째 사자…코스피만 1%대 올랐다",
+   "d": "12/01 17:00",
+   "s": "자본시장뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yX1pNcnNHdUVQN3lUNmtzVzRUWjN1S2RBQ1dJU3FEQkNiakZma0hTMTNKdjQybGl0Tmp0NEtqekpPWDFXREZSXzdFSHNMLURyQjMyMGRDS2Z1VDJSLS14VGs4UktvVjA?oc=5"
   },
   {
-   "tag": "산업",
-   "t": "삼성전자·SK하이닉스, 생산능력 60~70%를 장기공급계약(LTA)으로 묶어 내년 가격 변동 방어",
-   "d": "12/1",
-   "s": "데일리 브리핑",
-   "url": "https://muren.tistory.com/entry/%EB%AE%A4%EB%9E%9C%EC%9D%98-%EC%98%A4%EB%8A%98%EC%9D%98-%ED%95%AB%EC%9D%B4%EC%8A%88-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%B8%8C%EB%A6%AC%ED%95%91-2026%EB%85%84-12%EC%9B%94-1%EC%9D%BC-%EC%A3%BC%EC%9A%94-%EC%86%8C%EC%8B%9D"
+   "tag": "국내 증시",
+   "t": "코스피, 1.21% 오른 5,284.58 마감…4거래일 연속 상승",
+   "d": "12/01 16:59",
+   "s": "산경투데이",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xOWpCcEk4aFo4NzM1bGhRU1EyRV94Z2p2cVVRTDY5YmI2LVJkY1V4UE1Oc0I5RlpnTGw3cDJaNnVCNXhsZ21lVE94Vkx2MDFjUGFrNnZtTlRSSTJGWmt3d1NvdUFIbFFVRk1lX0M5bzjSAXRBVV95cUxNbGFzQUJqaXZpdXBVVmhxbFJzUHhVLU1uUnlPM3ptaWJvRFI1aGFaOVAwdWkxS1I2RGoyX2NsR0dsSm9SUGswN1p5Vms5STdocGNQSy1wUGlGS0dzdW4zLVZyMFRXbUVCREx1U2NhVlBYdXBjeQ?oc=5"
   },
   {
-   "tag": "지표",
-   "t": "11월 수출 1,216.4억 달러, 월간 역대 최대 기록",
-   "d": "12/1",
-   "s": "공실뉴스 · 뉴시스",
-   "url": "https://www.gongsilnews.com/m/news/1618"
+   "tag": "국내 증시",
+   "t": "[마감시황] 외국인 강한 매수세 속 코스피·코스닥 엇갈린 흐름",
+   "d": "12/01 16:58",
+   "s": "시장경제신문",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TRFNvNlNtdU9URTJDY216aWZzWk9jWmxuVFpyR1I3RzNYQ2RBYzVFR2syc2xFU3NGUmUtbXRaYUh5LUc1YmNCTGtlNzB5SVFpWVJNbWxrM1Rfc1pGbXlyaHkyZWZIc2M1VndjemI2bVU?oc=5"
   },
   {
-   "tag": "남북경협",
-   "t": "12월 초 북중 정상회담 기대감에 남북경협·철도·DMZ 관련주 상승",
-   "d": "12/1",
-   "s": "뉴스퀘스트 장전 시황",
-   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306182"
+   "tag": "국내 증시",
+   "t": "코스피 5,284.58 마감…4거래일째 상승",
+   "d": "12/01 16:47",
+   "s": "OBS경인TV",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwOEh2Xy1STmRPQWZKd1ZWTnp1dVh0VmxWclVta1lkRXg3OFJxa25jRzhVYzhVak81Y3RNS05rZTU3RnN6dXdlenE4VHV1c09fY29vU1liajZzdW9BWWRVZzUzQ0NnSEJlTXE0cjZ3?oc=5"
   },
   {
-   "tag": "보안",
-   "t": "인터넷우체국 해킹 피해 8일 만에 73만 명으로 확대 확인",
-   "d": "12/1",
-   "s": "데일리 브리핑",
-   "url": "https://muren.tistory.com/entry/%EB%AE%A4%EB%9E%9C%EC%9D%98-%EC%98%A4%EB%8A%98%EC%9D%98-%ED%95%AB%EC%9D%B4%EC%8A%88-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%B8%8C%EB%A6%AC%ED%95%91-2026%EB%85%84-12%EC%9B%94-1%EC%9D%BC-%EC%A3%BC%EC%9A%94-%EC%86%8C%EC%8B%9D"
+   "tag": "반도체",
+   "t": "[코스피 지수선물 옵션] 삼성전자·SK하이닉스 선물 동반 상승…효성중공업·HD현대일렉트릭도 '날개'",
+   "d": "12/01 16:46",
+   "s": "핀포인트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PQ0ptYVF1Qk5xYThZcC05S3A4MmNpMkt5NFVxcTRpVFVuMWdLNWpfdEh6YTNacUt3Qk5nR2t1R0lRWnhqQ2JfSlVDMG51eTRfZDNsWGVfT2ZCSzRkM0RSeWtJRkhhVF8zUXVyeUVGQ1JVaHfSAXdBVV95cUxQMDh5dlRxc1dBRWhPV2VFZ1didFdXV1lSOTdOVC1OSUdIR01RVEwxUzAxdXpEdzVYeUJqUG13QzcxRnJZN0pnekVXUDlzUXZuWTF6RFpSd3czZ3V3ZDk4SXhRSkw0RVZ4OHpZUTVIeHdtQmY3SG5pRQ?oc=5"
   }
  ],
  "gl": [
   {
    "tag": "미국 증시",
-   "t": "뉴욕증시 상승 마감: 나스닥 +1.45%(24,479), S&P500 +0.65%(7,344.73), 다우 +0.10%",
-   "d": "11/30 종가",
-   "s": "뉴시스",
-   "url": "https://www.newsis.com/view/NISX20261201_0003889688?pc_view=1"
+   "t": "[뉴욕증시 전략] 차기 모델 6주 연기…앤트로픽 15.86% 급등 마감",
+   "d": "12/01 16:41",
+   "s": "SBS Biz",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BUEVpNFFZT0Q3UUhsbFJ1YnFjOWVqSnpKVVJ6cEtsUWs0NkUzT3FucEtzZ1EyU0I0QzEteFdOVzVnT2V4eklPSFNwRjIzMXIyZDNr0gFYQVVfeXFMTS1QWFluVTkwbnRQazVqbEh3b25HdUdBa2tpNUlrMUtYb2dkM2N1aGtUOTdEUlBtVE96TmNvSmxod0YtR202ZDBzYk56cl81MnJfY2MyWlp1NA?oc=5"
   },
   {
-   "tag": "반도체",
-   "t": "필라델피아 반도체지수 +2.74%, 마이크론 +6.73%·브로드컴 +3.83%·엔비디아 +1.37%",
-   "d": "11/30 종가",
-   "s": "아주경제",
-   "url": "https://www4.ajunews.com/view/20261201071052622"
+   "tag": "미국 증시",
+   "t": "[투자 노하우] 현지시간 11월30일 뉴욕증시 3대지수 상승 마감",
+   "d": "12/01 16:41",
+   "s": "SBS Biz",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lOUUtdTRkZmFxdElkdW9DM291OHdvVTVHbGhOQmphT3NJczJkM29vRm0wZXBDeGVhOFlwREV2UFhtZnJKM1ZmYmtiQTRpVjQ0Mks40gFYQVVfeXFMUGJDWUp4S3NzUGE1UGtmbHlMNkxLV1JldnFzMFdFZGppbU53a3VYREVfdmRuRC1iSk53blNqRE42MGp2UjQ3T0RtUE9WX3EyRTUtVnJsbmp6RA?oc=5"
   },
   {
-   "tag": "AI",
-   "t": "앤트로픽 +15.86%, 상장 후 종가 기준 최고치 경신 · 알파벳 +7.35%",
-   "d": "11/30 종가",
-   "s": "trader.ai.kr · 장전리포트",
-   "url": "https://trader.ai.kr/insights/2026-12-01-us-close-nasdaq-ai-rally-treasury-yield"
+   "tag": "AI·반도체",
+   "t": "나스닥 담는 해외주식 1% 초고수들…SOXL은 '놓아줄 때'",
+   "d": "12/01 15:08",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02SUNBV1IweFE3OHRWenVaWnhLMGpuU3duQ0swYmM1RUJwMHdzei1HTXVXS0Utem1JR1F3Z1E0Yzh0Vk9PYVNFWGgwMUZjbkpxM0ZMd05XTUNfUQ?oc=5"
   },
   {
-   "tag": "엔비디아",
-   "t": "젠슨 황 CEO 12/1 하원 비공개 조사, 12/3 상원 공개 청문회 출석 예정",
-   "d": "12/1",
-   "s": "뉴시스",
-   "url": "https://www.newsis.com/view/NISX20261201_0003889688?pc_view=1"
+   "tag": "AI·반도체",
+   "t": "모건스탠리, 최선호주에서 엔비디아 빼고 브로드컴",
+   "d": "12/01 13:16",
+   "s": "연합인포맥스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LVE5sTHdwVmhjOTBueTVMMEZNdHdrYWFlT2FqZDNFbUlaTlZlWExlM3dpeXhhdVhwYkVneFNEUHNITjEtT1dMZnM2dUxMYXFxNlNWYjYtQTl3VXBPb1dOV2hHbmdLQlBvanVCTEVFc2Y?oc=5"
   },
   {
-   "tag": "금리",
-   "t": "미 연준 12월 25bp 인상 가능성 사실상 반영(금리선물 100%), 미 국채 10년 4.92%",
-   "d": "12/1",
-   "s": "KB증권 · 키움 FICC",
-   "url": "https://kbthink.com/investment/fx/daily/261201.html"
+   "tag": "미국 증시",
+   "t": "증안펀드 기대감 코스피 5300 터치…AI 훈풍에 뉴욕증시 상승 마감",
+   "d": "12/01 11:23",
+   "s": "SBS Biz",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96UjF3WnFaTmNoMjBUdTIxZ2V1OHd2SU03M1VyVnBuOEF5YjRvMHFNMzZsQ05BWDRNaTM1WWxvNGFXTUZzZHJjSXY1c3NkUm8wangw0gFYQVVfeXFMT0JrZzdTb01YbTlKWlhXUVhaYURRQXBDTWRNM19vUW5JbVRHd3YtM09lX0twQW1pMU92TFEyaWhyNm9rM3JlTXBWQk5Ha3VxM0NsZkthVkw0Vw?oc=5"
   },
   {
-   "tag": "지표",
-   "t": "미국 11월 시카고 PMI 예상 상회, 블랙프라이데이 온라인 소비 +11.1%",
-   "d": "12/1",
-   "s": "키움 한지영 · KIWOOM FICC",
-   "url": "https://yeouidonews.com/go/877605"
+   "tag": "미국 증시",
+   "t": "[뉴욕 증시] 앤트로픽 15%대 폭등… 3대 지수 일제히 상승 마감",
+   "d": "12/01 10:14",
+   "s": "한양경제",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BdUVBSlVuNWtnaWlxRkxZTURxUzIyZERWdkdkc1RQOVdRTDBPM19OMV96aTdqSzZxemtjcmo3djdQYUdiUkh3eGRNaWFCR1VPSnpjN0pYYWJKUVpyRzBBdXpDTHM5M1JQT0VnTGdKNnR3dw?oc=5"
+  },
+  {
+   "tag": "미국 증시",
+   "t": "뉴욕증시, AI·반도체 강세에 일제히 상승 마감…나스닥 1.45%↑",
+   "d": "12/01 09:24",
+   "s": "nbn 시사경제",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50WmtSclZtajBiU3c0cEF5RnBNLXo2THNFMUhaQ0xqUVJGaE5OcEQ3VVNhNC1paDcyZTJvOWtCVnQ0ZlEzOVA4ZHM1dHB6T2xYdl9FR1gwaHY2eHltQ1hLWVpxTF9yM3Z1bnc?oc=5"
+  },
+  {
+   "tag": "미국 증시",
+   "t": "뉴욕증시,기술주 강세에 상승 마감…나스닥 1.4% 상승",
+   "d": "12/01 09:17",
+   "s": "시사뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBobXhQWTNubnc4cTRMdDlXZk9pUEZ2MHk3UjIwYTZHY25vc1ByVGRWRmx4eVRxZXM1RlVwQUhidEpiRkVFYVBsY2YtTjZQTy1iQm01TGVwb18wX3JqdVN6NXhORQ?oc=5"
   }
  ],
  "ec": [
   {
-   "tag": "환율",
-   "t": "원/달러 1,324.8원 (11/30 주간 종가, -13.1원) · 11월 평균 1,339.1원",
-   "d": "12/1",
-   "s": "아시아경제",
-   "url": "https://view.asiae.co.kr/article/2026120110202082170"
+   "tag": "경제지표",
+   "t": "[미리보기] 12월 1주차 금융시장 전망",
+   "d": "12/01 13:57",
+   "s": "KB Think",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ISFdfT0ZFYWUtaUpmZi1iYXJxX1pYbVZJa29DQTk0WC1XTGQzR19BdWZTZ3dMUjREZjNtWG1jeXRBLWFCWVF1Q3IxRmljdDhSWV9SemRHY0FvaV9qM25lRURoM1E0NmVVQ3RDcA?oc=5"
   },
   {
-   "tag": "환율",
-   "t": "12월 원/달러 전망 1,310~1,380원 · 달러인덱스 104.4 (AI 투자심리·미 금리 변수)",
-   "d": "12/1",
-   "s": "아시아경제 · 키움 FICC",
-   "url": "https://view.asiae.co.kr/article/2026120110202082170"
+   "tag": "금리·환율",
+   "t": "[매일 금리·환율 브리핑] 11월 30일, 원/달러 환율 13.1원 하락",
+   "d": "11/30 18:10",
+   "s": "데일리팝",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5va08yZFhYWVFkbjJWT3lfZXdGY1JuZWNtWDQ0cjU2NFl3d1BoS2lvWUVVb1VVZUlBTDR6OGJYUExEUUo3RlVranppbnkxTVo2aURSX0YtLUhpSHlIZ3hFdEZZckJIeUh2?oc=5"
   },
   {
-   "tag": "금리",
-   "t": "한국은행 기준금리 3.25% (11/26 0.25%p 인상)",
-   "d": "11/26",
-   "s": "공실뉴스 · 한국은행",
-   "url": "https://www.bok.or.kr/portal/main/main.do"
+   "tag": "금리·환율",
+   "t": "한국은행의 강한 성장 전망, 원화에도 강세 영향",
+   "d": "11/30 09:04",
+   "s": "KB Think",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VRUNMU0Q5eWQ1TzY2bGRZN2NGWXptLW9DQW9xSWVyd3Z2V0RLajFfV3RzWjdwOWlORlBGLWI3NmptdURzODZSRUxWa2IzSnJqZUdSdEF6N1BFRzRaaDhoOS1B?oc=5"
   },
   {
-   "tag": "일정",
-   "t": "이번 주: 엔비디아 청문회(12/1·3) → FOMC(8~9일) → 10일 FOMC 결과·브로드컴 실적·미국 CPI(한국시간)",
-   "d": "12/1",
-   "s": "뉴시스 산타랠리 기사",
-   "url": "https://n.news.naver.com/article/003/0014355268"
+   "tag": "경제지표",
+   "t": "美 연준 금리 세 차례 더 올리나…이번 주 美 고용지표가 분수령",
+   "d": "11/30 07:58",
+   "s": "블록미디어",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEa21rTUlad3BlTTFOck51YU5SOEJILTV3bkNDbUJaUGJXQ3YyeTFmTWVnNnkzankxWGN5UVNVNE9TRnVrZmZOV3hiSVZhS05tTnp2clR6QU4?oc=5"
   },
   {
-   "tag": "실적",
-   "t": "마이크론 실적 발표 18일 예정 · 국내 반도체 투자심리의 마지막 시험대로 꼽힘",
-   "d": "12/1",
+   "tag": "금리·환율",
+   "t": "[주간환율전망] 수출업체 달러 매도에…상단 1350원 예상",
+   "d": "11/30 07:30",
+   "s": "자본시장뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrVnB6UWM3SVJtWWlBNDBLUnQ0RGF4cTZ3V2JMRFdoWWUzQ3RZM2FvckRpeWwtZFdfb3BUUkRfb2pvWFJDbFlGbjFPd0VnWHZCNFN1SDk3a1FaZnpGN3R5TWZOeTJ4NjA?oc=5"
+  },
+  {
+   "tag": "금리·환율",
+   "t": "반도체 호조-기준금리 인상에 환율 하락세",
+   "d": "11/29 15:30",
    "s": "뉴시스",
-   "url": "https://n.news.naver.com/article/003/0014355268"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XNTZyQ3EzQzVWMldiM3lVZmtEYVBnVE45YzlzX1dzN0ZGMktQcDFxb2ZJMUpRSkdGaWtWVlNNVE1QaVdVSGpmUENobG1RWDNIMzRnb0dERUVCam9WUzVVbg?oc=5"
+  },
+  {
+   "tag": "금리·환율",
+   "t": "원달러-원엔 환율 하락세",
+   "d": "11/29 15:30",
+   "s": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90ZE1xSzY3ZHdzcmk3OFpmRXpJN2FkcThodzN3bndRR2lCalFTMGRwUGdOVnA0NUxuUk0wa3RReHROcHZwODRXR19raEQwVXJMa0tMY1ZlaFJ1cV80VnA5UA?oc=5"
+  },
+  {
+   "tag": "경제지표",
+   "t": "[12월1주 글로벌 증시 캘린더] AI 실적만 볼 때 아니다…12월 첫 주 글로벌 증시, 고용·물가가 가른다",
+   "d": "11/29 12:11",
+   "s": "https://www.theconnectmoney.com/",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yWTMxMEFMUjBtcVo2NXNiZTFwdFJaNlNiWmVNUVBidnZFaThFbVNjMDJyTW8yOE14WGwtRGZLMUxnSHllQXYteEczTnN4ekpEeHZ3RmJseE9YeVY5Unl3Yg?oc=5"
   }
- ]
+ ],
+ "flash": [
+  {
+   "t": "[단독] ELS 위험 알림 첫날 3개사 7개 상품 경보…반도체·코스피200 등 근접",
+   "d": "17:07",
+   "s": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xbUFGQ3hlM25tclZRM1lfakdEX1ZtS1Bsak1mY2ZtaU1Gd0VjMnp4MzBLV0hOSzFldjNpejVDXzFtN2FReFNPT0lRZGJGMlJ5UE9qMg?oc=5"
+  }
+ ],
+ "ticker": "[단독] ELS 위험 알림 첫날 3개사 7개 상품 경보…반도체·코스피200 등 근접"
 };
