@@ -95,7 +95,13 @@ def main():
         [x for x in move_pool.values() if x["pct"] >= UP10_PCT or x["upper"]],
         key=lambda x: x["pct"], reverse=True,
     )
-    limit = [x for x in up10 if x["upper"]]
+        key = lambda x: (x["pct"], x["amount"])
+    upper_all = sorted([x for x in up10 if x["upper"]], key=key, reverse=True)
+    filler = sorted([x for x in up10 if not x["upper"]], key=key, reverse=True)
+    for x in filler:
+        x["note"] = "상한가 미달 · 10%↑ 보충"
+    limit = (upper_all + filler)[:15]
+
 
     data = {"date": TODAY.isoformat(), "index": idx,
             "value": value, "limit": limit, "up10": up10}
