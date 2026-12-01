@@ -221,10 +221,12 @@ const THEMES = [
 ];
 function renderTheme(){
   const g = document.getElementById("theme-grid");
-  g.innerHTML = THEMES.map(t=>{
-    const cnt = t.s.length;
-    const body = cnt ? `<ul>${t.s.map(x=>`<li><span>${x[2]?"🔺 ":""}${x[0]}${x[3]?` <span class="sub">${x[3].toLocaleString()}원</span>`:""}</span><b class="up">+${x[1].toFixed(2)}%</b></li>`).join("")}</ul>` : `<div class="empty">11/30 기준 해당 종목 없음</div>`;
-    return `<div class="th-card"><h3>${t.n} <span>${cnt}종목</span></h3>${body}</div>`;
+  const list = (window.MARKET && MARKET.themes) || [];
+  g.innerHTML = list.map(t => {
+    const body = t.s.length
+      ? `<ul>${t.s.map(x => `<li><span>${x.u ? "🔺 " : ""}${x.n}${x.c < 1000 ? ` <span class="sub">${x.c.toLocaleString()}원</span>` : ""}</span><b class="up">+${x.pct.toFixed(2)}%</b></li>`).join("")}</ul>`
+      : `<div class="empty">해당 종목 없음</div>`;
+    return `<div class="th-card"><h3>${t.n} <span>${t.s.length}종목</span></h3>${body}</div>`;
   }).join("");
 }
 renderTheme();
