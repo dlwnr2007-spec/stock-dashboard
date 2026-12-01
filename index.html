@@ -230,6 +230,13 @@ function renderTheme(){
   }).join("");
 }
 renderTheme();
+(function(){
+  const el = document.getElementById("ticker-text");
+  const f = (window.NEWS && NEWS.flash) || [];
+  if (el) el.innerHTML = f.length
+    ? f.map(x => `<a href="${x.url}" target="_blank" rel="noopener">${x.t}</a>`).join(" · ")
+    : "최근 2시간 내 속보 없음";
+})();
 </script>
 </body>
 </html>
