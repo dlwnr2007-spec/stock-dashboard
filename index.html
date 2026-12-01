@@ -237,6 +237,36 @@ renderTheme();
     ? f.map(x => `<a href="${x.url}" target="_blank" rel="noopener">${x.t}</a>`).join(" · ")
     : "최근 2시간 내 속보 없음";
 })();
+ (function(){
+  const anchor = document.getElementById("idx-kr");
+  if (!anchor) return;
+  const box = document.createElement("div");
+  box.style.cssText = "margin:14px 0;background:#fff;border:1px solid #e3e7ef;border-radius:10px;padding:14px 16px;";
+  const f = window.MARKET && MARKET.flow;
+  const fmtDate = s => s && s.length === 8 ? `${s.slice(0,4)}.${s.slice(4,6)}.${s.slice(6,8)}` : "";
+  const fmt = v => v == null ? "-" : (v > 0 ? "+" : "") + v.toLocaleString() + "억";
+  const col = v => v == null ? "" : (v > 0 ? "up" : v < 0 ? "down" : "");
+  if (!f || !f.KOSPI) {
+    box.innerHTML = `<h3>수급 · 예탁금 · 신용잔고</h3><div>데이터 없음 (수집 후 표시)</div>`;
+  } else {
+    const row = (lab, key) => `<tr><td>${lab}</td>
+      <td class="${col(f.KOSPI[key])}" style="text-align:right">${fmt(f.KOSPI[key])}</td>
+      <td class="${col(f.KOSDAQ ? f.KOSDAQ[key] : null)}" style="text-align:right">${f.KOSDAQ ? fmt(f.KOSDAQ[key]) : "-"}</td></tr>`;
+    const dep = f.deposit;
+    box.innerHTML = `
+      <h3>투자자별 순매수 <span style="font-size:12px;color:#7a8294;font-weight:normal">${fmtDate(f.KOSPI.bizdate)} · 단위 억원</span></h3>
+      <table style="width:100%;font-size:14px;border-collapse:collapse">
+        <tr style="color:#7a8294;font-size:12px"><th style="text-align:left">구분</th><th style="text-align:right">코스피</th><th style="text-align:right">코스닥</th></tr>
+        ${row("개인", "personal")}${row("외국인", "foreign")}${row("기관", "institution")}
+      </table>
+      <div style="margin-top:12px;font-size:14px;display:flex;gap:24px;flex-wrap:wrap">
+        <div>고객예탁금 <b>${dep ? dep.deposit.toLocaleString() + "억" : "데이터 없음"}</b></div>
+        <div>신용잔고 <b>${dep ? dep.credit.toLocaleString() + "억" : "데이터 없음"}</b></div>
+        ${dep ? `<div style="color:#7a8294;font-size:12px;align-self:center">${dep.date} 기준</div>` : ""}
+      </div>`;
+  }
+  anchor.insertAdjacentElement("afterend", box);
+})();
 </script>
 </body>
 </html>
