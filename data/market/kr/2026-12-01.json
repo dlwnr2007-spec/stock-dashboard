@@ -22,10 +22,10 @@
    "name": "SK하이닉스",
    "market": "코스피",
    "sector": "-",
-   "price": 1262000,
-   "pct": 2.02,
-   "amount": 6215580000000,
-   "volume": 4844934,
+   "price": 1263000,
+   "pct": 2.1,
+   "amount": 6216875000000,
+   "volume": 4845960,
    "upper": false
   },
   {
@@ -33,10 +33,10 @@
    "name": "삼성전자",
    "market": "코스피",
    "sector": "-",
-   "price": 193000,
-   "pct": 0.68,
-   "amount": 3363152000000,
-   "volume": 17314100,
+   "price": 193100,
+   "pct": 0.73,
+   "amount": 3363566000000,
+   "volume": 17316243,
    "upper": false
   },
   {
@@ -46,8 +46,8 @@
    "sector": "-",
    "price": 157700,
    "pct": 1.15,
-   "amount": 542290000000,
-   "volume": 3431651,
+   "amount": 542692000000,
+   "volume": 3434198,
    "upper": false
   },
   {
@@ -55,10 +55,10 @@
    "name": "엑스게이트",
    "market": "코스닥",
    "sector": "-",
-   "price": 19510,
-   "pct": 5.18,
-   "amount": 265592000000,
-   "volume": 13506895,
+   "price": 19530,
+   "pct": 5.28,
+   "amount": 265622000000,
+   "volume": 13508394,
    "upper": false
   },
   {
@@ -66,10 +66,10 @@
    "name": "에이엘로봇",
    "market": "코스닥",
    "sector": "-",
-   "price": 13060,
-   "pct": 13.66,
-   "amount": 208248000000,
-   "volume": 15775014,
+   "price": 12990,
+   "pct": 13.05,
+   "amount": 208398000000,
+   "volume": 15786523,
    "upper": false
   },
   {
@@ -79,8 +79,8 @@
    "sector": "-",
    "price": 28350,
    "pct": 22.2,
-   "amount": 177042000000,
-   "volume": 6516405,
+   "amount": 177074000000,
+   "volume": 6517519,
    "upper": false
   },
   {
@@ -88,10 +88,10 @@
    "name": "원익홀딩스",
    "market": "코스닥",
    "sector": "-",
-   "price": 33350,
-   "pct": 0.91,
-   "amount": 166622000000,
-   "volume": 4953484,
+   "price": 33400,
+   "pct": 1.06,
+   "amount": 166719000000,
+   "volume": 4956397,
    "upper": false
   },
   {
@@ -99,10 +99,10 @@
    "name": "삼성중공업",
    "market": "코스피",
    "sector": "-",
-   "price": 16140,
-   "pct": 6.89,
-   "amount": 143723000000,
-   "volume": 8909681,
+   "price": 16130,
+   "pct": 6.82,
+   "amount": 143752000000,
+   "volume": 8911507,
    "upper": false
   },
   {
@@ -110,10 +110,10 @@
    "name": "두산에너빌리티",
    "market": "코스피",
    "sector": "-",
-   "price": 48650,
-   "pct": 3.95,
-   "amount": 134243000000,
-   "volume": 2757939,
+   "price": 48750,
+   "pct": 4.17,
+   "amount": 134407000000,
+   "volume": 2761294,
    "upper": false
   },
   {
@@ -121,10 +121,10 @@
    "name": "지니언스",
    "market": "코스닥",
    "sector": "-",
-   "price": 47000,
-   "pct": -1.67,
-   "amount": 134112000000,
-   "volume": 2824260,
+   "price": 47100,
+   "pct": -1.46,
+   "amount": 134146000000,
+   "volume": 2824984,
    "upper": false
   },
   {
@@ -132,10 +132,10 @@
    "name": "빛과전자",
    "market": "코스닥",
    "sector": "-",
-   "price": 3650,
-   "pct": 10.11,
-   "amount": 78746000000,
-   "volume": 21179608,
+   "price": 3640,
+   "pct": 9.8,
+   "amount": 78780000000,
+   "volume": 21188750,
    "upper": false
   },
   {
@@ -143,10 +143,10 @@
    "name": "HPSP",
    "market": "코스닥",
    "sector": "-",
-   "price": 41600,
-   "pct": -2.35,
-   "amount": 78274000000,
-   "volume": 1839725,
+   "price": 41700,
+   "pct": -2.11,
+   "amount": 78340000000,
+   "volume": 1841313,
    "upper": false
   },
   {
@@ -154,10 +154,10 @@
    "name": "코스모로보틱스",
    "market": "코스닥",
    "sector": "-",
-   "price": 6390,
-   "pct": 9.79,
-   "amount": 74820000000,
-   "volume": 11248199,
+   "price": 6400,
+   "pct": 9.97,
+   "amount": 74828000000,
+   "volume": 11249554,
    "upper": false
   },
   {
@@ -167,8 +167,8 @@
    "sector": "-",
    "price": 17260,
    "pct": -7.0,
-   "amount": 73084000000,
-   "volume": 3966847,
+   "amount": 73114000000,
+   "volume": 3968575,
    "upper": false
   },
   {
@@ -178,8 +178,173 @@
    "sector": "-",
    "price": 34950,
    "pct": -1.41,
-   "amount": 71791000000,
-   "volume": 1969772,
+   "amount": 71816000000,
+   "volume": 1970487,
+   "upper": false
+  },
+  {
+   "code": "203650",
+   "name": "드림시큐리티",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 2945,
+   "pct": 5.18,
+   "amount": 62576000000,
+   "volume": 21647897,
+   "upper": false
+  },
+  {
+   "code": "043260",
+   "name": "성호전자",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 26050,
+   "pct": 0.0,
+   "amount": 60358000000,
+   "volume": 2300394,
+   "upper": false
+  },
+  {
+   "code": "347700",
+   "name": "스피어",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 25750,
+   "pct": 2.39,
+   "amount": 55806000000,
+   "volume": 2136891,
+   "upper": false
+  },
+  {
+   "code": "100790",
+   "name": "미래에셋벤처투자",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 19260,
+   "pct": -1.98,
+   "amount": 55267000000,
+   "volume": 2786148,
+   "upper": false
+  },
+  {
+   "code": "034230",
+   "name": "파라다이스",
+   "market": "코스피",
+   "sector": "-",
+   "price": 9690,
+   "pct": -14.85,
+   "amount": 52827000000,
+   "volume": 5269288,
+   "upper": false
+  },
+  {
+   "code": "047040",
+   "name": "대우건설",
+   "market": "코스피",
+   "sector": "-",
+   "price": 11510,
+   "pct": 3.51,
+   "amount": 51207000000,
+   "volume": 4454969,
+   "upper": false
+  },
+  {
+   "code": "138360",
+   "name": "앤로보틱스",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 1577,
+   "pct": 7.35,
+   "amount": 49176000000,
+   "volume": 30402389,
+   "upper": false
+  },
+  {
+   "code": "018880",
+   "name": "한온시스템",
+   "market": "코스피",
+   "sector": "-",
+   "price": 3455,
+   "pct": 8.65,
+   "amount": 48373000000,
+   "volume": 14034206,
+   "upper": false
+  },
+  {
+   "code": "042510",
+   "name": "라온시큐어",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 21300,
+   "pct": -0.23,
+   "amount": 48035000000,
+   "volume": 2277202,
+   "upper": false
+  },
+  {
+   "code": "060720",
+   "name": "KH바텍",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 16920,
+   "pct": 3.93,
+   "amount": 48032000000,
+   "volume": 2813493,
+   "upper": false
+  },
+  {
+   "code": "452190",
+   "name": "한빛레이저",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 4710,
+   "pct": 15.16,
+   "amount": 46027000000,
+   "volume": 9718507,
+   "upper": false
+  },
+  {
+   "code": "125490",
+   "name": "한라캐스트",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 13610,
+   "pct": 6.33,
+   "amount": 42462000000,
+   "volume": 3179874,
+   "upper": false
+  },
+  {
+   "code": "115500",
+   "name": "케이씨에스",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 11180,
+   "pct": 15.62,
+   "amount": 41140000000,
+   "volume": 3691739,
+   "upper": false
+  },
+  {
+   "code": "282720",
+   "name": "금양그린파워",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 11060,
+   "pct": -0.27,
+   "amount": 40797000000,
+   "volume": 3434147,
+   "upper": false
+  },
+  {
+   "code": "010170",
+   "name": "대한광통신",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 14150,
+   "pct": -2.08,
+   "amount": 40420000000,
+   "volume": 2817973,
    "upper": false
   }
  ],
@@ -191,8 +356,8 @@
    "sector": "-",
    "price": 23400,
    "pct": 30.0,
-   "amount": 46597000000,
-   "volume": 2110394,
+   "amount": 46618000000,
+   "volume": 2111300,
    "upper": true
   },
   {
@@ -246,8 +411,8 @@
    "sector": "-",
    "price": 6940,
    "pct": 29.96,
-   "amount": 34424000000,
-   "volume": 5333369,
+   "amount": 34438000000,
+   "volume": 5335369,
    "upper": true
   },
   {
@@ -347,8 +512,8 @@
    "sector": "-",
    "price": 23400,
    "pct": 30.0,
-   "amount": 46597000000,
-   "volume": 2110394,
+   "amount": 46618000000,
+   "volume": 2111300,
    "upper": true
   },
   {
@@ -402,8 +567,8 @@
    "sector": "-",
    "price": 6940,
    "pct": 29.96,
-   "amount": 34424000000,
-   "volume": 5333369,
+   "amount": 34438000000,
+   "volume": 5335369,
    "upper": true
   },
   {
@@ -499,10 +664,10 @@
    "name": "대원",
    "market": "코스닥",
    "sector": "-",
-   "price": 3420,
-   "pct": 28.09,
-   "amount": 2287000000,
-   "volume": 671304,
+   "price": 3435,
+   "pct": 28.65,
+   "amount": 2293000000,
+   "volume": 673067,
    "upper": false
   },
   {
@@ -510,10 +675,10 @@
    "name": "비나텍",
    "market": "코스닥",
    "sector": "-",
-   "price": 118600,
-   "pct": 24.58,
-   "amount": 97410000000,
-   "volume": 831613,
+   "price": 118300,
+   "pct": 24.26,
+   "amount": 97474000000,
+   "volume": 832147,
    "upper": false
   },
   {
@@ -521,10 +686,10 @@
    "name": "한컴",
    "market": "코스닥",
    "sector": "-",
-   "price": 17180,
-   "pct": 22.71,
-   "amount": 36716000000,
-   "volume": 2285285,
+   "price": 17220,
+   "pct": 23.0,
+   "amount": 36792000000,
+   "volume": 2289667,
    "upper": false
   },
   {
@@ -532,10 +697,10 @@
    "name": "에스엔시스",
    "market": "코스닥",
    "sector": "-",
-   "price": 21100,
-   "pct": 22.32,
+   "price": 21200,
+   "pct": 22.9,
    "amount": 4772000000,
-   "volume": 224071,
+   "volume": 224083,
    "upper": false
   },
   {
@@ -545,30 +710,8 @@
    "sector": "-",
    "price": 28350,
    "pct": 22.2,
-   "amount": 177042000000,
-   "volume": 6516405,
-   "upper": false
-  },
-  {
-   "code": "476040",
-   "name": "오가노이드사이언스",
-   "market": "코스닥",
-   "sector": "-",
-   "price": 6090,
-   "pct": 18.48,
-   "amount": 766000000,
-   "volume": 127154,
-   "upper": false
-  },
-  {
-   "code": "076610",
-   "name": "해성옵틱스",
-   "market": "코스닥",
-   "sector": "-",
-   "price": 967,
-   "pct": 17.93,
-   "amount": 6280000000,
-   "volume": 6312024,
+   "amount": 177074000000,
+   "volume": 6517519,
    "upper": false
   },
   {
@@ -576,10 +719,10 @@
    "name": "서울전자통신",
    "market": "코스닥",
    "sector": "-",
-   "price": 2210,
-   "pct": 17.62,
-   "amount": 1909000000,
-   "volume": 882309,
+   "price": 2220,
+   "pct": 18.15,
+   "amount": 1918000000,
+   "volume": 886198,
    "upper": false
   },
   {
@@ -587,10 +730,32 @@
    "name": "인디에프",
    "market": "코스피",
    "sector": "-",
-   "price": 3240,
-   "pct": 17.39,
-   "amount": 18109000000,
-   "volume": 5758162,
+   "price": 3245,
+   "pct": 17.57,
+   "amount": 18110000000,
+   "volume": 5758394,
+   "upper": false
+  },
+  {
+   "code": "076610",
+   "name": "해성옵틱스",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 964,
+   "pct": 17.56,
+   "amount": 6287000000,
+   "volume": 6318981,
+   "upper": false
+  },
+  {
+   "code": "476040",
+   "name": "오가노이드사이언스",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 6030,
+   "pct": 17.32,
+   "amount": 766000000,
+   "volume": 127159,
    "upper": false
   },
   {
@@ -600,8 +765,8 @@
    "sector": "-",
    "price": 58900,
    "pct": 16.87,
-   "amount": 68004000000,
-   "volume": 1191114,
+   "amount": 68063000000,
+   "volume": 1192110,
    "upper": false
   },
   {
@@ -611,19 +776,8 @@
    "sector": "-",
    "price": 7980,
    "pct": 16.67,
-   "amount": 4049000000,
-   "volume": 524118,
-   "upper": false
-  },
-  {
-   "code": "115500",
-   "name": "케이씨에스",
-   "market": "코스닥",
-   "sector": "-",
-   "price": 11200,
-   "pct": 15.82,
-   "amount": 41135000000,
-   "volume": 3691225,
+   "amount": 4050000000,
+   "volume": 524180,
    "upper": false
   },
   {
@@ -635,6 +789,17 @@
    "pct": 15.8,
    "amount": 31063000000,
    "volume": 2891067,
+   "upper": false
+  },
+  {
+   "code": "115500",
+   "name": "케이씨에스",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 11180,
+   "pct": 15.62,
+   "amount": 41140000000,
+   "volume": 3691739,
    "upper": false
   },
   {
@@ -653,10 +818,10 @@
    "name": "한빛레이저",
    "market": "코스닥",
    "sector": "-",
-   "price": 4700,
-   "pct": 14.91,
-   "amount": 46018000000,
-   "volume": 9716560,
+   "price": 4710,
+   "pct": 15.16,
+   "amount": 46027000000,
+   "volume": 9718507,
    "upper": false
   },
   {
@@ -664,21 +829,10 @@
    "name": "티앤이코리아",
    "market": "코스닥",
    "sector": "-",
-   "price": 17610,
-   "pct": 14.87,
-   "amount": 39669000000,
-   "volume": 2052190,
-   "upper": false
-  },
-  {
-   "code": "471800",
-   "name": "에이엘로봇",
-   "market": "코스닥",
-   "sector": "-",
-   "price": 13060,
-   "pct": 13.66,
-   "amount": 208248000000,
-   "volume": 15775014,
+   "price": 17620,
+   "pct": 14.94,
+   "amount": 39677000000,
+   "volume": 2052625,
    "upper": false
   },
   {
@@ -700,7 +854,7 @@
    "price": 2540,
    "pct": 13.39,
    "amount": 605000000,
-   "volume": 245533,
+   "volume": 245540,
    "upper": false
   },
   {
@@ -708,10 +862,21 @@
    "name": "산일전기",
    "market": "코스피",
    "sector": "-",
-   "price": 129400,
-   "pct": 12.91,
-   "amount": 81698000000,
-   "volume": 635768,
+   "price": 129600,
+   "pct": 13.09,
+   "amount": 81707000000,
+   "volume": 635842,
+   "upper": false
+  },
+  {
+   "code": "471800",
+   "name": "에이엘로봇",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 12990,
+   "pct": 13.05,
+   "amount": 208398000000,
+   "volume": 15786523,
    "upper": false
   },
   {
@@ -726,6 +891,17 @@
    "upper": false
   },
   {
+   "code": "054920",
+   "name": "한컴위드",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 4565,
+   "pct": 12.86,
+   "amount": 12516000000,
+   "volume": 2890418,
+   "upper": false
+  },
+  {
    "code": "006570",
    "name": "대림통상",
    "market": "코스피",
@@ -733,18 +909,7 @@
    "price": 1950,
    "pct": 12.85,
    "amount": 1096000000,
-   "volume": 567537,
-   "upper": false
-  },
-  {
-   "code": "054920",
-   "name": "한컴위드",
-   "market": "코스닥",
-   "sector": "-",
-   "price": 4550,
-   "pct": 12.48,
-   "amount": 11956000000,
-   "volume": 2767209,
+   "volume": 567538,
    "upper": false
   },
   {
@@ -754,8 +919,8 @@
    "sector": "-",
    "price": 30700,
    "pct": 12.45,
-   "amount": 52175000000,
-   "volume": 1673792,
+   "amount": 52203000000,
+   "volume": 1674699,
    "upper": false
   },
   {
@@ -770,14 +935,25 @@
    "upper": false
   },
   {
-   "code": "317400",
-   "name": "자이에스앤디",
-   "market": "코스피",
+   "code": "216080",
+   "name": "제테마",
+   "market": "코스닥",
    "sector": "-",
-   "price": 7450,
-   "pct": 10.7,
-   "amount": 18891000000,
-   "volume": 2449615,
+   "price": 6360,
+   "pct": 10.61,
+   "amount": 1928000000,
+   "volume": 303523,
+   "upper": false
+  },
+  {
+   "code": "338220",
+   "name": "뷰노",
+   "market": "코스닥",
+   "sector": "-",
+   "price": 7330,
+   "pct": 10.39,
+   "amount": 3396000000,
+   "volume": 458115,
    "upper": false
   },
   {
@@ -789,39 +965,6 @@
    "pct": 10.25,
    "amount": 68000000,
    "volume": 39015,
-   "upper": false
-  },
-  {
-   "code": "338220",
-   "name": "뷰노",
-   "market": "코스닥",
-   "sector": "-",
-   "price": 7320,
-   "pct": 10.24,
-   "amount": 3394000000,
-   "volume": 457855,
-   "upper": false
-  },
-  {
-   "code": "069540",
-   "name": "빛과전자",
-   "market": "코스닥",
-   "sector": "-",
-   "price": 3650,
-   "pct": 10.11,
-   "amount": 78746000000,
-   "volume": 21179608,
-   "upper": false
-  },
-  {
-   "code": "216080",
-   "name": "제테마",
-   "market": "코스닥",
-   "sector": "-",
-   "price": 6330,
-   "pct": 10.09,
-   "amount": 1928000000,
-   "volume": 303498,
    "upper": false
   },
   {
