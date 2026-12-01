@@ -76,6 +76,7 @@ window.MARKET = {
    "date": "12/1 종가"
   }
  ],
+ "flow": {},
  "rank": {
   "value": [
    [
