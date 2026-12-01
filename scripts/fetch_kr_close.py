@@ -1,16 +1,15 @@
-"""국내 지수 마감 수집 (네이버 증권 내부 데이터, 키 불필요, 표준 라이브러리만 사용).
-실행: 평일 16:30 KST (.github/workflows/kr-close.yml)
-결과: data/market/kr/<YYYY-MM-DD>.json, data/market/kr/latest.json
-순위(value, limit, up10)는 아직 비워 둔다."""
+"""국내 마감 데이터 수집 (네이버 증권 내부 데이터, 키 불필요).
+지수 + 거래대금 상위 15 + 상한가 + 10% 이상 상승 (ETF/ETN 제외).
+결과: data/market/kr/<날짜>.json, data/market/kr/latest.json"""
 import json, pathlib, datetime, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data/market/kr"
 KST = datetime.timezone(datetime.timedelta(hours=9))
 TODAY = datetime.datetime.now(KST).date()
+BASE = "https://m.stock.naver.com/api"
 HEADERS = {"User-Agent": "Mozilla/5.0"}
-
-INDEXES = [("코스피", "KOSPI"), ("코스닥", "KOSDAQ")]
+UP10_PCT = 10.0
 
 
 def get_json(url):
@@ -19,39 +18,94 @@ def get_json(url):
         return json.load(r)
 
 
+def num(s):
+    return float(str(s).replace(",", ""))
+
+
 def index_row(name, code):
-    rows = get_json(f"https://m.stock.naver.com/api/index/{code}/price?pageSize=2&page=1")
+    rows = get_json(f"{BASE}/index/{code}/price?pageSize=2&page=1")
     latest = rows[0]
-    traded = datetime.date.fromisoformat(latest["localTradedAt"])
-    if traded != TODAY:
-        return None  # 오늘 종가가 아직 없음(휴장일 등)
-    chg = float(latest["compareToPreviousClosePrice"].replace(",", ""))
-    pct = float(latest["fluctuationsRatio"].replace(",", ""))
+    if datetime.date.fromisoformat(latest["localTradedAt"]) != TODAY:
+        return None  # 오늘 종가가 없음 (휴장 등)
     return {
         "name": name,
         "val": latest["closePrice"],
-        "chg": round(chg, 2),
-        "pct": round(pct, 2),
+        "chg": round(num(latest["compareToPreviousClosePrice"]), 2),
+        "pct": round(num(latest["fluctuationsRatio"]), 2),
         "date": f"{TODAY.month}/{TODAY.day} 종가",
     }
 
 
+def stock_list(kind, market, size):
+    data = get_json(f"{BASE}/stocks/{kind}/{market}?page=1&pageSize={size}")
+    return data.get("stocks", [])
+
+
+def to_row(s, market_name):
+    return {
+        "code": s["itemCode"],
+        "name": s["stockName"],
+        "market": market_name,
+        "sector": "-",
+        "price": int(s["closePriceRaw"]),
+        "pct": round(num(s["fluctuationsRatio"]), 2),
+        "amount": int(s["accumulatedTradingValueRaw"]),
+        "volume": int(s["accumulatedTradingVolumeRaw"]),
+        "upper": s["compareToPreviousPrice"]["name"] == "UPPER_LIMIT",
+    }
+
+
+MARKETS = [("KOSPI", "코스피"), ("KOSDAQ", "코스닥")]
+
+
 def main():
     idx = []
-    for name, code in INDEXES:
+    for name, code in [("코스피", "KOSPI"), ("코스닥", "KOSDAQ")]:
         row = index_row(name, code)
         if row is None:
             print(f"{name}: 오늘 종가 없음(휴장 가능) - 저장 생략")
             return
         idx.append(row)
 
-    data = {"date": TODAY.isoformat(), "index": idx, "value": [], "limit": [], "up10": []}
+    # 거래대금 상위 15 (ETF/ETN 제외)
+    value_pool = {}
+    for mk, mk_name in MARKETS:
+        try:
+            for s in stock_list("quantTop", mk, 60):
+                if s.get("stockEndType") != "stock":
+                    continue
+                r = to_row(s, mk_name)
+                value_pool[r["code"]] = r
+        except Exception as e:
+            print("거래대금 조회 실패:", mk, e)
+    value = sorted(value_pool.values(), key=lambda x: x["amount"], reverse=True)[:15]
+
+    # 상승률 상위 -> 상한가, 10% 이상 (ETF/ETN 제외)
+    move_pool = {}
+    for mk, mk_name in MARKETS:
+        try:
+            for s in stock_list("up", mk, 100):
+                if s.get("stockEndType") != "stock":
+                    continue
+                r = to_row(s, mk_name)
+                move_pool[r["code"]] = r
+        except Exception as e:
+            print("상승률 조회 실패:", mk, e)
+    up10 = sorted(
+        [x for x in move_pool.values() if x["pct"] >= UP10_PCT or x["upper"]],
+        key=lambda x: x["pct"], reverse=True,
+    )
+    limit = [x for x in up10 if x["upper"]]
+
+    data = {"date": TODAY.isoformat(), "index": idx,
+            "value": value, "limit": limit, "up10": up10}
     text = json.dumps(data, ensure_ascii=False, indent=1)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{TODAY.isoformat()}.json").write_text(text, encoding="utf-8")
     (OUT / "latest.json").write_text(text, encoding="utf-8")
-    print("저장:", TODAY, [(x["name"], x["val"], x["pct"]) for x in idx])
+    print(f"저장 {TODAY}: 거래대금 {len(value)}, 상한가 {len(limit)}, 10%↑ {len(up10)}")
 
 
 if __name__ == "__main__":
     main()
+
