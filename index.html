@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>투자·경제 한눈에 보기</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Pretendard", "Malgun Gothic", "맑은 고딕", sans-serif; background: #f3f5f9; color: #1d2330; font-size: 14px; line-height: 1.5; }
+  header { background: #1d2330; color: #fff; padding: 18px 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+  header h1 { font-size: 20px; font-weight: 700; }
+  header .meta { font-size: 12px; color: #aab3c5; }
+  main { max-width: 1280px; margin: 0 auto; padding: 20px; display: grid; gap: 20px; }
+  section { background: #fff; border-radius: 12px; padding: 18px 20px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  section > h2 { font-size: 16px; margin-bottom: 14px; display: flex; align-items: baseline; gap: 8px; }
+  section > h2 small { font-size: 12px; color: #7a8294; font-weight: 400; }
+  .up { color: #d6336c; }
+  .down { color: #1c6fd1; }
+  .flat { color: #7a8294; }
+  .grid-idx { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+  .idx { border: 1px solid #e6e9f0; border-radius: 10px; padding: 12px; }
+  .idx .name { font-size: 12px; color: #667085; }
+  .idx .val { font-size: 20px; font-weight: 700; margin: 2px 0; }
+  .idx .chg { font-size: 13px; font-weight: 600; }
+  .idx .date { font-size: 11px; color: #9aa1b2; margin-top: 2px; }
+  .group-label { font-size: 12px; color: #667085; margin: 14px 0 6px; font-weight: 600; }
+  .group-label:first-of-type { margin-top: 0; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+  .tab, .chip { border: 1px solid #d5dae3; background: #fff; border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; color: #414a5c; }
+  .tab.on, .chip.on { background: #1d2330; color: #fff; border-color: #1d2330; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px 6px; border-bottom: 1px solid #eef0f4; text-align: right; white-space: nowrap; }
+  th { font-size: 12px; color: #667085; font-weight: 600; background: #fafbfc; }
+  td.l, th.l { text-align: left; }
+  .rank { color: #9aa1b2; width: 36px; text-align: center; }
+  .sub { font-size: 11px; color: #9aa1b2; }
+  .tbl-wrap { overflow-x: auto; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .news-col h3 { font-size: 14px; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 2px solid #1d2330; }
+  .news-item { padding: 9px 0; border-bottom: 1px solid #eef0f4; }
+  .news-item:last-child { border-bottom: none; }
+  .news-item a { color: #1d2330; text-decoration: none; font-weight: 600; }
+  .news-item a:hover { text-decoration: underline; }
+  .news-item p { font-size: 12.5px; color: #596274; margin-top: 2px; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 4px; background: #eef2ff; color: #3b4dbf; margin-right: 6px; }
+  .tag.red { background: #fff0f4; color: #c2255c; }
+  .tag.gray { background: #f1f3f5; color: #495057; }
+  .ticker { background: #fff7e6; border: 1px solid #ffe2a8; border-radius: 8px; padding: 8px 12px; font-size: 13px; margin-bottom: 14px; }
+  .ticker b { color: #b45309; margin-right: 6px; }
+  .dday { font-weight: 700; color: #c2255c; }
+  .dday.past { color: #9aa1b2; }
+  .star { color: #f59f00; letter-spacing: 1px; }
+  .note { font-size: 12px; color: #7a8294; margin-top: 10px; }
+  @media (max-width: 800px) { .two { grid-template-columns: 1fr; } header h1 { font-size: 17px; } }
+  .grid-theme { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+  .th-card { background:#fff; border:1px solid #e3e7ef; border-radius:10px; padding:12px 14px; }
+  .th-card h3 { margin:0 0 6px; font-size:14px; display:flex; justify-content:space-between; align-items:center; }
+  .th-card h3 span { font-size:12px; color:#7a8294; font-weight:normal; }
+  .th-card ul { list-style:none; margin:0; padding:0; font-size:13px; }
+  .th-card li { display:flex; justify-content:space-between; padding:3px 0; border-top:1px dashed #eef0f5; }
+  .th-card li:first-child { border-top:none; }
+  .th-card .empty { color:#9aa1b2; font-size:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>투자·경제 한눈에 보기</h1>
+  <div class="meta">기준: 2026.12.01 (화) 13:00 KST · 국내 종가 11/30 · 미국 종가 11/27 · 정적 스냅샷</div>
+</header>
+
+<main>
+
+<!-- 1. 지수 + 종목 순위 -->
+<section>
+  <h2>① 주요 지수 <small>국내 11/30 종가 · 미국 11/27 종가</small></h2>
+  <div class="group-label">국내</div>
+  <div class="grid-idx" id="idx-kr"></div>
+  <div class="group-label">해외 · 원자재 · 금리 · 환율</div>
+  <div class="grid-idx" id="idx-gl"></div>
+</section>
+
+<section>
+  <h2>종목 순위 <small>11/30 종가 기준 · 장중 값 아님</small></h2>
+  <div class="tabs">
+    <button class="tab on" data-tab="value">거래대금 상위</button>
+    <button class="tab" data-tab="limit">상한가 도달 순위</button>
+  </div>
+  <div class="tbl-wrap"><table id="rank-table"></table></div>
+  <p class="note">※ 거래대금 상위는 ETF·ETN을 제외한 개별 종목 15개 기준, 상한가 도달 순위는 11/30 정규장 상한가 22종목(코스피 4·코스닥 18) 기준입니다. 소스(팩트주식·KOSPIcy 등)에 따라 수치가 소폭 다를 수 있습니다.</p>
+</section>
+
+<section>
+  <h2>종목 테마 <small>상한가 + 상승률 10% 이상 · ETF/ETN 제외 · 11/30 종가 기준</small></h2>
+  <div class="grid-theme" id="theme-grid"></div>
+  <p class="note">※ 테마는 기사·특징주 보도의 재료 기준으로 한 종목을 한 테마에만 배치했습니다. 재료가 확인되지 않은 종목은 "재료 미확인"에 넣었습니다. 2차전지/ESS는 11/30 기준 10% 이상 상승 종목이 확인되지 않아 비어 있습니다. 동전주는 주가 1,000원 미만 기준입니다.</p>
+</section>
+
+<!-- 2. 뉴스 -->
+<section>
+  <h2>② 경제 뉴스 <small>주요 헤드라인 · 기사 원문은 링크 참고</small></h2>
+  <div class="ticker"><b>속보</b><span id="ticker-text"></span></div>
+  <div class="two">
+    <div class="news-col" id="news-kr"></div>
+    <div class="news-col" id="news-gl"></div>
+  </div>
+  <div class="news-col" style="margin-top:20px" id="news-ec"></div>
+</section>
+
+<!-- 3. 일정 -->
+<section>
+  <h2>③ 주요 일정 <small>한국시간(KST) · D-day는 2026.12.01 기준</small></h2>
+  <div class="tabs" id="chips">
+    <button class="chip on" data-cat="all">전체</button>
+    <button class="chip" data-cat="물가">물가(CPI·PPI·PCE)</button>
+    <button class="chip" data-cat="금리">금리(FOMC·금통위·ECB)</button>
+    <button class="chip" data-cat="고용">고용</button>
+    <button class="chip" data-cat="실적">기업실적</button>
+    <button class="chip" data-cat="기타">기타</button>
+  </div>
+  <div class="tbl-wrap"><table id="cal-table"></table></div>
+  <p class="note">※ 발표 시각은 미국 동부시간(ET) 기준 현지 발표를 한국시간으로 환산한 값입니다. 일부 날짜는 자료 간 차이가 있어 발표 직전 기관 공식 일정으로 재확인하세요. 기업 실적 발표일은 이번 조사에서 확인되지 않아 공란으로 두었습니다.</p>
+</section>
+
+</main>
+
+<script src="data/market.js"></script>
+<script src="data/calendar.js"></script>
+<script src="data/news/latest.js"></script>
+<script>
+/* ---------- 데이터 (2026.12.01 13:00 KST 기준 웹검색 스냅샷) ---------- */
+const MARKET = window.MARKET, NEWS = window.NEWS, CALENDAR = window.CALENDAR;
+const KR_INDEX = MARKET.kr_index, GL_INDEX = MARKET.gl_index, RANK = MARKET.rank;
+const NEWS_KR = NEWS.kr, NEWS_GL = NEWS.gl, NEWS_EC = NEWS.ec;
+const CAL = CALENDAR;
+
+const cls = v => v > 0 ? "up" : v < 0 ? "down" : "flat";
+const sign = v => v > 0 ? "▲" : v < 0 ? "▼" : "–";
+
+function idxCard(x){
+  const c = x.inv ? (x.chg > 0 ? "down" : "up") : cls(x.chg ?? x.pct ?? 0);
+  // 미국 VIX·WTI 등 하락이 '좋음'인 항목은 색 반전은 하지 않고 중립 표기
+  const chgTxt = x.chg === null || x.chg === undefined ? "" :
+     (x.bp ? `${sign(x.chg)} ${Math.abs(x.chg)}bp` : `${sign(x.chg)} ${Math.abs(x.chg).toLocaleString()}`);
+  const pctTxt = x.pct === null || x.pct === undefined ? "" : ` (${x.pct > 0 ? "+" : ""}${x.pct}%)`;
+  const color = (x.chg === null || x.chg === undefined) && (x.pct === null || x.pct === undefined) ? "flat" : (x.inv ? cls(x.pct ?? x.chg) : cls(x.pct ?? x.chg));
+  return `<div class="idx"><div class="name">${x.name}</div><div class="val">${x.val}</div>
+    <div class="chg ${color}">${chgTxt}${pctTxt}</div><div class="date">${x.date}</div></div>`;
+}
+document.getElementById("idx-kr").innerHTML = KR_INDEX.map(idxCard).join("");
+document.getElementById("idx-gl").innerHTML = GL_INDEX.map(idxCard).join("");
+
+function renderRank(tab){
+  const t = document.getElementById("rank-table");
+  if (tab === "value") {
+    t.innerHTML = `<tr><th class="rank">#</th><th class="l">종목</th><th class="l">업종</th><th>종가</th><th>등락률</th><th>거래대금</th></tr>` +
+      RANK.value.map((r,i)=>`<tr><td class="rank">${i+1}</td><td class="l"><b>${r[0]}</b></td><td class="l sub">${r[1]}</td><td>${r[2].toLocaleString()}원</td><td class="${cls(r[3])}">${r[3]>0?"+":""}${r[3].toFixed(2)}%</td><td>${r[4]}</td></tr>`).join("");
+  } else {
+    t.innerHTML = `<tr><th class="rank">#</th><th class="l">종목</th><th class="l">시장</th><th>종가</th><th>등락률</th><th>거래량(주)</th><th class="l">주요 재료</th></tr>` +
+      RANK.limit.map((r,i)=>`<tr><td class="rank">${i+1}</td><td class="l"><b>${r[0]}</b></td><td class="l sub">${r[1]}</td><td>${r[2].toLocaleString()}원</td><td class="up">+${r[3].toFixed(2)}%</td><td>${r[4].toLocaleString()}</td><td class="l sub">${r[5]}</td></tr>`).join("");
+  }
+}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on"); renderRank(b.dataset.tab);
+}));
+renderRank("value");
+
+function newsList(list){
+  return list.map(n=>`<div class="news-item"><span class="tag ${n.tag.includes('증시')||n.tag==='반도체'?'red':''}">${n.tag}</span>
+    <a href="${n.url}" target="_blank" rel="noopener">${n.t}</a>
+    <p>${n.d} · ${n.s}</p></div>`).join("");
+}
+document.getElementById("news-kr").innerHTML = `<h3>국내 주요 뉴스</h3>` + newsList(NEWS_KR);
+document.getElementById("news-gl").innerHTML = `<h3>국외 주요 뉴스</h3>` + newsList(NEWS_GL);
+document.getElementById("news-ec").innerHTML = `<h3>경제지표 · 금리 · 환율</h3>` + newsList(NEWS_EC);
+document.getElementById("ticker-text").textContent = NEWS.ticker;
+
+/* 일정 */
+const TODAY = new Date("2026-12-01T00:00:00+09:00");
+function dday(dstr){
+  const d = new Date(dstr + "T00:00:00+09:00");
+  const diff = Math.round((d - TODAY)/86400000);
+  return diff === 0 ? "D-Day" : diff > 0 ? `D-${diff}` : `D+${-diff}`;
+}
+let calCat = "all";
+function renderCal(){
+  const rows = CAL.filter(r => calCat === "all" || r[2] === calCat);
+  document.getElementById("cal-table").innerHTML =
+    `<tr><th class="l">날짜(KST)</th><th class="l">시각</th><th class="l">구분</th><th class="l">지표 / 이벤트</th><th class="l">비고</th><th>D-day</th><th>중요도</th></tr>` +
+    rows.map(r => {
+      const dd = dday(r[0]);
+      const dt = new Date(r[0]+"T00:00:00+09:00");
+      const wk = "일월화수목금토"[dt.getDay()];
+      return `<tr><td class="l">${r[0].slice(5).replace("-","/")} (${wk})</td><td class="l">${r[1]}</td>
+        <td class="l"><span class="tag gray">${r[2]}</span></td><td class="l"><b>${r[3]}</b></td>
+        <td class="l sub">${r[4]}</td><td><span class="dday ${dd.startsWith('D+')?'past':''}">${dd}</span></td>
+        <td><span class="star">${"★".repeat(r[5])}</span></td></tr>`;
+    }).join("");
+}
+document.querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{
+  document.querySelectorAll(".chip").forEach(x=>x.classList.remove("on"));
+  c.classList.add("on"); calCat = c.dataset.cat; renderCal();
+}));
+renderCal();
+</script>
+<script>
+const THEMES = [
+  {n:"로봇", s:[["씨메스로보틱스",29.98,1],["인탑스",29.94,1],["크라우드웍스",21.97],["KH바텍",20.95],["삼현",14.05],["레인보우로보틱스",13.70],["자화전자",16.68],["한국피아이엠",10.30]]},
+  {n:"반도체·전자부품", s:[["파두",17.44],["엑시콘",17.94],["LG이노텍",15.43],["원익홀딩스",15.16],["삼성전기우",13.37],["삼성전기",11.45],["SK하이닉스",11.44]]},
+  {n:"양자보안·보안", s:[["엑스게이트",29.99,1],["아이씨티케이",29.97,1],["지니언스",16.73]]},
+  {n:"전력·전선·인프라", s:[["서진시스템",21.08],["가온전선",16.35],["두산",13.40]]},
+  {n:"우주항공", s:[["이노스페이스",17.59],["니어스랩",16.55]]},
+  {n:"연료전지·수소", s:[["범한퓨얼셀",28.78,1]]},
+  {n:"남북경협", s:[["인디에프",29.88,1]]},
+  {n:"증권·지주", s:[["SK스퀘어",12.08]]},
+  {n:"관리종목·상폐기준 완화", s:[["형지엘리트",29.97,1],["한성기업",29.86,1]]},
+  {n:"AI·소프트웨어", s:[["엘리스",13.21]]},
+  {n:"2차전지/ESS", s:[]},
+  {n:"동전주 (1,000원 미만)", s:[["뉴보텍",29.92,1,673],["퀀텀레일",29.79,1,305],["SG글로벌",29.94,1,703]]},
+  {n:"재료 미확인", s:[["한국첨단소재",29.83,1],["좋은사람들",29.73,1],["썸에이지",29.92,1],["예선테크",29.99,1],["휴럼",29.94,1],["파인텍",29.91,1],["웹스",29.94,1],["에스앤더블류",29.97,1],["에이전트AI",29.98,1],["국영지앤엠",29.90,1],["엘디티",29.97,1],["세림B&G",30.00,1],["영흥",26.65,0],["아톤",26.68,0]]},
+];
+function renderTheme(){
+  const g = document.getElementById("theme-grid");
+  g.innerHTML = THEMES.map(t=>{
+    const cnt = t.s.length;
+    const body = cnt ? `<ul>${t.s.map(x=>`<li><span>${x[2]?"🔺 ":""}${x[0]}${x[3]?` <span class="sub">${x[3].toLocaleString()}원</span>`:""}</span><b class="up">+${x[1].toFixed(2)}%</b></li>`).join("")}</ul>` : `<div class="empty">11/30 기준 해당 종목 없음</div>`;
+    return `<div class="th-card"><h3>${t.n} <span>${cnt}종목</span></h3>${body}</div>`;
+  }).join("");
+}
+renderTheme();
+</script>
+</body>
+</html>
