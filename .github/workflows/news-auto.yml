@@ -1,0 +1,33 @@
+name: 뉴스·속보 수집
+
+on:
+  schedule:
+    - cron: "0 23 * * 0-4"   # UTC 일~목 23:00 = KST 월~금 08:00 (장전 뉴스)
+    - cron: "0 0-6 * * 1-5"  # UTC 월~금 00~06시 = KST 월~금 09~15시 매시간 (속보)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 뉴스 수집
+        run: python scripts/fetch_news_rss.py
+      - name: 변경사항 커밋
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add data/news
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "news $(date +%F_%H%M)"
+            git pull --rebase
+            git push
+          fi
