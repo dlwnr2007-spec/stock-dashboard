@@ -16,7 +16,7 @@ def value_row(x):
 
 
 def limit_row(x):
-    return [x["name"], x["market"], x["price"], x["pct"], x["volume"], ""]
+    return [x["name"], x["market"], x["price"], x["pct"], x["volume"], x.get("note", "")]
 
 
 kr = load("data/market/kr/latest.json")
