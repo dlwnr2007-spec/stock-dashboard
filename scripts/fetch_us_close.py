@@ -76,8 +76,10 @@ def index_item(name, sym, flags):
         item = {"name": name, "val": f"{close:,.2f}", "chg": round(chg, 2),
                 "pct": round(chg / prev * 100, 2)}
     item.update({k: v for k, v in flags.items() if k != "bp"})
+    item["sym"] = sym
     item["date"] = f"{d.month}/{d.day} 종가"
     item["stale"] = d != REF
+    item["bar_date"] = d.isoformat()
     return item
 
 
@@ -88,7 +90,8 @@ def stock_item(name, sym):
     d, close, prev = q
     return {"name": name, "sym": sym, "price": f"{close:,.2f}",
             "pct": round((close - prev) / prev * 100, 2),
-            "date": f"{d.month}/{d.day}", "stale": d != REF}
+            "date": f"{d.month}/{d.day}", "stale": d != REF,
+            "bar_date": d.isoformat()}
 
 
 def main():
@@ -98,6 +101,7 @@ def main():
         print("S&P 500 데이터 없음 - 저장 생략")
         return
     REF = sp[0]
+    print("기준일(REF):", REF.isoformat(), type(REF).__name__)
 
     gl = [x for x in (index_item(n, s, f) for n, s, f in GL_ITEMS) if x]
     detail_index = [x for x in (index_item(n, s, f) for n, s, f in DETAIL_INDEX) if x]
@@ -118,8 +122,12 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{date_str}.json").write_text(text, encoding="utf-8")
     (OUT / "latest.json").write_text(text, encoding="utf-8")
-    stale = sum(1 for x in gl + detail_index + m7 + [r for v in sectors.values() for r in v] if x.get("stale"))
-    print("저장:", date_str, "/ 기준일 불일치 종목:", stale)
+
+    all_rows = gl + detail_index + m7 + [r for v in sectors.values() for r in v]
+    bad = [x for x in all_rows if x.get("stale")]
+    for x in bad:
+        print("  불일치:", x["name"], x.get("sym", ""), "봉 날짜:", x.get("bar_date"))
+    print("저장:", date_str, "/ 기준일 불일치 종목:", len(bad), "/ 전체:", len(all_rows))
 
 
 if __name__ == "__main__":
