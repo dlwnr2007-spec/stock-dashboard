@@ -1,9 +1,8 @@
 name: 국내 장 마감 수집
+
 on:
   schedule:
     - cron: "10 8 * * 1-5"   # UTC 월~금 08:10 = KST 월~금 16:00
-  workflow_dispatch:
-
   workflow_dispatch:
 
 permissions:
@@ -37,3 +36,4 @@ jobs:
             git pull --rebase --autostash
             git push
           fi
+
