@@ -2,7 +2,7 @@ name: 미국 장 마감 수집
 
 on:
   schedule:
-        - cron: "0 23 * * 1-5"   # UTC 월~금 23:00 = KST 화~토 08:00
+        - cron: "0 23 * * 1-5"   # UTC 월~금 23:00 = KST 화~토 07:00
   workflow_dispatch:
 
 permissions:
@@ -15,6 +15,7 @@ concurrency:
 jobs:
   us:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
