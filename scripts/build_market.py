@@ -29,7 +29,6 @@ def limit_row(x):
 
 
 def build_lookup(theme_map):
-    """정확한 종목명 -> 테마, 키워드 -> 테마 사전을 만든다."""
     name_to_theme = {}
     for theme, names in theme_map.items():
         if theme == KEYWORD_KEY:
@@ -74,6 +73,7 @@ market = {
     "kr_index": kr.get("index", []),
     "gl_index": us.get("gl_index", []),
     "flow": kr.get("flow", {}),
+    "us_detail": us.get("detail", {}),
     "rank": {
         "value": [value_row(x) for x in kr.get("value", [])],
         "limit": [limit_row(x) for x in kr.get("limit", [])],
