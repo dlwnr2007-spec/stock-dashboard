@@ -12,6 +12,7 @@
   .top h1 { font-size:20px; margin:8px 0 4px; }
   .back { text-decoration:none; background:#1d2433; color:#fff; padding:8px 14px; border-radius:8px; font-size:14px; }
   .sub { font-size:12px; color:#7a8294; }
+  .warn { color:#e8590c; font-size:12px; }
   h2 { font-size:15px; margin:20px 0 8px; }
   .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:10px; }
   .card { background:#fff; border:1px solid #e3e7ef; border-radius:10px; padding:12px; }
@@ -23,12 +24,12 @@
   th, td { padding:9px 10px; border-bottom:1px solid #eef0f5; font-size:14px; text-align:right; }
   th.l, td.l { text-align:left; }
   th { color:#7a8294; font-size:12px; font-weight:normal; }
-  .grid2 { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:10px; }
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:10px; }
   .box { background:#fff; border:1px solid #e3e7ef; border-radius:10px; padding:12px 14px; }
   .box h3 { margin:0 0 6px; font-size:14px; display:flex; justify-content:space-between; }
   .box h3 span { font-size:12px; color:#7a8294; font-weight:normal; }
   .box ul { list-style:none; margin:0; padding:0; }
-  .box li { display:flex; justify-content:space-between; padding:4px 0; border-top:1px dashed #eef0f5; font-size:14px; }
+  .box li { display:flex; justify-content:space-between; align-items:center; padding:5px 0; border-top:1px dashed #eef0f5; font-size:14px; gap:8px; }
   .box li:first-child { border-top:none; }
   .empty { color:#9aa1b2; font-size:13px; padding:10px 0; }
 </style>
@@ -61,6 +62,7 @@
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const cls = v => v == null ? "flat" : v > 0 ? "up" : v < 0 ? "down" : "flat";
   const pct = v => v == null ? "-" : (v > 0 ? "+" : "") + Number(v).toFixed(2) + "%";
+  const warn = s => s ? ` <span class="warn" title="S&P 500 기준일과 다른 날짜의 가격">⚠</span>` : "";
 
   document.getElementById("upd").textContent = M.updated || "";
 
@@ -68,7 +70,7 @@
   document.getElementById("us-cards").innerHTML = idx.length ? idx.map(x => {
     const main = x.bp ? `${x.chg > 0 ? "+" : ""}${x.chg}bp` : pct(x.pct);
     const c = x.bp ? cls(x.chg) : cls(x.pct);
-    return `<div class="card"><div class="n">${esc(x.name)}</div>
+    return `<div class="card"><div class="n">${esc(x.name)}${warn(x.stale)}</div>
       <div class="v">${esc(x.val)}</div><div class="c ${c}">${main}</div>
       <div class="sub">${esc(x.date)}</div></div>`;
   }).join("") : `<div class="empty">데이터 없음 (미국 워크플로 실행 후 표시)</div>`;
@@ -76,9 +78,10 @@
   const m7 = D.m7 || [];
   document.getElementById("us-m7").innerHTML = m7.length ? `
     <table>
-      <tr><th class="l">종목</th><th class="l">티커</th><th>종가($)</th><th>등락률</th></tr>
+      <tr><th class="l">종목</th><th class="l">티커</th><th>종가($)</th><th>등락률</th><th>기준일</th></tr>
       ${m7.map(x => `<tr><td class="l">${esc(x.name)}</td><td class="l sub">${esc(x.sym)}</td>
-        <td>${esc(x.price)}</td><td class="${cls(x.pct)}">${pct(x.pct)}</td></tr>`).join("")}
+        <td>${esc(x.price)}${warn(x.stale)}</td><td class="${cls(x.pct)}">${pct(x.pct)}</td>
+        <td class="sub">${esc(x.date)}</td></tr>`).join("")}
     </table>` : `<div class="empty">데이터 없음</div>`;
 
   const sec = D.sectors || {};
@@ -86,10 +89,13 @@
   document.getElementById("us-sectors").innerHTML = keys.length ? keys.map(k => `
     <div class="box">
       <h3>${esc(k)} <span>${sec[k].length}종목</span></h3>
-      <ul>${sec[k].map(x => `<li><span>${esc(x.name)} <span class="sub">${esc(x.sym)}</span></span>
-        <b class="${cls(x.pct)}">${pct(x.pct)}</b></li>`).join("")}</ul>
+      <ul>${sec[k].map(x => `<li>
+        <span>${esc(x.name)} <span class="sub">${esc(x.sym)}</span>${warn(x.stale)}</span>
+        <span><span class="sub">$${esc(x.price)}</span> <b class="${cls(x.pct)}">${pct(x.pct)}</b></span>
+      </li>`).join("")}</ul>
     </div>`).join("") : `<div class="empty">데이터 없음</div>`;
 })();
 </script>
 </body>
 </html>
+
