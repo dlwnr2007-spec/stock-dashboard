@@ -119,11 +119,32 @@ window.NEWS = {
  ],
  "ec": [
   {
+   "t": "신한증권 \"코스피 반등 지속 또는 끝날지는 6,000선 회복 여부에 달려\"",
+   "d": "12/03 08:34",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50dzFGTUpFSWhUaU9BZElxU0k5YWUzLUE0cGxvd0tTRUpSVWpXUTFoazZIS08xOGx3OThKUmZadUIycU1UQkJjUURxbU82QWtvbWdHNDBEMDhnQnRWMVBmddIBYEFVX3lxTE50dzFGTUpFSWhUaU9BZElxU0k5YWUzLUE0cGxvd0tTRUpSVWpXUTFoazZIS08xOGx3OThKUmZadUIycU1UQkJjUURxbU82QWtvbWdHNDBEMDhnQnRWMVBmdQ?oc=5",
+   "tag": "일정"
+  },
+  {
+   "t": "비농업 고용 발표 앞두고 미 달러화 20개월 만에 최고치…영국 파운드화 급락",
+   "d": "12/01 01:16",
+   "s": "www.tmgm.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjBxYUFWR3NWYVM5U0pGVDNWOTBNUnJqalFFN1ZUTThtNDhOVDJOdGx1NGd5RVZWbGJGbHFNOTVmeGRRdU9HYjhjM0FETzhLVU9Pck4ySHN4ZS1udUF6ZVdYTDlHczBXeHBSbXAwWTZsU09adzVFVEMzLWpDLTgxd0ROSVc3RU1oaTVZX1FhLTdiWFprZTFsNmpoeUpna2loRnBrbW5LYVRURS15eWI0QzVzclBOeVRucXRmelhfS0tVdw?oc=5",
+   "tag": "경제지표"
+  },
+  {
    "t": "[매일 금리·환율 브리핑] 11월 30일, 원/달러 환율 13.1원 하락",
    "d": "11/30 18:10",
    "s": "데일리팝",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5va08yZFhYWVFkbjJWT3lfZXdGY1JuZWNtWDQ0cjU2NFl3d1BoS2lvWUVVb1VVZUlBTDR6OGJYUExEUUo3RlVranppbnkxTVo2aURSX0YtLUhpSHlIZ3hFdEZZckJIeUh2?oc=5",
    "tag": "금리·환율"
+  },
+  {
+   "t": "반등 이어갈까…12월 첫 주 증시 가를 4대 이벤트, 한국 시간으로 총정리",
+   "d": "11/30 11:23",
+   "s": "Investing.com 한국어",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WOVN6elJYUEtGa1hzT1BWTDNyZEd0WkFEeHp0RzZtT1p0VkptYjJqOTlJeVVYc3lRVjYwbjFoVEo0SUJWRDYwZWpzMWo2aGRfVWV5REVucTc4c1kxdW5rN2l2WGtoeUZ3OVdmZDJuUXc?oc=5",
+   "tag": "일정"
   },
   {
    "t": "고금리·AI 거품론·美 관세 … 반도체 호황 속 ‘삼각파도’ 대비해야",
@@ -147,40 +168,26 @@ window.NEWS = {
    "tag": "금리·환율"
   },
   {
-   "t": "[12월1주 글로벌 증시 캘린더] AI 실적만 볼 때 아니다…12월 첫 주 글로벌 증시, 고용·물가가 가른다",
-   "d": "11/29 12:11",
-   "s": "theconnectmoney.com",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yWTMxMEFMUjBtcVo2NXNiZTFwdFJaNlNiWmVNUVBidnZFaThFbVNjMDJyTW8yOE14WGwtRGZLMUxnSHllQXYteEczTnN4ekpEeHZ3RmJseE9YeVY5Unl3Yg?oc=5",
-   "tag": "경제지표"
-  },
-  {
    "t": "[이번주 환율] 한은 금리 인상에 1330원대로…美 고용·증시 변동성 주목",
    "d": "11/29 10:28",
    "s": "오피니언뉴스",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3LWJLNGtaTzU0Ni1aWW5LLWpydWgxcnIwLUpPMGh1RGNBYTM1OVg1N2RsQ2c0MDJ6Qk9iQTN4Xy0yUGVZNnJiMVpSYnFGZXBpQjNKTmZ4MVBoLTUwV3dFUDBTZkwySi1wVnlLLUJfaVUwQQ?oc=5",
    "tag": "금리·환율"
-  },
-  {
-   "t": "[환율 전망] 삼성전자 배당에 대한 외국인 역송금 경계",
-   "d": "11/27 08:46",
-   "s": "KB Think",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53MGI3VGVWWGIyeGxVSTZZdUlLRXMyQnVJU0RrbWcxNG4ydVpSZG5MVUFmcHhITllDeHFZSGpsTU9tcmgxRWMyOWczZGtDTmpYeW1uVGU4QTRFUmZsOXNhYw?oc=5",
-   "tag": "금리·환율"
-  },
-  {
-   "t": "금리 인상에도 환율 보합…국고채는 매파 점도표에 상승 [김혜란의 FX]",
-   "d": "11/26 17:17",
-   "s": "서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JWnJyNW9iNlhwU1p5UzM1eDRaa3FTZE5BczFfUHJ3QTNlVk5haThscG5rVHhRZUJfWGlRTm5kck5hYjRneFVxa0FPX3YzdlZRWFHSAVNBVV95cUxPQUJzRWcxYkRzSTlQNGlmb1h4TXpXSVRZVDdaUF9TZWpFUmpLa2taYTlJQktJNDc4eTRlRHA0S19jUW51Y3EzeE1ScDZzb0xUT0syTQ?oc=5",
-   "tag": "금리·환율"
   }
  ],
  "ind": [
   {
-   "t": "강성묵 떠나는 하나증권, 차기 수장은…그룹 인사냐 내부 발탁이냐",
-   "d": "12/03 13:57",
-   "s": "오피니언뉴스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03VUd1eE5yd25aYzdYd0RGdElKalQzcHJtUlZGTWExb0Y1d0lHOVdwa2R4VVlXRV9VUFRRTklybm1WeWJ6dUtvOE9vVlBkbUZrN1RtMDlublFDenBfbk4ySEJQVEt2TmpoZVRGRmc3VTA?oc=5",
+   "t": "이개호 의원, 반도체 산업 철도망·국도 정비 국비 확보",
+   "d": "12/03 14:51",
+   "s": "KBC광주방송",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SU3lXbVlvY0t1VFJ0emp6azRnVWx3d0NlbkRCQWJPVzEzdUZ1cTdENlpxampubzNKZWVMa1cxWGxITHkxMEhYSWNMb1h1X19QLURZcURLcnRPQ3dyTEFPTA?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "‘자본시장’에 밝은 강성묵, 하나은행 새 성장동력 찾는다",
+   "d": "12/03 14:34",
+   "s": "에너지경제신문",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZeXF3aUo3NFFQc3I1ZlA3c0ZJVzM0RW5JalQzNS11eTRkNS1OVDhlRGZFaTBSNi1tb0VNN0tEdjhZQjVmd25zdTg1MHNjbzk2ZFNvYVpjUFY0SGZKS0pVcDhB?oc=5",
    "tag": "금융·지주"
   },
   {
@@ -215,7 +222,7 @@ window.NEWS = {
    "t": "K-유통·소비재 몽골 진출 확대…유통물류 정책회의",
    "d": "12/03 11:00",
    "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00U01rcFBtd3BYZ0s0M2VXRlg5enBmbFhxUzdTVjZrSEd6WDZzZ2c3SlJqSUJJNXBTaWtYc203d0M3a1o5QVl2U3NQWWtNNFpIdTBYYThpcmF2czDSAWBBVV95cUxNLTZZZ0xWc3ZRWXp3S2h2WkNHVENhQ25qdHBibGJvU1hfV3pLQy1pb1ZHZWU5X3U3aFJ0Q09SSWVwVHpsWkowVzR2UHNkZ1NteXFGbnVUbTdRTllRTktSUkY?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tNllnTFZzdlFZendLaHZaQ0dUQ2FDbmp0cGJsYm9TWF9XektDLWlvVkdlZTlfdTdoUnRDT1JJZXBUemxaSjBXNHZQc2RnU215cUZudVRtN1FOWVFOS1JSRtIBYEFVX3lxTE0tNllnTFZzdlFZendLaHZaQ0dUQ2FDbmp0cGJsYm9TWF9XektDLWlvVkdlZTlfdTdoUnRDT1JJZXBUemxaSjBXNHZQc2RnU215cUZudVRtN1FOWVFOS1JSRg?oc=5",
    "tag": "소비재·유통"
   },
   {
@@ -231,13 +238,6 @@ window.NEWS = {
    "s": "산경투데이",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xd1dvLWpEejRXeXMzR1B0QnNtWVR0SUVoM0JENFlMdXJ3cmp1djZUR0F3aEhLN0xJUVpvcDNlM1NKYUZnNlBsTGJUTExIN01CM0o4UWc3U2ZJMjZfNlFtS2o0V0RMbGxieVowbGJDbVbSAXRBVV95cUxNLWp5NVBnLVlnb3NGRERYVmF6X1k0YUV3eUtEbWNzODRQWGh6X3ZZOHc2M3Q0UnE1d3JMQmc3Z2Z6TnVMaHE3VVU3YnROSERqX3RCUUhWQmRySktNd01OTjNVT2hRSXJueWNlckpGZWVKanZ0cw?oc=5",
    "tag": "자동차"
-  },
-  {
-   "t": "\"AI로봇 데이터 병목 뚫는다\"…산업부, 로봇데이터 전략 시동",
-   "d": "12/03 09:30",
-   "s": "뉴시스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvS3dNVlhZV3NvVHpobjNoeUFJRDkyOVczVWxMa3lBSVRvX195MGRsQlFGOVgtazBYZjE3MkRpcVBZLUdNbDNVaFFWRjIzMnk0b1BJZ0hRU2RxNHhTR1pCX9IBeEFVX3lxTE1XcFNVbmVpNlRRdWxPTFdWQXpvTGZxOWhrcVozdVpBRWlQSHBUSndJN1BlSHFxMS1qTVlhNXd2S2w4SDlLQ1NZZjQyQTFCdGY2OGFJcGVXUFdPV2VuUGN1UkpwOEkxX2d5QWw0cXNHS1RBNmtnQ1ZyWA?oc=5",
-   "tag": "로봇·자동화"
   },
   {
    "t": "[특징주] 삼성SDI, 美 ESS 배터리 첫 출하에 3%대 강세",
@@ -261,13 +261,6 @@ window.NEWS = {
    "tag": "인터넷·소프트웨어"
   },
   {
-   "t": "산업부 내년 예산 13.4조 '역대 최대'…제조 AI·반도체·지역성장에 집중 투자",
-   "d": "12/03 07:51",
-   "s": "전기신문",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wVWQ0RTNtM0tkcFRrcFpQSHlrcTJPNENFb2xPUEsxQnV1TGNaZDMtZjZua1M2azVNVEpJVFd3a1lrR3NlNkYxdWNQX2J4TEFIb3RUaklxZjF2NEp2TXRaei1lcVNNMXZ4bTd0T9IBcEFVX3lxTE1JTnZIQmNOZUw0eWljV1dOMGFlcVdtR2Q0OGNKNWpKM0FHaDJBTE1rcmsydUpzWGNza0l4VW1kT0U1ejcwOWtjOEg2djQzM1d0M3NyWjdOcXFYa3k2a2N4OGpJVWhhem0waUIzMUx5QmU?oc=5",
-   "tag": "반도체"
-  },
-  {
    "t": "은행서 다진 역량, 증권서 넓힌 보폭···강성묵 발탁으로 읽는 하나금융 전략",
    "d": "12/03 07:30",
    "s": "여성경제신문",
@@ -280,6 +273,13 @@ window.NEWS = {
    "s": "디일렉",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjdFY0dGE1NmplQUoteDNrVW5idFlSN1hTTFVlSmRTcTliZ0hGczdWMm1nU0p6Mnc0ZjFxWW5pYXBOdTlPNmtBdXdzU1VlLWFHX3gwdmJFNUFJNXNRUUp2VHVxTG9ZUQ?oc=5",
    "tag": "2차전지·ESS"
+  },
+  {
+   "t": "세계 3대 AI·로봇 강국 시동… 미래 제조업 주도권 잡는다 [2026 미래 로봇 리더스 포럼]",
+   "d": "12/02 18:21",
+   "s": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Vc2p1VlVQU1JzR2t5ckx3R2JrMEVsbGNidHZ6X2laZENUVG9HaHhzdWRDTTdmR01VLVpKekhNekRLS2JkS3kxUnlyTkN2VWpiaDE4SFY3SkhQZw?oc=5",
+   "tag": "로봇·자동화"
   },
   {
    "t": "“반도체 뜨고 석유화학 위축” 여수 테크니션스쿨도 대변화 예고",
@@ -296,13 +296,6 @@ window.NEWS = {
    "tag": "화학·소재"
   },
   {
-   "t": "[분양포토+] '연산역 수자인 센트리오' 전용 74㎡…'84㎡ 느낌의 시원한 74㎡'",
-   "d": "12/02 09:03",
-   "s": "스트레이트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYVjkwR3pZQjJoREpSTjdmMm5pR21fQ2RWQlM2SzlxWnUzZ3p3SHVHZGNZa1kxRUMzSzdNTlluelJJWHIwTmdvSTRsVHItcTlpN1MxRVpXVFBRQmYwNzJSQTZYeGo3RWQ0MDRkSlk3WlM2M0nSAXdBVV95cUxQU3VDQjktSF9DNGRxR0dUX0Q5Mkt5ajNndkwzWkZycUs4UWlNMmtIS1Zvd0dwS1k4UlVlckMxcmRRZ0pLYXo3TjNhMjl5MTNFSEk2Skw4MUNCQ2x5RnpIMzdoMkU1NUpWSmpYTXNtXzNjSmh2OER0SQ?oc=5",
-   "tag": "건설·부동산"
-  },
-  {
    "t": "개발부터 생산까지…경북, 로봇산업 생태계 조성",
    "d": "12/02 06:08",
    "s": "연합뉴스",
@@ -310,10 +303,17 @@ window.NEWS = {
    "tag": "로봇·자동화"
   },
   {
-   "t": "중견주택업계 연말 분양 확대…전국 9731가구 공급",
-   "d": "11/30 15:48",
-   "s": "팩트인뉴스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ydThTRTlPT0NIR0VCYmRwbkNhVFZ3dzBlanRjQS1TSmlkTnFSNzNHQUwxWFplWDM3NjJXNllQUjVNcDdDb3NKYkp2NWVsMFhYMXd2Mm1GUE9zR3R6OXhFX2FwUHhvbDJWT2tSYzFfWHnSAXRBVV95cUxPR054d3dTaFRSdnk1YkVXRlY5V3d4MUt0WkM2bXM5a0lfV1IzNUx6dnZTZXJyTVJfZTgzd2dtUjMwTXZxdGpKN1Jsc1BqZ2Zjell5NFFtVXZnSUw3SGV0UHRGYzNna0ZROThYWFV3R0xnZ3B4RQ?oc=5",
+   "t": "대우건설 컨소시엄, ‘경북도청 푸르지오 퍼스티온’ 견본주택 인파…3일간 1만여 명 몰려",
+   "d": "12/01 22:19",
+   "s": "부동산신문",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BcWVsd3B2MURrdE1tdnNBQWhSMWE2REVKQVI3SHF4Y0EtN0xRNkttSEZIeWJ4SVVfcUFFMkZreGxENTJFc1JFUUxTaDdHYlFyZjVKblA5UXl0M1V6SUVjcl9McUtTMHY5?oc=5",
+   "tag": "건설·부동산"
+  },
+  {
+   "t": "부산 ‘e편한세상 센텀 리버루체’ 분양 예정",
+   "d": "12/01 11:41",
+   "s": "시사오늘",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sQkRRQzBVNEczeWxSQjg2cndVeVYxZDJkZkhCVEZpQXFKVHdrMnpxTFBqZUUzd2xjUG5hS0xfUUJibUJBRUtJc1lESzBLSUdoTHlFQ1NxTnZISktoMlU5bjUzRExLc0hUUDlN?oc=5",
    "tag": "건설·부동산"
   }
  ],
