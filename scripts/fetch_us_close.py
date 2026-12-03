@@ -1,7 +1,7 @@
 """미국 마감 데이터 수집 (yfinance, 키 불필요).
 기준일 = S&P 500 최신 거래일. 모든 종목은 이 날짜 이하의 마지막 봉을 쓴다.
 결과: data/market/us/<기준일>.json, data/market/us/latest.json"""
-import json, pathlib, time
+import json, pathlib
 import yfinance as yf
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -49,12 +49,20 @@ SECTORS = {
 }
 
 
-def quote(sym):
-    """기준일 이하의 마지막 두 봉을 반환: (날짜, 종가, 전일종가)."""
+def history_close(sym):
+    """종가 시계열 반환. 실패하면 None."""
     try:
         h = yf.Ticker(sym).history(period="15d", interval="1d")["Close"].dropna()
+        return h
     except Exception as e:
         print("조회 실패:", sym, e)
+        return None
+
+
+def quote(sym):
+    """기준일 이하의 마지막 두 봉: (날짜, 종가, 전일종가)."""
+    h = history_close(sym)
+    if h is None:
         return None
     if REF is not None:
         h = h[[ix.date() <= REF for ix in h.index]]
@@ -94,35 +102,20 @@ def stock_item(name, sym):
             "bar_date": d.isoformat()}
 
 
-def core_fresh():
-    """대표 종목 8개 중 기준일 봉이 있는 개수."""
-    probe = ["AAPL", "MSFT", "GOOGL", "AMZN", "NVDA", "META", "TSLA", "AVGO"]
-    ok = 0
-    for s in probe:
-        q = quote(s)
-        if q and q[0] == REF:
-            ok += 1
-    return ok, len(probe)
-
-
 def main():
     global REF
-    sp = quote("^GSPC")
-    if sp is None:
+    h = history_close("^GSPC")
+    if h is None or len(h) < 2:
         print("S&P 500 데이터 없음 - 저장 생략")
         return
-    REF = sp[0]
+    REF = h.index[-1].date()
     print("기준일(REF):", REF.isoformat())
 
-    # 개별 종목 봉이 늦게 반영되는 경우를 대비해 최대 30분 재시도
-    for attempt in range(6):
-        ok, n = core_fresh()
-        print(f"대표 종목 기준일 봉 확인: {ok}/{n}")
-        if ok == n:
-            break
-        if attempt < 5:
-            print("기준일 봉 미반영 - 5분 후 재시도")
-            time.sleep(300)
+    # 진단용: 주요 종목의 마지막 봉 날짜를 한 줄로 출력 (재시도 없음)
+    for s in ["AAPL", "NVDA", "BTC-USD"]:
+        hh = history_close(s)
+        if hh is not None and len(hh):
+            print("  마지막 봉:", s, hh.index[-1].date().isoformat())
 
     gl = [x for x in (index_item(n, s, f) for n, s, f in GL_ITEMS) if x]
     detail_index = [x for x in (index_item(n, s, f) for n, s, f in DETAIL_INDEX) if x]
