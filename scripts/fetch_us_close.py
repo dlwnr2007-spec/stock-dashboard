@@ -1,12 +1,12 @@
 """미국 마감 데이터 수집 (yfinance, 키 불필요).
-결과: data/market/us/<거래일>.json, data/market/us/latest.json
-- gl_index: 국장 칸 아래 미국 지수 카드
-- detail: 미국 탭 (지수·원자재·코인·ETF, M7, 산업군별 종목)"""
+기준일 = S&P 500 최신 거래일. 모든 종목은 이 날짜 이하의 마지막 봉을 쓴다.
+결과: data/market/us/<기준일>.json, data/market/us/latest.json"""
 import json, pathlib
 import yfinance as yf
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data/market/us"
+REF = None  # 기준일 (S&P 500 최신 거래일)
 
 GL_ITEMS = [
     ("S&P 500", "^GSPC", {}),
@@ -42,7 +42,7 @@ SECTORS = {
     "에너지(전력·원전·연료전지)": [("블룸에너지", "BE"), ("오클로", "OKLO"), ("콘스텔레이션", "CEG"),
                                   ("비스트라", "VST"), ("뉴스케일", "SMR")],
     "우주": [("로켓랩", "RKLB"), ("AST스페이스모바일", "ASTS"), ("인튜이티브머신즈", "LUNR"),
-            ("버진갤럭틱", "SPCE"), ("플래닛랩스", "PL"), ("스페이스X", "SPCX")],
+            ("버진갤럭틱", "SPCE"), ("플래닛랩스", "PL")],
     "코인": [("코인베이스", "COIN"), ("마이크로스트래티지", "MSTR"), ("로빈후드", "HOOD"),
             ("마라 홀딩스", "MARA"), ("라이엇 플랫폼", "RIOT"), ("이더리움", "ETH-USD"), ("솔라나", "SOL-USD")],
     "AI 소프트웨어": [("팔란티어", "PLTR"), ("오라클", "ORCL"), ("코어위브", "CRWV"), ("네비우스", "NBIS")],
@@ -50,11 +50,14 @@ SECTORS = {
 
 
 def quote(sym):
+    """기준일 이하의 마지막 두 봉을 반환: (날짜, 종가, 전일종가)."""
     try:
-        h = yf.Ticker(sym).history(period="10d", interval="1d")["Close"].dropna()
+        h = yf.Ticker(sym).history(period="15d", interval="1d")["Close"].dropna()
     except Exception as e:
         print("조회 실패:", sym, e)
         return None
+    if REF is not None:
+        h = h[[ix.date() <= REF for ix in h.index]]
     if len(h) < 2:
         print("데이터 부족:", sym)
         return None
@@ -64,7 +67,7 @@ def quote(sym):
 def index_item(name, sym, flags):
     q = quote(sym)
     if q is None:
-        return None, None
+        return None
     d, close, prev = q
     chg = close - prev
     if flags.get("bp"):
@@ -74,57 +77,49 @@ def index_item(name, sym, flags):
                 "pct": round(chg / prev * 100, 2)}
     item.update({k: v for k, v in flags.items() if k != "bp"})
     item["date"] = f"{d.month}/{d.day} 종가"
-    return item, d
+    item["stale"] = d != REF
+    return item
 
 
 def stock_item(name, sym):
     q = quote(sym)
     if q is None:
         return None
-    _, close, prev = q
+    d, close, prev = q
     return {"name": name, "sym": sym, "price": f"{close:,.2f}",
-            "pct": round((close - prev) / prev * 100, 2)}
+            "pct": round((close - prev) / prev * 100, 2),
+            "date": f"{d.month}/{d.day}", "stale": d != REF}
 
 
 def main():
-    ref = None
-    gl = []
-    for name, sym, flags in GL_ITEMS:
-        item, d = index_item(name, sym, flags)
-        if item is None:
-            continue
-        if sym == "^GSPC":
-            ref = d
-        gl.append(item)
+    global REF
+    sp = quote("^GSPC")
+    if sp is None:
+        print("S&P 500 데이터 없음 - 저장 생략")
+        return
+    REF = sp[0]
 
-    detail_index = []
-    for name, sym, flags in DETAIL_INDEX:
-        item, _ = index_item(name, sym, flags)
-        if item:
-            detail_index.append(item)
+    gl = [x for x in (index_item(n, s, f) for n, s, f in GL_ITEMS) if x]
+    detail_index = [x for x in (index_item(n, s, f) for n, s, f in DETAIL_INDEX) if x]
 
-    m7 = [r for r in (stock_item(n, s) for n, s in M7) if r]
+    m7 = [x for x in (stock_item(n, s) for n, s in M7) if x]
     m7.sort(key=lambda x: x["pct"], reverse=True)
 
     sectors = {}
     for sec, items in SECTORS.items():
-        rows = [r for r in (stock_item(n, s) for n, s in items) if r]
+        rows = [x for x in (stock_item(n, s) for n, s in items) if x]
         rows.sort(key=lambda x: x["pct"], reverse=True)
         sectors[sec] = rows
 
-    if ref is None:
-        print("S&P 500 데이터 없음 - 저장 생략")
-        return
-
-    date_str = ref.isoformat()
+    date_str = REF.isoformat()
     data = {"date": date_str, "gl_index": gl,
             "detail": {"index": detail_index, "m7": m7, "sectors": sectors}}
     text = json.dumps(data, ensure_ascii=False, indent=1)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{date_str}.json").write_text(text, encoding="utf-8")
     (OUT / "latest.json").write_text(text, encoding="utf-8")
-    print("저장:", date_str, "지수", len(gl), "/ 상세지수", len(detail_index),
-          "/ M7", len(m7), "/ 산업군", sum(len(v) for v in sectors.values()))
+    stale = sum(1 for x in gl + detail_index + m7 + [r for v in sectors.values() for r in v] if x.get("stale"))
+    print("저장:", date_str, "/ 기준일 불일치 종목:", stale)
 
 
 if __name__ == "__main__":
