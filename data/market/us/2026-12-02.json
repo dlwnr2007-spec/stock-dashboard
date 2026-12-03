@@ -6,21 +6,24 @@
    "val": "7,401.26",
    "chg": -2.94,
    "pct": -0.04,
-   "date": "12/2 종가"
+   "date": "12/2 종가",
+   "stale": false
   },
   {
    "name": "나스닥 종합",
    "val": "24,689.01",
    "chg": -111.04,
    "pct": -0.45,
-   "date": "12/2 종가"
+   "date": "12/2 종가",
+   "stale": false
   },
   {
    "name": "다우",
    "val": "51,257.32",
    "chg": 321.99,
    "pct": 0.63,
-   "date": "12/2 종가"
+   "date": "12/2 종가",
+   "stale": false
   },
   {
    "name": "VIX",
@@ -28,7 +31,8 @@
    "chg": -0.88,
    "pct": -4.57,
    "inv": true,
-   "date": "12/2 종가"
+   "date": "12/2 종가",
+   "stale": false
   },
   {
    "name": "미 10년 국채 금리",
@@ -36,28 +40,32 @@
    "chg": 2.2,
    "pct": null,
    "bp": true,
-   "date": "12/2 종가"
+   "date": "12/2 종가",
+   "stale": false
   },
   {
    "name": "달러지수",
-   "val": "104.85",
-   "chg": 0.13,
-   "pct": 0.13,
-   "date": "12/2 종가"
+   "val": "104.92",
+   "chg": 0.2,
+   "pct": 0.19,
+   "date": "12/2 종가",
+   "stale": false
   },
   {
    "name": "WTI",
-   "val": "87.16",
-   "chg": 0.75,
-   "pct": 0.87,
-   "date": "12/2 종가"
+   "val": "87.35",
+   "chg": 0.94,
+   "pct": 1.09,
+   "date": "12/2 종가",
+   "stale": false
   },
   {
    "name": "브렌트",
-   "val": "92.77",
-   "chg": -2.02,
-   "pct": -2.13,
-   "date": "12/2 종가"
+   "val": "92.94",
+   "chg": -1.85,
+   "pct": -1.95,
+   "date": "12/2 종가",
+   "stale": false
   }
  ],
  "detail": {
@@ -67,49 +75,56 @@
     "val": "7,401.26",
     "chg": -2.94,
     "pct": -0.04,
-    "date": "12/2 종가"
+    "date": "12/2 종가",
+    "stale": false
    },
    {
     "name": "나스닥",
     "val": "24,689.01",
     "chg": -111.04,
     "pct": -0.45,
-    "date": "12/2 종가"
+    "date": "12/2 종가",
+    "stale": false
    },
    {
     "name": "다우",
     "val": "51,257.32",
     "chg": 321.99,
     "pct": 0.63,
-    "date": "12/2 종가"
+    "date": "12/2 종가",
+    "stale": false
    },
    {
     "name": "금",
-    "val": "3,670.40",
-    "chg": 42.7,
-    "pct": 1.18,
-    "date": "12/2 종가"
+    "val": "3,676.00",
+    "chg": 48.3,
+    "pct": 1.33,
+    "date": "12/2 종가",
+    "stale": false
    },
    {
     "name": "비트코인",
-    "val": "59,171.85",
-    "chg": -449.73,
-    "pct": -0.75,
-    "date": "12/3 종가"
+    "val": "59,621.58",
+    "chg": 85.92,
+    "pct": 0.14,
+    "date": "12/1 종가",
+    "stale": true
    },
    {
     "name": "SOXX (반도체 ETF)",
     "val": "144.86",
     "chg": 6.95,
     "pct": 5.04,
-    "date": "12/1 종가"
+    "date": "12/1 종가",
+    "stale": true
    },
    {
     "name": "WTI",
-    "val": "87.16",
-    "chg": 0.75,
-    "pct": 0.87,
-    "date": "12/2 종가"
+    "val": "87.35",
+    "chg": 0.94,
+    "pct": 1.09,
+    "date": "12/2 종가",
+    "stale": false
    },
    {
     "name": "미 10년 국채 금리",
@@ -117,14 +132,16 @@
     "chg": 2.2,
     "pct": null,
     "bp": true,
-    "date": "12/2 종가"
+    "date": "12/2 종가",
+    "stale": false
    },
    {
     "name": "달러인덱스",
-    "val": "104.85",
-    "chg": 0.13,
-    "pct": 0.13,
-    "date": "12/2 종가"
+    "val": "104.92",
+    "chg": 0.2,
+    "pct": 0.19,
+    "date": "12/2 종가",
+    "stale": false
    }
   ],
   "m7": [
@@ -132,43 +149,57 @@
     "name": "엔비디아",
     "sym": "NVDA",
     "price": "156.67",
-    "pct": 2.7
+    "pct": 2.7,
+    "date": "12/1",
+    "stale": true
    },
    {
     "name": "테슬라",
     "sym": "TSLA",
     "price": "424.46",
-    "pct": 2.59
+    "pct": 2.59,
+    "date": "12/1",
+    "stale": true
    },
    {
     "name": "메타",
     "sym": "META",
     "price": "647.97",
-    "pct": 2.29
+    "pct": 2.29,
+    "date": "12/1",
+    "stale": true
    },
    {
     "name": "알파벳",
     "sym": "GOOGL",
     "price": "299.98",
-    "pct": 1.63
+    "pct": 1.63,
+    "date": "12/1",
+    "stale": true
    },
    {
     "name": "아마존",
     "sym": "AMZN",
     "price": "262.48",
-    "pct": 1.45
+    "pct": 1.45,
+    "date": "12/1",
+    "stale": true
    },
    {
     "name": "애플",
     "sym": "AAPL",
     "price": "351.19",
-    "pct": -0.79
+    "pct": -0.79,
+    "date": "12/1",
+    "stale": true
    },
    {
     "name": "마이크로소프트",
     "sym": "MSFT",
     "price": "475.46",
-    "pct": -2.41
+    "pct": -2.41,
+    "date": "12/1",
+    "stale": true
    }
   ],
   "sectors": {
@@ -177,25 +208,33 @@
      "name": "AMD",
      "sym": "AMD",
      "price": "463.70",
-     "pct": 8.4
+     "pct": 8.4,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "마이크론",
      "sym": "MU",
      "price": "731.58",
-     "pct": 5.96
+     "pct": 5.96,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "브로드컴",
      "sym": "AVGO",
      "price": "341.86",
-     "pct": 5.41
+     "pct": 5.41,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "TSMC",
      "sym": "TSM",
      "price": "378.32",
-     "pct": 3.54
+     "pct": 3.54,
+     "date": "12/1",
+     "stale": true
     }
    ],
    "반도체소부장": [
@@ -203,25 +242,33 @@
      "name": "KLA",
      "sym": "KLAC",
      "price": "152.66",
-     "pct": 4.58
+     "pct": 4.58,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "램리서치",
      "sym": "LRCX",
      "price": "207.14",
-     "pct": 4.57
+     "pct": 4.57,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "어플라이드머티리얼즈",
      "sym": "AMAT",
      "price": "345.56",
-     "pct": 4.2
+     "pct": 4.2,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "ASML",
      "sym": "ASML",
      "price": "1,332.50",
-     "pct": 1.24
+     "pct": 1.24,
+     "date": "12/1",
+     "stale": true
     }
    ],
    "보안": [
@@ -229,19 +276,25 @@
      "name": "포티넷",
      "sym": "FTNT",
      "price": "145.50",
-     "pct": 0.75
+     "pct": 0.75,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "크라우드스트라이크",
      "sym": "CRWD",
      "price": "232.97",
-     "pct": -0.96
+     "pct": -0.96,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "팔로알토",
      "sym": "PANW",
      "price": "397.57",
-     "pct": -1.58
+     "pct": -1.58,
+     "date": "12/1",
+     "stale": true
     }
    ],
    "로봇": [
@@ -249,25 +302,33 @@
      "name": "테라다인",
      "sym": "TER",
      "price": "248.67",
-     "pct": 5.1
+     "pct": 5.1,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "시모보틱스",
      "sym": "SYM",
      "price": "41.46",
-     "pct": 3.68
+     "pct": 3.68,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "록웰오토메이션",
      "sym": "ROK",
      "price": "407.74",
-     "pct": 3.05
+     "pct": 3.05,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "인튜이티브서지컬",
      "sym": "ISRG",
      "price": "416.49",
-     "pct": -2.88
+     "pct": -2.88,
+     "date": "12/1",
+     "stale": true
     }
    ],
    "에너지(전력·원전·연료전지)": [
@@ -275,31 +336,41 @@
      "name": "블룸에너지",
      "sym": "BE",
      "price": "227.22",
-     "pct": 18.09
+     "pct": 18.09,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "오클로",
      "sym": "OKLO",
      "price": "23.06",
-     "pct": 6.56
+     "pct": 6.56,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "콘스텔레이션",
      "sym": "CEG",
      "price": "253.43",
-     "pct": 5.73
+     "pct": 5.73,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "뉴스케일",
      "sym": "SMR",
      "price": "3.85",
-     "pct": 3.49
+     "pct": 3.49,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "비스트라",
      "sym": "VST",
      "price": "131.01",
-     "pct": 3.26
+     "pct": 3.26,
+     "date": "12/1",
+     "stale": true
     }
    ],
    "우주": [
@@ -307,37 +378,41 @@
      "name": "로켓랩",
      "sym": "RKLB",
      "price": "58.19",
-     "pct": 7.22
+     "pct": 7.22,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "인튜이티브머신즈",
      "sym": "LUNR",
      "price": "11.42",
-     "pct": 4.2
+     "pct": 4.2,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "AST스페이스모바일",
      "sym": "ASTS",
      "price": "29.55",
-     "pct": 3.36
+     "pct": 3.36,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "플래닛랩스",
      "sym": "PL",
      "price": "12.06",
-     "pct": 2.64
+     "pct": 2.64,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "버진갤럭틱",
      "sym": "SPCE",
      "price": "1.17",
-     "pct": 1.74
-    },
-    {
-     "name": "스페이스X",
-     "sym": "SPCX",
-     "price": "137.50",
-     "pct": -0.3
+     "pct": 1.74,
+     "date": "12/1",
+     "stale": true
     }
    ],
    "코인": [
@@ -345,43 +420,57 @@
      "name": "마이크로스트래티지",
      "sym": "MSTR",
      "price": "85.39",
-     "pct": 7.34
+     "pct": 7.34,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "마라 홀딩스",
      "sym": "MARA",
      "price": "6.17",
-     "pct": 6.93
+     "pct": 6.93,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "로빈후드",
      "sym": "HOOD",
      "price": "73.83",
-     "pct": 6.52
+     "pct": 6.52,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "라이엇 플랫폼",
      "sym": "RIOT",
      "price": "19.89",
-     "pct": 5.63
+     "pct": 5.63,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "코인베이스",
      "sym": "COIN",
      "price": "109.59",
-     "pct": 5.47
-    },
-    {
-     "name": "이더리움",
-     "sym": "ETH-USD",
-     "price": "1,656.75",
-     "pct": -0.3
+     "pct": 5.47,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "솔라나",
      "sym": "SOL-USD",
-     "price": "70.88",
-     "pct": -2.12
+     "price": "72.41",
+     "pct": -0.08,
+     "date": "12/1",
+     "stale": true
+    },
+    {
+     "name": "이더리움",
+     "sym": "ETH-USD",
+     "price": "1,661.65",
+     "pct": -0.09,
+     "date": "12/1",
+     "stale": true
     }
    ],
    "AI 소프트웨어": [
@@ -389,25 +478,33 @@
      "name": "네비우스",
      "sym": "NBIS",
      "price": "103.64",
-     "pct": 8.72
+     "pct": 8.72,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "팔란티어",
      "sym": "PLTR",
      "price": "180.55",
-     "pct": 7.22
+     "pct": 7.22,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "코어위브",
      "sym": "CRWV",
      "price": "51.03",
-     "pct": 6.4
+     "pct": 6.4,
+     "date": "12/1",
+     "stale": true
     },
     {
      "name": "오라클",
      "sym": "ORCL",
      "price": "109.23",
-     "pct": -1.1
+     "pct": -1.1,
+     "date": "12/1",
+     "stale": true
     }
    ]
   }
