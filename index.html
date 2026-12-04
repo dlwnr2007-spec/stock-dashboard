@@ -37,12 +37,10 @@
   .idx .date { font-size: 11px; color: #9aa1b2; margin-top: 2px; }
 
   /* 거래대금 1,000억 이상 TOP 5 */
-  .grid-top5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
-  .top5-card { border: 1px solid #e3e7ef; border-radius: 10px; padding: 12px 14px; background: #fafbfc; display: flex; flex-direction: column; gap: 4px; }
-  .top5-card .badge { font-size: 11px; font-weight: 700; color: #3b4dbf; background: #eef2ff; padding: 1px 7px; border-radius: 999px; align-self: flex-start; }
-  .top5-card .nm { font-size: 15px; font-weight: 700; margin-top: 2px; }
-  .top5-card .amt { font-size: 16px; font-weight: 700; color: #1d2330; }
-  .top5-card .meta-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 12.5px; margin-top: 2px; }
+  <section>
+  <h2>② 거래대금 1,000억 이상 · 상승률 20%↑ <small>ETF·ETN 제외 · 거래대금 큰 순 최대 10종목</small></h2>
+  <div class="grid-top5" id="top5-1000"></div>
+  </section>
 
   .group-label { font-size: 12px; color: #667085; margin: 14px 0 6px; font-weight: 600; }
   .group-label:first-of-type { margin-top: 0; }
@@ -311,26 +309,22 @@ function renderFlow() {
 }
 renderFlow();
 
-/* 거래대금 1,000억 이상 TOP 5 */
+/* 거래대금 1,000억↑ + 상승률 20%↑ (최대 10개, build_market.py가 MARKET.big으로 계산) */
 function renderTop5Over1000() {
   const box = document.getElementById("top5-1000");
-  const list = (RANK.value || []).filter(r => {
-    const amt = Number(String(r[4] || "").replace(/[^0-9.]/g, ""));
-    return amt >= 1000;
-  }).slice(0, 5);
-
+  const list = (MARKET.big || []).slice(0, 10);
   if (!list.length) {
-    box.innerHTML = `<div class="sub" style="grid-column:1/-1;">거래대금 1,000억 원 이상 종목 없음</div>`;
+    box.innerHTML = `<div class="sub" style="grid-column:1/-1;">거래대금 1,000억 이상 · 상승률 20% 이상 종목 없음</div>`;
     return;
   }
   box.innerHTML = list.map((r, i) => `
     <div class="top5-card">
       <span class="badge">TOP ${i + 1}</span>
-      <div class="nm">${r[0]}</div>
-      <div class="amt">${r[4]}</div>
+      <div class="nm">${r.n}${r.u ? " 🔺" : ""}</div>
+      <div class="amt">${r.amt}</div>
       <div class="meta-row">
-        <span class="sub">${r[2].toLocaleString()}원</span>
-        <b class="${cls(r[3])}">${r[3] > 0 ? "+" : ""}${r[3].toFixed(2)}%</b>
+        <span class="sub">${r.c.toLocaleString()}원</span>
+        <b class="${cls(r.pct)}">+${r.pct.toFixed(2)}%</b>
       </div>
     </div>`).join("");
 }
