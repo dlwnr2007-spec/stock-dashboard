@@ -16,14 +16,21 @@ CLOSE_CUTOFF = (15, 35)  # 이 시각 이전에 당일 데이터면 장중 값�
 MARKETS = [("KOSPI", "코스피"), ("KOSDAQ", "코스닥")]
 
 
-def get_json(url):
-    req = urllib.request.Request(url, headers=HEADERS)
+def get_json(url, headers=None):
+    req = urllib.request.Request(url, headers=headers or HEADERS)
     with urllib.request.urlopen(req, timeout=15) as r:
         return json.load(r)
 
 
 def num(s):
     return float(str(s).replace(",", ""))
+
+
+def _to_int(v):
+    if v is None:
+        return None
+    s = re.sub(r"[^0-9\-]", "", str(v))
+    return int(s) if s not in ("", "-") else None
 
 
 def index_latest(code):
@@ -51,48 +58,27 @@ def flow_of(code):
             "foreign": n("foreignValue"), "institution": n("institutionalValue")}
 
 
-def _pick(obj, keys):
-    for k in keys:
-        if k in obj and obj[k] not in (None, ""):
-            return obj[k]
-    return None
-
-
-def _to_int(v):
-    if v is None:
-        return None
-    s = re.sub(r"[^0-9\-]", "", str(v))
-    return int(s) if s not in ("", "-") else None
-
-
 def deposit_credit():
-    """네이버 증시자금동향 JSON API(content 목록)에서 고객예탁금·신용잔고 최신값과 최근 10일 추이를 수집."""
-    req = urllib.request.Request(
-        DEPOSIT_API,
-        headers={**HEADERS, "Referer": "https://stock.naver.com/market/stock/kr/deposit"},
-    )
-    with urllib.request.urlopen(req, timeout=15) as r:
-        raw = json.load(r)
-
+    """네이버 증시자금동향 JSON(content 목록)에서 예탁금·신용잔고 최신값과 최근 10일 추이를 수집."""
+    headers = {**HEADERS, "Referer": "https://stock.naver.com/market/stock/kr/deposit"}
+    raw = get_json(DEPOSIT_API, headers=headers)
     items = raw.get("content") if isinstance(raw, dict) else raw
     if not items or not isinstance(items[0], dict):
-        print("예탁금 응답 샘플:", str(raw)[:300])
+        print("예탁금 응답 구조 확인:", str(raw)[:300])
         raise RuntimeError("예탁금 목록 파싱 실패")
 
     history = []
     for it in items[:10]:
         ds = re.sub(r"[^0-9]", "", str(it.get("bizdate", "")))
         dep = _to_int(it.get("customerDeposit"))
-        dep_chg = _to_int(it.get("customerDepositDiff"))
         cred = _to_int(it.get("creditLoan"))
-        cred_chg = _to_int(it.get("creditLoanDiff"))
         if len(ds) >= 8 and dep is not None and cred is not None:
             history.append({
                 "date": f"{ds[:4]}-{ds[4:6]}-{ds[6:8]}",
                 "deposit": dep,
-                "deposit_chg": dep_chg,
+                "deposit_chg": _to_int(it.get("customerDepositDiff")),
                 "credit": cred,
-                "credit_chg": cred_chg,
+                "credit_chg": _to_int(it.get("creditLoanDiff")),
             })
 
     if not history:
@@ -153,6 +139,7 @@ def main():
             print("수급 조회 실패:", code, e)
     try:
         flow["deposit"] = deposit_credit()
+        print("예탁금 저장:", flow["deposit"]["date"], flow["deposit"]["deposit"], flow["deposit"]["credit"])
     except Exception as e:
         print("예탁금·신용잔고 조회 실패:", e)
 
@@ -200,5 +187,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
