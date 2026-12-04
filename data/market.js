@@ -70,9 +70,9 @@ window.MARKET = {
   },
   {
    "name": "WTI",
-   "val": "84.47",
-   "chg": -2.52,
-   "pct": -2.9,
+   "val": "84.44",
+   "chg": -2.55,
+   "pct": -2.93,
    "sym": "CL=F",
    "date": "12/3 종가",
    "stale": false,
@@ -490,8 +490,8 @@ window.MARKET = {
      "pct": 13.64,
      "u": false,
      "c": 42900,
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDVEtJZjdIWHNrZ01vNVpnT09NUVh5MVhXenVod0kzVFplTlhwV1ZJRFZoTk9HSS1WelVJVEdVcGowMGJVbm9WXzhTX1I1RVBkdFlvVFVZVXNjQ2xRNDcxN0pZU0NiRklmWkFsc1d3dGlodkHSAXdBVV95cUxOZG1UbUVVcUctM3Bqc0dzcUFKdmVJbkd0bHdmNFFWd1VFeFZQTW5VVmdzT1VEeU53dkx5T2VYUVNITkNsaWJpamljSVoyUVBnZGNWb1A4d2dEQWc5Q000alVqWTJwckJLZElDUE1kSnl3OGpjZjZHWQ?oc=5",
-     "nt": "AI·HBM 투자 확대에 반도체 장비주 강세…한화비전·고영·예스티 무슨 호재 있나"
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84c1Z0RnM1SzJ6YXAybW04cU4tdGJlZzAxR0tmR3RPVWg2V29IUk5QNTdCaVYxVVJGZEdwV0tyc1BPSVdRdkUzdktycE5JX3h1T0lQQVA4dkNTRUNBX3dxWHhvdGNtc2FLMEl1Mg?oc=5",
+     "nt": "[특징주] 한화비전, HBM 소부장 훈풍 타고 장중 15% 넘게 올라"
     },
     {
      "n": "지니너스",
@@ -529,20 +529,20 @@ window.MARKET = {
    "tot": 26,
    "s": [
     {
-     "n": "라닉스",
-     "pct": 30.0,
-     "u": true,
-     "c": 1560,
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zUjdKS3Jab013NkhJeElzVDVTS0R6VldtWTlMeGFUODdzUVFiaXNJcnkzZGJxQ0dZeXRETkdsNlpldFZ0LVBUY1JHdnhnc2lfRWhXM29MN0g1QQ?oc=5",
-     "nt": "엑스게이트·라닉스 줄줄이 상한가…양자보안주 '들썩'"
-    },
-    {
      "n": "와이즈버즈",
      "pct": 30.0,
      "u": true,
      "c": 5590,
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pckFOS0dJSlBIZkZRdDEzcWI3RkRwUDF4amxPVnZYRm5pSnhoSzI5dGZuV3g1cHNxX0t2UzBRQ096NzRua3hfTVZvTExTek5zbTNtMzExd2dKcnF0UV9iaTZVak5rQnN4MkE?oc=5",
      "nt": "[주식마감] '양자내성암호 적용 로드맵 공개'에 케이사인 상한가... 와이즈버즈, 퀀텀레일, 케이씨에스, 엑스게이트 등 급등"
+    },
+    {
+     "n": "라닉스",
+     "pct": 30.0,
+     "u": true,
+     "c": 1560,
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zUjdKS3Jab013NkhJeElzVDVTS0R6VldtWTlMeGFUODdzUVFiaXNJcnkzZGJxQ0dZeXRETkdsNlpldFZ0LVBUY1JHdnhnc2lfRWhXM29MN0g1QQ?oc=5",
+     "nt": "엑스게이트·라닉스 줄줄이 상한가…양자보안주 '들썩'"
     },
     {
      "n": "아이씨티케이",
@@ -566,7 +566,7 @@ window.MARKET = {
   },
   {
    "n": "전력·인프라",
-   "tot": 9,
+   "tot": 8,
    "s": [
     {
      "n": "HD현대일렉트릭",
@@ -642,7 +642,7 @@ window.MARKET = {
   },
   {
    "n": "결제·스테이블코인",
-   "tot": 5,
+   "tot": 6,
    "s": [
     {
      "n": "코나아이",
@@ -673,10 +673,12 @@ window.MARKET = {
      "nt": "특징주, 유라클-STO(토큰증권 발행) 테마 상승세에 20.59% ↑"
     },
     {
-     "n": "갤럭시아머니트리",
-     "pct": 11.37,
+     "n": "갤럭시아에스엠",
+     "pct": 11.56,
      "u": false,
-     "c": 4995
+     "c": 1206,
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84R18xLU9sR09tdmdJSG5HeENfTzRJMm5sdkZ4bXpEYXhXbjFGMThyU0VRWkZjT2d2c3ZJS01vYTU2UlNmS2t2czVaVnk4UQ?oc=5",
+     "nt": "가상자산 관련주 2026년 12월 3일 급등"
     }
    ]
   },
@@ -989,9 +991,9 @@ window.MARKET = {
    },
    {
     "name": "WTI",
-    "val": "84.47",
-    "chg": -2.52,
-    "pct": -2.9,
+    "val": "84.44",
+    "chg": -2.55,
+    "pct": -2.93,
     "sym": "CL=F",
     "date": "12/3 종가",
     "stale": false,
@@ -999,9 +1001,9 @@ window.MARKET = {
    },
    {
     "name": "금",
-    "val": "3,756.90",
-    "chg": 77.4,
-    "pct": 2.1,
+    "val": "3,762.30",
+    "chg": 82.8,
+    "pct": 2.25,
     "sym": "GC=F",
     "date": "12/3 종가",
     "stale": false,
@@ -1019,9 +1021,9 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "52,706.15",
-    "chg": -6161.84,
-    "pct": -10.47,
+    "val": "52,826.07",
+    "chg": -6041.92,
+    "pct": -10.26,
     "sym": "BTC-USD",
     "date": "12/4 종가",
     "stale": true,
@@ -1354,8 +1356,8 @@ window.MARKET = {
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,608.58",
-     "pct": -2.21,
+     "price": "1,614.55",
+     "pct": -1.85,
      "date": "12/4",
      "stale": true,
      "bar_date": "2026-12-04"
@@ -1363,8 +1365,8 @@ window.MARKET = {
     {
      "name": "솔라나",
      "sym": "SOL-USD",
-     "price": "68.79",
-     "pct": -2.35,
+     "price": "69.01",
+     "pct": -2.03,
      "date": "12/4",
      "stale": true,
      "bar_date": "2026-12-04"
