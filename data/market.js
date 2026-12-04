@@ -625,7 +625,7 @@ window.MARKET = {
   },
   {
    "n": "원전",
-   "tot": 5,
+   "tot": 4,
    "s": [
     {
      "n": "오르비텍",
@@ -652,14 +652,6 @@ window.MARKET = {
      "pct": 13.35,
      "u": false,
      "c": 55200
-    },
-    {
-     "n": "태광",
-     "pct": 12.56,
-     "u": false,
-     "c": 22850,
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uV3dTRmktLVJoUHRSY2RtTnpqZHRBR2c0VzlPQnVxbWdNVWUxdnVLS3pSdDRHa1JGcXlGd1hzdkVvSVdhNEtGdzNRREVTSlJzWDZuZThNc3dHSVgzMEtvbTI5ZF9ZTE9WNllPaw?oc=5",
-     "nt": "[특징주] 태광, 원전·플랜트 기자재 매수세 유입에 강세...산업용 배관자재 전문기업 부각"
     }
    ]
   },
@@ -777,8 +769,16 @@ window.MARKET = {
   },
   {
    "n": "남북경협",
-   "tot": 2,
+   "tot": 3,
    "s": [
+    {
+     "n": "태광",
+     "pct": 12.56,
+     "u": false,
+     "c": 22850,
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ucXRLZGJUa1dYZFRyNmtqaWhxdTBiQXRmdkVhczdJMmI3anBRWGtNbV96X1lUQng4Ni1Jd0xOdFJqakdtS0hzN0NTM2xCd3BLNUdfLTc0WVBfNktwcU9peU1uMGwtRXY5LWlaMEFaUUJoMFk?oc=5",
+     "nt": "[김민정 기자의 '코스뽀'] '플랜트 배관업체' 태광 북미 LNG로 중동 수주 공백 채워, 윤원식·윤준식 주주환원 확대로 주가 기대감 더한다"
+    },
     {
      "n": "크리에이츠",
      "pct": 11.89,
@@ -792,8 +792,8 @@ window.MARKET = {
      "pct": 10.07,
      "u": false,
      "c": 9510,
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kcG42Mk1jMERNZDBENlJVRkxHZTViT2l0NW04Q2d6elFScWhLVVg1WXNpcENkamJZS2FDV04tUF8zdUVfWEVJTDdqTmp2RlY3ZzNZZFZ5LXhvSWtyUWtrNnRDUlM2dVE10gFuQVVfeXFMTXZyTkVIdXpPc0JtTVlKMU9OMFRFNjJCRnhkT1Z6SUtEYWJhb280UXFyYm1FcFZ5UWlWczM2QUQwYnpSM2c2SV9tLW4wWUtKckNZNGlIWXk1QlVLYWVfdHpNZk90a2czTGNuNlEwTXc?oc=5",
-     "nt": "[종목상담 주식민원처리반] 북미 로보택시향 87억원 규모 공급계약 '에스오에스랩'"
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5aVoyY1Uwb2NKXzdUSzU5a2lXbHZZWl9KOEdBeExLRWpQWWg1Vl95VTFWWXQ2b1U1YS1PRVdYMDZsZzl4YmIwcWtkNEdDSE1DeEZfeDluQTQtWVJkdjU0TXZkSWhlM2tnWE9Xbg?oc=5",
+     "nt": "[특징주] 에스오에스랩, '연 매출 143%' 북미 빅테크와 87억 라이다 공급계약에 19% 껑충"
     }
    ]
   },
@@ -826,7 +826,7 @@ window.MARKET = {
   },
   {
    "n": "AI·소프트웨어",
-   "tot": 11,
+   "tot": 10,
    "s": [
     {
      "n": "에이전트AI",
@@ -859,8 +859,8 @@ window.MARKET = {
      "pct": 14.48,
      "u": false,
      "c": 14310,
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Xb1hCaTYyeU1DOENud1lIMzIyNlE2YzJNVDl6RXJDdW1wRzBaVU5mZl9pM1lyaE9WS1RnM0pqa1ltbHBkZ1hWYmcwZmRMZkNvUHBtU2psZG51UXZTRFdoUUJzdnVONlMyT3c?oc=5",
-     "nt": "래블업, 로컬AI PC 앱 '에이아이고 2.0' 출시"
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xYmJ5SGd4SHp3dExIelhzaEpOdmhtMTRsSG5reEwwdGRBWWhtVVpqRHJCdUgxa0FaQmxXTjFsT3VLRkdXMzVrMUhLeWl2Z1ZTX3BoY3lRMXNIWmtPUDc5cW9CNEJaRW9vYTB1UVkycVRaQ1nSAXdBVV95cUxQbHNKMlBUVUdOQ0NZZS1lMS1Vdnl5c25QSWhZaFlXM1l4TFRoUk5HX2c4MWlSWGVRR085d0JsN2F1Z2t2a2lwNDdScnNsVjBBaTVIbUQ1Y0gyWTE0UGtLU3lyZk1LaVJCR0t4OTZIU2JwTk5IdUtYYw?oc=5",
+     "nt": "AI 테마 넘어 실적 경쟁...래블업·라온시큐어 주가 '날개'"
     }
    ]
   },
@@ -916,7 +916,7 @@ window.MARKET = {
   },
   {
    "n": "재료 미확인",
-   "tot": 10,
+   "tot": 11,
    "s": [
     {
      "n": "메타바이오메드",
