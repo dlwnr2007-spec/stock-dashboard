@@ -446,8 +446,8 @@ window.MARKET = {
      "pct": 17.18,
      "u": false,
      "c": 11390,
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkprdUF2Q05uSi1QN2tjZ1FSZmE0eUVmMDBDdmh2ZGtXWFNTQXBqVWdNWHJpWjA2TnVGcXZVY0dyLWlGUGRMbWNzbGRsTXVXUm1xZ1BSNFl1LTJlSUs3SWhMZGVUZEdjQzdpUlRVcTNWM2thNVc5Qnl6bVJqT1RGOQ?oc=5",
-     "nt": "폰 부품 만들다가 '로봇 손'까지…주가 3배 뛴 이 회사[종목e슈]"
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtMF8xR0JGbUhjdG5VZDJWWTV6d0xCX3h4c1B1ZlpObkttczJVajkwWTJhNC1GOWhwMVZJXzg0b2xoYXdLTV9zdmR5el9OSE5NTVBhbQ?oc=5",
+     "nt": "[급등락주 짚어보기] 로봇株 무더기 상한가…코스모로보틱스·대성하이텍 등 12종목 ‘上’"
     },
     {
      "n": "벡트로보틱스",
@@ -475,7 +475,7 @@ window.MARKET = {
   },
   {
    "n": "반도체·전자부품",
-   "tot": 7,
+   "tot": 6,
    "s": [
     {
      "n": "진양화학",
@@ -490,8 +490,8 @@ window.MARKET = {
      "pct": 13.64,
      "u": false,
      "c": 42900,
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84c1Z0RnM1SzJ6YXAybW04cU4tdGJlZzAxR0tmR3RPVWg2V29IUk5QNTdCaVYxVVJGZEdwV0tyc1BPSVdRdkUzdktycE5JX3h1T0lQQVA4dkNTRUNBX3dxWHhvdGNtc2FLMEl1Mg?oc=5",
-     "nt": "[특징주] 한화비전, HBM 소부장 훈풍 타고 장중 15% 넘게 올라"
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9idWlZRjFBMExlaENWN0ltUFNSalhmUHR2d1FyVzFCMi1MRldSSERXVkF1YWdXVUhVdlZoTkhnTXhGQjRWMDMzV3lseVVpeE84SlBLRHRkMklJVkZKcGVqTGw5RWdvZVVCX1lXNg?oc=5",
+     "nt": "[특징주] 한화비전, 美 필라델피아 반도체 강세·TC본더 수주 전망에 장중 10% 넘게 올라"
     },
     {
      "n": "지니너스",
@@ -502,20 +502,20 @@ window.MARKET = {
      "nt": "코스피, 반도체·증권주 강세에 4900선 탈환...코스닥 8%대 폭등"
     },
     {
-     "n": "고영",
-     "pct": 13.14,
-     "u": false,
-     "c": 27550,
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDVEtJZjdIWHNrZ01vNVpnT09NUVh5MVhXenVod0kzVFplTlhwV1ZJRFZoTk9HSS1WelVJVEdVcGowMGJVbm9WXzhTX1I1RVBkdFlvVFVZVXNjQ2xRNDcxN0pZU0NiRklmWkFsc1d3dGlodkHSAXdBVV95cUxOZG1UbUVVcUctM3Bqc0dzcUFKdmVJbkd0bHdmNFFWd1VFeFZQTW5VVmdzT1VEeU53dkx5T2VYUVNITkNsaWJpamljSVoyUVBnZGNWb1A4d2dEQWc5Q000alVqWTJwckJLZElDUE1kSnl3OGpjZjZHWQ?oc=5",
-     "nt": "AI·HBM 투자 확대에 반도체 장비주 강세…한화비전·고영·예스티 무슨 호재 있나"
-    },
-    {
      "n": "사피엔반도체",
      "pct": 11.55,
      "u": false,
      "c": 30900,
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Fa1VUZHFXWkFObVFmbGVNZ2VxNmNmNEFZa29SVlZJdTZRRVJsMXJGWWJibnZZbXYwTGVGYTZVTVgtbnQ2aTgzdFdJRnAzVjl2eFZSLVh1WlBPTmZ6bnpEZWxBNUJ1QXE2T0lhOHcwUXdNVHfSAXdBVV95cUxQMjVhVFlTNUlpb0xrajNfNHhjYWtPcU01c3hWekg0cnRlc3k2dGQ3dnJYNnl5Qjg1UmhCWmN1ZWI4Mm8xOXR5aEhGRkEzQUhORlFlQnFXVVlSX1BWWW55UlZRZlJ2TmRuZ0ZLcVJac3A1dVZfdFR0dw?oc=5",
-     "nt": "AI 반도체 투자 열기 확산…한미반도체·코세스·이수페타시스 '눈에 띄네'"
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zc1BYNVA3NmVoM1ZMeTlYeVgzdGdCUXZMYldpUW92dGtlZ0FkQUc3azVrUGVoYlIwMUNIZEsybDBIaWN5aWdPQW8zend4Q3BBUy1aMTdwSXdxTlBm?oc=5",
+     "nt": "[장중수급포착] 사피엔반도체, 외국인/기관 동시 순매수… 주가 +8.12%"
+    },
+    {
+     "n": "씨에스윈드",
+     "pct": 11.52,
+     "u": false,
+     "c": 46000,
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NHowcWNrR3oyNmxOWFctVG9tdmNoN1hhbDhOdWlSVDU1azhTeFFWQlFnSUdzaWNmaTdHY0hBTTRUWDNORUVCOGUtS2tPZnd0b1ZGS3l1SDZCdw?oc=5",
+     "nt": "코스피 5,500선 회복과 추세 전환, 전력·반도체 강세"
     }
    ]
   },
@@ -526,7 +526,7 @@ window.MARKET = {
   },
   {
    "n": "양자보안",
-   "tot": 27,
+   "tot": 26,
    "s": [
     {
      "n": "와이즈버즈",
@@ -541,8 +541,8 @@ window.MARKET = {
      "pct": 30.0,
      "u": true,
      "c": 1560,
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zUjdKS3Jab013NkhJeElzVDVTS0R6VldtWTlMeGFUODdzUVFiaXNJcnkzZGJxQ0dZeXRETkdsNlpldFZ0LVBUY1JHdnhnc2lfRWhXM29MN0g1QQ?oc=5",
-     "nt": "엑스게이트·라닉스 줄줄이 상한가…양자보안주 '들썩'"
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OdTdiN25RV3ZTRUM2MTE4dUNNcHltano1WnotNHpaNmpSYzk1aWJkUkw1Q1QxcnMtWWxBeHU1NEh2WEM2YW9yaFJVZ3hIQWpYSkE?oc=5",
+     "nt": "양자컴·보안주, AI발 보안 위협 우려에 라닉스 상한가·엑스게이트 24% 급등"
     },
     {
      "n": "아이씨티케이",
@@ -715,8 +715,8 @@ window.MARKET = {
      "pct": 15.94,
      "u": false,
      "c": 2800,
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ad0VyckJhVmprS0daUkJCblpBb013Z05NanRDeU5mekxBOFFTaXA3NkdzUGMwaWwtUG9pd184dFZkTDhBLVA0UkFsSjJ2Z09aNHg2NTgzN2c5eVdZX0lrNW01aWJlVmttcWc?oc=5",
-     "nt": "스마트레이더시스템, 여수광양항 안티드론 시스템 연내 납품 완료 목표"
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ga0JVNlZfbXpXWjV2MUgwbmJTSWpLVnV2bTBtQng5X0NTNDZaWm4wc2pJQkdEcHgzbVZkOUdiRFhNeXZlZFVvWnNrSzBHLTh6SGw2VW9DdTRiR2pk?oc=5",
+     "nt": "스마트레이더시스템, 여수광양항 안티드론 시스템 연내 공급 추진"
     },
     {
      "n": "태웅",
@@ -803,7 +803,7 @@ window.MARKET = {
   },
   {
    "n": "AI·소프트웨어",
-   "tot": 10,
+   "tot": 13,
    "s": [
     {
      "n": "에이전트AI",
@@ -818,6 +818,14 @@ window.MARKET = {
      "c": 5350
     },
     {
+     "n": "에스투더블유",
+     "pct": 20.74,
+     "u": false,
+     "c": 13680,
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XWVd1TkJmNkpaYVZrd05aZF8tR3dQcGYtTnZjYjk4UDJEb0g2WDdfUFlDMEpVdU9uQ29kY3MzZDVjenlWZ0lTdGFuQTYtU3Y5UFNoSElGX3VNQzZyU2NDSFVsVENVMWNXUjV6Vk9OTUZ6TC1hOHc?oc=5",
+     "nt": "에스투더블유, AI 악용 부정행위 장비·수법 유통 실태 공개"
+    },
+    {
      "n": "엘리스",
      "pct": 16.7,
      "u": false,
@@ -830,20 +838,12 @@ window.MARKET = {
      "c": 2405,
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zZU51amxpWGZKSktta1ZURFpQb0ZBU0dJNldaRWJ2cTl6U2tfZE9Dd1liQnVCZjVGaEVmT2JQVS1QSFZncXJoRVhxYlRCZm9BcHR1NE1jNEg5UTBjUjJUZnRwamVjRktjTXlQRU8yVXdaZU3SAXdBVV95cUxPOFczbUprSXBkbGY3cl90MUdTUEw0OVROMjZjcWRkZEJsZHpxa1h0OWN0SThSQ0RjQmE0aUUwdGxmS3l0S1BiM2VWNDVZQ2p3T3dyMnVSZ09zbGgzVzI4b1BTOXRUbnF5elNmVEI1cTN0d0J4TVhnQQ?oc=5",
      "nt": "AI 데이터센터가 부른 광통신 기대감…우리로·오픈베이스에 러브콜 봇물"
-    },
-    {
-     "n": "래블업",
-     "pct": 14.48,
-     "u": false,
-     "c": 14310,
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Xb1hCaTYyeU1DOENud1lIMzIyNlE2YzJNVDl6RXJDdW1wRzBaVU5mZl9pM1lyaE9WS1RnM0pqa1ltbHBkZ1hWYmcwZmRMZkNvUHBtU2psZG51UXZTRFdoUUJzdnVONlMyT3c?oc=5",
-     "nt": "래블업, 로컬AI PC 앱 '에이아이고 2.0' 출시"
     }
    ]
   },
   {
    "n": "2차전지/ESS",
-   "tot": 2,
+   "tot": 1,
    "s": [
     {
      "n": "지투파워",
@@ -852,14 +852,6 @@ window.MARKET = {
      "c": 8420,
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lczlpbmx5V2NlVm9mQlI4bjVoalVtVEtJbll3WlUzNlJndE9lZ0doQmxPalJEMHFJSnViTENGMExXdkZoenR5MnZ1N05vS1gtUTRMckQ3enFyZnptd2ZCQVdScFlEZnpUN0UtNDBMNXY?oc=5",
      "nt": "[특징주] 지투파워, ESS 역대 최대 수주…주가 16%대 급등"
-    },
-    {
-     "n": "지에프아이",
-     "pct": 10.64,
-     "u": false,
-     "c": 9880,
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wZEVUdE9MS1N0WHg5WmN0eTZNb2luNW9SVE1QLS1GNHRhNUowdFB3U3NMLVV3RG5NTTNIZ0wySmQtcVNhMXBDX1JPVHVVNnBOQ19ZM3g3Z3hDWDRCRkQ2YzhFZlZwQUF5Qi1pbw?oc=5",
-     "nt": "[특징주] 지에프아이, ESS 테마 동반 강세에 급등...마이크로캡슐 소화안전시스템 부각"
     }
    ]
   },
