@@ -223,10 +223,16 @@ function renderTheme(){
   const g = document.getElementById("theme-grid");
   const list = (window.MARKET && MARKET.themes) || [];
   g.innerHTML = list.map(t => {
+    const cnt = (t.tot && t.tot > t.s.length) ? `${t.s.length}/${t.tot}종목` : `${t.s.length}종목`;
     const body = t.s.length
-      ? `<ul>${t.s.map(x => `<li><span>${x.u ? "🔺 " : ""}${x.n}${x.c < 1000 ? ` <span class="sub">${x.c.toLocaleString()}원</span>` : ""}</span><b class="up">+${x.pct.toFixed(2)}%</b></li>`).join("")}</ul>`
+      ? `<ul>${t.s.map(x => {
+          const tip = String(x.nt || "관련 기사 보기").replace(/"/g, "&quot;");
+          const news = x.url ? ` <a href="${x.url}" target="_blank" rel="noopener" title="${tip}" style="text-decoration:none;font-size:12px;">📰</a>` : "";
+          const coin = x.c < 1000 ? ` <span class="sub">${x.c.toLocaleString()}원</span>` : "";
+          return `<li><span>${x.u ? "🔺 " : ""}${x.n}${coin}${news}</span><b class="up">+${x.pct.toFixed(2)}%</b></li>`;
+        }).join("")}</ul>`
       : `<div class="empty">해당 종목 없음</div>`;
-    return `<div class="th-card"><h3>${t.n} <span>${t.s.length}종목</span></h3>${body}</div>`;
+    return `<div class="th-card"><h3>${t.n} <span>${cnt}</span></h3>${body}</div>`;
   }).join("");
 }
 renderTheme();
