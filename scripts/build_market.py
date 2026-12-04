@@ -1,5 +1,6 @@
 """data/market/{kr,us}/latest.json + data/themes.json -> data/market.js.
-미분류 급등주는 Google 뉴스 RSS 기사를 자동 리서치해 테마를 배정한다."""
+미분류 급등주는 Google 뉴스 RSS 기사를 자동 리서치해 테마를 배정한다.
+국내 수급은 저장된 일별 파일을 모아 5일·20일 누적을 계산한다."""
 import concurrent.futures
 import json
 import pathlib
@@ -20,6 +21,7 @@ UNMATCHED = "재료 미확인"
 MAX_PER_THEME = 5
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 PREF_RE = re.compile(r"(?:\d*우[BC]?)$")
+INVESTORS = ("personal", "foreign", "institution")
 
 
 def load(rel):
@@ -78,7 +80,6 @@ def fetch_rss_items(query, limit=5):
     for item in root.findall("./channel/item")[:limit]:
         title = (item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
-        # 끝에 붙는 " - 언론사명" 제거
         clean = re.sub(r"\s*-\s*[^-]+$", "", title).strip()
         if clean:
             out.append((clean, link))
@@ -110,6 +111,39 @@ def research_stock_theme(name, news_keywords):
     return best_theme, art_title, art_url
 
 
+def flow_accumulate():
+    """저장된 국내 일별 파일에서 수급(개인·외국인·기관, 코스피+코스닥 합)을 모아 5일·20일 누적을 계산한다."""
+    by_date = {}
+    for p in sorted((ROOT / "data/market/kr").glob("20*.json")):
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        f = d.get("flow", {})
+        vals = {inv: 0 for inv in INVESTORS}
+        has = False
+        for mk in ("KOSPI", "KOSDAQ"):
+            for inv in INVESTORS:
+                v = (f.get(mk) or {}).get(inv)
+                if v is not None:
+                    vals[inv] += v
+                    has = True
+        if has and d.get("date"):
+            by_date[d["date"]] = vals
+
+    dates = sorted(by_date)
+    out = {"available_days": len(dates)}
+    for n in (5, 20):
+        part = dates[-n:]
+        out[f"d{n}"] = {
+            "days": len(part),
+            "from": part[0] if part else None,
+            "to": part[-1] if part else None,
+            "sum": {inv: sum(by_date[d][inv] for d in part) for inv in INVESTORS},
+        }
+    return out
+
+
 def main():
     kr = load("data/market/kr/latest.json")
     us = load("data/market/us/latest.json")
@@ -126,7 +160,6 @@ def main():
         else:
             unresolved.append(dict(x))
 
-    # 미분류 종목만 병렬로 기사 리서치 (최대 4스레드)
     researched_ok = 0
     if unresolved and news_keywords:
         with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
@@ -162,11 +195,14 @@ def main():
             rows.append(row)
         themes.append({"n": t, "tot": len(all_items), "s": rows})
 
+    flow = kr.get("flow", {})
+    flow["acc"] = flow_accumulate()
+
     market = {
         "updated": f"KR {kr.get('date', '-')} 종가 · US {us.get('date', '-')} 종가",
         "kr_index": kr.get("index", []),
         "gl_index": us.get("gl_index", []),
-        "flow": kr.get("flow", {}),
+        "flow": flow,
         "rank": {
             "value": [value_row(x) for x in kr.get("value", [])],
             "limit": [limit_row(x) for x in kr.get("limit", [])],
@@ -177,13 +213,16 @@ def main():
 
     text = "window.MARKET = " + json.dumps(market, ensure_ascii=False, indent=1) + ";\n"
     (ROOT / "data/market.js").write_text(text, encoding="utf-8")
+    acc = flow["acc"]
     print(
         f"data/market.js 생성: {market['updated']} | "
         f"기사 리서치 분류: {researched_ok}/{len(unresolved)} | "
+        f"수급 누적 가용 {acc['available_days']}일 | "
         f"표시 종목 수: {sum(len(t['s']) for t in themes)}"
     )
 
 
 if __name__ == "__main__":
     main()
+
 
