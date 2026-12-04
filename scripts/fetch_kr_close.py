@@ -7,7 +7,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data/market/kr"
 KST = datetime.timezone(datetime.timedelta(hours=9))
 BASE = "https://m.stock.naver.com/api"
-DEPOSIT_URL = "https://stock.naver.com/market/stock/kr/deposit"
+DEPOSIT_API = "https://stock.naver.com/api/domestic/market/trendDeposit?startIdx=0&pageSize=10"
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 UP10_PCT = 10.0
 VALUE_N = 30
@@ -51,26 +51,67 @@ def flow_of(code):
             "foreign": n("foreignValue"), "institution": n("institutionalValue")}
 
 
+def _pick(obj, keys):
+    for k in keys:
+        if k in obj and obj[k] not in (None, ""):
+            return obj[k]
+    return None
+
+
+def _to_int(v):
+    if v is None:
+        return None
+    s = re.sub(r"[^0-9\-]", "", str(v))
+    return int(s) if s not in ("", "-") else None
+
+
 def deposit_credit():
-    req = urllib.request.Request(DEPOSIT_URL, headers=HEADERS)
+    """네이버 증권 증시자금동향 JSON API에서 예탁금·신용잔고 최신값과 최근 10일 추이를 수집."""
+    req = urllib.request.Request(
+        DEPOSIT_API,
+        headers={**HEADERS, "Referer": "https://stock.naver.com/market/stock/kr/deposit"},
+    )
     with urllib.request.urlopen(req, timeout=15) as r:
-        text = r.read().decode("utf-8", "ignore")
-    text = re.sub(r"<[^>]+>", " ", text)
-    text = re.sub(r"(증가|감소)\s*[\d,]+\s*억", " ", text)
-    am = re.search(r"(\d{1,3}(?:,\d{3})+)\s*억", text)
-    if not am:
-        raise RuntimeError("예탁금 금액을 찾지 못함")
-    dates = list(re.finditer(r"(\d{4})\.\s*(\d{1,2})\.\s*(\d{1,2})\.", text[:am.start()]))
-    if not dates:
-        raise RuntimeError("날짜를 찾지 못함")
-    d = dates[-1]
-    amounts = re.findall(r"(\d{1,3}(?:,\d{3})+)\s*억", text[am.start():])
-    if len(amounts) < 2:
-        raise RuntimeError("신용잔고 금액을 찾지 못함")
+        raw = json.load(r)
+
+    items = raw if isinstance(raw, list) else (
+        raw.get("items") or raw.get("result") or raw.get("data") or raw.get("list") or []
+    )
+    if not items or not isinstance(items[0], dict):
+        print("예탁금 API 응답 샘플:", str(raw)[:300])
+        raise RuntimeError("예탁금 목록 파싱 실패")
+
+    history = []
+    for it in items[:10]:
+        dt = _pick(it, ["baseDate", "bizdate", "tradedAt", "date", "stdDt", "basDt"])
+        dep = _to_int(_pick(it, ["customerDeposit", "deposit", "depositAmount", "custDeposit", "investorDeposit"]))
+        dep_chg = _to_int(_pick(it, ["customerDepositChange", "depositChange", "depositDiff", "custDepositChange"]))
+        cred = _to_int(_pick(it, ["creditBalance", "credit", "creditAmount", "marginLoan", "creditLoan"]))
+        cred_chg = _to_int(_pick(it, ["creditBalanceChange", "creditChange", "creditDiff", "creditLoanChange"]))
+        if dt and dep is not None and cred is not None:
+            ds = re.sub(r"[^0-9]", "", str(dt))
+            if len(ds) >= 8:
+                dt = f"{ds[:4]}-{ds[4:6]}-{ds[6:8]}"
+            history.append({
+                "date": dt,
+                "deposit": dep,
+                "deposit_chg": dep_chg,
+                "credit": cred,
+                "credit_chg": cred_chg,
+            })
+
+    if not history:
+        print("예탁금 항목 키 확인:", list(items[0].keys()), str(items[0])[:300])
+        raise RuntimeError("예탁금 필드 매칭 실패")
+
+    latest = history[0]
     return {
-        "date": f"{d.group(1)}-{int(d.group(2)):02d}-{int(d.group(3)):02d}",
-        "deposit": int(amounts[0].replace(",", "")),
-        "credit": int(amounts[1].replace(",", "")),
+        "date": latest["date"],
+        "deposit": latest["deposit"],
+        "deposit_chg": latest["deposit_chg"],
+        "credit": latest["credit"],
+        "credit_chg": latest["credit_chg"],
+        "history": history,
     }
 
 
@@ -164,4 +205,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
