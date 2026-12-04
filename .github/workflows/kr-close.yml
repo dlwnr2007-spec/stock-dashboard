@@ -25,10 +25,11 @@ jobs:
         run: pip install --quiet yfinance
       - name: 국내 마감 수집
         run: python scripts/fetch_kr_close.py
-      - name: 빌드
+      - name: 빌드 및 성과 기록
         run: |
           git pull --rebase --autostash
           python scripts/build_market.py
+          python scripts/perf_track.py
       - name: 변경 커밋
         run: |
           git config user.name "github-actions[bot]"
@@ -37,3 +38,4 @@ jobs:
           [ -d data/perf ] && git add data/perf
           git diff --cached --quiet || git commit -m "KR close $(date -u +%Y-%m-%d)"
           git push
+
