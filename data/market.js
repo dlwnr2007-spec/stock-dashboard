@@ -50,7 +50,7 @@ window.MARKET = {
   {
    "name": "미 10년 국채 금리",
    "val": "5.08%",
-   "chg": -0.0,
+   "chg": 0.0,
    "pct": null,
    "bp": true,
    "sym": "^TNX",
@@ -60,9 +60,9 @@ window.MARKET = {
   },
   {
    "name": "달러인덱스",
-   "val": "105.12",
-   "chg": 0.08,
-   "pct": 0.08,
+   "val": "105.09",
+   "chg": 0.05,
+   "pct": 0.05,
    "sym": "DX-Y.NYB",
    "date": "12/4 종가",
    "stale": true,
@@ -70,9 +70,9 @@ window.MARKET = {
   },
   {
    "name": "WTI",
-   "val": "83.50",
-   "chg": -0.86,
-   "pct": -1.02,
+   "val": "83.90",
+   "chg": -0.46,
+   "pct": -0.55,
    "sym": "CL=F",
    "date": "12/4 종가",
    "stale": true,
@@ -92,6 +92,29 @@ window.MARKET = {
    "personal": -3661,
    "foreign": 1928,
    "institution": 1572
+  },
+  "acc": {
+   "available_days": 1,
+   "d5": {
+    "days": 1,
+    "from": "2026-12-03",
+    "to": "2026-12-03",
+    "sum": {
+     "personal": -26704,
+     "foreign": 8778,
+     "institution": 8397
+    }
+   },
+   "d20": {
+    "days": 1,
+    "from": "2026-12-03",
+    "to": "2026-12-03",
+    "sum": {
+     "personal": -26704,
+     "foreign": 8778,
+     "institution": 8397
+    }
+   }
   }
  },
  "rank": {
@@ -963,7 +986,7 @@ window.MARKET = {
    {
     "name": "미 10년 국채 금리",
     "val": "5.08%",
-    "chg": -0.0,
+    "chg": 0.0,
     "pct": null,
     "bp": true,
     "sym": "^TNX",
@@ -973,9 +996,9 @@ window.MARKET = {
    },
    {
     "name": "달러인덱스",
-    "val": "105.12",
-    "chg": 0.08,
-    "pct": 0.08,
+    "val": "105.09",
+    "chg": 0.05,
+    "pct": 0.05,
     "sym": "DX-Y.NYB",
     "date": "12/4 종가",
     "stale": true,
@@ -983,9 +1006,9 @@ window.MARKET = {
    },
    {
     "name": "WTI",
-    "val": "83.50",
-    "chg": -0.86,
-    "pct": -1.02,
+    "val": "83.90",
+    "chg": -0.46,
+    "pct": -0.55,
     "sym": "CL=F",
     "date": "12/4 종가",
     "stale": true,
@@ -993,9 +1016,9 @@ window.MARKET = {
    },
    {
     "name": "금",
-    "val": "3,672.20",
-    "chg": -98.7,
-    "pct": -2.62,
+    "val": "3,668.50",
+    "chg": -102.4,
+    "pct": -2.72,
     "sym": "GC=F",
     "date": "12/4 종가",
     "stale": true,
@@ -1013,9 +1036,9 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "51,779.24",
-    "chg": -7088.75,
-    "pct": -12.04,
+    "val": "51,597.18",
+    "chg": -7270.81,
+    "pct": -12.35,
     "sym": "BTC-USD",
     "date": "12/4 종가",
     "stale": true,
@@ -1357,8 +1380,8 @@ window.MARKET = {
     {
      "name": "솔라나",
      "sym": "SOL-USD",
-     "price": "67.20",
-     "pct": -4.6,
+     "price": "66.90",
+     "pct": -5.03,
      "date": "12/4",
      "stale": true,
      "bar_date": "2026-12-04"
@@ -1366,8 +1389,8 @@ window.MARKET = {
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,562.52",
-     "pct": -5.01,
+     "price": "1,552.14",
+     "pct": -5.65,
      "date": "12/4",
      "stale": true,
      "bar_date": "2026-12-04"
