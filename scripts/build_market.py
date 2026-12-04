@@ -1,6 +1,9 @@
-"""data/market/{kr,us}/latest.json + data/themes.json -> data/market.js.
-미분류 급등주는 Google 뉴스 RSS 기사를 자동 리서치해 테마를 배정한다.
-국내 수급은 저장된 일별 파일을 모아 5일·20일 누적을 계산한다."""
+"""테마 분류 + data/market.js 빌드.
+모든 분류 규칙은 data/themes.json에서만 수정한다.
+분류 우선순위: 동전주 > 종목 사전(stocks) > 우선주 본주 > 종목명 키워드(keywords)
+             > 최근 기사 리서치(news) > 재료 미확인
+기사 리서치로 분류된 종목은 실행 로그에 '[리서치]'로 찍히므로,
+맞으면 themes.json의 stocks에 옮겨 두면 다음부터 고정된다."""
 import concurrent.futures
 import json
 import pathlib
@@ -10,18 +13,12 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-THEME_ORDER = [
-    "로봇", "반도체·전자부품", "반도체소부장", "양자보안", "전력·인프라",
-    "원전", "결제·스테이블코인", "우주항공", "연료전지·수소", "태양광",
-    "남북경협", "증권·지주", "관리종목·상폐기준 완화", "AI·소프트웨어",
-    "2차전지/ESS", "동전주 (1,000원 미만)", "재료 미확인",
-]
+HEADERS = {"User-Agent": "Mozilla/5.0"}
 COIN_NAME = "동전주 (1,000원 미만)"
 UNMATCHED = "재료 미확인"
-MAX_PER_THEME = 5
-HEADERS = {"User-Agent": "Mozilla/5.0"}
-PREF_RE = re.compile(r"(?:\d*우[BC]?)$")
 INVESTORS = ("personal", "foreign", "institution")
+PREF_RE = re.compile(r"^(.+?)\d*우[BC]?$")
+ASCII_RE = re.compile(r"^[A-Za-z0-9 .+\-]+$")
 
 
 def load(rel):
@@ -29,49 +26,55 @@ def load(rel):
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
 
 
-def value_row(x):
-    return [x["name"], x["sector"], x["price"], x["pct"], f"{x['amount'] / 1e8:,.0f}억"]
+def load_config():
+    cfg = load("data/themes.json")
+    settings = {"max_per_theme": 5, "news_days": 7, "coin_price": 1000, "research_workers": 4}
+    settings.update(cfg.get("_settings", {}))
+    return settings, cfg.get("themes", [])
 
 
-def limit_row(x):
-    return [x["name"], x["market"], x["price"], x["pct"], x["volume"], x.get("note", "")]
+def has_kw(kw, text):
+    """영문·숫자 키워드는 단어 경계로 비교해 'AI'가 'CHAIN' 등에 걸리지 않게 한다."""
+    if ASCII_RE.match(kw):
+        return re.search(rf"(?<![A-Za-z0-9]){re.escape(kw)}(?![A-Za-z0-9])", text, re.I) is not None
+    return kw in text
 
 
-def build_lookup(theme_map):
-    name_to_theme = {}
-    for theme, names in theme_map.items():
-        if theme.startswith("_") or not isinstance(names, list):
-            continue
-        for n in names:
-            name_to_theme.setdefault(n, theme)
-    return (
-        name_to_theme,
-        theme_map.get("_keywords", {}),
-        theme_map.get("_news_keywords", {}),
-    )
+def base_name(name):
+    """대원전선우 -> 대원전선 (우선주면 본주 이름, 아니면 None)"""
+    m = PREF_RE.match(name)
+    if m and len(m.group(1)) >= 2:
+        return m.group(1)
+    return None
 
 
-def classify_static(stock, name_to_theme, keywords):
-    """1차 정적 분류: 동전주 -> 사전 종목명 -> 우선주 본주 매칭 -> 종목명 키워드."""
-    if stock["price"] < 1000:
+def build_stock_map(themes):
+    m = {}
+    for t in themes:
+        for s in t.get("stocks", []):
+            m.setdefault(s, t["name"])
+    return m
+
+
+def classify_static(stock, stock_map, name_rules, coin_price):
+    if stock["price"] < coin_price:
         return COIN_NAME
     n = stock["name"]
-    if n in name_to_theme:
-        return name_to_theme[n]
-    base = PREF_RE.sub("", n)
-    if base != n and len(base) >= 2 and base in name_to_theme:
-        return name_to_theme[base]
-    for theme, kws in keywords.items():
-        if any(k in n for k in kws):
+    if n in stock_map:
+        return stock_map[n]
+    b = base_name(n)
+    if b and b in stock_map:
+        return stock_map[b]
+    for theme, kws in name_rules:
+        if any(has_kw(k, n) for k in kws):
             return theme
     return None
 
 
-def fetch_rss_items(query, limit=5):
-    q = urllib.parse.quote(query)
-    url = f"https://news.google.com/rss/search?q={q}&hl=ko&gl=KR&ceid=KR:ko"
-    req = urllib.request.Request(url, headers=HEADERS)
+def fetch_rss(query, limit=6):
+    url = "https://news.google.com/rss/search?q=" + urllib.parse.quote(query) + "&hl=ko&gl=KR&ceid=KR:ko"
     try:
+        req = urllib.request.Request(url, headers=HEADERS)
         with urllib.request.urlopen(req, timeout=8) as r:
             root = ET.fromstring(r.read())
     except Exception:
@@ -86,33 +89,34 @@ def fetch_rss_items(query, limit=5):
     return out
 
 
-def research_stock_theme(name, news_keywords):
-    """2차 기사 리서치: 최근 특징주/급등 기사 제목으로 테마를 추정한다."""
-    items = fetch_rss_items(f'"{name}" (특징주 OR 급등 OR 상한가 OR 강세) when:7d', limit=5)
+def research(name, news_rules, days):
+    """최근 특징주·급등 기사 제목으로 테마 점수를 매긴다. 근거가 없으면 None."""
+    items = fetch_rss(f'"{name}" (특징주 OR 급등 OR 상한가 OR 강세) when:{days}d')
     if not items:
-        items = fetch_rss_items(f'"{name}" 주가 when:30d', limit=5)
-    if not items:
-        return UNMATCHED, "", ""
-
-    scores = {}
-    hit_article = {}
+        items = fetch_rss(f'"{name}" 주가 when:30d')
+    scores, art = {}, {}
     for title, link in items:
-        upper_t = title.upper()
-        for theme, kws in news_keywords.items():
-            matched = [k for k in kws if k.upper() in upper_t]
-            if matched:
-                scores[theme] = scores.get(theme, 0) + len(matched)
-                hit_article.setdefault(theme, (title, link))
-
+        for theme, kws in news_rules:
+            hits = [k for k in kws if has_kw(k, title)]
+            if hits:
+                scores[theme] = scores.get(theme, 0) + len(hits)
+                art.setdefault(theme, (title, link))
     if not scores:
-        return UNMATCHED, "", ""
-    best_theme = max(scores.items(), key=lambda kv: kv[1])[0]
-    art_title, art_url = hit_article[best_theme]
-    return best_theme, art_title, art_url
+        return None
+    best = max(scores, key=scores.get)
+    return best, art[best][0], art[best][1]
+
+
+def value_row(x):
+    return [x["name"], x["sector"], x["price"], x["pct"], f"{x['amount'] / 1e8:,.0f}억"]
+
+
+def limit_row(x):
+    return [x["name"], x["market"], x["price"], x["pct"], x["volume"], x.get("note", "")]
 
 
 def flow_accumulate():
-    """저장된 국내 일별 파일에서 수급(개인·외국인·기관, 코스피+코스닥 합)을 모아 5일·20일 누적을 계산한다."""
+    """저장된 국내 일별 파일에서 수급(코스피+코스닥 합)의 5일·20일 누적을 계산한다."""
     by_date = {}
     for p in sorted((ROOT / "data/market/kr").glob("20*.json")):
         try:
@@ -145,55 +149,55 @@ def flow_accumulate():
 
 
 def main():
+    st, themes = load_config()
+    stock_map = build_stock_map(themes)
+    name_rules = [(t["name"], t.get("keywords", [])) for t in themes]
+    news_rules = [(t["name"], t.get("news", [])) for t in themes]
+    theme_order = [t["name"] for t in themes] + [COIN_NAME, UNMATCHED]
+
     kr = load("data/market/kr/latest.json")
     us = load("data/market/us/latest.json")
-    theme_map = load("data/themes.json")
-    name_to_theme, keywords, news_keywords = build_lookup(theme_map)
 
-    groups = {t: [] for t in THEME_ORDER}
-    unresolved = []
-
+    groups = {t: [] for t in theme_order}
+    pending = []
     for x in kr.get("up10", []):
-        t = classify_static(x, name_to_theme, keywords)
+        t = classify_static(x, stock_map, name_rules, st["coin_price"])
         if t:
-            groups.setdefault(t, []).append(dict(x))
+            groups[t].append(dict(x))
         else:
-            unresolved.append(dict(x))
+            pending.append(dict(x))
 
-    researched_ok = 0
-    if unresolved and news_keywords:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
-            futs = {
-                ex.submit(research_stock_theme, x["name"], news_keywords): x
-                for x in unresolved
-            }
+    researched = 0
+    if pending:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=st["research_workers"]) as ex:
+            futs = {ex.submit(research, x["name"], news_rules, st["news_days"]): x for x in pending}
             for fut in concurrent.futures.as_completed(futs):
                 x = futs[fut]
                 try:
-                    t, nt, nu = fut.result()
+                    res = fut.result()
                 except Exception:
-                    t, nt, nu = UNMATCHED, "", ""
-                if t != UNMATCHED:
-                    researched_ok += 1
-                    x["nt"] = nt
-                    x["url"] = nu
-                groups.setdefault(t, []).append(x)
-    else:
-        for x in unresolved:
-            groups.setdefault(UNMATCHED, []).append(x)
+                    res = None
+                if res:
+                    theme, title, url = res
+                    x["nt"], x["url"] = title, url
+                    groups[theme].append(x)
+                    researched += 1
+                    print(f"[리서치] {x['name']} -> {theme} | {title}")
+                else:
+                    groups[UNMATCHED].append(x)
+                    print(f"[미분류] {x['name']} (근거 기사 없음)")
 
-    themes = []
-    for t in THEME_ORDER:
-        all_items = sorted(groups.get(t, []), key=lambda x: x["pct"], reverse=True)
-        top_items = all_items[:MAX_PER_THEME]
+    themes_out = []
+    for t in theme_order:
+        items = sorted(groups.get(t, []), key=lambda x: x["pct"], reverse=True)
         rows = []
-        for x in top_items:
+        for x in items[: st["max_per_theme"]]:
             row = {"n": x["name"], "pct": x["pct"], "u": x["upper"], "c": x["price"]}
             if x.get("url"):
                 row["url"] = x["url"]
                 row["nt"] = x.get("nt", "")
             rows.append(row)
-        themes.append({"n": t, "tot": len(all_items), "s": rows})
+        themes_out.append({"n": t, "tot": len(items), "s": rows})
 
     flow = kr.get("flow", {})
     flow["acc"] = flow_accumulate()
@@ -207,18 +211,17 @@ def main():
             "value": [value_row(x) for x in kr.get("value", [])],
             "limit": [limit_row(x) for x in kr.get("limit", [])],
         },
-        "themes": themes,
+        "themes": themes_out,
         "us_detail": us.get("detail", {}),
     }
 
     text = "window.MARKET = " + json.dumps(market, ensure_ascii=False, indent=1) + ";\n"
     (ROOT / "data/market.js").write_text(text, encoding="utf-8")
-    acc = flow["acc"]
     print(
         f"data/market.js 생성: {market['updated']} | "
-        f"기사 리서치 분류: {researched_ok}/{len(unresolved)} | "
-        f"수급 누적 가용 {acc['available_days']}일 | "
-        f"표시 종목 수: {sum(len(t['s']) for t in themes)}"
+        f"상승 종목 {len(kr.get('up10', []))} | 사전·키워드 분류 {len(kr.get('up10', [])) - len(pending)} | "
+        f"리서치 분류 {researched}/{len(pending)} | "
+        f"수급 누적 가용 {flow['acc']['available_days']}일"
     )
 
 
