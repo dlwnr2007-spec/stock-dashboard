@@ -60,9 +60,9 @@ window.MARKET = {
   },
   {
    "name": "달러인덱스",
-   "val": "105.20",
-   "chg": 0.16,
-   "pct": 0.15,
+   "val": "105.19",
+   "chg": 0.15,
+   "pct": 0.14,
    "sym": "DX-Y.NYB",
    "date": "12/4 종가",
    "stale": true,
@@ -70,9 +70,9 @@ window.MARKET = {
   },
   {
    "name": "WTI",
-   "val": "83.57",
-   "chg": -0.79,
-   "pct": -0.94,
+   "val": "83.48",
+   "chg": -0.88,
+   "pct": -1.04,
    "sym": "CL=F",
    "date": "12/4 종가",
    "stale": true,
@@ -371,8 +371,8 @@ window.MARKET = {
     29.94,
     12067188,
     "",
-    "한국정보인증, 공동인증서용 ‘양자내성암호’ 솔루션 상용화",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMQUZUeV9rZ0tFSWhudVd0RVdaMTlKU09va1NYRi1YeEhJbVdtRUlMcEpmdEZCay12MEtadGYwaVcyT3c0a25nSW5ZemdFU1dLR3lXMndLQ1dYcVcyaEt6eWY0UHVtSUJSdlFQU016NWFfMDQtOFHSAWZBVV95cUxQaVJheEdtdEJ4WDZhMEFHZzlLajQyX003cExaenFmbmctN1JrSnJFSGZ5YjZMX0M2UmF1RFY2RU9ESnVoRWFVcjJGU2w1U1dQcUFEVUlaaDJhcGJKZXdRU2ZBR25OR1E?oc=5",
+    "특징주, 한국정보인증-정보보안 테마 상승세에 4.57% ↑",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VSW43U1Fkc2NKeTBhZ1BmVWJFZVMtbGVSOU5RdmNpVFJEamdpTFJyUFVlelJoMnZXLURwa1FiOFNjZURJaWtvQ29VYTNESVRyclE?oc=5",
     ""
    ],
    [
@@ -382,8 +382,8 @@ window.MARKET = {
     29.93,
     7882034,
     "",
-    "파워로직스, 가격제한폭까지 상승하며 3,690원 마감",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsNmMzQlJ3eExCRnRvc0RPYldldndNWW1paTA2TTZsZFhsZzJ0SGxpeGdEaVZTUjVlbWhpc25pYUQzN25GRUhTRGhoT0RocEJDODN3?oc=5",
+    "특징주, 파워로직스-초전도체 테마 상승세에 13.15% ↑",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxUTVhUzBxaXduMEJrZ1VvaER4MEVTQ2JVVF9oUHl2NWd1YVA3SFBwMXZwWXlpZm9scmZzRXhHWW8wa05HN3hrMjI5QVBtVFV0cFE?oc=5",
     ""
    ],
    [
@@ -393,8 +393,8 @@ window.MARKET = {
     29.93,
     3066876,
     "",
-    "비츠로시스, 우수정기 지분율 19.10%로…보통주 2,557,687주 보유",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jV002Z2g3Wkl1MDVibFhlUG9OY2J5N010V1hxQ0lkaHRDdWJtdEw5WEZ2ZGZBclM3MkdvLTFmU19YdW04a1luRGptcUxaWDNBc2ZHNEZJQkFMZWl0UExxc3RfLVEwT2hjSjI2cg?oc=5",
+    "CCTV도 AI 시대…비츠로시스·인콘에 매수세 집중",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5waXR4T05TOFZRSmczOHMwckZsXzRJdzlzRjllaGNDUW1reGJtR3pjbTBzUU4xUXNCYnplalBSbHlIb2xRVkdpMl9DOVlsQUZ0ZU5EZ3FlN055VkVVZGJELTNqWW9NZ0ctMms5V3RZbS1BV2PSAXdBVV95cUxNdEJzVHpnbHpmTUJxZlZEb1lGVFVDZUQ2YjhDRThfS2M4Z056S0g3VDhUa190c1N5QVQwVlo0WjJXaVVCVzB4Tkt2ZnNKM1QtXy1oUXZaS0pzeVoyc2Z5TlllNXk2eGgxX252LWZLdk9yenFtbVYwbw?oc=5",
     "동전주 (1,000원 미만)"
    ],
    [
@@ -506,8 +506,8 @@ window.MARKET = {
    "u": true,
    "amt": "908억",
    "vol": "1,207",
-   "m": "한국정보인증, 공동인증서용 ‘양자내성암호’ 솔루션 상용화",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMQUZUeV9rZ0tFSWhudVd0RVdaMTlKU09va1NYRi1YeEhJbVdtRUlMcEpmdEZCay12MEtadGYwaVcyT3c0a25nSW5ZemdFU1dLR3lXMndLQ1dYcVcyaEt6eWY0UHVtSUJSdlFQU016NWFfMDQtOFHSAWZBVV95cUxQaVJheEdtdEJ4WDZhMEFHZzlLajQyX003cExaenFmbmctN1JrSnJFSGZ5YjZMX0M2UmF1RFY2RU9ESnVoRWFVcjJGU2w1U1dQcUFEVUlaaDJhcGJKZXdRU2ZBR25OR1E?oc=5",
+   "m": "특징주, 한국정보인증-정보보안 테마 상승세에 4.57% ↑",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VSW43U1Fkc2NKeTBhZ1BmVWJFZVMtbGVSOU5RdmNpVFJEamdpTFJyUFVlelJoMnZXLURwa1FiOFNjZURJaWtvQ29VYTNESVRyclE?oc=5",
    "theme": ""
   }
  ],
@@ -618,23 +618,23 @@ window.MARKET = {
     "bar_date": "2026-12-03"
    },
    {
-    "name": "미 10년 국채 금리",
-    "val": "5.08%",
-    "chg": 0.0,
-    "pct": null,
-    "bp": true,
-    "sym": "^TNX",
-    "date": "12/3 종가",
-    "stale": false,
-    "bar_date": "2026-12-03"
-   },
-   {
     "name": "미 2년 국채 금리",
     "val": "4.86%",
     "chg": 0.0,
     "pct": null,
     "bp": true,
     "sym": "UST2Y",
+    "date": "12/3 종가",
+    "stale": false,
+    "bar_date": "2026-12-03"
+   },
+   {
+    "name": "미 10년 국채 금리",
+    "val": "5.08%",
+    "chg": 0.0,
+    "pct": null,
+    "bp": true,
+    "sym": "^TNX",
     "date": "12/3 종가",
     "stale": false,
     "bar_date": "2026-12-03"
@@ -652,9 +652,9 @@ window.MARKET = {
    },
    {
     "name": "달러인덱스",
-    "val": "105.20",
-    "chg": 0.16,
-    "pct": 0.15,
+    "val": "105.19",
+    "chg": 0.15,
+    "pct": 0.14,
     "sym": "DX-Y.NYB",
     "date": "12/4 종가",
     "stale": true,
@@ -662,9 +662,9 @@ window.MARKET = {
    },
    {
     "name": "WTI",
-    "val": "83.57",
-    "chg": -0.79,
-    "pct": -0.94,
+    "val": "83.48",
+    "chg": -0.88,
+    "pct": -1.04,
     "sym": "CL=F",
     "date": "12/4 종가",
     "stale": true,
@@ -672,9 +672,9 @@ window.MARKET = {
    },
    {
     "name": "금",
-    "val": "3,655.80",
-    "chg": -115.1,
-    "pct": -3.05,
+    "val": "3,654.30",
+    "chg": -116.6,
+    "pct": -3.09,
     "sym": "GC=F",
     "date": "12/4 종가",
     "stale": true,
@@ -692,9 +692,9 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "50,342.13",
-    "chg": -2418.76,
-    "pct": -4.58,
+    "val": "50,273.97",
+    "chg": -2486.92,
+    "pct": -4.71,
     "sym": "BTC-USD",
     "date": "12/4 종가",
     "stale": true,
@@ -1036,8 +1036,8 @@ window.MARKET = {
     {
      "name": "솔라나",
      "sym": "SOL-USD",
-     "price": "66.70",
-     "pct": -3.04,
+     "price": "66.63",
+     "pct": -3.15,
      "date": "12/4",
      "stale": true,
      "bar_date": "2026-12-04"
@@ -1045,8 +1045,8 @@ window.MARKET = {
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,539.58",
-     "pct": -4.43,
+     "price": "1,539.94",
+     "pct": -4.41,
      "date": "12/4",
      "stale": true,
      "bar_date": "2026-12-04"
