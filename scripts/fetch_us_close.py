@@ -1,19 +1,35 @@
-"""미국 마감 데이터 수집 (Yahoo Finance / yfinance, 키 불필요).
+"""미국 마감 데이터 수집 (Yahoo Finance + 미 재무부 금리곡선, 키 불필요).
 결과: data/market/us/<기준일>.json, data/market/us/latest.json
-기준일 = M7 종목들의 최빈 거래일."""
-import json, pathlib
+기준일 = M7 종목들의 최빈 거래일.
+2년물·10년물·30년물 금리는 재무부 일별 금리곡선(XML)에서 가져온다."""
+import datetime
+import json
+import pathlib
+import urllib.request
+import xml.etree.ElementTree as ET
 from collections import Counter
+
 import yfinance as yf
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data/market/us"
+HEADERS = {"User-Agent": "Mozilla/5.0"}
 
-# (표시명, 야후 티커, 옵션) — VIX 포함
+TREASURY_XML = (
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml"
+    "?data=daily_treasury_yield_curve&field_tdr_date_value_month={ym}"
+)
+NS_M = "http://schemas.microsoft.com/ado/2007/08/dataservices/metadata"
+NS_D = "http://schemas.microsoft.com/ado/2007/08/dataservices"
+
+# (표시명, 야후 티커 또는 금리 코드, 옵션)
 INDEX = [
     ("S&P 500", "^GSPC", {}),
     ("나스닥 종합", "^IXIC", {}),
     ("다우", "^DJI", {}),
     ("미 10년 국채 금리", "^TNX", {"bp": True}),
+    ("미 2년 국채 금리", "UST2Y", {"bp": True}),
+    ("미 30년 국채 금리", "UST30Y", {"bp": True}),
     ("달러인덱스", "DX-Y.NYB", {}),
     ("WTI", "CL=F", {}),
     ("금", "GC=F", {}),
@@ -21,6 +37,7 @@ INDEX = [
     ("비트코인", "BTC-USD", {}),
     ("VIX", "^VIX", {}),
 ]
+YIELD_KEYS = {"UST2Y": "BC_2YEAR", "UST30Y": "BC_30YEAR"}
 GL_NAMES = {"S&P 500", "나스닥 종합", "다우", "미 10년 국채 금리", "달러인덱스", "WTI"}
 
 M7 = [
@@ -39,7 +56,7 @@ SECTORS = {
     ],
     "우주": [
         ("로켓랩", "RKLB"), ("AST스페이스모바일", "ASTS"), ("인튜이티브머신즈", "LUNR"),
-        ("버진갤럭틱", "SPCE"), ("플래닛랩스", "PL"), ("스페이스X", "SPCX"),
+        ("버진갤럭틱", "SPCE"), ("플래닛랩스", "PL"),
     ],
     "코인": [
         ("코인베이스", "COIN"), ("마이크로스트래티지", "MSTR"), ("로빈후드", "HOOD"),
@@ -50,8 +67,45 @@ SECTORS = {
 }
 
 
+def treasury_rows():
+    """재무부 일별 금리곡선을 이번 달·지난달 것까지 모아 날짜 오름차순으로 반환."""
+    today = datetime.date.today()
+    prev_month = today.replace(day=1) - datetime.timedelta(days=1)
+    by_date = {}
+    for ym in sorted({today.strftime("%Y%m"), prev_month.strftime("%Y%m")}):
+        try:
+            req = urllib.request.Request(TREASURY_XML.format(ym=ym), headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=20) as r:
+                root = ET.fromstring(r.read())
+        except Exception as e:
+            print("재무부 금리곡선 조회 실패:", ym, e)
+            continue
+        for props in root.iter(f"{{{NS_M}}}properties"):
+            date_el = props.find(f"{{{NS_D}}}NEW_DATE")
+            if date_el is None or not date_el.text:
+                continue
+            vals = {}
+            for key in ("BC_2YEAR", "BC_10YEAR", "BC_30YEAR"):
+                el = props.find(f"{{{NS_D}}}{key}")
+                try:
+                    vals[key] = float(el.text)
+                except (TypeError, ValueError, AttributeError):
+                    vals[key] = None
+            by_date[date_el.text[:10]] = vals
+    return sorted(by_date.items(), key=lambda x: x[0])
+
+
+def yield_quote(rows, key):
+    """금리 시리즈의 최신값과 전일값. chg는 %p 단위(화면에서 bp로 환산)."""
+    pts = [(d, v[key]) for d, v in rows if v.get(key) is not None]
+    if len(pts) < 2:
+        return None
+    (d0, p0), (d1, p1) = pts[-2], pts[-1]
+    return {"close": p1, "chg": p1 - p0, "pct": 0.0, "date": d1}
+
+
 def fetch_quote(sym):
-    """최근 5거래일 일봉에서 최신 종가·전일 대비·등락률·거래일을 계산한다."""
+    """야후 일봉 최근 5거래일에서 최신 종가·전일 대비·등락률·거래일을 계산한다."""
     try:
         hist = yf.Ticker(sym).history(period="5d", auto_adjust=False)
         if hist is None or hist.empty:
@@ -114,6 +168,8 @@ def stock_row(name, sym, r, ref):
 
 
 def main():
+    yrows = treasury_rows()
+
     m7_res = [(n, s, fetch_quote(s)) for n, s in M7]
     dates = [r["date"] for _, _, r in m7_res if r and r["date"]]
     if not dates:
@@ -124,7 +180,10 @@ def main():
 
     detail_index, gl = [], []
     for name, sym, flags in INDEX:
-        r = fetch_quote(sym)
+        if sym in YIELD_KEYS:
+            r = yield_quote(yrows, YIELD_KEYS[sym])
+        else:
+            r = fetch_quote(sym)
         if r is None:
             print("조회 실패:", name, sym)
             continue
