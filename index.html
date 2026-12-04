@@ -7,12 +7,14 @@
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: "Pretendard", "Malgun Gothic", "맑은 고딕", sans-serif; background: #f3f5f9; color: #1d2330; font-size: 14px; line-height: 1.5; }
-  header { background: #1d2330; color: #fff; padding: 18px 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+  header { background: #1d2330; color: #fff; padding: 18px 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
   header h1 { font-size: 20px; font-weight: 700; }
-  header .meta { font-size: 12px; color: #aab3c5; }
+  header .meta { font-size: 12px; color: #aab3c5; margin-top: 2px; }
+  .us-btn { display: inline-block; padding: 8px 14px; background: #2f3b52; color: #fff; border-radius: 8px; text-decoration: none; font-size: 13px; font-weight: 600; }
+  .us-btn:hover { background: #3f4e6b; }
   main { max-width: 1280px; margin: 0 auto; padding: 20px; display: grid; gap: 20px; }
   section { background: #fff; border-radius: 12px; padding: 18px 20px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
-  section > h2 { font-size: 16px; margin-bottom: 14px; display: flex; align-items: baseline; gap: 8px; }
+  section > h2 { font-size: 16px; margin-bottom: 14px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
   section > h2 small { font-size: 12px; color: #7a8294; font-weight: 400; }
   .up { color: #d6336c; }
   .down { color: #1c6fd1; }
@@ -25,6 +27,9 @@
   .idx .date { font-size: 11px; color: #9aa1b2; margin-top: 2px; }
   .group-label { font-size: 12px; color: #667085; margin: 14px 0 6px; font-weight: 600; }
   .group-label:first-of-type { margin-top: 0; }
+  .flow-box { margin: 14px 0; background: #fafbfc; border: 1px solid #e3e7ef; border-radius: 10px; padding: 14px 16px; }
+  .flow-box h3 { font-size: 14px; margin-bottom: 8px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .flow-box h3 span { font-size: 12px; color: #7a8294; font-weight: 400; }
   .tabs { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
   .tab, .chip { border: 1px solid #d5dae3; background: #fff; border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; color: #414a5c; }
   .tab.on, .chip.on { background: #1d2330; color: #fff; border-color: #1d2330; }
@@ -47,52 +52,62 @@
   .tag.gray { background: #f1f3f5; color: #495057; }
   .ticker { background: #fff7e6; border: 1px solid #ffe2a8; border-radius: 8px; padding: 8px 12px; font-size: 13px; margin-bottom: 14px; }
   .ticker b { color: #b45309; margin-right: 6px; }
+  .ticker a { color: #1d2330; text-decoration: none; }
+  .ticker a:hover { text-decoration: underline; }
   .dday { font-weight: 700; color: #c2255c; }
   .dday.past { color: #9aa1b2; }
   .star { color: #f59f00; letter-spacing: 1px; }
   .note { font-size: 12px; color: #7a8294; margin-top: 10px; }
-  @media (max-width: 800px) { .two { grid-template-columns: 1fr; } header h1 { font-size: 17px; } }
   .grid-theme { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
-  .th-card { background:#fff; border:1px solid #e3e7ef; border-radius:10px; padding:12px 14px; }
-  .th-card h3 { margin:0 0 6px; font-size:14px; display:flex; justify-content:space-between; align-items:center; }
-  .th-card h3 span { font-size:12px; color:#7a8294; font-weight:normal; }
-  .th-card ul { list-style:none; margin:0; padding:0; font-size:13px; }
-  .th-card li { display:flex; justify-content:space-between; padding:3px 0; border-top:1px dashed #eef0f5; }
-  .th-card li:first-child { border-top:none; }
-  .th-card .empty { color:#9aa1b2; font-size:12px; }
+  .th-card { background: #fff; border: 1px solid #e3e7ef; border-radius: 10px; padding: 12px 14px; }
+  .th-card h3 { margin: 0 0 6px; font-size: 14px; display: flex; justify-content: space-between; align-items: center; }
+  .th-card h3 span { font-size: 12px; color: #7a8294; font-weight: normal; }
+  .th-card ul { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+  .th-card li { display: flex; justify-content: space-between; padding: 3px 0; border-top: 1px dashed #eef0f5; gap: 6px; }
+  .th-card li:first-child { border-top: none; }
+  .th-card .empty { color: #9aa1b2; font-size: 12px; }
+  @media (max-width: 800px) { .two { grid-template-columns: 1fr; } header h1 { font-size: 17px; } }
 </style>
 </head>
 <body>
 <header>
-  <h1>투자·경제 한눈에 보기</h1>
-  <div class="meta">기준: 2026.12.01 (화) 13:00 KST · 국내 종가 11/30 · 미국 종가 11/27 · 정적 스냅샷</div>
+  <div>
+    <h1>투자·경제 한눈에 보기</h1>
+    <div class="meta" id="header-meta">데이터 불러오는 중...</div>
+  </div>
+  <a class="us-btn" href="us.html">🇺🇸 미국 시장 보기 →</a>
 </header>
 
 <main>
 
-<!-- 1. 지수 + 종목 순위 -->
+<!-- 1. 주요 지수 + 수급·예탁금·신용잔고 -->
 <section>
-  <h2>① 주요 지수 <small>국내 11/30 종가 · 미국 11/27 종가</small></h2>
+  <h2>① 주요 지수 <small id="idx-sub">최근 장 마감 종가 기준</small></h2>
   <div class="group-label">국내</div>
   <div class="grid-idx" id="idx-kr"></div>
+
+  <div class="flow-box" id="flow-box"></div>
+
   <div class="group-label">해외 · 원자재 · 금리 · 환율</div>
   <div class="grid-idx" id="idx-gl"></div>
 </section>
 
+<!-- 종목 순위 -->
 <section>
-  <h2>종목 순위 <small>11/30 종가 기준 · 장중 값 아님</small></h2>
+  <h2>종목 순위 <small>최근 종가 기준 · ETF/ETN 제외</small></h2>
   <div class="tabs">
     <button class="tab on" data-tab="value">거래대금 상위</button>
     <button class="tab" data-tab="limit">상한가 도달 순위</button>
   </div>
   <div class="tbl-wrap"><table id="rank-table"></table></div>
-  <p class="note">※ 거래대금 상위는 ETF·ETN을 제외한 개별 종목 15개 기준, 상한가 도달 순위는 11/30 정규장 상한가 22종목(코스피 4·코스닥 18) 기준입니다. 소스(팩트주식·KOSPIcy 등)에 따라 수치가 소폭 다를 수 있습니다.</p>
+  <p class="note">※ 거래대금 상위는 ETF·ETN을 제외한 개별 종목 30개, 상한가 순위는 상한가 종목(+부족분 10%↑ 보충) 최대 15개 기준입니다.</p>
 </section>
 
+<!-- 종목 테마 -->
 <section>
-  <h2>종목 테마 <small>상한가 + 상승률 10% 이상 · ETF/ETN 제외 · 11/30 종가 기준</small></h2>
+  <h2>종목 테마 <small>상한가 + 상승률 10% 이상 · 테마당 상위 5종목</small></h2>
   <div class="grid-theme" id="theme-grid"></div>
-  <p class="note">※ 테마는 기사·특징주 보도의 재료 기준으로 한 종목을 한 테마에만 배치했습니다. 재료가 확인되지 않은 종목은 "재료 미확인"에 넣었습니다. 2차전지/ESS는 11/30 기준 10% 이상 상승 종목이 확인되지 않아 비어 있습니다. 동전주는 주가 1,000원 미만 기준입니다.</p>
+  <p class="note">※ 사전 분류 + 우선주 자동 매칭 + 미분류 종목은 최근 특징주 기사(📰) 리서치로 자동 분류됩니다. 동전주는 주가 1,000원 미만 기준입니다.</p>
 </section>
 
 <!-- 2. 뉴스 -->
@@ -106,19 +121,24 @@
   <div class="news-col" style="margin-top:20px" id="news-ec"></div>
 </section>
 
-<!-- 3. 일정 -->
+<!-- 3. 경제 일정 -->
 <section>
-  <h2>③ 주요 일정 <small>한국시간(KST) · D-day는 2026.12.01 기준</small></h2>
+  <h2>③ 주요 경제 일정 <small id="cal-sub">한국시간(KST)</small></h2>
   <div class="tabs" id="chips">
     <button class="chip on" data-cat="all">전체</button>
     <button class="chip" data-cat="물가">물가(CPI·PPI·PCE)</button>
     <button class="chip" data-cat="금리">금리(FOMC·금통위·ECB)</button>
     <button class="chip" data-cat="고용">고용</button>
-    <button class="chip" data-cat="실적">기업실적</button>
     <button class="chip" data-cat="기타">기타</button>
   </div>
   <div class="tbl-wrap"><table id="cal-table"></table></div>
-  <p class="note">※ 발표 시각은 미국 동부시간(ET) 기준 현지 발표를 한국시간으로 환산한 값입니다. 일부 날짜는 자료 간 차이가 있어 발표 직전 기관 공식 일정으로 재확인하세요. 기업 실적 발표일은 이번 조사에서 확인되지 않아 공란으로 두었습니다.</p>
+  <p class="note">※ 발표 시각은 한국시간(KST) 기준입니다. 일부 날짜는 기관 사정에 따라 바뀔 수 있으니 발표 직전 공식 일정을 확인하세요.</p>
+</section>
+
+<!-- 4. 국내 기업 실적발표 일정 -->
+<section>
+  <h2>④ 국내 주요 기업 실적발표 일정 <small>향후 60일 · 추정일 포함 (확정일은 KIND·IR 확인)</small></h2>
+  <div class="tbl-wrap" id="kr-earnings"></div>
 </section>
 
 </main>
@@ -127,101 +147,115 @@
 <script src="data/calendar.js"></script>
 <script src="data/news/latest.js"></script>
 <script>
-/* ---------- 데이터 (2026.12.01 13:00 KST 기준 웹검색 스냅샷) ---------- */
-const MARKET = window.MARKET, NEWS = window.NEWS, CALENDAR = window.CALENDAR;
-const KR_INDEX = MARKET.kr_index, GL_INDEX = MARKET.gl_index, RANK = MARKET.rank;
-const NEWS_KR = NEWS.kr, NEWS_GL = NEWS.gl, NEWS_EC = NEWS.ec;
-const CAL = CALENDAR;
+const MARKET = window.MARKET || {};
+const NEWS = window.NEWS || {};
+const CAL = window.CALENDAR || [];
+const KR_INDEX = MARKET.kr_index || [];
+const GL_INDEX = MARKET.gl_index || [];
+const RANK = MARKET.rank || { value: [], limit: [] };
 
 const cls = v => v > 0 ? "up" : v < 0 ? "down" : "flat";
 const sign = v => v > 0 ? "▲" : v < 0 ? "▼" : "–";
 
-function idxCard(x){
-  const c = x.inv ? (x.chg > 0 ? "down" : "up") : cls(x.chg ?? x.pct ?? 0);
-  // 미국 VIX·WTI 등 하락이 '좋음'인 항목은 색 반전은 하지 않고 중립 표기
+if (MARKET.updated) {
+  document.getElementById("header-meta").textContent = MARKET.updated;
+  document.getElementById("idx-sub").textContent = MARKET.updated;
+}
+
+/* 1. 주요 지수 */
+function idxCard(x) {
   const chgTxt = x.chg === null || x.chg === undefined ? "" :
-     (x.bp ? `${sign(x.chg)} ${Math.abs(x.chg)}bp` : `${sign(x.chg)} ${Math.abs(x.chg).toLocaleString()}`);
+    (x.bp ? `${sign(x.chg)} ${Math.abs(x.chg)}bp` : `${sign(x.chg)} ${Math.abs(x.chg).toLocaleString()}`);
   const pctTxt = x.pct === null || x.pct === undefined ? "" : ` (${x.pct > 0 ? "+" : ""}${x.pct}%)`;
-  const color = (x.chg === null || x.chg === undefined) && (x.pct === null || x.pct === undefined) ? "flat" : (x.inv ? cls(x.pct ?? x.chg) : cls(x.pct ?? x.chg));
+  const color = (x.chg == null && x.pct == null) ? "flat" : cls(x.pct ?? x.chg);
   return `<div class="idx"><div class="name">${x.name}</div><div class="val">${x.val}</div>
-    <div class="chg ${color}">${chgTxt}${pctTxt}</div><div class="date">${x.date}</div></div>`;
+    <div class="chg ${color}">${chgTxt}${pctTxt}</div><div class="date">${x.date || ""}</div></div>`;
 }
 document.getElementById("idx-kr").innerHTML = KR_INDEX.map(idxCard).join("");
 document.getElementById("idx-gl").innerHTML = GL_INDEX.map(idxCard).join("");
 
-function renderRank(tab){
+/* 수급 + 예탁금·신용잔고 추이 */
+function renderFlow() {
+  const box = document.getElementById("flow-box");
+  const f = MARKET.flow;
+  const fmtDate = s => s && s.length === 8 ? `${s.slice(0,4)}.${s.slice(4,6)}.${s.slice(6,8)}` : "";
+  const fmt = v => v == null ? "-" : (v > 0 ? "+" : "") + v.toLocaleString() + "억";
+  const fmtJo = v => v == null ? "-" : `${(v / 10000).toFixed(2)}조 <span class="sub">(${v.toLocaleString()}억)</span>`;
+  const fmtChg = v => v == null ? "-" : `<span class="${cls(v)}">${v > 0 ? "+" : ""}${v.toLocaleString()}억</span>`;
+
+  let html = "";
+  if (!f || !f.KOSPI) {
+    html += `<h3>투자자별 순매수</h3><div class="sub">수급 데이터 없음 (국내 마감 수집 후 표시)</div>`;
+  } else {
+    const row = (lab, key) => `<tr>
+      <td class="l">${lab}</td>
+      <td class="${cls(f.KOSPI[key])}">${fmt(f.KOSPI[key])}</td>
+      <td class="${f.KOSDAQ ? cls(f.KOSDAQ[key]) : ""}">${f.KOSDAQ ? fmt(f.KOSDAQ[key]) : "-"}</td>
+    </tr>`;
+    html += `
+      <h3>투자자별 순매수 <span>${fmtDate(f.KOSPI.bizdate)} · 단위 억원</span></h3>
+      <div class="tbl-wrap"><table>
+        <tr><th class="l">구분</th><th>코스피</th><th>코스닥</th></tr>
+        ${row("개인", "personal")}${row("외국인", "foreign")}${row("기관", "institution")}
+      </table></div>`;
+  }
+
+  const d = f && f.deposit;
+  html += `<h3 style="margin-top:16px;">고객예탁금 · 신용융자잔고 추이 <span>${d && d.date ? d.date + " 기준 · 단위 억원" : ""}</span></h3>`;
+  if (!d) {
+    html += `<div class="sub">예탁금·신용잔고 데이터 없음 (국내 마감 수집 실행 후 표시)</div>`;
+  } else {
+    const histRows = (d.history || []).slice(0, 7).map(r => `<tr>
+      <td class="l">${r.date}</td>
+      <td>${r.deposit.toLocaleString()}억</td>
+      <td>${fmtChg(r.deposit_chg)}</td>
+      <td>${r.credit.toLocaleString()}억</td>
+      <td>${fmtChg(r.credit_chg)}</td>
+    </tr>`).join("");
+    html += `
+      <div class="grid-idx" style="margin-bottom:10px;">
+        <div class="idx" style="background:#fff;">
+          <div class="name">고객예탁금 (${d.date})</div>
+          <div class="val" style="font-size:17px;">${fmtJo(d.deposit)}</div>
+          <div class="chg">${fmtChg(d.deposit_chg)}</div>
+        </div>
+        <div class="idx" style="background:#fff;">
+          <div class="name">신용융자잔고 (${d.date})</div>
+          <div class="val" style="font-size:17px;">${fmtJo(d.credit)}</div>
+          <div class="chg">${fmtChg(d.credit_chg)}</div>
+        </div>
+      </div>
+      ${histRows ? `<div class="tbl-wrap"><table>
+        <tr><th class="l">기준일</th><th>고객예탁금</th><th>전일대비</th><th>신용잔고</th><th>전일대비</th></tr>
+        ${histRows}
+      </table></div>` : ""}`;
+  }
+  box.innerHTML = html;
+}
+renderFlow();
+
+/* 종목 순위 */
+function renderRank(tab) {
   const t = document.getElementById("rank-table");
   if (tab === "value") {
     t.innerHTML = `<tr><th class="rank">#</th><th class="l">종목</th><th class="l">업종</th><th>종가</th><th>등락률</th><th>거래대금</th></tr>` +
-      RANK.value.map((r,i)=>`<tr><td class="rank">${i+1}</td><td class="l"><b>${r[0]}</b></td><td class="l sub">${r[1]}</td><td>${r[2].toLocaleString()}원</td><td class="${cls(r[3])}">${r[3]>0?"+":""}${r[3].toFixed(2)}%</td><td>${r[4]}</td></tr>`).join("");
+      (RANK.value || []).map((r, i) => `<tr><td class="rank">${i + 1}</td><td class="l"><b>${r[0]}</b></td><td class="l sub">${r[1]}</td><td>${r[2].toLocaleString()}원</td><td class="${cls(r[3])}">${r[3] > 0 ? "+" : ""}${r[3].toFixed(2)}%</td><td>${r[4]}</td></tr>`).join("");
   } else {
     t.innerHTML = `<tr><th class="rank">#</th><th class="l">종목</th><th class="l">시장</th><th>종가</th><th>등락률</th><th>거래량(주)</th><th class="l">주요 재료</th></tr>` +
-      RANK.limit.map((r,i)=>`<tr><td class="rank">${i+1}</td><td class="l"><b>${r[0]}</b></td><td class="l sub">${r[1]}</td><td>${r[2].toLocaleString()}원</td><td class="up">+${r[3].toFixed(2)}%</td><td>${r[4].toLocaleString()}</td><td class="l sub">${r[5]}</td></tr>`).join("");
+      (RANK.limit || []).map((r, i) => `<tr><td class="rank">${i + 1}</td><td class="l"><b>${r[0]}</b></td><td class="l sub">${r[1]}</td><td>${r[2].toLocaleString()}원</td><td class="up">+${r[3].toFixed(2)}%</td><td>${r[4].toLocaleString()}</td><td class="l sub">${r[5]}</td></tr>`).join("");
   }
 }
-document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{
-  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));
-  b.classList.add("on"); renderRank(b.dataset.tab);
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".tab").forEach(x => x.classList.remove("on"));
+  b.classList.add("on");
+  renderRank(b.dataset.tab);
 }));
 renderRank("value");
 
-function newsList(list){
-  return list.map(n=>`<div class="news-item"><span class="tag ${n.tag.includes('증시')||n.tag==='반도체'?'red':''}">${n.tag}</span>
-    <a href="${n.url}" target="_blank" rel="noopener">${n.t}</a>
-    <p>${n.d} · ${n.s}</p></div>`).join("");
-}
-document.getElementById("news-kr").innerHTML = `<h3>국내 주요 뉴스</h3>` + newsList(NEWS_KR);
-document.getElementById("news-gl").innerHTML = `<h3>국외 주요 뉴스</h3>` + newsList(NEWS_GL);
-document.getElementById("news-ec").innerHTML = `<h3>경제지표 · 금리 · 환율</h3>` + newsList(NEWS_EC);
-document.getElementById("ticker-text").textContent = NEWS.ticker;
-
-/* 일정 */
-const TODAY = new Date("2026-12-01T00:00:00+09:00");
-function dday(dstr){
-  const d = new Date(dstr + "T00:00:00+09:00");
-  const diff = Math.round((d - TODAY)/86400000);
-  return diff === 0 ? "D-Day" : diff > 0 ? `D-${diff}` : `D+${-diff}`;
-}
-let calCat = "all";
-function renderCal(){
-  const rows = CAL.filter(r => calCat === "all" || r[2] === calCat);
-  document.getElementById("cal-table").innerHTML =
-    `<tr><th class="l">날짜(KST)</th><th class="l">시각</th><th class="l">구분</th><th class="l">지표 / 이벤트</th><th class="l">비고</th><th>D-day</th><th>중요도</th></tr>` +
-    rows.map(r => {
-      const dd = dday(r[0]);
-      const dt = new Date(r[0]+"T00:00:00+09:00");
-      const wk = "일월화수목금토"[dt.getDay()];
-      return `<tr><td class="l">${r[0].slice(5).replace("-","/")} (${wk})</td><td class="l">${r[1]}</td>
-        <td class="l"><span class="tag gray">${r[2]}</span></td><td class="l"><b>${r[3]}</b></td>
-        <td class="l sub">${r[4]}</td><td><span class="dday ${dd.startsWith('D+')?'past':''}">${dd}</span></td>
-        <td><span class="star">${"★".repeat(r[5])}</span></td></tr>`;
-    }).join("");
-}
-document.querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{
-  document.querySelectorAll(".chip").forEach(x=>x.classList.remove("on"));
-  c.classList.add("on"); calCat = c.dataset.cat; renderCal();
-}));
-renderCal();
-</script>
-<script>
-const THEMES = [
-  {n:"로봇", s:[["씨메스로보틱스",29.98,1],["인탑스",29.94,1],["크라우드웍스",21.97],["KH바텍",20.95],["삼현",14.05],["레인보우로보틱스",13.70],["자화전자",16.68],["한국피아이엠",10.30]]},
-  {n:"반도체·전자부품", s:[["파두",17.44],["엑시콘",17.94],["LG이노텍",15.43],["원익홀딩스",15.16],["삼성전기우",13.37],["삼성전기",11.45],["SK하이닉스",11.44]]},
-  {n:"양자보안·보안", s:[["엑스게이트",29.99,1],["아이씨티케이",29.97,1],["지니언스",16.73]]},
-  {n:"전력·전선·인프라", s:[["서진시스템",21.08],["가온전선",16.35],["두산",13.40]]},
-  {n:"우주항공", s:[["이노스페이스",17.59],["니어스랩",16.55]]},
-  {n:"연료전지·수소", s:[["범한퓨얼셀",28.78,1]]},
-  {n:"남북경협", s:[["인디에프",29.88,1]]},
-  {n:"증권·지주", s:[["SK스퀘어",12.08]]},
-  {n:"관리종목·상폐기준 완화", s:[["형지엘리트",29.97,1],["한성기업",29.86,1]]},
-  {n:"AI·소프트웨어", s:[["엘리스",13.21]]},
-  {n:"2차전지/ESS", s:[]},
-  {n:"동전주 (1,000원 미만)", s:[["뉴보텍",29.92,1,673],["퀀텀레일",29.79,1,305],["SG글로벌",29.94,1,703]]},
-  {n:"재료 미확인", s:[["한국첨단소재",29.83,1],["좋은사람들",29.73,1],["썸에이지",29.92,1],["예선테크",29.99,1],["휴럼",29.94,1],["파인텍",29.91,1],["웹스",29.94,1],["에스앤더블류",29.97,1],["에이전트AI",29.98,1],["국영지앤엠",29.90,1],["엘디티",29.97,1],["세림B&G",30.00,1],["영흥",26.65,0],["아톤",26.68,0]]},
-];
-function renderTheme(){
+/* 종목 테마 */
+function renderTheme() {
   const g = document.getElementById("theme-grid");
-  const list = (window.MARKET && MARKET.themes) || [];
+  const list = MARKET.themes || [];
   g.innerHTML = list.map(t => {
     const cnt = (t.tot && t.tot > t.s.length) ? `${t.s.length}/${t.tot}종목` : `${t.s.length}종목`;
     const body = t.s.length
@@ -236,51 +270,78 @@ function renderTheme(){
   }).join("");
 }
 renderTheme();
-(function(){
+
+/* 2. 경제 뉴스 + 속보 */
+function newsList(list) {
+  return (list || []).map(n => `<div class="news-item"><span class="tag ${n.tag.includes('증시') || n.tag === '반도체' ? 'red' : ''}">${n.tag}</span>
+    <a href="${n.url}" target="_blank" rel="noopener">${n.t}</a>
+    <p>${n.d} · ${n.s}</p></div>`).join("");
+}
+document.getElementById("news-kr").innerHTML = `<h3>국내 주요 뉴스</h3>` + newsList(NEWS.kr);
+document.getElementById("news-gl").innerHTML = `<h3>국외 주요 뉴스</h3>` + newsList(NEWS.gl);
+document.getElementById("news-ec").innerHTML = `<h3>경제지표 · 금리 · 환율</h3>` + newsList(NEWS.ec);
+(function () {
   const el = document.getElementById("ticker-text");
-  const f = (window.NEWS && NEWS.flash) || [];
+  const f = NEWS.flash || [];
   if (el) el.innerHTML = f.length
     ? f.map(x => `<a href="${x.url}" target="_blank" rel="noopener">${x.t}</a>`).join(" · ")
     : "최근 2시간 내 속보 없음";
 })();
- (function(){
-  const anchor = document.getElementById("idx-kr");
-  if (!anchor) return;
-  const box = document.createElement("div");
-  box.style.cssText = "margin:14px 0;background:#fff;border:1px solid #e3e7ef;border-radius:10px;padding:14px 16px;";
-  const f = window.MARKET && MARKET.flow;
-  const fmtDate = s => s && s.length === 8 ? `${s.slice(0,4)}.${s.slice(4,6)}.${s.slice(6,8)}` : "";
-  const fmt = v => v == null ? "-" : (v > 0 ? "+" : "") + v.toLocaleString() + "억";
-  const col = v => v == null ? "" : (v > 0 ? "up" : v < 0 ? "down" : "");
-  if (!f || !f.KOSPI) {
-    box.innerHTML = `<h3>수급 · 예탁금 · 신용잔고</h3><div>데이터 없음 (수집 후 표시)</div>`;
-  } else {
-    const row = (lab, key) => `<tr><td>${lab}</td>
-      <td class="${col(f.KOSPI[key])}" style="text-align:right">${fmt(f.KOSPI[key])}</td>
-      <td class="${col(f.KOSDAQ ? f.KOSDAQ[key] : null)}" style="text-align:right">${f.KOSDAQ ? fmt(f.KOSDAQ[key]) : "-"}</td></tr>`;
-    const dep = f.deposit;
-    box.innerHTML = `
-      <h3>투자자별 순매수 <span style="font-size:12px;color:#7a8294;font-weight:normal">${fmtDate(f.KOSPI.bizdate)} · 단위 억원</span></h3>
-      <table style="width:100%;font-size:14px;border-collapse:collapse">
-        <tr style="color:#7a8294;font-size:12px"><th style="text-align:left">구분</th><th style="text-align:right">코스피</th><th style="text-align:right">코스닥</th></tr>
-        ${row("개인", "personal")}${row("외국인", "foreign")}${row("기관", "institution")}
-      </table>
-      <div style="margin-top:12px;font-size:14px;display:flex;gap:24px;flex-wrap:wrap">
-        <div>고객예탁금 <b>${dep ? dep.deposit.toLocaleString() + "억" : "데이터 없음"}</b></div>
-        <div>신용잔고 <b>${dep ? dep.credit.toLocaleString() + "억" : "데이터 없음"}</b></div>
-        ${dep ? `<div style="color:#7a8294;font-size:12px;align-self:center">${dep.date} 기준</div>` : ""}
-      </div>`;
-  }
-  anchor.insertAdjacentElement("afterend", box);
-})();
- (function(){
-  const a = document.createElement("a");
-  a.href = "us.html";
-  a.textContent = "🇺🇸 미국 시장 보기 →";
-  a.style.cssText = "display:inline-block;margin:10px 16px;padding:8px 14px;background:#1d2433;color:#fff;border-radius:8px;text-decoration:none;font-size:14px;";
-  document.body.insertAdjacentElement("afterbegin", a);
-})();
 
+/* 3. 주요 경제 일정 (오늘 KST 기준 자동 D-day) */
+const nowKst = new Date(Date.now() + 9 * 3600 * 1000);
+const todayStr = nowKst.toISOString().slice(0, 10);
+const TODAY = new Date(todayStr + "T00:00:00+09:00");
+document.getElementById("cal-sub").textContent = `한국시간(KST) · D-day ${todayStr.replace(/-/g, ".")} 기준`;
+
+function dday(dstr) {
+  const d = new Date(dstr + "T00:00:00+09:00");
+  const diff = Math.round((d - TODAY) / 86400000);
+  return diff === 0 ? "D-Day" : diff > 0 ? `D-${diff}` : `D+${-diff}`;
+}
+let calCat = "all";
+function renderCal() {
+  const rows = CAL.filter(r => calCat === "all" || r[2] === calCat);
+  document.getElementById("cal-table").innerHTML =
+    `<tr><th class="l">날짜(KST)</th><th class="l">시각</th><th class="l">구분</th><th class="l">지표 / 이벤트</th><th class="l">비고</th><th>D-day</th><th>중요도</th></tr>` +
+    (rows.length ? rows.map(r => {
+      const dd = dday(r[0]);
+      const dt = new Date(r[0] + "T00:00:00+09:00");
+      const wk = "일월화수목금토"[dt.getDay()];
+      return `<tr><td class="l">${r[0].slice(5).replace("-", "/")} (${wk})</td><td class="l">${r[1]}</td>
+        <td class="l"><span class="tag gray">${r[2]}</span></td><td class="l"><b>${r[3]}</b></td>
+        <td class="l sub">${r[4]}</td><td><span class="dday ${dd.startsWith('D+') ? 'past' : ''}">${dd}</span></td>
+        <td><span class="star">${"★".repeat(r[5] || 3)}</span></td></tr>`;
+    }).join("") : `<tr><td colspan="7" class="l sub">해당 일정 없음</td></tr>`);
+}
+document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => {
+  document.querySelectorAll(".chip").forEach(x => x.classList.remove("on"));
+  c.classList.add("on");
+  calCat = c.dataset.cat;
+  renderCal();
+}));
+renderCal();
+
+/* 4. 국내 주요 기업 실적발표 일정 */
+function renderKrEarnings() {
+  const box = document.getElementById("kr-earnings");
+  const list = window.EARNINGS_KR || [];
+  box.innerHTML = list.length ? `
+    <table>
+      <tr><th class="l">예정일</th><th class="l">종목명</th><th class="l">코드</th><th>D-day</th></tr>
+      ${list.map(x => {
+        const dd = dday(x.date);
+        return `<tr>
+          <td class="l">${x.date}</td>
+          <td class="l"><b>${x.name}</b></td>
+          <td class="l sub">${x.sym}</td>
+          <td><span class="dday ${dd.startsWith('D+') ? 'past' : ''}">${dd}</span></td>
+        </tr>`;
+      }).join("")}
+    </table>` : `<div class="sub">향후 60일 내 예정된 주요 국내 기업 실적 일정 없음 (미국 장 마감 수집 실행 후 갱신)</div>`;
+}
+renderKrEarnings();
 </script>
 </body>
 </html>
+
