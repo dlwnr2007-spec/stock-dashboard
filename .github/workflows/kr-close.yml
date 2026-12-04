@@ -2,38 +2,38 @@ name: 국내 장 마감 수집
 
 on:
   schedule:
-    - cron: "10 8 * * 1-5"   # UTC 월~금 08:10 = KST 월~금 16:00
+    - cron: "10 8 * * 1-5"  # 평일 KST 17:10
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: market-update
+  group: market-data
   cancel-in-progress: false
 
 jobs:
   kr:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: 패키지 설치
+        run: pip install --quiet yfinance
       - name: 국내 마감 수집
         run: python scripts/fetch_kr_close.py
-      - name: 대시보드 데이터 생성
-        run: python scripts/build_market.py
-      - name: 변경사항 커밋
+      - name: 빌드
         run: |
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git add data/market data/market.js
-          if git diff --cached --quiet; then
-            echo "변경 없음"
-          else
-            git commit -m "KR close $(date +%F)"
-            git pull --rebase --autostash
-            git push
-          fi
-
+          git pull --rebase --autostash
+          python scripts/build_market.py
+      - name: 변경 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/market/kr data/market.js
+          [ -d data/perf ] && git add data/perf
+          git diff --cached --quiet || git commit -m "KR close $(date -u +%Y-%m-%d)"
+          git push
