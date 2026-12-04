@@ -52,9 +52,13 @@
 
   <h2>산업군별 등락률</h2>
   <div class="grid2" id="us-sectors"></div>
+
+  <h2>미국 주요 기업 실적발표 일정 <span class="sub">향후 60일</span></h2>
+  <div id="us-earnings"></div>
 </div>
 
 <script src="data/market.js"></script>
+<script src="data/calendar.js"></script>
 <script>
 (function(){
   const M = window.MARKET || {};
@@ -94,8 +98,21 @@
         <span><span class="sub">$${esc(x.price)}</span> <b class="${cls(x.pct)}">${pct(x.pct)}</b></span>
       </li>`).join("")}</ul>
     </div>`).join("") : `<div class="empty">데이터 없음</div>`;
+
+  const earn = window.EARNINGS_US || [];
+  document.getElementById("us-earnings").innerHTML = earn.length ? `
+    <table>
+      <tr><th class="l">예정일</th><th class="l">종목</th><th class="l">티커</th><th>예상 EPS($)</th></tr>
+      ${earn.map(x => `<tr>
+        <td class="l">${esc(x.date)}</td>
+        <td class="l"><b>${esc(x.name)}</b></td>
+        <td class="l sub">${esc(x.sym)}</td>
+        <td>${x.eps != null ? esc(x.eps) : "-"}</td>
+      </tr>`).join("")}
+    </table>` : `<div class="empty">향후 60일 내 예정된 미국 주요 기업 실적 일정 없음</div>`;
 })();
 </script>
 </body>
 </html>
+
 
