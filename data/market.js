@@ -433,6 +433,7 @@ window.MARKET = {
  "themes": [
   {
    "n": "로봇",
+   "tot": 5,
    "s": [
     {
      "n": "에이엘로봇",
@@ -441,20 +442,120 @@ window.MARKET = {
      "c": 15820
     },
     {
+     "n": "대성하이텍",
+     "pct": 17.18,
+     "u": false,
+     "c": 11390,
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtMF8xR0JGbUhjdG5VZDJWWTV6d0xCX3h4c1B1ZlpObkttczJVajkwWTJhNC1GOWhwMVZJXzg0b2xoYXdLTV9zdmR5el9OSE5NTVBhbQ?oc=5",
+     "nt": "[급등락주 짚어보기] 로봇株 무더기 상한가…코스모로보틱스·대성하이텍 등 12종목 ‘上’"
+    },
+    {
      "n": "벡트로보틱스",
      "pct": 16.56,
      "u": false,
      "c": 2640
+    },
+    {
+     "n": "위츠",
+     "pct": 11.72,
+     "u": false,
+     "c": 4050,
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GSzdDMjBjUDUxSVdiWGdfNHFvM0tQdEJyVHQ3NTd0YWktX1EzZXRzYTdvYkJKVGZkV0JjSEwxX3dMTE1zZUNnVUNYVV9fdVIweTRlOEs1aFBuMmotcUVwY0t4Wm9EM1NpTl9MaVA4YTDSAXRBVV95cUxPLXpHQmp5NkZJbmx4a1VsOGE1aXpyaTBvZEpLanNqN3Z5d3lRWHRLTXl6QTktUHd6cWZScF9ENFNXZkh0SUZrellCM1pMQnFjSTk2dVdZN1BYb2NUbFVJSzlIVXN3N0VBa19iRk5aMGJ4dXVNbw?oc=5",
+     "nt": "씨티, 어질리티 로보틱스 '매수'…\"휴머노이드 투자 기회\""
+    },
+    {
+     "n": "아크릴",
+     "pct": 10.4,
+     "u": false,
+     "c": 13800,
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96RjdsM3lqZkhROUJ3ZC1VUFhFN08yRENxZE5WSlVZU2ZtSDVpQ2stWmRHS0R2bnhYZEYzWm5FUkVUNzRZMWhuNlZjLTZDY2RsOWc?oc=5",
+     "nt": "특징주, 아크릴-피지컬 AI/휴머노이드 로봇 테마 상승세에 2.71% ↑"
     }
    ]
   },
   {
    "n": "반도체·전자부품",
-   "s": []
+   "tot": 7,
+   "s": [
+    {
+     "n": "진양화학",
+     "pct": 16.94,
+     "u": false,
+     "c": 5420,
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wcVU0eDNpSTVwSklmdHVSblhmeWZGaE11NUpBTDZnOEFrWFNraDNnX1Z0SlVEYmI1cVR3dnhackYzZVFDbHlrdmxqeFh2c2lvUmpJQkFsODY0b25CdzdodElQRQ?oc=5",
+     "nt": "[서울데이터랩]코스피, 장 초반 5054.51로 급등…외국인 순매수에 반도체·자동차 강세"
+    },
+    {
+     "n": "한화비전",
+     "pct": 13.64,
+     "u": false,
+     "c": 42900,
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDVEtJZjdIWHNrZ01vNVpnT09NUVh5MVhXenVod0kzVFplTlhwV1ZJRFZoTk9HSS1WelVJVEdVcGowMGJVbm9WXzhTX1I1RVBkdFlvVFVZVXNjQ2xRNDcxN0pZU0NiRklmWkFsc1d3dGlodkHSAXdBVV95cUxOZG1UbUVVcUctM3Bqc0dzcUFKdmVJbkd0bHdmNFFWd1VFeFZQTW5VVmdzT1VEeU53dkx5T2VYUVNITkNsaWJpamljSVoyUVBnZGNWb1A4d2dEQWc5Q000alVqWTJwckJLZElDUE1kSnl3OGpjZjZHWQ?oc=5",
+     "nt": "AI·HBM 투자 확대에 반도체 장비주 강세…한화비전·고영·예스티 무슨 호재 있나"
+    },
+    {
+     "n": "지니너스",
+     "pct": 13.31,
+     "u": false,
+     "c": 1745,
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkbHg1a0lvNFZRa25zbExDRXB2UEVsNnJmTzhWbE1zbUpfVm4zVjlkaXg5YkNKNHotUU5OS01ib29ZY3hnX0xrYkdhYTN3VnJIQkgtRlRpN3JFd3I5R0FrMHJnaHVOZHZ0c0huNWE1bUhzNW_SAXdBVV95cUxNeHBMbHdQV0xkNFp1ZUNGNXlkX3g0Mnp6cTQ5Nld2YVk2aVJqalIxaWFnSzl6VmN5XzlBX2s2dmVDYzdPWXFjLURKQ1UyRkhWbVRKZ3hRNS1HQXQxNHNXODFhTlQ5cjQ4NlJBSGhVZGNsNlJqck1kMA?oc=5",
+     "nt": "코스피, 반도체·증권주 강세에 4900선 탈환...코스닥 8%대 폭등"
+    },
+    {
+     "n": "고영",
+     "pct": 13.14,
+     "u": false,
+     "c": 27550,
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDVEtJZjdIWHNrZ01vNVpnT09NUVh5MVhXenVod0kzVFplTlhwV1ZJRFZoTk9HSS1WelVJVEdVcGowMGJVbm9WXzhTX1I1RVBkdFlvVFVZVXNjQ2xRNDcxN0pZU0NiRklmWkFsc1d3dGlodkHSAXdBVV95cUxOZG1UbUVVcUctM3Bqc0dzcUFKdmVJbkd0bHdmNFFWd1VFeFZQTW5VVmdzT1VEeU53dkx5T2VYUVNITkNsaWJpamljSVoyUVBnZGNWb1A4d2dEQWc5Q000alVqWTJwckJLZElDUE1kSnl3OGpjZjZHWQ?oc=5",
+     "nt": "AI·HBM 투자 확대에 반도체 장비주 강세…한화비전·고영·예스티 무슨 호재 있나"
+    },
+    {
+     "n": "사피엔반도체",
+     "pct": 11.55,
+     "u": false,
+     "c": 30900,
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Fa1VUZHFXWkFObVFmbGVNZ2VxNmNmNEFZa29SVlZJdTZRRVJsMXJGWWJibnZZbXYwTGVGYTZVTVgtbnQ2aTgzdFdJRnAzVjl2eFZSLVh1WlBPTmZ6bnpEZWxBNUJ1QXE2T0lhOHcwUXdNVHfSAXdBVV95cUxQMjVhVFlTNUlpb0xrajNfNHhjYWtPcU01c3hWekg0cnRlc3k2dGQ3dnJYNnl5Qjg1UmhCWmN1ZWI4Mm8xOXR5aEhGRkEzQUhORlFlQnFXVVlSX1BWWW55UlZRZlJ2TmRuZ0ZLcVJac3A1dVZfdFR0dw?oc=5",
+     "nt": "AI 반도체 투자 열기 확산…한미반도체·코세스·이수페타시스 '눈에 띄네'"
+    }
+   ]
   },
   {
    "n": "반도체소부장",
+   "tot": 0,
+   "s": []
+  },
+  {
+   "n": "양자보안",
+   "tot": 26,
    "s": [
+    {
+     "n": "라닉스",
+     "pct": 30.0,
+     "u": true,
+     "c": 1560,
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zUjdKS3Jab013NkhJeElzVDVTS0R6VldtWTlMeGFUODdzUVFiaXNJcnkzZGJxQ0dZeXRETkdsNlpldFZ0LVBUY1JHdnhnc2lfRWhXM29MN0g1QQ?oc=5",
+     "nt": "엑스게이트·라닉스 줄줄이 상한가…양자보안주 '들썩'"
+    },
+    {
+     "n": "와이즈버즈",
+     "pct": 30.0,
+     "u": true,
+     "c": 5590,
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pckFOS0dJSlBIZkZRdDEzcWI3RkRwUDF4amxPVnZYRm5pSnhoSzI5dGZuV3g1cHNxX0t2UzBRQ096NzRua3hfTVZvTExTek5zbTNtMzExd2dKcnF0UV9iaTZVak5rQnN4MkE?oc=5",
+     "nt": "[주식마감] '양자내성암호 적용 로드맵 공개'에 케이사인 상한가... 와이즈버즈, 퀀텀레일, 케이씨에스, 엑스게이트 등 급등"
+    },
+    {
+     "n": "아이씨티케이",
+     "pct": 29.96,
+     "u": true,
+     "c": 36000
+    },
+    {
+     "n": "드림시큐리티",
+     "pct": 29.96,
+     "u": true,
+     "c": 3600
+    },
     {
      "n": "케이씨에스",
      "pct": 29.96,
@@ -464,45 +565,170 @@ window.MARKET = {
    ]
   },
   {
-   "n": "양자보안",
+   "n": "전력·인프라",
+   "tot": 9,
    "s": [
     {
-     "n": "아이씨티케이",
-     "pct": 29.96,
-     "u": true,
-     "c": 36000
-    },
-    {
-     "n": "엑스게이트",
-     "pct": 29.9,
-     "u": true,
-     "c": 25850
-    },
-    {
-     "n": "지니언스",
-     "pct": 10.45,
+     "n": "HD현대일렉트릭",
+     "pct": 22.52,
      "u": false,
-     "c": 51800
+     "c": 604000
+    },
+    {
+     "n": "대원전선우",
+     "pct": 22.44,
+     "u": false,
+     "c": 11950
+    },
+    {
+     "n": "대한전선",
+     "pct": 18.02,
+     "u": false,
+     "c": 23900
+    },
+    {
+     "n": "효성중공업",
+     "pct": 14.79,
+     "u": false,
+     "c": 2429000
+    },
+    {
+     "n": "LS ELECTRIC",
+     "pct": 14.17,
+     "u": false,
+     "c": 173200
     }
    ]
   },
   {
-   "n": "전력·인프라",
+   "n": "원전",
+   "tot": 5,
    "s": [
     {
-     "n": "두산",
-     "pct": 11.06,
+     "n": "오르비텍",
+     "pct": 29.94,
+     "u": true,
+     "c": 4210
+    },
+    {
+     "n": "한전기술",
+     "pct": 16.27,
      "u": false,
-     "c": 743000
+     "c": 82200
+    },
+    {
+     "n": "성광벤드",
+     "pct": 13.88,
+     "u": false,
+     "c": 21500,
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHbVh2LTZBVFpxM1FzNGwzd3U0N0VXazdJR1pEbEZpY2ZDdE9Za0FjWDVnODA3MTVJY2JnaEUzd1NQUFNHS2c4V2lsalF6QlVZUnJUcmdHNUJWQVA4MWxxSll0Rmc2cG5waWZpYQ?oc=5",
+     "nt": "[특징주] 성광벤드, 원전·플랜트 기자재 매수세 유입에 강세...금속관이음쇠 전문기업 부각"
+    },
+    {
+     "n": "두산에너빌리티",
+     "pct": 13.35,
+     "u": false,
+     "c": 55200
+    },
+    {
+     "n": "태광",
+     "pct": 12.56,
+     "u": false,
+     "c": 22850,
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uV3dTRmktLVJoUHRSY2RtTnpqZHRBR2c0VzlPQnVxbWdNVWUxdnVLS3pSdDRHa1JGcXlGd1hzdkVvSVdhNEtGdzNRREVTSlJzWDZuZThNc3dHSVgzMEtvbTI5ZF9ZTE9WNllPaw?oc=5",
+     "nt": "[특징주] 태광, 원전·플랜트 기자재 매수세 유입에 강세...산업용 배관자재 전문기업 부각"
+    }
+   ]
+  },
+  {
+   "n": "결제·스테이블코인",
+   "tot": 5,
+   "s": [
+    {
+     "n": "코나아이",
+     "pct": 29.91,
+     "u": true,
+     "c": 25150
+    },
+    {
+     "n": "LG씨엔에스",
+     "pct": 24.57,
+     "u": false,
+     "c": 93800,
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1adkRvWUhDQzAzX1hnMTFrV1RPcGQ2ZkxyQmh4N003UEJEdWxhSXRydjBUS2w5NUgzc0FyUTYzWE9Fb0xPOHlVRG1OOU9mRVFLT3c?oc=5",
+     "nt": "특징주, LG씨엔에스-스테이블코인 테마 상승세에 6.24% ↑"
+    },
+    {
+     "n": "쿠콘",
+     "pct": 20.0,
+     "u": false,
+     "c": 24900
+    },
+    {
+     "n": "유라클",
+     "pct": 13.99,
+     "u": false,
+     "c": 5540,
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PNnJxWDdVZDRlbWJNdTJZR2RDRkYyNzZtazlMU1EtNHhzRlA2bm5fTE1sb1NxVGZnWVRpOXdoLTJ5T2FicUlKdWNXS05WNFdlNEE?oc=5",
+     "nt": "특징주, 유라클-STO(토큰증권 발행) 테마 상승세에 20.59% ↑"
+    },
+    {
+     "n": "갤럭시아머니트리",
+     "pct": 11.37,
+     "u": false,
+     "c": 4995
     }
    ]
   },
   {
    "n": "우주항공",
-   "s": []
+   "tot": 9,
+   "s": [
+    {
+     "n": "알멕",
+     "pct": 18.23,
+     "u": false,
+     "c": 48000,
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCRm9IUmg1TlJ2MS1pcEg3czZiZXVPSHNDV3pMbjM1Q1pXN196WnR5NnlvajNIM2VkYkVLZUpzcmlzUWZlc3V3SHZpaGhXRzE3UWc?oc=5",
+     "nt": "특징주, 알멕-우주항공산업(누리호/인공위성 등) 테마 상승세에 16.26% ↑"
+    },
+    {
+     "n": "인텔리안테크",
+     "pct": 17.84,
+     "u": false,
+     "c": 66700,
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KTzhfMlZsVTdCZm1hNmlqMXAtQXg0MnlOa191VmxEdzhIeDNnSTBfVkc2dVVzR2loTEZGc1RQYUZNMHdXb3c0MEIzQmVSTWRmeEE?oc=5",
+     "nt": "특징주, 인텔리안테크-우주항공산업(누리호/인공위성 등) 테마 상승세에 13.78% ↑"
+    },
+    {
+     "n": "하나에어로",
+     "pct": 16.79,
+     "u": false,
+     "c": 7790,
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5seHJCbUlDT19iS21GaFRodnYwMlAzR3dxWGVzUDRjcU5rNzllVXdJWEExSy10ekhSaHVsMlpfWlVNYXdVUGJSNGJjYUlrU2g4V1E?oc=5",
+     "nt": "하나에어로, 대만 항공우주사와 계약 소식에 상한가"
+    },
+    {
+     "n": "스마트레이더시스템",
+     "pct": 15.94,
+     "u": false,
+     "c": 2800,
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDk2d0R1d3dBWk9BdTMyTjVZWjFsZkZNd2ExbURfV1RUaDMxRzNkOHlXcDdPdmE4WllpNXk1RHUtSG1waFR0RXhlMzJzajlmYTA0elZBdkF0N2lfMUw3Vjd0d1dPLUFWT01EcG1oOU5YcUFESFZObHk0eXJUSE13SQ?oc=5",
+     "nt": "스마트레이더시스템, 대드론 박람회서 ‘스파이크’ 공개…글로벌 협력 확대"
+    },
+    {
+     "n": "태웅",
+     "pct": 15.49,
+     "u": false,
+     "c": 21400,
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fdjJKUW9PSWp2Yy05eWU0NF9QSGJQYnBUODZ4MjNPSVZDQjhrXzZUSXVSazZZMXNEazdrRm1kb1VhWE85RFR2NXZoSVlfQ0ZQOXc?oc=5",
+     "nt": "특징주, 태웅-우주항공산업(누리호/인공위성 등) 테마 상승세에 5.23% ↑"
+    }
+   ]
   },
   {
    "n": "연료전지·수소",
+   "tot": 1,
    "s": [
     {
      "n": "두산퓨얼셀",
@@ -514,26 +740,68 @@ window.MARKET = {
   },
   {
    "n": "태양광",
-   "s": []
-  },
-  {
-   "n": "원전",
-   "s": []
+   "tot": 1,
+   "s": [
+    {
+     "n": "HD현대에너지솔루션",
+     "pct": 16.02,
+     "u": false,
+     "c": 92000
+    }
+   ]
   },
   {
    "n": "남북경협",
-   "s": []
+   "tot": 2,
+   "s": [
+    {
+     "n": "크리에이츠",
+     "pct": 11.89,
+     "u": false,
+     "c": 5460,
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUHBmV2V2M3dTSGd2N2t4bHh2bDZwOE05blZnY2c0R1lvdnFTOUJNYTAzTTgwSk1DaGVpVWQyXzltWkstaE1SVEFPSDk2ZTRDUXV1bndmZUVpQlk3LWs0WmdWejZjNXVPQV81X1Ryc2dISDZWeGU1U214WWdiMlhyVXlVVDYxeTA40gGcAUFVX3lxTE9RVDExLUo0em0xdkswelBVeGdmTXJyMDFkYWc1VTJYdW1LR2E5RGNRMHdkeFBlX0Q4Y2dJUUxMeEYwUEVlU2I3SkNScVFZZ3hlLVdjY09CejVmRHVxSFdLYUdVWDFRa1Bjek91R21mWF9tYTdQUVRDY0tCX1ZWaWM1NkxqbjJZcXJtWWJfZWMtWlYzMTRDa0xXblFqNA?oc=5",
+     "nt": "[특징주] 크리에이츠, 북미 골프테크·구독 매출 성장 기대에 7%대 강세"
+    },
+    {
+     "n": "에스오에스랩",
+     "pct": 10.07,
+     "u": false,
+     "c": 9510,
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kcG42Mk1jMERNZDBENlJVRkxHZTViT2l0NW04Q2d6elFScWhLVVg1WXNpcENkamJZS2FDV04tUF8zdUVfWEVJTDdqTmp2RlY3ZzNZZFZ5LXhvSWtyUWtrNnRDUlM2dVE10gFuQVVfeXFMTXZyTkVIdXpPc0JtTVlKMU9OMFRFNjJCRnhkT1Z6SUtEYWJhb280UXFyYm1FcFZ5UWlWczM2QUQwYnpSM2c2SV9tLW4wWUtKckNZNGlIWXk1QlVLYWVfdHpNZk90a2czTGNuNlEwTXc?oc=5",
+     "nt": "[종목상담 주식민원처리반] 북미 로보택시향 87억원 규모 공급계약 '에스오에스랩'"
+    }
+   ]
   },
   {
    "n": "증권·지주",
-   "s": []
+   "tot": 2,
+   "s": [
+    {
+     "n": "앱클론",
+     "pct": 18.89,
+     "u": false,
+     "c": 24550,
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxWDNGc3BwWnRaQTRTVDNLLTZjbXRqX3ZEa2Y0TXBVVWZGX2RHaEFIX0JMcW5TYVlDR3JqWlBFM21FRDduRFdpR0tMT3VKbmVVV2NVYmZXbk5WaWk5?oc=5",
+     "nt": "[리포트 브리핑]앱클론, '국적보다 유효성, 승인 우려 없다' Not Rated - 신한투자증권"
+    },
+    {
+     "n": "인투셀",
+     "pct": 10.13,
+     "u": false,
+     "c": 14680,
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12cW9wV2c0aWdaX014Q29QUDNKRGdtZ3BWSFNNWGxlTlVRMFlYLVAxVzRNMF9WQzlDYnV1Rjdpano3MFVnejhfY0dKYlBGSHlmWDMtNzFGZkMwbVNq?oc=5",
+     "nt": "[리포트 브리핑]인투셀, '플랫폼 강화와 파이프라인의 확장' Not Rated - 미래에셋증권"
+    }
+   ]
   },
   {
    "n": "관리종목·상폐기준 완화",
+   "tot": 0,
    "s": []
   },
   {
    "n": "AI·소프트웨어",
+   "tot": 9,
    "s": [
     {
      "n": "에이전트AI",
@@ -554,19 +822,48 @@ window.MARKET = {
      "c": 66400
     },
     {
-     "n": "아우토크립트",
-     "pct": 10.88,
+     "n": "오픈베이스",
+     "pct": 16.18,
      "u": false,
-     "c": 6420
+     "c": 2405,
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zZU51amxpWGZKSktta1ZURFpQb0ZBU0dJNldaRWJ2cTl6U2tfZE9Dd1liQnVCZjVGaEVmT2JQVS1QSFZncXJoRVhxYlRCZm9BcHR1NE1jNEg5UTBjUjJUZnRwamVjRktjTXlQRU8yVXdaZU3SAXdBVV95cUxPOFczbUprSXBkbGY3cl90MUdTUEw0OVROMjZjcWRkZEJsZHpxa1h0OWN0SThSQ0RjQmE0aUUwdGxmS3l0S1BiM2VWNDVZQ2p3T3dyMnVSZ09zbGgzVzI4b1BTOXRUbnF5elNmVEI1cTN0d0J4TVhnQQ?oc=5",
+     "nt": "AI 데이터센터가 부른 광통신 기대감…우리로·오픈베이스에 러브콜 봇물"
+    },
+    {
+     "n": "래블업",
+     "pct": 14.48,
+     "u": false,
+     "c": 14310,
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Xb1hCaTYyeU1DOENud1lIMzIyNlE2YzJNVDl6RXJDdW1wRzBaVU5mZl9pM1lyaE9WS1RnM0pqa1ltbHBkZ1hWYmcwZmRMZkNvUHBtU2psZG51UXZTRFdoUUJzdnVONlMyT3c?oc=5",
+     "nt": "래블업, 로컬AI PC 앱 '에이아이고 2.0' 출시"
     }
    ]
   },
   {
    "n": "2차전지/ESS",
-   "s": []
+   "tot": 2,
+   "s": [
+    {
+     "n": "지투파워",
+     "pct": 16.14,
+     "u": false,
+     "c": 8420,
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lczlpbmx5V2NlVm9mQlI4bjVoalVtVEtJbll3WlUzNlJndE9lZ0doQmxPalJEMHFJSnViTENGMExXdkZoenR5MnZ1N05vS1gtUTRMckQ3enFyZnptd2ZCQVdScFlEZnpUN0UtNDBMNXY?oc=5",
+     "nt": "[특징주] 지투파워, ESS 역대 최대 수주…주가 16%대 급등"
+    },
+    {
+     "n": "지에프아이",
+     "pct": 10.64,
+     "u": false,
+     "c": 9880,
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wZEVUdE9MS1N0WHg5WmN0eTZNb2luNW9SVE1QLS1GNHRhNUowdFB3U3NMLVV3RG5NTTNIZ0wySmQtcVNhMXBDX1JPVHVVNnBOQ19ZM3g3Z3hDWDRCRkQ2YzhFZlZwQUF5Qi1pbw?oc=5",
+     "nt": "[특징주] 지에프아이, ESS 테마 동반 강세에 급등...마이크로캡슐 소화안전시스템 부각"
+    }
+   ]
   },
   {
    "n": "동전주 (1,000원 미만)",
+   "tot": 5,
    "s": [
     {
      "n": "퀀텀레일",
@@ -602,25 +899,8 @@ window.MARKET = {
   },
   {
    "n": "재료 미확인",
+   "tot": 11,
    "s": [
-    {
-     "n": "와이즈버즈",
-     "pct": 30.0,
-     "u": true,
-     "c": 5590
-    },
-    {
-     "n": "라닉스",
-     "pct": 30.0,
-     "u": true,
-     "c": 1560
-    },
-    {
-     "n": "드림시큐리티",
-     "pct": 29.96,
-     "u": true,
-     "c": 3600
-    },
     {
      "n": "메타바이오메드",
      "pct": 29.96,
@@ -640,460 +920,16 @@ window.MARKET = {
      "c": 2135
     },
     {
-     "n": "오르비텍",
-     "pct": 29.94,
-     "u": true,
-     "c": 4210
-    },
-    {
-     "n": "우리넷",
-     "pct": 29.93,
-     "u": true,
-     "c": 11200
-    },
-    {
-     "n": "헝셩그룹",
-     "pct": 29.93,
-     "u": true,
-     "c": 1489
-    },
-    {
-     "n": "케이사인",
-     "pct": 29.92,
-     "u": true,
-     "c": 11420
-    },
-    {
-     "n": "코나아이",
-     "pct": 29.91,
-     "u": true,
-     "c": 25150
-    },
-    {
-     "n": "코위버",
-     "pct": 29.9,
-     "u": true,
-     "c": 7430
-    },
-    {
-     "n": "아이티센피엔에스",
-     "pct": 29.81,
-     "u": true,
-     "c": 3070
-    },
-    {
-     "n": "아톤",
-     "pct": 29.49,
-     "u": false,
-     "c": 7420
-    },
-    {
-     "n": "LG씨엔에스",
-     "pct": 24.57,
-     "u": false,
-     "c": 93800
-    },
-    {
-     "n": "HD현대일렉트릭",
-     "pct": 22.52,
-     "u": false,
-     "c": 604000
-    },
-    {
-     "n": "대원전선우",
-     "pct": 22.44,
-     "u": false,
-     "c": 11950
-    },
-    {
-     "n": "이스트소프트",
-     "pct": 20.96,
-     "u": false,
-     "c": 8540
-    },
-    {
-     "n": "에스투더블유",
-     "pct": 20.74,
-     "u": false,
-     "c": 13680
-    },
-    {
-     "n": "쿠콘",
-     "pct": 20.0,
-     "u": false,
-     "c": 24900
-    },
-    {
-     "n": "한국첨단소재",
-     "pct": 19.65,
-     "u": false,
-     "c": 2710
-    },
-    {
-     "n": "우리로",
-     "pct": 19.44,
-     "u": false,
-     "c": 7620
-    },
-    {
-     "n": "에스피소프트",
-     "pct": 18.94,
-     "u": false,
-     "c": 6530
-    },
-    {
-     "n": "앱클론",
-     "pct": 18.89,
-     "u": false,
-     "c": 24550
-    },
-    {
-     "n": "알멕",
-     "pct": 18.23,
-     "u": false,
-     "c": 48000
-    },
-    {
-     "n": "대한전선",
-     "pct": 18.02,
-     "u": false,
-     "c": 23900
-    },
-    {
-     "n": "인텔리안테크",
-     "pct": 17.84,
-     "u": false,
-     "c": 66700
-    },
-    {
-     "n": "대성하이텍",
-     "pct": 17.18,
-     "u": false,
-     "c": 11390
-    },
-    {
-     "n": "진양화학",
-     "pct": 16.94,
-     "u": false,
-     "c": 5420
-    },
-    {
-     "n": "하나에어로",
-     "pct": 16.79,
-     "u": false,
-     "c": 7790
-    },
-    {
-     "n": "한전기술",
-     "pct": 16.27,
-     "u": false,
-     "c": 82200
-    },
-    {
-     "n": "오픈베이스",
-     "pct": 16.18,
-     "u": false,
-     "c": 2405
-    },
-    {
-     "n": "지투파워",
-     "pct": 16.14,
-     "u": false,
-     "c": 8420
-    },
-    {
-     "n": "모니터랩",
-     "pct": 16.06,
-     "u": false,
-     "c": 3325
-    },
-    {
-     "n": "HD현대에너지솔루션",
-     "pct": 16.02,
-     "u": false,
-     "c": 92000
-    },
-    {
-     "n": "스마트레이더시스템",
-     "pct": 15.94,
-     "u": false,
-     "c": 2800
-    },
-    {
      "n": "비보존 제약",
      "pct": 15.84,
      "u": false,
      "c": 3035
     },
     {
-     "n": "태웅",
-     "pct": 15.49,
-     "u": false,
-     "c": 21400
-    },
-    {
-     "n": "샌즈랩",
-     "pct": 15.05,
-     "u": false,
-     "c": 7490
-    },
-    {
-     "n": "큐에스아이",
-     "pct": 14.81,
-     "u": false,
-     "c": 8680
-    },
-    {
-     "n": "효성중공업",
-     "pct": 14.79,
-     "u": false,
-     "c": 2429000
-    },
-    {
      "n": "인제니아테라퓨틱스(Reg.S)",
      "pct": 14.56,
      "u": false,
      "c": 32650
-    },
-    {
-     "n": "래블업",
-     "pct": 14.48,
-     "u": false,
-     "c": 14310
-    },
-    {
-     "n": "미래에셋벤처투자",
-     "pct": 14.39,
-     "u": false,
-     "c": 22100
-    },
-    {
-     "n": "옵티시스",
-     "pct": 14.25,
-     "u": false,
-     "c": 8900
-    },
-    {
-     "n": "LS ELECTRIC",
-     "pct": 14.17,
-     "u": false,
-     "c": 173200
-    },
-    {
-     "n": "유라클",
-     "pct": 13.99,
-     "u": false,
-     "c": 5540
-    },
-    {
-     "n": "엔키AX",
-     "pct": 13.9,
-     "u": false,
-     "c": 2500
-    },
-    {
-     "n": "성광벤드",
-     "pct": 13.88,
-     "u": false,
-     "c": 21500
-    },
-    {
-     "n": "큐리언트",
-     "pct": 13.83,
-     "u": false,
-     "c": 21650
-    },
-    {
-     "n": "한싹",
-     "pct": 13.79,
-     "u": false,
-     "c": 4455
-    },
-    {
-     "n": "한화비전",
-     "pct": 13.64,
-     "u": false,
-     "c": 42900
-    },
-    {
-     "n": "서울전자통신",
-     "pct": 13.53,
-     "u": false,
-     "c": 2350
-    },
-    {
-     "n": "두산에너빌리티",
-     "pct": 13.35,
-     "u": false,
-     "c": 55200
-    },
-    {
-     "n": "지니너스",
-     "pct": 13.31,
-     "u": false,
-     "c": 1745
-    },
-    {
-     "n": "트윔",
-     "pct": 13.3,
-     "u": false,
-     "c": 3620
-    },
-    {
-     "n": "고영",
-     "pct": 13.14,
-     "u": false,
-     "c": 27550
-    },
-    {
-     "n": "티엠씨",
-     "pct": 12.84,
-     "u": false,
-     "c": 10280
-    },
-    {
-     "n": "무림P&P",
-     "pct": 12.77,
-     "u": false,
-     "c": 1854
-    },
-    {
-     "n": "태광",
-     "pct": 12.56,
-     "u": false,
-     "c": 22850
-    },
-    {
-     "n": "한국정보인증",
-     "pct": 12.22,
-     "u": false,
-     "c": 6610
-    },
-    {
-     "n": "보로노이",
-     "pct": 12.2,
-     "u": false,
-     "c": 159100
-    },
-    {
-     "n": "크리에이츠",
-     "pct": 11.89,
-     "u": false,
-     "c": 5460
-    },
-    {
-     "n": "위츠",
-     "pct": 11.72,
-     "u": false,
-     "c": 4050
-    },
-    {
-     "n": "갤럭시아에스엠",
-     "pct": 11.56,
-     "u": false,
-     "c": 1206
-    },
-    {
-     "n": "사피엔반도체",
-     "pct": 11.55,
-     "u": false,
-     "c": 30900
-    },
-    {
-     "n": "씨에스윈드",
-     "pct": 11.52,
-     "u": false,
-     "c": 46000
-    },
-    {
-     "n": "예스티",
-     "pct": 11.45,
-     "u": false,
-     "c": 27750
-    },
-    {
-     "n": "누리플렉스",
-     "pct": 11.38,
-     "u": false,
-     "c": 3620
-    },
-    {
-     "n": "갤럭시아머니트리",
-     "pct": 11.37,
-     "u": false,
-     "c": 4995
-    },
-    {
-     "n": "루미르",
-     "pct": 10.98,
-     "u": false,
-     "c": 5660
-    },
-    {
-     "n": "오가노이드사이언스",
-     "pct": 10.98,
-     "u": false,
-     "c": 6570
-    },
-    {
-     "n": "현대로템",
-     "pct": 10.83,
-     "u": false,
-     "c": 75700
-    },
-    {
-     "n": "지에프아이",
-     "pct": 10.64,
-     "u": false,
-     "c": 9880
-    },
-    {
-     "n": "포톤",
-     "pct": 10.57,
-     "u": false,
-     "c": 2720
-    },
-    {
-     "n": "아크릴",
-     "pct": 10.4,
-     "u": false,
-     "c": 13800
-    },
-    {
-     "n": "아이티센글로벌",
-     "pct": 10.39,
-     "u": false,
-     "c": 22850
-    },
-    {
-     "n": "카티스",
-     "pct": 10.31,
-     "u": false,
-     "c": 2515
-    },
-    {
-     "n": "지놈앤컴퍼니",
-     "pct": 10.25,
-     "u": false,
-     "c": 2635
-    },
-    {
-     "n": "인투셀",
-     "pct": 10.13,
-     "u": false,
-     "c": 14680
-    },
-    {
-     "n": "에스오에스랩",
-     "pct": 10.07,
-     "u": false,
-     "c": 9510
-    },
-    {
-     "n": "오이솔루션",
-     "pct": 10.02,
-     "u": false,
-     "c": 27450
     }
    ]
   }
