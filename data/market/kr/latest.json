@@ -20,15 +20,15 @@
   "unit": "억원",
   "KOSPI": {
    "bizdate": "20261204",
-   "personal": -4442,
+   "personal": -4415,
    "foreign": -9579,
-   "institution": 4633
+   "institution": 4607
   },
   "KOSDAQ": {
    "bizdate": "20261204",
-   "personal": 3035,
+   "personal": 3040,
    "foreign": 1370,
-   "institution": -4323
+   "institution": -4329
   }
  },
  "value": [
@@ -39,8 +39,8 @@
    "sector": "-",
    "price": 1253000,
    "pct": -6.28,
-   "amount": 7402985000000,
-   "volume": 5539982,
+   "amount": 7407326000000,
+   "volume": 5543447,
    "upper": false,
    "note": ""
   },
@@ -51,8 +51,8 @@
    "sector": "-",
    "price": 188800,
    "pct": -6.07,
-   "amount": 5023625000000,
-   "volume": 25308141,
+   "amount": 5023668000000,
+   "volume": 25308369,
    "upper": false,
    "note": ""
   },
@@ -63,8 +63,8 @@
    "sector": "-",
    "price": 156000,
    "pct": -5.4,
-   "amount": 989562000000,
-   "volume": 6006705,
+   "amount": 989826000000,
+   "volume": 6008402,
    "upper": false,
    "note": ""
   },
@@ -75,8 +75,8 @@
    "sector": "-",
    "price": 31700,
    "pct": 22.63,
-   "amount": 554773000000,
-   "volume": 17335129,
+   "amount": 555461000000,
+   "volume": 17356836,
    "upper": false,
    "note": ""
   },
@@ -87,8 +87,8 @@
    "sector": "-",
    "price": 85000,
    "pct": -6.39,
-   "amount": 528662000000,
-   "volume": 5881600,
+   "amount": 528804000000,
+   "volume": 5883278,
    "upper": false,
    "note": ""
   },
@@ -99,8 +99,8 @@
    "sector": "-",
    "price": 54400,
    "pct": 9.79,
-   "amount": 319556000000,
-   "volume": 5705349,
+   "amount": 319672000000,
+   "volume": 5707466,
    "upper": false,
    "note": ""
   },
@@ -111,8 +111,8 @@
    "sector": "-",
    "price": 154600,
    "pct": -9.8,
-   "amount": 310862000000,
-   "volume": 1852073,
+   "amount": 310914000000,
+   "volume": 1852411,
    "upper": false,
    "note": ""
   },
@@ -123,8 +123,8 @@
    "sector": "-",
    "price": 33700,
    "pct": -6.39,
-   "amount": 296181000000,
-   "volume": 8008335,
+   "amount": 296369000000,
+   "volume": 8013901,
    "upper": false,
    "note": ""
   },
@@ -135,8 +135,8 @@
    "sector": "-",
    "price": 49500,
    "pct": -9.51,
-   "amount": 244553000000,
-   "volume": 4720093,
+   "amount": 244582000000,
+   "volume": 4720684,
    "upper": false,
    "note": ""
   },
@@ -147,8 +147,8 @@
    "sector": "-",
    "price": 8390,
    "pct": 7.56,
-   "amount": 236832000000,
-   "volume": 26151944,
+   "amount": 236932000000,
+   "volume": 26163894,
    "upper": false,
    "note": ""
   },
@@ -159,8 +159,8 @@
    "sector": "-",
    "price": 166400,
    "pct": -3.82,
-   "amount": 228537000000,
-   "volume": 1273416,
+   "amount": 228568000000,
+   "volume": 1273599,
    "upper": false,
    "note": ""
   },
@@ -171,8 +171,8 @@
    "sector": "-",
    "price": 66200,
    "pct": 0.76,
-   "amount": 199030000000,
-   "volume": 2948639,
+   "amount": 199124000000,
+   "volume": 2950050,
    "upper": false,
    "note": ""
   },
@@ -183,8 +183,8 @@
    "sector": "-",
    "price": 3600,
    "pct": 4.05,
-   "amount": 184522000000,
-   "volume": 49161067,
+   "amount": 184559000000,
+   "volume": 49171334,
    "upper": false,
    "note": ""
   },
@@ -195,8 +195,8 @@
    "sector": "-",
    "price": 70200,
    "pct": -1.27,
-   "amount": 167745000000,
-   "volume": 2302057,
+   "amount": 167747000000,
+   "volume": 2302084,
    "upper": false,
    "note": ""
   },
@@ -207,8 +207,8 @@
    "sector": "-",
    "price": 112500,
    "pct": -9.64,
-   "amount": 159951000000,
-   "volume": 1331436,
+   "amount": 159992000000,
+   "volume": 1331806,
    "upper": false,
    "note": ""
   },
@@ -219,8 +219,8 @@
    "sector": "-",
    "price": 14200,
    "pct": -10.24,
-   "amount": 121883000000,
-   "volume": 7819698,
+   "amount": 121911000000,
+   "volume": 7821694,
    "upper": false,
    "note": ""
   },
@@ -231,8 +231,8 @@
    "sector": "-",
    "price": 20950,
    "pct": -11.79,
-   "amount": 114698000000,
-   "volume": 5118206,
+   "amount": 114899000000,
+   "volume": 5127820,
    "upper": false,
    "note": ""
   },
@@ -243,8 +243,8 @@
    "sector": "-",
    "price": 5900,
    "pct": 22.03,
-   "amount": 113329000000,
-   "volume": 20097485,
+   "amount": 113466000000,
+   "volume": 20120720,
    "upper": false,
    "note": ""
   },
@@ -255,8 +255,8 @@
    "sector": "-",
    "price": 40800,
    "pct": 9.53,
-   "amount": 102954000000,
-   "volume": 2399610,
+   "amount": 102979000000,
+   "volume": 2400209,
    "upper": false,
    "note": ""
   },
@@ -267,8 +267,8 @@
    "sector": "-",
    "price": 13820,
    "pct": -0.43,
-   "amount": 101182000000,
-   "volume": 6586959,
+   "amount": 101200000000,
+   "volume": 6588279,
    "upper": false,
    "note": ""
   },
@@ -279,8 +279,8 @@
    "sector": "-",
    "price": 41450,
    "pct": -7.89,
-   "amount": 97567000000,
-   "volume": 2244699,
+   "amount": 97625000000,
+   "volume": 2246098,
    "upper": false,
    "note": ""
   },
@@ -291,8 +291,8 @@
    "sector": "-",
    "price": 41100,
    "pct": 4.98,
-   "amount": 95425000000,
-   "volume": 2190743,
+   "amount": 95426000000,
+   "volume": 2190773,
    "upper": false,
    "note": ""
   },
@@ -303,8 +303,8 @@
    "sector": "-",
    "price": 3745,
    "pct": -3.35,
-   "amount": 94633000000,
-   "volume": 23696964,
+   "amount": 94655000000,
+   "volume": 23702767,
    "upper": false,
    "note": ""
   },
@@ -315,8 +315,8 @@
    "sector": "-",
    "price": 7060,
    "pct": 0.14,
-   "amount": 92903000000,
-   "volume": 12517275,
+   "amount": 92914000000,
+   "volume": 12518834,
    "upper": false,
    "note": ""
   },
@@ -327,8 +327,8 @@
    "sector": "-",
    "price": 23400,
    "pct": -4.68,
-   "amount": 92130000000,
-   "volume": 3770928,
+   "amount": 92184000000,
+   "volume": 3773272,
    "upper": false,
    "note": ""
   },
@@ -339,8 +339,8 @@
    "sector": "-",
    "price": 64000,
    "pct": 2.56,
-   "amount": 87694000000,
-   "volume": 1282274,
+   "amount": 87695000000,
+   "volume": 1282288,
    "upper": false,
    "note": ""
   },
@@ -351,20 +351,8 @@
    "sector": "-",
    "price": 27900,
    "pct": -11.0,
-   "amount": 83520000000,
-   "volume": 2848083,
-   "upper": false,
-   "note": ""
-  },
-  {
-   "code": "010140",
-   "name": "삼성중공업",
-   "market": "코스피",
-   "sector": "-",
-   "price": 15380,
-   "pct": -7.35,
-   "amount": 77373000000,
-   "volume": 4870266,
+   "amount": 83542000000,
+   "volume": 2848877,
    "upper": false,
    "note": ""
   },
@@ -375,9 +363,21 @@
    "sector": "-",
    "price": 8420,
    "pct": 29.94,
-   "amount": 75836000000,
-   "volume": 10281017,
+   "amount": 78472000000,
+   "volume": 10594061,
    "upper": true,
+   "note": ""
+  },
+  {
+   "code": "010140",
+   "name": "삼성중공업",
+   "market": "코스피",
+   "sector": "-",
+   "price": 15380,
+   "pct": -7.35,
+   "amount": 77383000000,
+   "volume": 4870885,
+   "upper": false,
    "note": ""
   },
   {
@@ -387,8 +387,8 @@
    "sector": "-",
    "price": 14110,
    "pct": -3.82,
-   "amount": 69318000000,
-   "volume": 4788231,
+   "amount": 69374000000,
+   "volume": 4792203,
    "upper": false,
    "note": ""
   }
@@ -402,7 +402,7 @@
    "price": 1738,
    "pct": 29.99,
    "amount": 1395000000,
-   "volume": 802543,
+   "volume": 802593,
    "upper": true,
    "note": ""
   },
@@ -414,7 +414,7 @@
    "price": 1474,
    "pct": 29.98,
    "amount": 1425000000,
-   "volume": 1032647,
+   "volume": 1032703,
    "upper": true,
    "note": ""
   },
@@ -437,8 +437,8 @@
    "sector": "-",
    "price": 8420,
    "pct": 29.94,
-   "amount": 75836000000,
-   "volume": 10281017,
+   "amount": 78472000000,
+   "volume": 10594061,
    "upper": true,
    "note": ""
   },
@@ -449,8 +449,8 @@
    "sector": "-",
    "price": 3690,
    "pct": 29.93,
-   "amount": 26833000000,
-   "volume": 7493095,
+   "amount": 26837000000,
+   "volume": 7494263,
    "upper": true,
    "note": ""
   },
@@ -462,7 +462,7 @@
    "price": 955,
    "pct": 29.93,
    "amount": 2769000000,
-   "volume": 3065140,
+   "volume": 3065145,
    "upper": true,
    "note": ""
   },
@@ -474,7 +474,7 @@
    "price": 439,
    "pct": 29.88,
    "amount": 392000000,
-   "volume": 892059,
+   "volume": 892245,
    "upper": true,
    "note": ""
   },
@@ -485,8 +485,8 @@
    "sector": "-",
    "price": 50800,
    "pct": 29.76,
-   "amount": 4155000000,
-   "volume": 87448,
+   "amount": 4156000000,
+   "volume": 87467,
    "upper": true,
    "note": ""
   },
@@ -498,7 +498,7 @@
    "price": 2520,
    "pct": 29.76,
    "amount": 1642000000,
-   "volume": 659122,
+   "volume": 659145,
    "upper": true,
    "note": ""
   },
@@ -509,8 +509,8 @@
    "sector": "-",
    "price": 31700,
    "pct": 22.63,
-   "amount": 554773000000,
-   "volume": 17335129,
+   "amount": 555461000000,
+   "volume": 17356836,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -521,8 +521,8 @@
    "sector": "-",
    "price": 5900,
    "pct": 22.03,
-   "amount": 113329000000,
-   "volume": 20097485,
+   "amount": 113466000000,
+   "volume": 20120720,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -533,8 +533,8 @@
    "sector": "-",
    "price": 10090,
    "pct": 18.43,
-   "amount": 51667000000,
-   "volume": 5119013,
+   "amount": 51688000000,
+   "volume": 5121046,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -545,8 +545,8 @@
    "sector": "-",
    "price": 6120,
    "pct": 17.92,
-   "amount": 20839000000,
-   "volume": 3310457,
+   "amount": 20848000000,
+   "volume": 3311986,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -557,8 +557,8 @@
    "sector": "-",
    "price": 2915,
    "pct": 16.6,
-   "amount": 14604000000,
-   "volume": 4748329,
+   "amount": 14608000000,
+   "volume": 4749526,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -569,8 +569,8 @@
    "sector": "-",
    "price": 3560,
    "pct": 15.96,
-   "amount": 14483000000,
-   "volume": 3987924,
+   "amount": 14488000000,
+   "volume": 3989347,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   }
@@ -584,7 +584,7 @@
    "price": 1738,
    "pct": 29.99,
    "amount": 1395000000,
-   "volume": 802543,
+   "volume": 802593,
    "upper": true,
    "note": ""
   },
@@ -596,7 +596,7 @@
    "price": 1474,
    "pct": 29.98,
    "amount": 1425000000,
-   "volume": 1032647,
+   "volume": 1032703,
    "upper": true,
    "note": ""
   },
@@ -619,8 +619,8 @@
    "sector": "-",
    "price": 8420,
    "pct": 29.94,
-   "amount": 75836000000,
-   "volume": 10281017,
+   "amount": 78472000000,
+   "volume": 10594061,
    "upper": true,
    "note": ""
   },
@@ -631,8 +631,8 @@
    "sector": "-",
    "price": 3690,
    "pct": 29.93,
-   "amount": 26833000000,
-   "volume": 7493095,
+   "amount": 26837000000,
+   "volume": 7494263,
    "upper": true,
    "note": ""
   },
@@ -644,7 +644,7 @@
    "price": 955,
    "pct": 29.93,
    "amount": 2769000000,
-   "volume": 3065140,
+   "volume": 3065145,
    "upper": true,
    "note": ""
   },
@@ -656,7 +656,7 @@
    "price": 439,
    "pct": 29.88,
    "amount": 392000000,
-   "volume": 892059,
+   "volume": 892245,
    "upper": true,
    "note": ""
   },
@@ -667,8 +667,8 @@
    "sector": "-",
    "price": 50800,
    "pct": 29.76,
-   "amount": 4155000000,
-   "volume": 87448,
+   "amount": 4156000000,
+   "volume": 87467,
    "upper": true,
    "note": ""
   },
@@ -680,7 +680,7 @@
    "price": 2520,
    "pct": 29.76,
    "amount": 1642000000,
-   "volume": 659122,
+   "volume": 659145,
    "upper": true,
    "note": ""
   },
@@ -691,8 +691,8 @@
    "sector": "-",
    "price": 31700,
    "pct": 22.63,
-   "amount": 554773000000,
-   "volume": 17335129,
+   "amount": 555461000000,
+   "volume": 17356836,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -703,8 +703,8 @@
    "sector": "-",
    "price": 5900,
    "pct": 22.03,
-   "amount": 113329000000,
-   "volume": 20097485,
+   "amount": 113466000000,
+   "volume": 20120720,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -715,8 +715,8 @@
    "sector": "-",
    "price": 10090,
    "pct": 18.43,
-   "amount": 51667000000,
-   "volume": 5119013,
+   "amount": 51688000000,
+   "volume": 5121046,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -727,8 +727,8 @@
    "sector": "-",
    "price": 6120,
    "pct": 17.92,
-   "amount": 20839000000,
-   "volume": 3310457,
+   "amount": 20848000000,
+   "volume": 3311986,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -739,8 +739,8 @@
    "sector": "-",
    "price": 2915,
    "pct": 16.6,
-   "amount": 14604000000,
-   "volume": 4748329,
+   "amount": 14608000000,
+   "volume": 4749526,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -751,8 +751,8 @@
    "sector": "-",
    "price": 3560,
    "pct": 15.96,
-   "amount": 14483000000,
-   "volume": 3987924,
+   "amount": 14488000000,
+   "volume": 3989347,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -764,7 +764,7 @@
    "price": 1798,
    "pct": 15.7,
    "amount": 218000000,
-   "volume": 126945,
+   "volume": 126985,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -775,8 +775,8 @@
    "sector": "-",
    "price": 7820,
    "pct": 15.51,
-   "amount": 16862000000,
-   "volume": 2067366,
+   "amount": 16864000000,
+   "volume": 2067615,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -787,8 +787,8 @@
    "sector": "-",
    "price": 5630,
    "pct": 15.49,
-   "amount": 33640000000,
-   "volume": 5975135,
+   "amount": 33659000000,
+   "volume": 5978511,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -800,7 +800,7 @@
    "price": 17110,
    "pct": 13.01,
    "amount": 6940000000,
-   "volume": 409356,
+   "volume": 409371,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -811,8 +811,8 @@
    "sector": "-",
    "price": 3715,
    "pct": 12.92,
-   "amount": 623000000,
-   "volume": 174590,
+   "amount": 624000000,
+   "volume": 174663,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -824,7 +824,7 @@
    "price": 1661,
    "pct": 12.61,
    "amount": 750000000,
-   "volume": 448976,
+   "volume": 448986,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -848,7 +848,7 @@
    "price": 4400,
    "pct": 11.53,
    "amount": 1717000000,
-   "volume": 402686,
+   "volume": 402688,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -871,8 +871,8 @@
    "sector": "-",
    "price": 12800,
    "pct": 10.73,
-   "amount": 39025000000,
-   "volume": 2877685,
+   "amount": 39035000000,
+   "volume": 2878464,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   },
@@ -896,7 +896,7 @@
    "price": 783,
    "pct": 10.13,
    "amount": 1383000000,
-   "volume": 1717016,
+   "volume": 1717446,
    "upper": false,
    "note": "상한가 미달 · 10%↑ 보충"
   }
