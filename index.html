@@ -86,6 +86,14 @@
   @media (max-width: 960px) { .grid-top5 { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 800px) { .two { grid-template-columns: 1fr; } header h1 { font-size: 17px; } }
   @media (max-width: 520px) { .grid-top5 { grid-template-columns: 1fr; } }
+  .grid-top5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .top5-card { border: 1px solid #e3e7ef; border-radius: 10px; padding: 12px 14px; background: #fafbfc; display: flex; flex-direction: column; gap: 4px; }
+  .top5-card .badge { font-size: 11px; font-weight: 700; color: #3b4dbf; background: #eef2ff; padding: 1px 7px; border-radius: 999px; align-self: flex-start; }
+  .top5-card .nm { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .top5-card .amt { font-size: 16px; font-weight: 700; color: #1d2330; }
+  .top5-card .meta-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 12.5px; margin-top: 2px; }
+  @media (max-width: 960px) { .grid-top5 { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 520px) { .grid-top5 { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
