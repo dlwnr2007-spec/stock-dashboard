@@ -60,9 +60,9 @@ window.MARKET = {
   },
   {
    "name": "달러인덱스",
-   "val": "105.12",
-   "chg": 0.08,
-   "pct": 0.08,
+   "val": "105.17",
+   "chg": 0.12,
+   "pct": 0.12,
    "sym": "DX-Y.NYB",
    "date": "12/4 종가",
    "stale": true,
@@ -70,9 +70,9 @@ window.MARKET = {
   },
   {
    "name": "WTI",
-   "val": "83.97",
-   "chg": -0.39,
-   "pct": -0.46,
+   "val": "83.65",
+   "chg": -0.71,
+   "pct": -0.84,
    "sym": "CL=F",
    "date": "12/4 종가",
    "stale": true,
@@ -360,8 +360,8 @@ window.MARKET = {
     29.98,
     1032703,
     "",
-    "파인텍, 조리·배송 로봇 결합한 '강가옥' 잠실서 개점",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CcmNick5yUndQMjJJTFJzdm1HV2xwLTVYSTNRRkxTN0V5TkFOb1VtMUNlM1dhVllUN0hRQTU3M3hHRlVLNlFPWFBBY2VVSEItRk9YQlYyTmQ4NVVl?oc=5",
+    "라닉스·파인텍 나란히 상한가…양자암호 테마에 폭풍매수",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZanpUa25MdFkyWnlveG0xNHRwXzRIbHo3QVlTVXNNdEphSnBBcnhsN1FfS3NSc0h1OW5kUlkzNEdiZmRFU1FhR3Z5Z1QxWE5PQ1lVOWJLbXZocWwyZU9wX2RMX3ZPZUJpTUZFa29OaS1mX2PSAXdBVV95cUxON1FOZ0lwU0xNX0VQWUcxYVB3YVlEel9JRWJyNFAwNlRVZGFFMjhTaTIxREhiWVh4d2djN3I1c25zeFg2NTRIYmJqNW03Q3ZFcDdNOVphUVZZbC1jVDc4cndwa05QbjFZZUVXSzNmVDEyVjE0WWxGUQ?oc=5",
     ""
    ],
    [
@@ -630,9 +630,9 @@ window.MARKET = {
    },
    {
     "name": "달러인덱스",
-    "val": "105.12",
-    "chg": 0.08,
-    "pct": 0.08,
+    "val": "105.17",
+    "chg": 0.12,
+    "pct": 0.12,
     "sym": "DX-Y.NYB",
     "date": "12/4 종가",
     "stale": true,
@@ -640,9 +640,9 @@ window.MARKET = {
    },
    {
     "name": "WTI",
-    "val": "83.97",
-    "chg": -0.39,
-    "pct": -0.46,
+    "val": "83.65",
+    "chg": -0.71,
+    "pct": -0.84,
     "sym": "CL=F",
     "date": "12/4 종가",
     "stale": true,
@@ -650,9 +650,9 @@ window.MARKET = {
    },
    {
     "name": "금",
-    "val": "3,675.20",
-    "chg": -95.7,
-    "pct": -2.54,
+    "val": "3,662.50",
+    "chg": -108.4,
+    "pct": -2.87,
     "sym": "GC=F",
     "date": "12/4 종가",
     "stale": true,
@@ -670,9 +670,9 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "51,657.15",
-    "chg": -7210.84,
-    "pct": -12.25,
+    "val": "51,018.03",
+    "chg": -1742.86,
+    "pct": -3.3,
     "sym": "BTC-USD",
     "date": "12/4 종가",
     "stale": true,
@@ -990,6 +990,15 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
+    },
+    {
+     "name": "스페이스X",
+     "sym": "SPCX",
+     "price": "138.74",
+     "pct": -0.81,
+     "date": "12/3",
+     "stale": false,
+     "bar_date": "2026-12-03"
     }
    ],
    "코인": [
@@ -1003,6 +1012,15 @@ window.MARKET = {
      "bar_date": "2026-12-03"
     },
     {
+     "name": "솔라나",
+     "sym": "SOL-USD",
+     "price": "67.26",
+     "pct": -2.23,
+     "date": "12/4",
+     "stale": true,
+     "bar_date": "2026-12-04"
+    },
+    {
      "name": "로빈후드",
      "sym": "HOOD",
      "price": "73.20",
@@ -1012,19 +1030,10 @@ window.MARKET = {
      "bar_date": "2026-12-03"
     },
     {
-     "name": "솔라나",
-     "sym": "SOL-USD",
-     "price": "67.54",
-     "pct": -4.12,
-     "date": "12/4",
-     "stale": true,
-     "bar_date": "2026-12-04"
-    },
-    {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,552.05",
-     "pct": -5.65,
+     "price": "1,547.78",
+     "pct": -3.92,
      "date": "12/4",
      "stale": true,
      "bar_date": "2026-12-04"
