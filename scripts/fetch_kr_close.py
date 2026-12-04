@@ -66,7 +66,7 @@ def _to_int(v):
 
 
 def deposit_credit():
-    """네이버 증권 증시자금동향 JSON API에서 예탁금·신용잔고 최신값과 최근 10일 추이를 수집."""
+    """네이버 증시자금동향 JSON API(content 목록)에서 고객예탁금·신용잔고 최신값과 최근 10일 추이를 수집."""
     req = urllib.request.Request(
         DEPOSIT_API,
         headers={**HEADERS, "Referer": "https://stock.naver.com/market/stock/kr/deposit"},
@@ -74,26 +74,21 @@ def deposit_credit():
     with urllib.request.urlopen(req, timeout=15) as r:
         raw = json.load(r)
 
-    items = raw if isinstance(raw, list) else (
-        raw.get("items") or raw.get("result") or raw.get("data") or raw.get("list") or []
-    )
+    items = raw.get("content") if isinstance(raw, dict) else raw
     if not items or not isinstance(items[0], dict):
-        print("예탁금 API 응답 샘플:", str(raw)[:300])
+        print("예탁금 응답 샘플:", str(raw)[:300])
         raise RuntimeError("예탁금 목록 파싱 실패")
 
     history = []
     for it in items[:10]:
-        dt = _pick(it, ["baseDate", "bizdate", "tradedAt", "date", "stdDt", "basDt"])
-        dep = _to_int(_pick(it, ["customerDeposit", "deposit", "depositAmount", "custDeposit", "investorDeposit"]))
-        dep_chg = _to_int(_pick(it, ["customerDepositChange", "depositChange", "depositDiff", "custDepositChange"]))
-        cred = _to_int(_pick(it, ["creditBalance", "credit", "creditAmount", "marginLoan", "creditLoan"]))
-        cred_chg = _to_int(_pick(it, ["creditBalanceChange", "creditChange", "creditDiff", "creditLoanChange"]))
-        if dt and dep is not None and cred is not None:
-            ds = re.sub(r"[^0-9]", "", str(dt))
-            if len(ds) >= 8:
-                dt = f"{ds[:4]}-{ds[4:6]}-{ds[6:8]}"
+        ds = re.sub(r"[^0-9]", "", str(it.get("bizdate", "")))
+        dep = _to_int(it.get("customerDeposit"))
+        dep_chg = _to_int(it.get("customerDepositDiff"))
+        cred = _to_int(it.get("creditLoan"))
+        cred_chg = _to_int(it.get("creditLoanDiff"))
+        if len(ds) >= 8 and dep is not None and cred is not None:
             history.append({
-                "date": dt,
+                "date": f"{ds[:4]}-{ds[4:6]}-{ds[6:8]}",
                 "deposit": dep,
                 "deposit_chg": dep_chg,
                 "credit": cred,
@@ -101,7 +96,7 @@ def deposit_credit():
             })
 
     if not history:
-        print("예탁금 항목 키 확인:", list(items[0].keys()), str(items[0])[:300])
+        print("예탁금 항목 키 확인:", list(items[0].keys()))
         raise RuntimeError("예탁금 필드 매칭 실패")
 
     latest = history[0]
