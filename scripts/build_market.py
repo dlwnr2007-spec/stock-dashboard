@@ -1,4 +1,4 @@
-"""data/market/{kr,us}/latest.json + data/themes.json -> data/market.js (대시보드가 읽는 파일)."""
+"""data/market/{kr,us}/latest.json + data/themes.json -> data/market.js."""
 import json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -15,9 +15,7 @@ KEYWORD_KEY = "_keywords"
 
 def load(rel):
     f = ROOT / rel
-    if not f.exists():
-        return {}
-    return json.loads(f.read_text(encoding="utf-8"))
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
 
 
 def value_row(x):
@@ -35,8 +33,7 @@ def build_lookup(theme_map):
             continue
         for n in names:
             name_to_theme.setdefault(n, theme)
-    keywords = theme_map.get(KEYWORD_KEY, {})
-    return name_to_theme, keywords
+    return name_to_theme, theme_map.get(KEYWORD_KEY, {})
 
 
 def classify(stock, name_to_theme, keywords):
@@ -51,36 +48,43 @@ def classify(stock, name_to_theme, keywords):
     return UNMATCHED
 
 
-kr = load("data/market/kr/latest.json")
-us = load("data/market/us/latest.json")
-theme_map = load("data/themes.json")
-name_to_theme, keywords = build_lookup(theme_map)
+def main():
+    kr = load("data/market/kr/latest.json")
+    us = load("data/market/us/latest.json")
+    theme_map = load("data/themes.json")
+    name_to_theme, keywords = build_lookup(theme_map)
 
-groups = {t: [] for t in THEME_ORDER}
-for x in kr.get("up10", []):
-    groups.setdefault(classify(x, name_to_theme, keywords), []).append(x)
+    groups = {t: [] for t in THEME_ORDER}
+    for x in kr.get("up10", []):
+        groups.setdefault(classify(x, name_to_theme, keywords), []).append(x)
 
-themes = []
-for t in THEME_ORDER:
-    items = sorted(groups.get(t, []), key=lambda x: x["pct"], reverse=True)
-    themes.append({
-        "n": t,
-        "s": [{"n": x["name"], "pct": x["pct"], "u": x["upper"], "c": x["price"]} for x in items],
-    })
+    themes = []
+    for t in THEME_ORDER:
+        items = sorted(groups.get(t, []), key=lambda x: x["pct"], reverse=True)
+        themes.append({
+            "n": t,
+            "s": [{"n": x["name"], "pct": x["pct"], "u": x["upper"], "c": x["price"]} for x in items],
+        })
 
-market = {
-    "updated": f"KR {kr.get('date', '-')} 종가 · US {us.get('date', '-')} 종가",
-    "kr_index": kr.get("index", []),
-    "gl_index": us.get("gl_index", []),
-    "flow": kr.get("flow", {}),
-    "us_detail": us.get("detail", {}),
-    "rank": {
-        "value": [value_row(x) for x in kr.get("value", [])],
-        "limit": [limit_row(x) for x in kr.get("limit", [])],
-    },
-    "themes": themes,
-}
+    market = {
+        "updated": f"KR {kr.get('date', '-')} 종가 · US {us.get('date', '-')} 종가",
+        "kr_index": kr.get("index", []),
+        "gl_index": us.get("gl_index", []),
+        "flow": kr.get("flow", {}),
+        "rank": {
+            "value": [value_row(x) for x in kr.get("value", [])],
+            "limit": [limit_row(x) for x in kr.get("limit", [])],
+        },
+        "themes": themes,
+        "us_detail": us.get("detail", {}),
+    }
 
-text = "window.MARKET = " + json.dumps(market, ensure_ascii=False, indent=1) + ";\n"
-(ROOT / "data/market.js").write_text(text, encoding="utf-8")
-print("data/market.js 생성:", market["updated"], "테마 종목 수:", sum(len(t["s"]) for t in themes))
+    text = "window.MARKET = " + json.dumps(market, ensure_ascii=False, indent=1) + ";\n"
+    (ROOT / "data/market.js").write_text(text, encoding="utf-8")
+    print("data/market.js 생성:", market["updated"],
+          "테마 종목 수:", sum(len(t["s"]) for t in themes))
+
+
+if __name__ == "__main__":
+    main()
+
