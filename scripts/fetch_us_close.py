@@ -27,8 +27,8 @@ INDEX = [
     ("S&P 500", "^GSPC", {}),
     ("나스닥 종합", "^IXIC", {}),
     ("다우", "^DJI", {}),
-    ("미 10년 국채 금리", "^TNX", {"bp": True}),
     ("미 2년 국채 금리", "UST2Y", {"bp": True}),
+    ("미 10년 국채 금리", "^TNX", {"bp": True}),
     ("미 30년 국채 금리", "UST30Y", {"bp": True}),
     ("달러인덱스", "DX-Y.NYB", {}),
     ("WTI", "CL=F", {}),
@@ -96,7 +96,7 @@ def treasury_rows():
 
 
 def yield_quote(rows, key):
-    """금리 시리즈의 최신값과 전일값. chg는 %p 단위(화면에서 bp로 환산)."""
+    """금리 시리즈의 최신값과 전일 대비(%p). 화면에서 bp로 환산한다."""
     pts = [(d, v[key]) for d, v in rows if v.get(key) is not None]
     if len(pts) < 2:
         return None
@@ -226,4 +226,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
