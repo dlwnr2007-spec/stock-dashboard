@@ -83,14 +83,14 @@ window.MARKET = {
   "unit": "억원",
   "KOSPI": {
    "bizdate": "20261204",
-   "personal": -4166,
-   "foreign": -9797,
+   "personal": -4177,
+   "foreign": -9788,
    "institution": 4578
   },
   "KOSDAQ": {
    "bizdate": "20261204",
-   "personal": 3155,
-   "foreign": 1261,
+   "personal": 3157,
+   "foreign": 1258,
    "institution": -4335
   },
   "acc": {
@@ -100,8 +100,8 @@ window.MARKET = {
     "from": "2026-12-03",
     "to": "2026-12-04",
     "sum": {
-     "personal": -27715,
-     "foreign": 242,
+     "personal": -27724,
+     "foreign": 248,
      "institution": 8640
     }
    },
@@ -110,8 +110,8 @@ window.MARKET = {
     "from": "2026-12-03",
     "to": "2026-12-04",
     "sum": {
-     "personal": -27715,
-     "foreign": 242,
+     "personal": -27724,
+     "foreign": 248,
      "institution": 8640
     }
    }
@@ -122,51 +122,51 @@ window.MARKET = {
    [
     "SK하이닉스",
     "-",
-    1256000,
-    -6.06,
-    "74,374억"
+    1257000,
+    -5.98,
+    "74,387억"
    ],
    [
     "삼성전자",
     "-",
     189800,
     -5.57,
-    "50,498억"
+    "50,506억"
    ],
    [
     "삼성전자우",
     "-",
     157100,
     -4.73,
-    "10,048억"
+    "10,052억"
    ],
    [
     "엑스게이트",
     "-",
     32250,
     24.76,
-    "5,673억"
+    "5,675억"
    ],
    [
     "LG씨엔에스",
     "-",
-    84700,
-    -6.72,
-    "5,319억"
+    84600,
+    -6.83,
+    "5,320억"
    ],
    [
     "지니언스",
     "-",
-    55900,
-    12.82,
-    "3,298억"
+    55800,
+    12.61,
+    "3,300억"
    ],
    [
     "주성엔지니어링",
     "-",
-    156500,
-    -8.69,
-    "3,171억"
+    156700,
+    -8.58,
+    "3,172억"
    ],
    [
     "아이씨티케이",
@@ -178,15 +178,15 @@ window.MARKET = {
    [
     "두산에너빌리티",
     "-",
-    50200,
-    -8.23,
+    50100,
+    -8.41,
     "2,461억"
    ],
    [
     "하나에어로",
     "-",
-    8490,
-    8.85,
+    8450,
+    8.33,
     "2,429억"
    ],
    [
@@ -199,16 +199,16 @@ window.MARKET = {
    [
     "삼성E&A",
     "-",
-    66400,
-    1.07,
+    66500,
+    1.22,
     "1,999억"
    ],
    [
     "드림시큐리티",
     "-",
-    3635,
-    5.06,
-    "1,860억"
+    3630,
+    4.91,
+    "1,861억"
    ],
    [
     "SK텔레콤",
@@ -220,64 +220,64 @@ window.MARKET = {
    [
     "심텍",
     "-",
-    112400,
-    -9.72,
-    "1,616억"
+    112300,
+    -9.8,
+    "1,617억"
    ],
    [
     "에이엘로봇",
     "-",
-    14130,
-    -10.68,
-    "1,225억"
+    14150,
+    -10.56,
+    "1,226억"
    ],
    [
     "대한전선",
     "-",
-    21200,
-    -10.74,
+    21250,
+    -10.53,
     "1,168억"
    ],
    [
     "한컴위드",
     "-",
-    5890,
-    21.82,
-    "1,166억"
+    5900,
+    22.03,
+    "1,167억"
    ],
    [
     "동양고속",
     "-",
-    40500,
-    8.72,
+    40450,
+    8.59,
     "1,038억"
    ],
    [
     "케이씨에스",
     "-",
-    14030,
-    1.08,
+    14060,
+    1.3,
     "1,019억"
-   ],
-   [
-    "HPSP",
-    "-",
-    41550,
-    -7.67,
-    "986억"
    ],
    [
     "아톤",
     "-",
-    7340,
-    4.11,
-    "985억"
+    7320,
+    3.83,
+    "987억"
+   ],
+   [
+    "HPSP",
+    "-",
+    41500,
+    -7.78,
+    "987억"
    ],
    [
     "브이엠",
     "-",
-    41550,
-    6.13,
+    41650,
+    6.39,
     "959억"
    ],
    [
@@ -285,7 +285,7 @@ window.MARKET = {
     "-",
     3765,
     -2.84,
-    "952억"
+    "953억"
    ],
    [
     "한화솔루션",
@@ -299,20 +299,20 @@ window.MARKET = {
     "-",
     8420,
     29.94,
-    "905억"
+    "906억"
    ],
    [
     "엑시콘",
     "-",
-    65300,
-    4.65,
-    "886억"
+    65500,
+    4.97,
+    "887억"
    ],
    [
     "원익홀딩스",
     "-",
-    28000,
-    -10.69,
+    28050,
+    -10.53,
     "852억"
    ],
    [
@@ -331,6 +331,17 @@ window.MARKET = {
    ]
   ],
   "limit": [
+   [
+    "삼영에스앤씨",
+    "코스닥",
+    4940,
+    30.0,
+    504,
+    "",
+    "효성중공업·LS ELECTRIC 급등…수소에너지주 거래대금 1조원 돌파",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE16YnFVQ01VWjMzR2J6aFRrWmtBVURsV2JjR1R0TllTZEFHRlIwQkY5dk5Kd1pXMXFhNlBUcXRVVDYtNWYxMWU0RjgycUJtSkk2RUtDVTJfWHp3b21JcEJWSkNVNEFtZTZpT1NlSnd4Z2JFM3pXT2s40gF3QVVfeXFMTXpicVVDTVVaMzNHYnpoVGtaa0FVRGxXYmNHVHROWVNkQUdGUjBCRjl2Tkp3WlcxcWE2UFRxdFVUNi01ZjExZTRGODJxQm1KSTZFS0NVMl9YendvbUlwQlZKQ1U0QW1lNmlPU2VKd3hnYkUzeldPazg?oc=5",
+    ""
+   ],
    [
     "라닉스",
     "코스닥",
@@ -369,7 +380,7 @@ window.MARKET = {
     "코스닥",
     8420,
     29.94,
-    12035015,
+    12050192,
     "",
     "특징주, 한국정보인증-정보보안 테마 상승세에 4.57% ↑",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VSW43U1Fkc2NKeTBhZ1BmVWJFZVMtbGVSOU5RdmNpVFJEamdpTFJyUFVlelJoMnZXLURwa1FiOFNjZURJaWtvQ29VYTNESVRyclE?oc=5",
@@ -402,7 +413,7 @@ window.MARKET = {
     "코스피",
     50800,
     29.76,
-    87567,
+    87931,
     "",
     "부산산업, 23%대 급등…부산시 역대 최대 국비 확보에 수혜 기대",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xSmlsLWxBSTFyM2pRLWFQRmxGMmZnOEFwRHRnVEIyMHZTN1hUeURjWGZmazJmc0R0UXcyQW9DOHJqRnQ3c0JQLWxFcE9JWFdpVHFYcA?oc=5",
@@ -422,9 +433,9 @@ window.MARKET = {
    [
     "파워로직스",
     "코스닥",
-    3685,
-    29.75,
-    7850267,
+    3680,
+    29.58,
+    7854719,
     "상한가 미달 · 10%↑ 보충",
     "특징주, 파워로직스-초전도체 테마 상승세에 13.15% ↑",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxUTVhUzBxaXduMEJrZ1VvaER4MEVTQ2JVVF9oUHl2NWd1YVA3SFBwMXZwWXlpZm9scmZzRXhHWW8wa05HN3hrMjI5QVBtVFV0cFE?oc=5",
@@ -435,7 +446,7 @@ window.MARKET = {
     "코스닥",
     32250,
     24.76,
-    17724295,
+    17731368,
     "상한가 미달 · 10%↑ 보충",
     "엑스게이트·라닉스 줄줄이 상한가…양자보안주 '들썩'",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zUjdKS3Jab013NkhJeElzVDVTS0R6VldtWTlMeGFUODdzUVFiaXNJcnkzZGJxQ0dZeXRETkdsNlpldFZ0LVBUY1JHdnhnc2lfRWhXM29MN0g1QQ?oc=5",
@@ -446,7 +457,7 @@ window.MARKET = {
     "코스닥",
     10540,
     23.71,
-    5475631,
+    5508672,
     "상한가 미달 · 10%↑ 보충",
     "파수AI 18%대 급등 1만90원 마감",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rd21GODhSenV3WDRlV2pkTDVrbW43TDNYU1VYVUdhS3BFSXpTcWlXX3l6T1VxWVZUNWhYR25iU2lYU0ZJbldqU1djVTRGQ1VBbDdz?oc=5",
@@ -455,9 +466,9 @@ window.MARKET = {
    [
     "한컴위드",
     "코스닥",
-    5890,
-    21.82,
-    20652022,
+    5900,
+    22.03,
+    20670354,
     "상한가 미달 · 10%↑ 보충",
     "특징주, 한컴위드-양자암호/양자컴퓨팅 테마 상승세에 15.2% ↑",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14M040S0tOQzhSZGlrVEF1a3hxb0p6Y2FmYWQ1TGo1Qi1oOGg5TDVsQzZSVWRjY1dYSlBMMHYxWHc5Yk5sRmdVT3I1M2NMenlLRmc?oc=5",
@@ -466,9 +477,9 @@ window.MARKET = {
    [
     "한국전자인증",
     "코스닥",
-    4060,
-    19.76,
-    4042948,
+    4055,
+    19.62,
+    4111371,
     "상한가 미달 · 10%↑ 보충",
     "한국전자인증·이니텍까지 상승…블록체인 보안주에 돈 몰린다",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9leko4T19ueFBwdTNOWnQwYnNaeW0xbmN0Q2xBSmVpaXdBSXF1V3Fxb3h5b2tPb2ktMmZqQ0RGdUdJMTRXUFlGel9oVXhOVlRXWU9VRHNheC1GSnA0M3hpZ0U4R0pRQk9vcHFIci1TQmR4TkHSAXdBVV95cUxNNGh0T3lpcUgwVVpONnJJTFhXQTIzbjc5dkpFajdTY0dDVlBzVlloNS1PZ2Vpc2doVEdJMFhpRE1KcHB6TkhWM25tRkZESGM3WXdtSHkxR2l0MVlGWmwzUzBYRGFjWFZ4cEFLZ21aUDJvRU0yelpSYw?oc=5",
@@ -477,23 +488,12 @@ window.MARKET = {
    [
     "누리플랜",
     "코스닥",
-    1744,
-    18.24,
-    477624,
+    1740,
+    17.97,
+    477632,
     "상한가 미달 · 10%↑ 보충",
     "누리플랜 1661원…1~9월 영업이익 58억원",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QTmIxVXh1UHRXTUNxbVdwMnpraVVUVVhmblVZZ3FPV2EyOTE1X0JMNm1ldzV5V19mcjNZR3Q1dTNEd0tYR2E0QUpYWl9odXF6U3ctRTQ4ZTVLRHlaSDVvODB6SnZWeU9GQ21Ecmdn0gFyQVVfeXFMTUwwQzZFR0pQRXBsNW1WbmktWDVTcFlfMlFvWmFZYlR5MGdpekZmQnIzUWJDMjJvbUJTUUNtS0JWblNDMUtlR0dhdHRuOU16R05qdkNHZXpKVzlBbG9fRlRLNjRqMF8yQVhUTG5qQ05lcURn?oc=5",
-    ""
-   ],
-   [
-    "아이티센피엔에스",
-    "코스닥",
-    3615,
-    17.75,
-    4035116,
-    "상한가 미달 · 10%↑ 보충",
-    "아이티센피엔에스, 외국인 8일 연속 순매수행진... 주가 +27.91%",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BbHppTHEyT3NDQnE0OVBtV1hWTXFFaThzOXhQQXV6MHVNZktKeWtDRjV0bHJ6NkNzQmFZUTVTMGQtZzNHRDNEODdxdUlGMjJUeGpGSmlMZWJ6QlJK?oc=5",
     ""
    ]
   ]
@@ -504,8 +504,8 @@ window.MARKET = {
    "c": 8420,
    "pct": 29.94,
    "u": true,
-   "amt": "905억",
-   "vol": "1,204",
+   "amt": "906억",
+   "vol": "1,205",
    "m": "특징주, 한국정보인증-정보보안 테마 상승세에 4.57% ↑",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VSW43U1Fkc2NKeTBhZ1BmVWJFZVMtbGVSOU5RdmNpVFJEamdpTFJyUFVlelJoMnZXLURwa1FiOFNjZURJaWtvQ29VYTNESVRyclE?oc=5",
    "theme": ""
@@ -536,9 +536,9 @@ window.MARKET = {
     },
     {
      "n": "이엠앤아이",
-     "pct": 16.41,
+     "pct": 16.29,
      "u": false,
-     "c": 986
+     "c": 985
     },
     {
      "n": "엔피케이",
@@ -550,8 +550,14 @@ window.MARKET = {
   },
   {
    "n": "재료 미확인",
-   "tot": 26,
+   "tot": 27,
    "s": [
+    {
+     "n": "삼영에스앤씨",
+     "pct": 30.0,
+     "u": true,
+     "c": 4940
+    },
     {
      "n": "라닉스",
      "pct": 29.99,
@@ -575,12 +581,6 @@ window.MARKET = {
      "pct": 29.94,
      "u": true,
      "c": 8420
-    },
-    {
-     "n": "서울전자통신",
-     "pct": 29.76,
-     "u": true,
-     "c": 2520
     }
    ]
   }
