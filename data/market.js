@@ -70,9 +70,9 @@ window.MARKET = {
   },
   {
    "name": "WTI",
-   "val": "84.41",
-   "chg": -2.58,
-   "pct": -2.97,
+   "val": "84.47",
+   "chg": -2.52,
+   "pct": -2.9,
    "sym": "CL=F",
    "date": "12/3 종가",
    "stale": false,
@@ -1101,37 +1101,6 @@ window.MARKET = {
  "us_detail": {
   "index": [
    {
-<<<<<<< Updated upstream
-    "name": "미 10년 국채 금리",
-    "val": "5.07%",
-    "chg": 0.8,
-    "pct": null,
-    "bp": true,
-    "sym": "US10YT=RR",
-    "date": "12/2 종가",
-    "stale": false,
-    "bar_date": "2026-12-02"
-   },
-   {
-    "name": "달러인덱스",
-    "val": "104.93",
-    "chg": 0.1,
-    "pct": 0.09,
-    "sym": ".DXY",
-    "date": "12/2 종가",
-    "stale": false,
-    "bar_date": "2026-12-02"
-   },
-   {
-    "name": "WTI",
-    "val": "87.12",
-    "chg": 0.13,
-    "pct": 0.15,
-    "sym": "CLcv1",
-    "date": "12/2 종가",
-    "stale": false,
-    "bar_date": "2026-12-02"
-=======
     "name": "S&P 500",
     "val": "7,405.98",
     "chg": 4.72,
@@ -1184,9 +1153,9 @@ window.MARKET = {
    },
    {
     "name": "WTI",
-    "val": "84.41",
-    "chg": -2.58,
-    "pct": -2.97,
+    "val": "84.47",
+    "chg": -2.52,
+    "pct": -2.9,
     "sym": "CL=F",
     "date": "12/3 종가",
     "stale": false,
@@ -1194,9 +1163,9 @@ window.MARKET = {
    },
    {
     "name": "금",
-    "val": "3,754.00",
-    "chg": 74.5,
-    "pct": 2.02,
+    "val": "3,756.90",
+    "chg": 77.4,
+    "pct": 2.1,
     "sym": "GC=F",
     "date": "12/3 종가",
     "stale": false,
@@ -1214,9 +1183,9 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "52,757.87",
-    "chg": -6110.12,
-    "pct": -10.38,
+    "val": "52,706.15",
+    "chg": -6161.84,
+    "pct": -10.47,
     "sym": "BTC-USD",
     "date": "12/4 종가",
     "stale": true,
@@ -1231,56 +1200,10 @@ window.MARKET = {
     "date": "12/3 종가",
     "stale": false,
     "bar_date": "2026-12-03"
->>>>>>> Stashed changes
    }
   ],
   "m7": [
    {
-<<<<<<< Updated upstream
-    "name": "마이크로소프트",
-    "sym": "MSFT",
-    "price": "476.54",
-    "pct": 0.23,
-    "date": "12/2",
-    "stale": false,
-    "bar_date": "2026-12-02"
-   },
-   {
-    "name": "테슬라",
-    "sym": "TSLA",
-    "price": "424.59",
-    "pct": 0.03,
-    "date": "12/2",
-    "stale": false,
-    "bar_date": "2026-12-02"
-   },
-   {
-    "name": "아마존",
-    "sym": "AMZN",
-    "price": "262.47",
-    "pct": 0.0,
-    "date": "12/2",
-    "stale": false,
-    "bar_date": "2026-12-02"
-   },
-   {
-    "name": "애플",
-    "sym": "AAPL",
-    "price": "350.95",
-    "pct": -0.07,
-    "date": "12/2",
-    "stale": false,
-    "bar_date": "2026-12-02"
-   },
-   {
-    "name": "메타",
-    "sym": "META",
-    "price": "646.30",
-    "pct": -0.26,
-    "date": "12/2",
-    "stale": false,
-    "bar_date": "2026-12-02"
-=======
     "name": "테슬라",
     "sym": "TSLA",
     "price": "424.76",
@@ -1288,35 +1211,19 @@ window.MARKET = {
     "date": "12/3",
     "stale": false,
     "bar_date": "2026-12-03"
->>>>>>> Stashed changes
    },
    {
     "name": "알파벳",
     "sym": "GOOGL",
-<<<<<<< Updated upstream
-    "price": "291.63",
-    "pct": -2.78,
-    "date": "12/2",
-    "stale": false,
-    "bar_date": "2026-12-02"
-=======
     "price": "291.71",
     "pct": 0.03,
     "date": "12/3",
     "stale": false,
     "bar_date": "2026-12-03"
->>>>>>> Stashed changes
    },
    {
     "name": "엔비디아",
     "sym": "NVDA",
-<<<<<<< Updated upstream
-    "price": "151.72",
-    "pct": -3.0,
-    "date": "12/2",
-    "stale": false,
-    "bar_date": "2026-12-02"
-=======
     "price": "150.57",
     "pct": -0.76,
     "date": "12/3",
@@ -1358,30 +1265,11 @@ window.MARKET = {
     "date": "12/3",
     "stale": false,
     "bar_date": "2026-12-03"
->>>>>>> Stashed changes
    }
   ],
   "sectors": {
    "AI·반도체": [
     {
-<<<<<<< Updated upstream
-     "name": "브로드컴",
-     "sym": "AVGO",
-     "price": "340.36",
-     "pct": -0.44,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-    },
-    {
-     "name": "AMD",
-     "sym": "AMD",
-     "price": "457.75",
-     "pct": -1.28,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "name": "AMD",
      "sym": "AMD",
      "price": "490.43",
@@ -1389,18 +1277,10 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     },
     {
      "name": "마이크론",
      "sym": "MU",
-<<<<<<< Updated upstream
-     "price": "719.51",
-     "pct": -1.65,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "price": "761.10",
      "pct": 5.78,
      "date": "12/3",
@@ -1424,29 +1304,10 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     }
    ],
    "반도체소부장": [
     {
-<<<<<<< Updated upstream
-     "name": "ASML",
-     "sym": "ASML",
-     "price": "1,311.45",
-     "pct": -1.58,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-    },
-    {
-     "name": "램리서치",
-     "sym": "LRCX",
-     "price": "199.11",
-     "pct": -3.72,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "name": "램리서치",
      "sym": "LRCX",
      "price": "210.94",
@@ -1454,18 +1315,10 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     },
     {
      "name": "KLA",
      "sym": "KLAC",
-<<<<<<< Updated upstream
-     "price": "146.96",
-     "pct": -3.73,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "price": "154.29",
      "pct": 4.99,
      "date": "12/3",
@@ -1480,46 +1333,19 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     },
     {
      "name": "어플라이드머티리얼즈",
      "sym": "AMAT",
-<<<<<<< Updated upstream
-     "price": "331.23",
-     "pct": -4.15,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "price": "344.08",
      "pct": 3.88,
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     }
    ],
    "보안": [
     {
-<<<<<<< Updated upstream
-     "name": "크라우드스트라이크",
-     "sym": "CRWD",
-     "price": "239.25",
-     "pct": 2.7,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-    },
-    {
-     "name": "팔로알토",
-     "sym": "PANW",
-     "price": "404.58",
-     "pct": 1.76,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "name": "팔로알토",
      "sym": "PANW",
      "price": "461.91",
@@ -1536,37 +1362,19 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     },
     {
      "name": "포티넷",
      "sym": "FTNT",
-<<<<<<< Updated upstream
-     "price": "147.84",
-     "pct": 1.61,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "price": "164.58",
      "pct": 11.32,
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     }
    ],
    "로봇": [
     {
-<<<<<<< Updated upstream
-     "name": "시모보틱스",
-     "sym": "SYM",
-     "price": "42.54",
-     "pct": 2.6,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "name": "테라다인",
      "sym": "TER",
      "price": "254.92",
@@ -1583,27 +1391,10 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     },
     {
      "name": "인튜이티브서지컬",
      "sym": "ISRG",
-<<<<<<< Updated upstream
-     "price": "420.49",
-     "pct": 0.96,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-    },
-    {
-     "name": "테라다인",
-     "sym": "TER",
-     "price": "241.00",
-     "pct": -3.08,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "price": "419.00",
      "pct": -0.35,
      "date": "12/3",
@@ -1618,20 +1409,10 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     }
    ],
    "에너지(전력·원전·연료전지)": [
     {
-<<<<<<< Updated upstream
-     "name": "콘스텔레이션",
-     "sym": "CEG",
-     "price": "261.14",
-     "pct": 3.04,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "name": "뉴스케일",
      "sym": "SMR",
      "price": "3.91",
@@ -1675,20 +1456,10 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     }
    ],
    "우주": [
     {
-<<<<<<< Updated upstream
-     "name": "AST스페이스모바일",
-     "sym": "ASTS",
-     "price": "30.13",
-     "pct": 1.96,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "name": "버진갤럭틱",
      "sym": "SPCE",
      "price": "1.35",
@@ -1696,18 +1467,10 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     },
     {
      "name": "로켓랩",
      "sym": "RKLB",
-<<<<<<< Updated upstream
-     "price": "58.56",
-     "pct": 0.64,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "price": "60.13",
      "pct": 2.68,
      "date": "12/3",
@@ -1731,46 +1494,21 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     },
     {
      "name": "인튜이티브머신즈",
      "sym": "LUNR",
-<<<<<<< Updated upstream
-     "price": "11.27",
-     "pct": -1.31,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "price": "11.24",
      "pct": -0.27,
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     }
    ],
    "코인": [
     {
      "name": "라이엇 플랫폼",
      "sym": "RIOT",
-<<<<<<< Updated upstream
-     "price": "20.71",
-     "pct": 4.12,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-    },
-    {
-     "name": "마라 홀딩스",
-     "sym": "MARA",
-     "price": "6.39",
-     "pct": 3.57,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "price": "20.41",
      "pct": -1.45,
      "date": "12/3",
@@ -1780,8 +1518,8 @@ window.MARKET = {
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,610.24",
-     "pct": -2.11,
+     "price": "1,608.58",
+     "pct": -2.21,
      "date": "12/4",
      "stale": true,
      "bar_date": "2026-12-04"
@@ -1789,23 +1527,15 @@ window.MARKET = {
     {
      "name": "솔라나",
      "sym": "SOL-USD",
-     "price": "68.75",
-     "pct": -2.4,
+     "price": "68.79",
+     "pct": -2.35,
      "date": "12/4",
      "stale": true,
      "bar_date": "2026-12-04"
->>>>>>> Stashed changes
     },
     {
      "name": "로빈후드",
      "sym": "HOOD",
-<<<<<<< Updated upstream
-     "price": "75.42",
-     "pct": 2.15,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "price": "73.20",
      "pct": -2.94,
      "date": "12/3",
@@ -1820,54 +1550,28 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     },
     {
      "name": "코인베이스",
      "sym": "COIN",
-<<<<<<< Updated upstream
-     "price": "108.10",
-     "pct": -1.36,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "price": "97.38",
      "pct": -9.92,
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     },
     {
      "name": "마이크로스트래티지",
      "sym": "MSTR",
-<<<<<<< Updated upstream
-     "price": "83.97",
-     "pct": -1.66,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "price": "70.96",
      "pct": -15.49,
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     }
    ],
    "AI 소프트웨어": [
     {
-<<<<<<< Updated upstream
-     "name": "코어위브",
-     "sym": "CRWV",
-     "price": "52.11",
-     "pct": 2.12,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "name": "네비우스",
      "sym": "NBIS",
      "price": "114.85",
@@ -1893,33 +1597,15 @@ window.MARKET = {
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     },
     {
      "name": "팔란티어",
      "sym": "PLTR",
-<<<<<<< Updated upstream
-     "price": "183.84",
-     "pct": 1.82,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-    },
-    {
-     "name": "네비우스",
-     "sym": "NBIS",
-     "price": "102.32",
-     "pct": -1.27,
-     "date": "12/2",
-     "stale": false,
-     "bar_date": "2026-12-02"
-=======
      "price": "181.77",
      "pct": -1.13,
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
->>>>>>> Stashed changes
     }
    ]
   }
