@@ -141,10 +141,17 @@
   <div class="tbl-wrap" id="kr-earnings"></div>
 </section>
 
+ <!-- 5. 거시 유동성 -->
+<section>
+  <h2>⑤ 거시 유동성 <small>FRED 주간·일간 데이터 · 순유동성 = 연준 자산 − TGA − 역레포</small></h2>
+  <div id="macro-box"></div>
+</section>
+
 </main>
 
 <script src="data/market.js"></script>
 <script src="data/calendar.js"></script>
+<script src="data/macro.js"></script>
 <script src="data/news/latest.js"></script>
 <script>
 const MARKET = window.MARKET || {};
@@ -341,6 +348,57 @@ function renderKrEarnings() {
     </table>` : `<div class="sub">향후 60일 내 예정된 주요 국내 기업 실적 일정 없음 (미국 장 마감 수집 실행 후 갱신)</div>`;
 }
 renderKrEarnings();
+/* 5일·20일 수급 누적 (기존 수급 박스 아래에 추가) */
+function renderAccum() {
+  const box = document.getElementById("flow-box");
+  const acc = (MARKET.flow || {}).acc;
+  if (!box || !acc) return;
+  const fmt = v => v == null ? "-" : `<span class="${cls(v)}">${v > 0 ? "+" : ""}${v.toLocaleString()}억</span>`;
+  const col = (label, o) => {
+    if (!o || !o.days) return `<td class="l">${label}</td><td colspan="3" class="sub">누적 데이터 부족</td>`;
+    const partial = o.days < (label.startsWith("5") ? 5 : 20) ? ` <span class="sub">(${o.days}일 누적)</span>` : "";
+    return `<td class="l"><b>${label}</b>${partial}</td>
+      <td>${fmt(o.sum.personal)}</td><td>${fmt(o.sum.foreign)}</td><td>${fmt(o.sum.institution)}</td>`;
+  };
+  box.insertAdjacentHTML("beforeend", `
+    <h3 style="margin-top:16px;">투자자별 순매수 누적 <span>코스피+코스닥 · 단위 억원 · 가용 ${acc.available_days}일</span></h3>
+    <div class="tbl-wrap"><table>
+      <tr><th class="l">기간</th><th>개인</th><th>외국인</th><th>기관</th></tr>
+      <tr>${col("5일", acc.d5)}</tr>
+      <tr>${col("20일", acc.d20)}</tr>
+    </table></div>`);
+}
+
+function renderMacro() {
+  const box = document.getElementById("macro-box");
+  const M = window.MACRO;
+  if (!box) return;
+  if (!M) { box.innerHTML = `<div class="sub">거시 데이터 없음 (미국 장 마감 수집 실행 후 표시)</div>`; return; }
+  const cl = M.net_chg4w > 0 ? "up" : M.net_chg4w < 0 ? "down" : "flat";
+  const r = M.real10 || {};
+  const rc = r.chg1m > 0 ? "up" : r.chg1m < 0 ? "down" : "flat";
+  const rows = (M.net || []).slice().reverse().map(x => `<tr>
+      <td class="l">${x.date}</td><td>${x.net.toLocaleString()}</td>
+      <td>${x.walcl.toLocaleString()}</td><td>${x.tga.toLocaleString()}</td><td>${x.rrp.toLocaleString()}</td>
+    </tr>`).join("");
+  box.innerHTML = `
+    <div class="grid-idx" style="margin-bottom:10px;">
+      <div class="idx"><div class="name">순유동성 (십억달러)</div>
+        <div class="val">${M.net_latest.toLocaleString()}</div>
+        <div class="chg ${cl}">4주 ${M.net_chg4w > 0 ? "+" : ""}${M.net_chg4w} · ${M.net_trend}</div></div>
+      <div class="idx"><div class="name">미 10년 실질금리 (${r.date || "-"})</div>
+        <div class="val">${r.val != null ? r.val + "%" : "-"}</div>
+        <div class="chg ${rc}">1개월 ${r.chg1m > 0 ? "+" : ""}${r.chg1m ?? "-"}%p</div></div>
+    </div>
+    <div class="tbl-wrap"><table>
+      <tr><th class="l">기준일</th><th>순유동성</th><th>연준 자산</th><th>TGA</th><th>역레포</th></tr>
+      ${rows}
+    </table></div>
+    <p class="note">※ 단위 십억달러. 순유동성이 증가하면 시장에 돈이 풀리는 방향, 감소하면 흡수되는 방향으로 해석합니다. 실질금리 상승은 주식 밸류에이션에 부담입니다. ${M.updated || ""}</p>`;
+}
+renderAccum();
+renderMacro();
+ 
 </script>
 </body>
 </html>
