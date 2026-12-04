@@ -2,8 +2,7 @@
 모든 분류 규칙은 data/themes.json에서만 수정한다.
 분류 우선순위: 동전주 > 종목 사전(stocks) > 우선주 본주 > 종목명 키워드(keywords)
              > 최근 기사 리서치(news) > 재료 미확인
-기사 리서치로 분류된 종목은 실행 로그에 '[리서치]'로 찍히므로,
-맞으면 themes.json의 stocks에 옮겨 두면 다음부터 고정된다."""
+거래대금 1,000억↑ + 상승률 20%↑ 종목은 상승률 10%↑ 전체 목록에서 뽑아 market.big으로 내보낸다."""
 import concurrent.futures
 import json
 import pathlib
@@ -19,6 +18,9 @@ UNMATCHED = "재료 미확인"
 INVESTORS = ("personal", "foreign", "institution")
 PREF_RE = re.compile(r"^(.+?)\d*우[BC]?$")
 ASCII_RE = re.compile(r"^[A-Za-z0-9 .+\-]+$")
+BIG_MIN_AMOUNT = 1000 * 1e8   # 거래대금 1,000억 원 이상
+BIG_MIN_PCT = 20.0            # 상승률 20% 이상
+BIG_N = 10                    # 최대 표시 개수
 
 
 def load(rel):
@@ -115,6 +117,26 @@ def limit_row(x):
     return [x["name"], x["market"], x["price"], x["pct"], x["volume"], x.get("note", "")]
 
 
+def big_row(x):
+    return {
+        "n": x["name"],
+        "c": x["price"],
+        "pct": x["pct"],
+        "amt": f"{x['amount'] / 1e8:,.0f}억",
+        "u": x["upper"],
+    }
+
+
+def big_movers(up10):
+    """거래대금 1,000억↑ + 상승률 20%↑ 종목을 거래대금 큰 순으로 최대 10개."""
+    picked = [
+        x for x in up10
+        if x["pct"] >= BIG_MIN_PCT and x["amount"] >= BIG_MIN_AMOUNT
+    ]
+    picked.sort(key=lambda x: x["amount"], reverse=True)
+    return [big_row(x) for x in picked[:BIG_N]]
+
+
 def flow_accumulate():
     """저장된 국내 일별 파일에서 수급(코스피+코스닥 합)의 5일·20일 누적을 계산한다."""
     by_date = {}
@@ -202,6 +224,9 @@ def main():
     flow = kr.get("flow", {})
     flow["acc"] = flow_accumulate()
 
+    up10 = kr.get("up10", [])
+    big = big_movers(up10)
+
     market = {
         "updated": f"KR {kr.get('date', '-')} 종가 · US {us.get('date', '-')} 종가",
         "kr_index": kr.get("index", []),
@@ -211,6 +236,7 @@ def main():
             "value": [value_row(x) for x in kr.get("value", [])],
             "limit": [limit_row(x) for x in kr.get("limit", [])],
         },
+        "big": big,
         "themes": themes_out,
         "us_detail": us.get("detail", {}),
     }
@@ -219,13 +245,15 @@ def main():
     (ROOT / "data/market.js").write_text(text, encoding="utf-8")
     print(
         f"data/market.js 생성: {market['updated']} | "
-        f"상승 종목 {len(kr.get('up10', []))} | 사전·키워드 분류 {len(kr.get('up10', [])) - len(pending)} | "
+        f"상승 종목 {len(up10)} | 사전·키워드 분류 {len(up10) - len(pending)} | "
         f"리서치 분류 {researched}/{len(pending)} | "
+        f"1,000억↑·20%↑ {len(big)}종목 | "
         f"수급 누적 가용 {flow['acc']['available_days']}일"
     )
 
 
 if __name__ == "__main__":
     main()
+
 
 
