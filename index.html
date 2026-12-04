@@ -12,7 +12,17 @@
   header .meta { font-size: 12px; color: #aab3c5; margin-top: 2px; }
   .us-btn { display: inline-block; padding: 8px 14px; background: #2f3b52; color: #fff; border-radius: 8px; text-decoration: none; font-size: 13px; font-weight: 600; }
   .us-btn:hover { background: #3f4e6b; }
-  main { max-width: 1280px; margin: 0 auto; padding: 20px; display: grid; gap: 20px; }
+
+  /* 메인 탭 바 */
+  .main-nav { background: #fff; border-bottom: 1px solid #e3e7ef; position: sticky; top: 0; z-index: 10; }
+  .main-nav-inner { max-width: 1280px; margin: 0 auto; padding: 0 20px; display: flex; gap: 6px; overflow-x: auto; }
+  .main-tab { border: none; background: transparent; padding: 13px 18px; font-size: 14px; font-weight: 600; color: #667085; cursor: pointer; border-bottom: 2.5px solid transparent; white-space: nowrap; }
+  .main-tab:hover { color: #1d2330; }
+  .main-tab.on { color: #1d2330; border-bottom-color: #1d2330; }
+  .tab-panel { display: none; gap: 20px; }
+  .tab-panel.on { display: grid; }
+
+  main { max-width: 1280px; margin: 0 auto; padding: 20px; }
   section { background: #fff; border-radius: 12px; padding: 18px 20px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
   section > h2 { font-size: 16px; margin-bottom: 14px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
   section > h2 small { font-size: 12px; color: #7a8294; font-weight: 400; }
@@ -25,6 +35,15 @@
   .idx .val { font-size: 20px; font-weight: 700; margin: 2px 0; }
   .idx .chg { font-size: 13px; font-weight: 600; }
   .idx .date { font-size: 11px; color: #9aa1b2; margin-top: 2px; }
+
+  /* 거래대금 1,000억 이상 TOP 5 */
+  .grid-top5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .top5-card { border: 1px solid #e3e7ef; border-radius: 10px; padding: 12px 14px; background: #fafbfc; display: flex; flex-direction: column; gap: 4px; }
+  .top5-card .badge { font-size: 11px; font-weight: 700; color: #3b4dbf; background: #eef2ff; padding: 1px 7px; border-radius: 999px; align-self: flex-start; }
+  .top5-card .nm { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .top5-card .amt { font-size: 16px; font-weight: 700; color: #1d2330; }
+  .top5-card .meta-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 12.5px; margin-top: 2px; }
+
   .group-label { font-size: 12px; color: #667085; margin: 14px 0 6px; font-weight: 600; }
   .group-label:first-of-type { margin-top: 0; }
   .flow-box { margin: 14px 0; background: #fafbfc; border: 1px solid #e3e7ef; border-radius: 10px; padding: 14px 16px; }
@@ -66,7 +85,9 @@
   .th-card li { display: flex; justify-content: space-between; padding: 3px 0; border-top: 1px dashed #eef0f5; gap: 6px; }
   .th-card li:first-child { border-top: none; }
   .th-card .empty { color: #9aa1b2; font-size: 12px; }
+  @media (max-width: 960px) { .grid-top5 { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 800px) { .two { grid-template-columns: 1fr; } header h1 { font-size: 17px; } }
+  @media (max-width: 520px) { .grid-top5 { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -78,74 +99,97 @@
   <a class="us-btn" href="us.html">🇺🇸 미국 시장 보기 →</a>
 </header>
 
+<nav class="main-nav">
+  <div class="main-nav-inner">
+    <button class="main-tab on" data-panel="kr">🇰🇷 국내 시장</button>
+    <button class="main-tab" data-panel="info">📰 뉴스 · 경제지표 · 거시</button>
+  </div>
+</nav>
+
 <main>
 
-<!-- 1. 주요 지수 + 수급·예탁금·신용잔고 -->
-<section>
-  <h2>① 주요 지수 <small id="idx-sub">최근 장 마감 종가 기준</small></h2>
-  <div class="group-label">국내</div>
-  <div class="grid-idx" id="idx-kr"></div>
+<!-- ==================== 탭 1: 국내 시장 ==================== -->
+<div class="tab-panel on" id="panel-kr">
 
-  <div class="flow-box" id="flow-box"></div>
+  <!-- 주요 지수 + 수급·예탁금·신용잔고·수급누적 -->
+  <section>
+    <h2>① 주요 지수 · 수급 <small id="idx-sub">최근 장 마감 종가 기준</small></h2>
+    <div class="group-label">국내</div>
+    <div class="grid-idx" id="idx-kr"></div>
 
-  <div class="group-label">해외 · 원자재 · 금리 · 환율</div>
-  <div class="grid-idx" id="idx-gl"></div>
-</section>
+    <div class="flow-box" id="flow-box"></div>
 
-<!-- 종목 순위 -->
-<section>
-  <h2>종목 순위 <small>최근 종가 기준 · ETF/ETN 제외</small></h2>
-  <div class="tabs">
-    <button class="tab on" data-tab="value">거래대금 상위</button>
-    <button class="tab" data-tab="limit">상한가 도달 순위</button>
-  </div>
-  <div class="tbl-wrap"><table id="rank-table"></table></div>
-  <p class="note">※ 거래대금 상위는 ETF·ETN을 제외한 개별 종목 30개, 상한가 순위는 상한가 종목(+부족분 10%↑ 보충) 최대 15개 기준입니다.</p>
-</section>
+    <div class="group-label">해외 · 원자재 · 금리 · 환율</div>
+    <div class="grid-idx" id="idx-gl"></div>
+  </section>
 
-<!-- 종목 테마 -->
-<section>
-  <h2>종목 테마 <small>상한가 + 상승률 10% 이상 · 테마당 상위 5종목</small></h2>
-  <div class="grid-theme" id="theme-grid"></div>
-  <p class="note">※ 사전 분류 + 우선주 자동 매칭 + 미분류 종목은 최근 특징주 기사(📰) 리서치로 자동 분류됩니다. 동전주는 주가 1,000원 미만 기준입니다.</p>
-</section>
+  <!-- 거래대금 1,000억 이상 TOP 5 -->
+  <section>
+    <h2>② 거래대금 1,000억 이상 TOP 5 <small>ETF·ETN 제외 · 당일 자금 집중 주도주</small></h2>
+    <div class="grid-top5" id="top5-1000"></div>
+  </section>
 
-<!-- 2. 뉴스 -->
-<section>
-  <h2>② 경제 뉴스 <small>주요 헤드라인 · 기사 원문은 링크 참고</small></h2>
-  <div class="ticker"><b>속보</b><span id="ticker-text"></span></div>
-  <div class="two">
-    <div class="news-col" id="news-kr"></div>
-    <div class="news-col" id="news-gl"></div>
-  </div>
-  <div class="news-col" style="margin-top:20px" id="news-ec"></div>
-</section>
+  <!-- 종목 순위 -->
+  <section>
+    <h2>③ 종목 순위 <small>최근 종가 기준 · ETF/ETN 제외</small></h2>
+    <div class="tabs">
+      <button class="tab on" data-tab="value">거래대금 상위</button>
+      <button class="tab" data-tab="limit">상한가 도달 순위</button>
+    </div>
+    <div class="tbl-wrap"><table id="rank-table"></table></div>
+    <p class="note">※ 거래대금 상위는 ETF·ETN을 제외한 개별 종목 30개, 상한가 순위는 상한가 종목(+부족분 10%↑ 보충) 최대 15개 기준입니다.</p>
+  </section>
 
-<!-- 3. 경제 일정 -->
-<section>
-  <h2>③ 주요 경제 일정 <small id="cal-sub">한국시간(KST)</small></h2>
-  <div class="tabs" id="chips">
-    <button class="chip on" data-cat="all">전체</button>
-    <button class="chip" data-cat="물가">물가(CPI·PPI·PCE)</button>
-    <button class="chip" data-cat="금리">금리(FOMC·금통위·ECB)</button>
-    <button class="chip" data-cat="고용">고용</button>
-    <button class="chip" data-cat="기타">기타</button>
-  </div>
-  <div class="tbl-wrap"><table id="cal-table"></table></div>
-  <p class="note">※ 발표 시각은 한국시간(KST) 기준입니다. 일부 날짜는 기관 사정에 따라 바뀔 수 있으니 발표 직전 공식 일정을 확인하세요.</p>
-</section>
+  <!-- 종목 테마 -->
+  <section>
+    <h2>④ 종목 테마 <small>상한가 + 상승률 10% 이상 · 테마당 상위 5종목</small></h2>
+    <div class="grid-theme" id="theme-grid"></div>
+    <p class="note">※ 사전 분류 + 우선주 자동 매칭 + 미분류 종목은 최근 특징주 기사(📰) 리서치로 자동 분류됩니다. 동전주는 주가 1,000원 미만 기준입니다.</p>
+  </section>
 
-<!-- 4. 국내 기업 실적발표 일정 -->
-<section>
-  <h2>④ 국내 주요 기업 실적발표 일정 <small>향후 60일 · 추정일 포함 (확정일은 KIND·IR 확인)</small></h2>
-  <div class="tbl-wrap" id="kr-earnings"></div>
-</section>
+  <!-- 국내 기업 실적발표 일정 -->
+  <section>
+    <h2>⑤ 국내 주요 기업 실적발표 일정 <small>향후 60일 · 추정일 포함 (확정일은 KIND·IR 확인)</small></h2>
+    <div class="tbl-wrap" id="kr-earnings"></div>
+  </section>
 
- <!-- 5. 거시 유동성 -->
-<section>
-  <h2>⑤ 거시 유동성 <small>FRED 주간·일간 데이터 · 순유동성 = 연준 자산 − TGA − 역레포</small></h2>
-  <div id="macro-box"></div>
-</section>
+</div>
+
+<!-- ==================== 탭 2: 뉴스 · 경제지표 · 거시 ==================== -->
+<div class="tab-panel" id="panel-info">
+
+  <!-- 거시 유동성 -->
+  <section>
+    <h2>① 거시 유동성 <small>FRED 주간·일간 데이터 · 순유동성 = 연준 자산 − TGA − 역레포</small></h2>
+    <div id="macro-box"></div>
+  </section>
+
+  <!-- 주요 경제 일정 -->
+  <section>
+    <h2>② 주요 경제 일정 <small id="cal-sub">한국시간(KST)</small></h2>
+    <div class="tabs" id="chips">
+      <button class="chip on" data-cat="all">전체</button>
+      <button class="chip" data-cat="물가">물가(CPI·PPI·PCE)</button>
+      <button class="chip" data-cat="금리">금리(FOMC·금통위·ECB)</button>
+      <button class="chip" data-cat="고용">고용</button>
+      <button class="chip" data-cat="기타">기타</button>
+    </div>
+    <div class="tbl-wrap"><table id="cal-table"></table></div>
+    <p class="note">※ 발표 시각은 한국시간(KST) 기준입니다. 일부 날짜는 기관 사정에 따라 바뀔 수 있으니 발표 직전 공식 일정을 확인하세요.</p>
+  </section>
+
+  <!-- 경제 뉴스 -->
+  <section>
+    <h2>③ 경제 뉴스 <small>주요 헤드라인 · 기사 원문은 링크 참고</small></h2>
+    <div class="ticker"><b>속보</b><span id="ticker-text"></span></div>
+    <div class="two">
+      <div class="news-col" id="news-kr"></div>
+      <div class="news-col" id="news-gl"></div>
+    </div>
+    <div class="news-col" style="margin-top:20px" id="news-ec"></div>
+  </section>
+
+</div>
 
 </main>
 
@@ -169,7 +213,16 @@ if (MARKET.updated) {
   document.getElementById("idx-sub").textContent = MARKET.updated;
 }
 
-/* 1. 주요 지수 */
+/* 메인 탭 전환 */
+function switchPanel(name) {
+  document.querySelectorAll(".main-tab").forEach(b => b.classList.toggle("on", b.dataset.panel === name));
+  document.querySelectorAll(".tab-panel").forEach(p => p.classList.toggle("on", p.id === "panel-" + name));
+  if (location.hash !== "#" + name) history.replaceState(null, "", "#" + name);
+}
+document.querySelectorAll(".main-tab").forEach(b => b.addEventListener("click", () => switchPanel(b.dataset.panel)));
+if (location.hash === "#info") switchPanel("info");
+
+/* 주요 지수 */
 function idxCard(x) {
   const chgTxt = x.chg === null || x.chg === undefined ? "" :
     (x.bp ? `${sign(x.chg)} ${Math.abs(x.chg)}bp` : `${sign(x.chg)} ${Math.abs(x.chg).toLocaleString()}`);
@@ -181,7 +234,7 @@ function idxCard(x) {
 document.getElementById("idx-kr").innerHTML = KR_INDEX.map(idxCard).join("");
 document.getElementById("idx-gl").innerHTML = GL_INDEX.map(idxCard).join("");
 
-/* 수급 + 예탁금·신용잔고 추이 */
+/* 수급 + 예탁금·신용잔고 추이 + 5일·20일 누적 */
 function renderFlow() {
   const box = document.getElementById("flow-box");
   const f = MARKET.flow;
@@ -204,6 +257,23 @@ function renderFlow() {
       <div class="tbl-wrap"><table>
         <tr><th class="l">구분</th><th>코스피</th><th>코스닥</th></tr>
         ${row("개인", "personal")}${row("외국인", "foreign")}${row("기관", "institution")}
+      </table></div>`;
+  }
+
+  const acc = f && f.acc;
+  if (acc) {
+    const col = (label, o) => {
+      if (!o || !o.days) return `<td class="l">${label}</td><td colspan="3" class="sub">누적 데이터 부족</td>`;
+      const partial = o.days < (label.startsWith("5") ? 5 : 20) ? ` <span class="sub">(${o.days}일 누적)</span>` : "";
+      return `<td class="l"><b>${label}</b>${partial}</td>
+        <td>${fmtChg(o.sum.personal)}</td><td>${fmtChg(o.sum.foreign)}</td><td>${fmtChg(o.sum.institution)}</td>`;
+    };
+    html += `
+      <h3 style="margin-top:16px;">투자자별 순매수 누적 <span>코스피+코스닥 · 단위 억원 · 가용 ${acc.available_days}일</span></h3>
+      <div class="tbl-wrap"><table>
+        <tr><th class="l">기간</th><th>개인</th><th>외국인</th><th>기관</th></tr>
+        <tr>${col("5일", acc.d5)}</tr>
+        <tr>${col("20일", acc.d20)}</tr>
       </table></div>`;
   }
 
@@ -240,6 +310,31 @@ function renderFlow() {
   box.innerHTML = html;
 }
 renderFlow();
+
+/* 거래대금 1,000억 이상 TOP 5 */
+function renderTop5Over1000() {
+  const box = document.getElementById("top5-1000");
+  const list = (RANK.value || []).filter(r => {
+    const amt = Number(String(r[4] || "").replace(/[^0-9.]/g, ""));
+    return amt >= 1000;
+  }).slice(0, 5);
+
+  if (!list.length) {
+    box.innerHTML = `<div class="sub" style="grid-column:1/-1;">거래대금 1,000억 원 이상 종목 없음</div>`;
+    return;
+  }
+  box.innerHTML = list.map((r, i) => `
+    <div class="top5-card">
+      <span class="badge">TOP ${i + 1}</span>
+      <div class="nm">${r[0]}</div>
+      <div class="amt">${r[4]}</div>
+      <div class="meta-row">
+        <span class="sub">${r[2].toLocaleString()}원</span>
+        <b class="${cls(r[3])}">${r[3] > 0 ? "+" : ""}${r[3].toFixed(2)}%</b>
+      </div>
+    </div>`).join("");
+}
+renderTop5Over1000();
 
 /* 종목 순위 */
 function renderRank(tab) {
@@ -278,7 +373,7 @@ function renderTheme() {
 }
 renderTheme();
 
-/* 2. 경제 뉴스 + 속보 */
+/* 경제 뉴스 + 속보 */
 function newsList(list) {
   return (list || []).map(n => `<div class="news-item"><span class="tag ${n.tag.includes('증시') || n.tag === '반도체' ? 'red' : ''}">${n.tag}</span>
     <a href="${n.url}" target="_blank" rel="noopener">${n.t}</a>
@@ -295,7 +390,7 @@ document.getElementById("news-ec").innerHTML = `<h3>경제지표 · 금리 · �
     : "최근 2시간 내 속보 없음";
 })();
 
-/* 3. 주요 경제 일정 (오늘 KST 기준 자동 D-day) */
+/* 주요 경제 일정 (오늘 KST 기준 자동 D-day) */
 const nowKst = new Date(Date.now() + 9 * 3600 * 1000);
 const todayStr = nowKst.toISOString().slice(0, 10);
 const TODAY = new Date(todayStr + "T00:00:00+09:00");
@@ -329,7 +424,7 @@ document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () =
 }));
 renderCal();
 
-/* 4. 국내 주요 기업 실적발표 일정 */
+/* 국내 주요 기업 실적발표 일정 */
 function renderKrEarnings() {
   const box = document.getElementById("kr-earnings");
   const list = window.EARNINGS_KR || [];
@@ -348,27 +443,8 @@ function renderKrEarnings() {
     </table>` : `<div class="sub">향후 60일 내 예정된 주요 국내 기업 실적 일정 없음 (미국 장 마감 수집 실행 후 갱신)</div>`;
 }
 renderKrEarnings();
-/* 5일·20일 수급 누적 (기존 수급 박스 아래에 추가) */
-function renderAccum() {
-  const box = document.getElementById("flow-box");
-  const acc = (MARKET.flow || {}).acc;
-  if (!box || !acc) return;
-  const fmt = v => v == null ? "-" : `<span class="${cls(v)}">${v > 0 ? "+" : ""}${v.toLocaleString()}억</span>`;
-  const col = (label, o) => {
-    if (!o || !o.days) return `<td class="l">${label}</td><td colspan="3" class="sub">누적 데이터 부족</td>`;
-    const partial = o.days < (label.startsWith("5") ? 5 : 20) ? ` <span class="sub">(${o.days}일 누적)</span>` : "";
-    return `<td class="l"><b>${label}</b>${partial}</td>
-      <td>${fmt(o.sum.personal)}</td><td>${fmt(o.sum.foreign)}</td><td>${fmt(o.sum.institution)}</td>`;
-  };
-  box.insertAdjacentHTML("beforeend", `
-    <h3 style="margin-top:16px;">투자자별 순매수 누적 <span>코스피+코스닥 · 단위 억원 · 가용 ${acc.available_days}일</span></h3>
-    <div class="tbl-wrap"><table>
-      <tr><th class="l">기간</th><th>개인</th><th>외국인</th><th>기관</th></tr>
-      <tr>${col("5일", acc.d5)}</tr>
-      <tr>${col("20일", acc.d20)}</tr>
-    </table></div>`);
-}
 
+/* 거시 유동성 */
 function renderMacro() {
   const box = document.getElementById("macro-box");
   const M = window.MACRO;
@@ -396,10 +472,7 @@ function renderMacro() {
     </table></div>
     <p class="note">※ 단위 십억달러. 순유동성이 증가하면 시장에 돈이 풀리는 방향, 감소하면 흡수되는 방향으로 해석합니다. 실질금리 상승은 주식 밸류에이션에 부담입니다. ${M.updated || ""}</p>`;
 }
-renderAccum();
 renderMacro();
- 
 </script>
 </body>
 </html>
-
