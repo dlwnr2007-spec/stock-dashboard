@@ -3,6 +3,20 @@ window.NEWS = {
  "label": "12/4 장전뉴스",
  "kr": [
   {
+   "t": "두나무 창업자 사표 부른 코인 규제…유례없는 지분 제한 '후폭풍'",
+   "d": "12/04 14:52",
+   "s": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94T0lscFhyUHZlMjhtVk9teEpDemcyQ0NYU3Zyd2cwRTBidFNsUUV3Q0JBUExjX2dWVGhlTUd0YVJMRV9HMDFBem5QMElza1ZkaHc1NEpBTC1XSDFCZk9CejA5aw?oc=5",
+   "tag": "정책"
+  },
+  {
+   "t": "코스피 7거래일째 오르며 장중 5,600선 탈환…코스닥은 약세",
+   "d": "12/04 14:45",
+   "s": "공감신문",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EbXZpS0xGM2xxeXBELThTdW9sejdRa2lsZ1BzSUp2dWtXZHRLTEdfdFZoQnV5SHlXbjE3c1p6bGdQcVMxUjFxTV80SWlHMGYyclo5ZnRyV2wwdDJhQXU0TDV6TFNfUGtz?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "[이슈체크] 금융위 사무처장에 ‘정책통’ 전요섭…연말 인사 물꼬 트나",
    "d": "12/04 14:22",
    "s": "조세금융신문",
@@ -31,13 +45,6 @@ window.NEWS = {
    "tag": "정책"
   },
   {
-   "t": "코스피 7거래일째 오르며 장중 5,600선 탈환…코스닥은 약세",
-   "d": "12/04 12:22",
-   "s": "공감신문",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EbXZpS0xGM2xxeXBELThTdW9sejdRa2lsZ1BzSUp2dWtXZHRLTEdfdFZoQnV5SHlXbjE3c1p6bGdQcVMxUjFxTV80SWlHMGYyclo5ZnRyV2wwdDJhQXU0TDV6TFNfUGtz?oc=5",
-   "tag": "반도체"
-  },
-  {
    "t": "코스피, 외국인 매수에 5,600선 안착…삼성전자·SK하이닉스 강세",
    "d": "12/04 12:08",
    "s": "데이터투자",
@@ -49,13 +56,6 @@ window.NEWS = {
    "d": "12/04 11:22",
    "s": "머니터링",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHVU1hTERUcDlRQ2NVQnVPdWtjYnNqcC04Y2lkMUlWeTlRcnNKUzNUcFJEcTFpM00xLUw1SVl0WnI3UXJTSDJEYkpzd2N5Zw?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "반도체 대장 두고 엇갈린 투심…SK하이닉스 담고 삼성전자 팔았다 [주식 초고수는 지금]",
-   "d": "12/04 11:11",
-   "s": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WTkM4NUQ4Z1lRTC1hNUM0UURsMDhRX0dqYUpUZ293X09hUDVXQlZrQUVLTXl4V1FoRWN0OURCWDh1U1prdmpRNW9SOXR1a3kwOFE?oc=5",
    "tag": "반도체"
   }
  ],
@@ -80,13 +80,6 @@ window.NEWS = {
    "s": "nbn 시사경제",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTDlSSWN5Y1o4YmNnVHJ6TDJYRU5pbXdwZnlyamxUOE5YWktQbWdCM1ZBdHRHeXBlUkpVNko5b2RYSi1oT2tkMnYxcnRQck5XOVh3aGgyQ09pVG5Dc2JLbEZMM1BMemMxeXc?oc=5",
    "tag": "미국 증시"
-  },
-  {
-   "t": "엔비디아, 美 의회 수출통제 추궁에 이틀째 하락…반도체 업종 상승세와 엇갈려",
-   "d": "12/04 09:18",
-   "s": "제민일보",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SWpxalJXdUhzRV9fRWdjV29hbTZQV0c2VmJmMkROWlZtQXRFQWwyQVhRV2F5SnhTOUIzNmNzX3pYRS0tQ3lic1ppakdrTUxfU1dXV2FhVDZRdkVWYjBDVnJSOVl5TVU?oc=5",
-   "tag": "AI·반도체"
   },
   {
    "t": "[뉴욕 인사이트] 미 증시 혼조 마감…반도체·사이버보안주 급등 속 비트코인 9% 급락 (영상)",
@@ -115,6 +108,13 @@ window.NEWS = {
    "s": "https://www.theconnectmoney.com/",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfbDAyam52bkktWkpzWWhQVGtObDU4Yi11U0p0SC1XemdBdXBDYVUxc0pmYUQ0OTZnQzFaYTVRYXQwTDZlcVpfcUZYbVVLVWd2QVkzRWRlb1hoUlpqbmJEOA?oc=5",
    "tag": "미국 증시"
+  },
+  {
+   "t": "[모닝 경제 브리핑] 뉴욕증시, 엔비디아 청문회 · 비트코인 급락 딛고 혼조 마감… 양자컴퓨팅 · 보안 · 반도체 ‘폭등’",
+   "d": "12/04 08:06",
+   "s": "프리진경제",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yUG5GZjlVMWFaYnIzeEtGMXMxOWhyLTFWaGpYWlU4RHM0N1FqWUZISjBkV0VSQ3M1M2JQQzk1bHF0b0I5ZDZaTnc4VkJhX2dmX2pZV0ZzUi1IaW4zbXJnVzVxOWJvMjFwSEpvcA?oc=5",
+   "tag": "미국 증시"
   }
  ],
  "ec": [
@@ -140,13 +140,6 @@ window.NEWS = {
    "tag": "금리·환율"
   },
   {
-   "t": "신한증권 \"코스피 반등 지속 또는 끝날지는 6,000선 회복 여부에 달려\"",
-   "d": "12/03 08:34",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50dzFGTUpFSWhUaU9BZElxU0k5YWUzLUE0cGxvd0tTRUpSVWpXUTFoazZIS08xOGx3OThKUmZadUIycU1UQkJjUURxbU82QWtvbWdHNDBEMDhnQnRWMVBmddIBYEFVX3lxTE50dzFGTUpFSWhUaU9BZElxU0k5YWUzLUE0cGxvd0tTRUpSVWpXUTFoazZIS08xOGx3OThKUmZadUIycU1UQkJjUURxbU82QWtvbWdHNDBEMDhnQnRWMVBmdQ?oc=5",
-   "tag": "일정"
-  },
-  {
    "t": "[매일 금리·환율 브리핑] 12월 1일, 콜금리(1일) 금리 상승",
    "d": "12/01 22:38",
    "s": "데일리팝",
@@ -161,17 +154,24 @@ window.NEWS = {
    "tag": "경제지표"
   },
   {
-   "t": "반등 이어갈까…12월 첫 주 증시 가를 4대 이벤트, 한국 시간으로 총정리",
-   "d": "11/30 11:23",
-   "s": "Investing.com 한국어",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WOVN6elJYUEtGa1hzT1BWTDNyZEd0WkFEeHp0RzZtT1p0VkptYjJqOTlJeVVYc3lRVjYwbjFoVEo0SUJWRDYwZWpzMWo2aGRfVWV5REVucTc4c1kxdW5rN2l2WGtoeUZ3OVdmZDJuUXc?oc=5",
-   "tag": "일정"
-  },
-  {
    "t": "[미리보기] 12월 1주차 금융시장 전망",
    "d": "11/30 11:00",
    "s": "KB Think",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ISFdfT0ZFYWUtaUpmZi1iYXJxX1pYbVZJa29DQTk0WC1XTGQzR19BdWZTZ3dMUjREZjNtWG1jeXRBLWFCWVF1Q3IxRmljdDhSWV9SemRHY0FvaV9qM25lRURoM1E0NmVVQ3RDcA?oc=5",
+   "tag": "경제지표"
+  },
+  {
+   "t": "한국은행의 강한 성장 전망, 원화에도 강세 영향",
+   "d": "11/30 09:04",
+   "s": "KB Think",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VRUNMU0Q5eWQ1TzY2bGRZN2NGWXptLW9DQW9xSWVyd3Z2V0RLajFfV3RzWjdwOWlORlBGLWI3NmptdURzODZSRUxWa2IzSnJqZUdSdEF6N1BFRzRaaDhoOS1B?oc=5",
+   "tag": "금리·환율"
+  },
+  {
+   "t": "미국 고용 견조하나, 물가가 문제[오대정의 경제지표 읽기]",
+   "d": "11/18 17:00",
+   "s": "한경매거진",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uaW41RHZSalpxR0dCN240SHJlaFhzSjEyTEJZaFh5SlBqYjE0eHRRc18zU1N1a0lyLXdRS1Q5YjZzY2NCaU4wMlR5NVhmUHNTNjBPNnExZnRyYnpfRWVKQ1F5bGQwRURCX2RrZQ?oc=5",
    "tag": "경제지표"
   }
  ],
@@ -184,13 +184,6 @@ window.NEWS = {
    "tag": "소비재·유통"
   },
   {
-   "t": "화학·소재 산업 38년 외길··· 백종훈 금호석유화학 대표, 국제상 수상자로",
-   "d": "12/04 10:23",
-   "s": "그린포스트코리아",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15Z2VrU1VRd0pEZjUyRXFMV0lRNFlzLXh0SzhIQThWR1A3OFZicHBzek1yZDZ2Vjkyc3BxTF8wcHU2bzFyT1NGTjkxeEFzMlBITXBfU2VfMDVhM2h1MDk1TXpBZEdSUTctSGJSd0JLS2V3dGVXZ0HSAXpBVV95cUxNTmpraDBFSlRSeUFzNUkzSzhkS3hRRXNTbEtpRUtuNFIwTzQ0OTVWNEx4RTcySy1FQjZKOWFCVDVYTDZlajBZTzNGV0hFRndXZDh4LUVhUFJldHhsb0ZXeEtReU1odGNCSzAydldfVXlBU2taVXZtNmVGZw?oc=5",
-   "tag": "화학·소재"
-  },
-  {
    "t": "[분양] 롯데건설, '서초 롯데캐슬 아트팰리스' 외",
    "d": "12/04 09:39",
    "s": "서울파이낸스",
@@ -199,9 +192,16 @@ window.NEWS = {
   },
   {
    "t": "금호석유화학 백종훈 대표, 글로벌 합성고무 산업 공로상 수상",
-   "d": "12/04 09:33",
+   "d": "12/04 09:32",
    "s": "스트레이트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OY19YeUV0ci0yN3VWNml5S2JiRHdoNHN4Y3VVS2JhWC1CdXpMUU84aWZabjFBVGRQNENHamt1bURmRWZET0UzR20ta1c3cHBkY2RteGhCNGpsb2xGZGY3ZHhoYlpldU1mOWROazlvQkhTbnlNeWJr0gF3QVVfeXFMT05jX1h5RXRyLTI3dVY2aXlLYmJEd2g0c3hjdVVLYmFYLUJ1ekxRTzhpZlpuMUFUZFA0Q0dqa3VtRGZFZkRPRTNHbS1rVzdwcGRjZG14aEI0amxvbEZkZjdkeGhiWmV1TWY5ZE5rOW9CSFNueU15Yms?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45Yk9Zck0xTGxuVTNPNkNYTXZCU0N3UVZCUDJxcmVTWGMzbkYyUVdpSUxqS0ZnZDlfM05WM0xCVzhvUWFZc054VnBaY2dwM0hhdWNaTVFjQVpkZURZMHl5Nnk2Rll0VlViazJzR1FhbllXRk3SAXdBVV95cUxPTmNfWHlFdHItMjd1VjZpeUtiYkR3aDRzeGN1VUtiYVgtQnV6TFFPOGlmWm4xQVRkUDRDR2prdW1EZkVmRE9FM0dtLWtXN3BwZGNkbXhoQjRqbG9sRmRmN2R4aGJaZXVNZjlkTms5b0JIU255TXliaw?oc=5",
+   "tag": "화학·소재"
+  },
+  {
+   "t": "백종훈 금호석유화학 대표, 세계합성고무생산자협회 공로상",
+   "d": "12/04 09:28",
+   "s": "지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NYnREZ2o3bS1XS0JtQm93dFN1NUJDWWN6ZDlOcXc4bFZxb3NBdEpqRHI2NGtaYWZHdTVJbmxhbFdOcG1zYjh4QjRhR2YyOHBJRkJCaVlR?oc=5",
    "tag": "화학·소재"
   },
   {
@@ -233,20 +233,6 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   },
   {
-   "t": "경북교육청, 대한민국 반도체 산업의 미래 이끌 기술인재 양성 본격화",
-   "d": "12/04 08:22",
-   "s": "데일리대구경북뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uNi1JUFUtN0hUcWhuRF9HUXY3X2VKMWhSMnhhTmM4N3hMX2ppMDYxUHRZR3JESEdaMlNyVnNTNlJyeXgwdlpGRVRaUnNwWC0yOVdpS3pMYmhaRFpkX2cwelZaUHQtZw?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "반도체는 호황인데 월급은 제자리...성장 온기 못 누리는 비반도체",
-   "d": "12/04 07:55",
-   "s": "한양경제",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9McUw3aFdKMkZEc2U3ZjdaYk5Oc01kWlJ3SnJGZXRaNjBUd3VjeUZJTFVqY0JZNmNWU0N6Uk9Ya01vWTJHYTh5eEZWSDJTd3V1S2s3Sy1IaHNndWU2SFJGUVF4Q1RZNlR6MjMzOWpibm1Edw?oc=5",
-   "tag": "반도체"
-  },
-  {
    "t": "4대 은행장 중 3명 교체…은행·증권 ’경계 허물기’ 눈길",
    "d": "12/04 07:34",
    "s": "연합뉴스TV",
@@ -268,6 +254,13 @@ window.NEWS = {
    "tag": "바이오·헬스"
   },
   {
+   "t": "중국 내 AI 반도체시장 대혼란",
+   "d": "12/04 00:32",
+   "s": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONGRDd1JYTVRZLXQyRS1lVlZFWTlGNUpEU1NwZlN3ZTdFN0lOYmlJMTFoWGNLQjFuRXNxNEdlbEhnTGswVnBiYmE2eER6SW9HbmFzRmJteVdhWUpVMk9sR3BraW5RQk55eEx3bFlFaEtVa3l1WFJBZHdjaEc0bF9OaDhGZw?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "HD한국조선해양, 1조 규모 LNGC 3척 수주",
    "d": "12/03 18:49",
    "s": "디일렉",
@@ -282,18 +275,18 @@ window.NEWS = {
    "tag": "로봇·자동화"
   },
   {
-   "t": "중국 전기차 공세에 국내 자동차 생산 기반 흔들…공급망 붕괴 우려",
-   "d": "12/03 17:01",
-   "s": "산업일보",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1wVUJCek1qS2RnWmZQUy1NR2tLVkd1TkpwNTNXZ3ZLd1VZRDA4ODhGZ2RyaEYwUHduQWZadjB1MzdINW9f?oc=5",
-   "tag": "자동차"
-  },
-  {
    "t": "경제·산업계, AI로봇 공공보급 예산 확정에 “피지컬 AI 강국 첫걸음”",
    "d": "12/03 16:41",
    "s": "마켓인",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mclJ5OVltNm5BRzEycjQ4VzMtTlQ2aGVTLWNWbmwxN2xoMElfRjEyc1VhQjQ5NUQyMndCeTdFVS0yYldCbllFcWs1cHh2R2N3elRQeFRUR3A3d1hHQ2dabDRVX3VoWVp3SGRRSlFvSlU0WkU?oc=5",
    "tag": "로봇·자동화"
+  },
+  {
+   "t": "S&P \"반도체 호황…韓성장률, 올해 3.7%·내년 3.0% 전망\"",
+   "d": "12/03 15:54",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1R2kwMTl4bUhWczJid2V3U1NVeFdSN3VndnVWT29veUs1QTZzMzI3ajlXNTF3c21RWDAzbFZjX05hWm9ROW5MMHVoTzhsb0xmLTA4VGtGVWplc1XSAWBBVV95cUxPLURCeDZVYWE4T0F5bmFVZHhwSERRWUNFSnRBRWVxY0o3dktaeHVLLVpiRzEyM3ZlN0hNQ3I1Tzl1SGdSazFMcndRWWJBMWRDaC1YUXJXTEM0SEF1cS1mZW0?oc=5",
+   "tag": "반도체"
   },
   {
    "t": "후쿠시마 원전 사고 부담에 결국…日 도쿄전력 '파격 승부수'",
@@ -315,6 +308,13 @@ window.NEWS = {
    "s": "연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tNllnTFZzdlFZendLaHZaQ0dUQ2FDbmp0cGJsYm9TWF9XektDLWlvVkdlZTlfdTdoUnRDT1JJZXBUemxaSjBXNHZQc2RnU215cUZudVRtN1FOWVFOS1JSRtIBYEFVX3lxTE0tNllnTFZzdlFZendLaHZaQ0dUQ2FDbmp0cGJsYm9TWF9XektDLWlvVkdlZTlfdTdoUnRDT1JJZXBUemxaSjBXNHZQc2RnU215cUZudVRtN1FOWVFOS1JSRg?oc=5",
    "tag": "소비재·유통"
+  },
+  {
+   "t": "車업계 \"전기차 세액공제 국회 통과 환영…경쟁력 강화 기대\"",
+   "d": "12/03 08:46",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUZlhVanJISS1yaDVsZEtCZVdRSWdWam1GczlCaEhVeUJtNHM3NlFMYWczRmZ0VlpXcGxWdjFJQUNIVXZURzR2WXczbVpacFFkcC1DcmRVR0pGdGtDLXZaUNIBYEFVX3lxTFBUZlhVanJISS1yaDVsZEtCZVdRSWdWam1GczlCaEhVeUJtNHM3NlFMYWczRmZ0VlpXcGxWdjFJQUNIVXZURzR2WXczbVpacFFkcC1DcmRVR0pGdGtDLXZaUA?oc=5",
+   "tag": "자동차"
   }
  ],
  "flash": [],
