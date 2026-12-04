@@ -23,15 +23,16 @@ jobs:
           python-version: "3.11"
       - name: 패키지 설치
         run: pip install --quiet yfinance
-      - name: 미국 마감 수집 및 market.js 빌드
+      - name: 미국 마감 수집 및 market.js·calendar.js 빌드
         run: |
           python scripts/fetch_us_close.py
+          python scripts/fetch_calendar.py
           git pull --rebase --autostash
           python scripts/build_market.py
       - name: 변경 커밋
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/market/us data/market.js
-          git diff --cached --quiet || git commit -m "US close $(date -u +%Y-%m-%d)"
+          git add data/market/us data/market.js data/calendar.js
+          git diff --cached --quiet || git commit -m "US close & calendar $(date -u +%Y-%m-%d)"
           git push
