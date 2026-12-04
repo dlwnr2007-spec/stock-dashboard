@@ -44,23 +44,23 @@
   },
   {
    "name": "달러인덱스",
-   "val": "105.05",
-   "chg": 0.21,
-   "pct": 0.2,
+   "val": "105.12",
+   "chg": 0.08,
+   "pct": 0.08,
    "sym": "DX-Y.NYB",
-   "date": "12/3 종가",
-   "stale": false,
-   "bar_date": "2026-12-03"
+   "date": "12/4 종가",
+   "stale": true,
+   "bar_date": "2026-12-04"
   },
   {
    "name": "WTI",
-   "val": "84.44",
-   "chg": -2.55,
-   "pct": -2.93,
+   "val": "83.50",
+   "chg": -0.86,
+   "pct": -1.02,
    "sym": "CL=F",
-   "date": "12/3 종가",
-   "stale": false,
-   "bar_date": "2026-12-03"
+   "date": "12/4 종가",
+   "stale": true,
+   "bar_date": "2026-12-04"
   }
  ],
  "detail": {
@@ -108,33 +108,33 @@
    },
    {
     "name": "달러인덱스",
-    "val": "105.05",
-    "chg": 0.21,
-    "pct": 0.2,
+    "val": "105.12",
+    "chg": 0.08,
+    "pct": 0.08,
     "sym": "DX-Y.NYB",
-    "date": "12/3 종가",
-    "stale": false,
-    "bar_date": "2026-12-03"
+    "date": "12/4 종가",
+    "stale": true,
+    "bar_date": "2026-12-04"
    },
    {
     "name": "WTI",
-    "val": "84.44",
-    "chg": -2.55,
-    "pct": -2.93,
+    "val": "83.50",
+    "chg": -0.86,
+    "pct": -1.02,
     "sym": "CL=F",
-    "date": "12/3 종가",
-    "stale": false,
-    "bar_date": "2026-12-03"
+    "date": "12/4 종가",
+    "stale": true,
+    "bar_date": "2026-12-04"
    },
    {
     "name": "금",
-    "val": "3,762.30",
-    "chg": 82.8,
-    "pct": 2.25,
+    "val": "3,672.20",
+    "chg": -98.7,
+    "pct": -2.62,
     "sym": "GC=F",
-    "date": "12/3 종가",
-    "stale": false,
-    "bar_date": "2026-12-03"
+    "date": "12/4 종가",
+    "stale": true,
+    "bar_date": "2026-12-04"
    },
    {
     "name": "SOXX (반도체 ETF)",
@@ -148,9 +148,9 @@
    },
    {
     "name": "비트코인",
-    "val": "52,826.07",
-    "chg": -6041.92,
-    "pct": -10.26,
+    "val": "51,779.24",
+    "chg": -7088.75,
+    "pct": -12.04,
     "sym": "BTC-USD",
     "date": "12/4 종가",
     "stale": true,
@@ -481,24 +481,6 @@
      "bar_date": "2026-12-03"
     },
     {
-     "name": "이더리움",
-     "sym": "ETH-USD",
-     "price": "1,614.55",
-     "pct": -1.85,
-     "date": "12/4",
-     "stale": true,
-     "bar_date": "2026-12-04"
-    },
-    {
-     "name": "솔라나",
-     "sym": "SOL-USD",
-     "price": "69.01",
-     "pct": -2.03,
-     "date": "12/4",
-     "stale": true,
-     "bar_date": "2026-12-04"
-    },
-    {
      "name": "로빈후드",
      "sym": "HOOD",
      "price": "73.20",
@@ -506,6 +488,24 @@
      "date": "12/3",
      "stale": false,
      "bar_date": "2026-12-03"
+    },
+    {
+     "name": "솔라나",
+     "sym": "SOL-USD",
+     "price": "67.20",
+     "pct": -4.6,
+     "date": "12/4",
+     "stale": true,
+     "bar_date": "2026-12-04"
+    },
+    {
+     "name": "이더리움",
+     "sym": "ETH-USD",
+     "price": "1,562.52",
+     "pct": -5.01,
+     "date": "12/4",
+     "stale": true,
+     "bar_date": "2026-12-04"
     },
     {
      "name": "마라 홀딩스",
