@@ -140,18 +140,11 @@ window.NEWS = {
    "tag": "금리·환율"
   },
   {
-   "t": "비농업 고용 발표 앞두고 미 달러화 20개월 만에 최고치…영국 파운드화 급락",
-   "d": "12/01 01:16",
-   "s": "www.tmgm.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjBxYUFWR3NWYVM5U0pGVDNWOTBNUnJqalFFN1ZUTThtNDhOVDJOdGx1NGd5RVZWbGJGbHFNOTVmeGRRdU9HYjhjM0FETzhLVU9Pck4ySHN4ZS1udUF6ZVdYTDlHczBXeHBSbXAwWTZsU09adzVFVEMzLWpDLTgxd0ROSVc3RU1oaTVZX1FhLTdiWFprZTFsNmpoeUpna2loRnBrbW5LYVRURS15eWI0QzVzclBOeVRucXRmelhfS0tVdw?oc=5",
-   "tag": "경제지표"
-  },
-  {
-   "t": "[미리보기] 12월 1주차 금융시장 전망",
-   "d": "11/30 11:00",
-   "s": "KB Think",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ISFdfT0ZFYWUtaUpmZi1iYXJxX1pYbVZJa29DQTk0WC1XTGQzR19BdWZTZ3dMUjREZjNtWG1jeXRBLWFCWVF1Q3IxRmljdDhSWV9SemRHY0FvaV9qM25lRURoM1E0NmVVQ3RDcA?oc=5",
-   "tag": "경제지표"
+   "t": "[매일 금리·환율 브리핑] 12월 1일, 콜금리(1일) 금리 상승",
+   "d": "12/01 22:38",
+   "s": "데일리팝",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaRzNpNjhfT2F0ZFRseFBwQlF2WTcwNUNJdUEwaVBPb29yU3BQSDRjTDh2MTV0YnBjZ01WY0hLVnl2MXpaWW9NdkNVZjRWd1RpdzFHdkRhT2tiRzRxelRVUHMwd1FIdFRL?oc=5",
+   "tag": "금리·환율"
   },
   {
    "t": "한국은행의 강한 성장 전망, 원화에도 강세 영향",
@@ -161,28 +154,28 @@ window.NEWS = {
    "tag": "금리·환율"
   },
   {
-   "t": "미국 고용 견조하나, 물가가 문제[오대정의 경제지표 읽기]",
-   "d": "11/18 17:00",
-   "s": "한경매거진",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uaW41RHZSalpxR0dCN240SHJlaFhzSjEyTEJZaFh5SlBqYjE0eHRRc18zU1N1a0lyLXdRS1Q5YjZzY2NCaU4wMlR5NVhmUHNTNjBPNnExZnRyYnpfRWVKQ1F5bGQwRURCX2RrZQ?oc=5",
+   "t": "美 연준 금리 세 차례 더 올리나…이번 주 美 고용지표가 분수령",
+   "d": "11/30 07:58",
+   "s": "블록미디어",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEa21rTUlad3BlTTFOck51YU5SOEJILTV3bkNDbUJaUGJXQ3YyeTFmTWVnNnkzankxWGN5UVNVNE9TRnVrZmZOV3hiSVZhS05tTnp2clR6QU4?oc=5",
    "tag": "경제지표"
   },
   {
-   "t": "[오늘 주요 경제·암호화폐 일정] 美 FOMC 회의록 공개 外",
-   "d": "11/17 17:00",
-   "s": "블루밍비트",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80MFVMQVZoZUx4TkRGWk5ZTTVmcE5lN0xJQUczNGRtbmpFZHp2M3NwSTRGaXBMamwySEZJbzlwa2xuVGRXazIyVGFXUGR5X3dF?oc=5",
-   "tag": "일정"
+   "t": "[12월1주 글로벌 증시 캘린더] AI 실적만 볼 때 아니다…12월 첫 주 글로벌 증시, 고용·물가가 가른다",
+   "d": "11/29 12:11",
+   "s": "theconnectmoney.com",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yWTMxMEFMUjBtcVo2NXNiZTFwdFJaNlNiWmVNUVBidnZFaThFbVNjMDJyTW8yOE14WGwtRGZLMUxnSHllQXYteEczTnN4ekpEeHZ3RmJseE9YeVY5Unl3Yg?oc=5",
+   "tag": "경제지표"
+  },
+  {
+   "t": "[이번주 환율] 한은 금리 인상에 1330원대로…美 고용·증시 변동성 주목",
+   "d": "11/29 10:28",
+   "s": "오피니언뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3LWJLNGtaTzU0Ni1aWW5LLWpydWgxcnIwLUpPMGh1RGNBYTM1OVg1N2RsQ2c0MDJ6Qk9iQTN4Xy0yUGVZNnJiMVpSYnFGZXBpQjNKTmZ4MVBoLTUwV3dFUDBTZkwySi1wVnlLLUJfaVUwQQ?oc=5",
+   "tag": "금리·환율"
   }
  ],
  "ind": [
-  {
-   "t": "실적 좋은 은행장을 증권사로…진옥동號 신한금융 '자본시장 강화' 승부수",
-   "d": "12/04 14:10",
-   "s": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zV1hUeEZCTEZvX1ZUZzY5RU5xdEtsQjJRVF93MC1OTndMRHZzQlAtUDE2YWVNR3JyYXZ0VzNmUTN6cElTZEJIbDVmRzN1LVRJYk0zemZmVjNQQ3N5?oc=5",
-   "tag": "금융·지주"
-  },
   {
    "t": "정관장, 오는 27일까지 연말 건강식품 프로모션 진행",
    "d": "12/04 12:25",
@@ -196,13 +189,6 @@ window.NEWS = {
    "s": "서울파이낸스",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnTzJDVEJ1ZGMySTFTbmRVN0haVHZ2c1FIZXJqWFNnaWhIZ084TXFDa3RUX3ZTLTlxMHk0TTFrbmZzQ0NVSWg4TzJPOXFQWTBpXzRKRGRRWmN4OFp1VXlURXZsMm1BRlNHN3c?oc=5",
    "tag": "건설·부동산"
-  },
-  {
-   "t": "도쿄전력(9501 JP), 비원전 사업 경영권 외부에 넘긴다…소프트뱅크·KKR 등과 협상",
-   "d": "12/04 09:33",
-   "s": "메디컬투데이",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOZWpZQUFSRDZrVTdaQVBoMG1DWTNsTkdWVS1RT2F6MU1oTFI3QlhNSjRBZWkxV3ZFT1BRd1lIREc1UEdmanl2OU96cHJjQVcxUXZGRGxLWTIwN0M2ajBoNFRqWm16THk1MDNTXw?oc=5",
-   "tag": "전력·원전"
   },
   {
    "t": "금호석유화학 백종훈 대표, 글로벌 합성고무 산업 공로상 수상",
@@ -226,6 +212,13 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   },
   {
+   "t": "4대 금융지주 은행장 인사 마무리…은행·증권 경계 허문 CEO 재배치",
+   "d": "12/04 09:05",
+   "s": "더트래커",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OaDhxRmNBQkxzRFduYzZJZkhVZ25jWW9nZVlaQ2VZbzVPdy1NdG8wZEVET0Q1NVhORWFGb1hScUM3cWtxVWxCUkl0eFNQcTRHVVNReDU2VC0?oc=5",
+   "tag": "금융·지주"
+  },
+  {
    "t": "롯데건설, '서초 롯데캐슬 아트팰리스' 사이버 견본주택 오픈",
    "d": "12/04 08:41",
    "s": "건설이코노미뉴스",
@@ -238,6 +231,20 @@ window.NEWS = {
    "s": "글로벌이코노믹",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb1NxUkRiTll2cmVyVmlsQXhHcFF3WVo0UkE4NXFkUnRqb1RZR2F1STNQeF84OVJrd05WZUM0enVSc085M2ZqSm8ycGlQUG9JZUpmRDEwWjA5Z2FRTU9PN05QSE4yMlFuVmhfa3pwUG1TQzFMTllHNDV5dGlyY3VSZFpHV2NxNnpG?oc=5",
    "tag": "2차전지·ESS"
+  },
+  {
+   "t": "경북교육청, 대한민국 반도체 산업의 미래 이끌 기술인재 양성 본격화",
+   "d": "12/04 08:22",
+   "s": "데일리대구경북뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uNi1JUFUtN0hUcWhuRF9HUXY3X2VKMWhSMnhhTmM4N3hMX2ppMDYxUHRZR3JESEdaMlNyVnNTNlJyeXgwdlpGRVRaUnNwWC0yOVdpS3pMYmhaRFpkX2cwelZaUHQtZw?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "반도체는 호황인데 월급은 제자리...성장 온기 못 누리는 비반도체",
+   "d": "12/04 07:55",
+   "s": "한양경제",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9McUw3aFdKMkZEc2U3ZjdaYk5Oc01kWlJ3SnJGZXRaNjBUd3VjeUZJTFVqY0JZNmNWU0N6Uk9Ya01vWTJHYTh5eEZWSDJTd3V1S2s3Sy1IaHNndWU2SFJGUVF4Q1RZNlR6MjMzOWpibm1Edw?oc=5",
+   "tag": "반도체"
   },
   {
    "t": "4대 은행장 중 3명 교체…은행·증권 ’경계 허물기’ 눈길",
@@ -261,11 +268,11 @@ window.NEWS = {
    "tag": "바이오·헬스"
   },
   {
-   "t": "중국 내 AI 반도체시장 대혼란",
-   "d": "12/04 00:32",
-   "s": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONGRDd1JYTVRZLXQyRS1lVlZFWTlGNUpEU1NwZlN3ZTdFN0lOYmlJMTFoWGNLQjFuRXNxNEdlbEhnTGswVnBiYmE2eER6SW9HbmFzRmJteVdhWUpVMk9sR3BraW5RQk55eEx3bFlFaEtVa3l1WFJBZHdjaEc0bF9OaDhGZw?oc=5",
-   "tag": "반도체"
+   "t": "HD한국조선해양, 1조 규모 LNGC 3척 수주",
+   "d": "12/03 18:49",
+   "s": "디일렉",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TdlNRZXpscnN3cjF5RWhHeS1vT2J2MkZJMUI0RWVHLW54Y29LaFhMb2RxR1FZTkJZZXN5eVRPSkJjeHF5aWRJWWlJWWdoRm91TWRyei1nSlFMUWYwMU5iRExJTF9PUQ?oc=5",
+   "tag": "조선·방산"
   },
   {
    "t": "경제·산업 8단체, AI로봇 공공보급 예산 3100억원 확정 환영",
@@ -273,13 +280,6 @@ window.NEWS = {
    "s": "전자신문",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54UElnSmJqeWx6RUdSUG5MNW0xTWxrcXpPUVJlTEtKYXJxYUsxV0RxRXlidGJqOU9WQVdhVmRObTItSm1VZDlNMFlBWVRLUQ?oc=5",
    "tag": "로봇·자동화"
-  },
-  {
-   "t": "2026 대한민국을 뒤흔든 반도체...호황 언제까지",
-   "d": "12/03 17:08",
-   "s": "지디넷코리아",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rbzl0R3hQdTZaVjF1elViOE9zRU9WRXk1aE9CYV8wM1UxZXRDejA3bU1oczl6YzQ0X3pFRUVzbXN5V05PSERMc0JYSEkzOGpEYTVYbTRn?oc=5",
-   "tag": "반도체"
   },
   {
    "t": "중국 전기차 공세에 국내 자동차 생산 기반 흔들…공급망 붕괴 우려",
@@ -303,18 +303,18 @@ window.NEWS = {
    "tag": "전력·원전"
   },
   {
+   "t": "[일본 특징주] 도쿄전력, 원전 빼고 민간 주도로 전환...외부 자본 50% 이상 수용",
+   "d": "12/03 11:33",
+   "s": "뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zSWIwOHNrNVdEbDRNOC1kY0VZSm5oMEtOZmVQa3NQX1VrOHJXc1M0MHJnc2N3UHFDRkhKTGpRUmF5VHNWWUpybUFiaVhOaW93U2VsWGhFYnVFSTdm?oc=5",
+   "tag": "전력·원전"
+  },
+  {
    "t": "K-유통·소비재 몽골 진출 확대…유통물류 정책회의",
    "d": "12/03 11:00",
    "s": "연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tNllnTFZzdlFZendLaHZaQ0dUQ2FDbmp0cGJsYm9TWF9XektDLWlvVkdlZTlfdTdoUnRDT1JJZXBUemxaSjBXNHZQc2RnU215cUZudVRtN1FOWVFOS1JSRtIBYEFVX3lxTE0tNllnTFZzdlFZendLaHZaQ0dUQ2FDbmp0cGJsYm9TWF9XektDLWlvVkdlZTlfdTdoUnRDT1JJZXBUemxaSjBXNHZQc2RnU215cUZudVRtN1FOWVFOS1JSRg?oc=5",
    "tag": "소비재·유통"
-  },
-  {
-   "t": "벡터, AI 퍼스트 차량 소프트웨어 플랫폼 구축…‘AXUMO’ 공개",
-   "d": "12/03 09:35",
-   "s": "테크월드",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMWpTWlN4ODUyS0RNblMwejZXWFhBdVVBSnJMRjgtM08zRmNqRnVLMDFsZkprOWk1OEdnVFQ4czcwZndCNkdUbVF6TGFNMkJoR0UxTzR0QVNyVWJmQWczZVFwTXZwRm5K?oc=5",
-   "tag": "인터넷·소프트웨어"
   }
  ],
  "flash": [],
