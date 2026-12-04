@@ -1,35 +1,581 @@
-투자·경제 한눈에 보기 * { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: "Pretendard", "Malgun Gothic", "맑은 고딕", sans-serif; background: #f3f5f9; color: #1d2330; font-size: 14px; line-height: 1.5; } header { background: #1d2330; color: #fff; padding: 14px 24px 0; } header h1 { font-size: 18px; font-weight: 700; } header .meta { font-size: 12px; color: #aab3c5; margin: 2px 0 8px; } nav { display: flex; gap: 2px; overflow-x: auto; } nav button { background: none; border: none; color: #aab3c5; padding: 10px 14px; font-size: 14px; font-weight: 600; cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; font-family: inherit; } nav button.on { color: #fff; border-bottom-color: #4c6ef5; } main { max-width: 1280px; margin: 0 auto; padding: 20px; } .panel { display: none; flex-direction: column; gap: 20px; } .panel.on { display: flex; } section { background: #fff; border-radius: 12px; padding: 18px 20px; box-shadow: 0 1px 3px rgba(0,0,0,.06); } section > h2 { font-size: 16px; margin-bottom: 12px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; } section > h2 small { font-size: 12px; color: #7a8294; font-weight: 400; } h3 { font-size: 14px; margin: 14px 0 8px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; } h3 small { font-size: 12px; color: #7a8294; font-weight: 400; } .up { color: #d6336c; } .down { color: #1c6fd1; } .flat { color: #7a8294; } .sub { font-size: 11px; color: #9aa1b2; } .warn { color: #e8590c; font-size: 12px; } .note { font-size: 12px; color: #7a8294; margin-top: 10px; } .empty { color: #9aa1b2; font-size: 13px; padding: 10px 0; } .grid-idx { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; } .idx { border: 1px solid #e6e9f0; border-radius: 10px; padding: 12px; } .idx .name { font-size: 12px; color: #667085; } .idx .val { font-size: 20px; font-weight: 700; margin: 2px 0; } .idx .chg { font-size: 13px; font-weight: 600; } .idx .date { font-size: 11px; color: #9aa1b2; margin-top: 2px; } .tbl-wrap { overflow-x: auto; } table { width: 100%; border-collapse: collapse; } th, td { padding: 8px 6px; border-bottom: 1px solid #eef0f4; text-align: right; white-space: nowrap; } th { font-size: 12px; color: #667085; font-weight: 600; background: #fafbfc; } td.l, th.l { text-align: left; } td.wrap { white-space: normal; min-width: 200px; } .rank { color: #9aa1b2; width: 36px; text-align: center; } .two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; } .chips { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; } .chip { border: 1px solid #d5dae3; background: #fff; border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; color: #414a5c; font-family: inherit; } .chip.on { background: #1d2330; color: #fff; border-color: #1d2330; } .flow-box { background: #fafbfc; border: 1px solid #e3e7ef; border-radius: 10px; padding: 14px 16px; } .tag { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 4px; background: #eef2ff; color: #3b4dbf; margin-right: 4px; } .tag.gray { background: #f1f3f5; color: #495057; } .tag.red { background: #fff0f4; color: #c2255c; } .dday { font-weight: 700; color: #c2255c; } .dday.past { color: #9aa1b2; } .star { color: #f59f00; letter-spacing: 1px; } .ticker { background: #fff7e6; border: 1px solid #ffe2a8; border-radius: 8px; padding: 8px 12px; font-size: 13px; margin-bottom: 14px; } .ticker b { color: #b45309; margin-right: 6px; } .ticker a, .news-item a { color: #1d2330; text-decoration: none; } .ticker a:hover, .news-item a:hover { text-decoration: underline; } .news-col h3 { border-bottom: 2px solid #1d2330; padding-bottom: 6px; } .news-item { padding: 9px 0; border-bottom: 1px solid #eef0f4; } .news-item a { font-weight: 600; } .news-item p { font-size: 12.5px; color: #596274; margin-top: 2px; } .grid-theme { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; } .box { background: #fff; border: 1px solid #e3e7ef; border-radius: 10px; padding: 12px 14px; } .box h4 { font-size: 14px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; } .box h4 span { font-size: 12px; color: #7a8294; font-weight: 400; } .box ul { list-style: none; } .box li { display: flex; justify-content: space-between; padding: 3px 0; border-top: 1px dashed #eef0f5; font-size: 13px; gap: 6px; } .box li:first-child { border-top: none; } .str { font-size: 11px; padding: 1px 7px; border-radius: 999px; background: #f1f3f5; color: #495057; } .str.s3 { background: #ffe3ec; color: #c2255c; } .str.s2 { background: #fff0e6; color: #d9480f; } .str.s1 { background: #fff9db; color: #e67700; } @media (max-width: 960px) { .two { grid-template-columns: 1fr; } }
-투자·경제 한눈에 보기
-데이터 불러오는 중...
-🇰🇷 국내시장 🇺🇸 미국시장 📈 성과추적 📰 뉴스 🗓 경제지표 🏦 거시
-주요 지수
-수급 · 예탁금 · 신용잔고
-상한가 눌림 후보 상한가 마감 · 거래대금 500억↑ · 거래량 100만주↑ · 최대 10종목
-※ 재료는 Google 뉴스 기사 제목 기준 자동 매칭입니다. 매수 전 원문을 확인하세요.
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>투자·경제 한눈에 보기</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Pretendard", "Malgun Gothic", "맑은 고딕", sans-serif; background: #f3f5f9; color: #1d2330; font-size: 14px; line-height: 1.5; }
+  header { background: #1d2330; color: #fff; padding: 14px 24px 0; }
+  header h1 { font-size: 18px; font-weight: 700; }
+  header .meta { font-size: 12px; color: #aab3c5; margin: 2px 0 8px; }
+  nav { display: flex; gap: 2px; overflow-x: auto; }
+  nav button { background: none; border: none; color: #aab3c5; padding: 10px 14px; font-size: 14px; font-weight: 600; cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; font-family: inherit; }
+  nav button.on { color: #fff; border-bottom-color: #4c6ef5; }
+  main { max-width: 1280px; margin: 0 auto; padding: 20px; }
+  .panel { display: none; flex-direction: column; gap: 20px; }
+  .panel.on { display: flex; }
+  section { background: #fff; border-radius: 12px; padding: 18px 20px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  section > h2 { font-size: 16px; margin-bottom: 12px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  section > h2 small { font-size: 12px; color: #7a8294; font-weight: 400; }
+  h3 { font-size: 14px; margin: 14px 0 8px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  h3 small { font-size: 12px; color: #7a8294; font-weight: 400; }
+  .up { color: #d6336c; }
+  .down { color: #1c6fd1; }
+  .flat { color: #7a8294; }
+  .sub { font-size: 11px; color: #9aa1b2; }
+  .warn { color: #e8590c; font-size: 12px; }
+  .note { font-size: 12px; color: #7a8294; margin-top: 10px; }
+  .empty { color: #9aa1b2; font-size: 13px; padding: 10px 0; }
+  .grid-idx { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+  .idx { border: 1px solid #e6e9f0; border-radius: 10px; padding: 12px; }
+  .idx .name { font-size: 12px; color: #667085; }
+  .idx .val { font-size: 20px; font-weight: 700; margin: 2px 0; }
+  .idx .chg { font-size: 13px; font-weight: 600; }
+  .idx .date { font-size: 11px; color: #9aa1b2; margin-top: 2px; }
+  .tbl-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px 6px; border-bottom: 1px solid #eef0f4; text-align: right; white-space: nowrap; }
+  th { font-size: 12px; color: #667085; font-weight: 600; background: #fafbfc; }
+  td.l, th.l { text-align: left; }
+  td.wrap { white-space: normal; min-width: 200px; }
+  .rank { color: #9aa1b2; width: 36px; text-align: center; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .chips { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+  .chip { border: 1px solid #d5dae3; background: #fff; border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; color: #414a5c; font-family: inherit; }
+  .chip.on { background: #1d2330; color: #fff; border-color: #1d2330; }
+  .flow-box { background: #fafbfc; border: 1px solid #e3e7ef; border-radius: 10px; padding: 14px 16px; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 4px; background: #eef2ff; color: #3b4dbf; margin-right: 4px; }
+  .tag.gray { background: #f1f3f5; color: #495057; }
+  .tag.red { background: #fff0f4; color: #c2255c; }
+  .dday { font-weight: 700; color: #c2255c; }
+  .dday.past { color: #9aa1b2; }
+  .star { color: #f59f00; letter-spacing: 1px; }
+  .ticker { background: #fff7e6; border: 1px solid #ffe2a8; border-radius: 8px; padding: 8px 12px; font-size: 13px; margin-bottom: 14px; }
+  .ticker b { color: #b45309; margin-right: 6px; }
+  .ticker a, .news-item a { color: #1d2330; text-decoration: none; }
+  .ticker a:hover, .news-item a:hover { text-decoration: underline; }
+  .news-col h3 { border-bottom: 2px solid #1d2330; padding-bottom: 6px; }
+  .news-item { padding: 9px 0; border-bottom: 1px solid #eef0f4; }
+  .news-item a { font-weight: 600; }
+  .news-item p { font-size: 12.5px; color: #596274; margin-top: 2px; }
+  .grid-theme { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+  .box { background: #fff; border: 1px solid #e3e7ef; border-radius: 10px; padding: 12px 14px; }
+  .box h4 { font-size: 14px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .box h4 span { font-size: 12px; color: #7a8294; font-weight: 400; }
+  .box ul { list-style: none; }
+  .box li { display: flex; justify-content: space-between; padding: 3px 0; border-top: 1px dashed #eef0f5; font-size: 13px; gap: 6px; }
+  .box li:first-child { border-top: none; }
+  .str { font-size: 11px; padding: 1px 7px; border-radius: 999px; background: #f1f3f5; color: #495057; }
+  .str.s3 { background: #ffe3ec; color: #c2255c; }
+  .str.s2 { background: #fff0e6; color: #d9480f; }
+  .str.s1 { background: #fff9db; color: #e67700; }
+  @media (max-width: 960px) { .two { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>투자·경제 한눈에 보기</h1>
+  <div class="meta" id="meta">데이터 불러오는 중...</div>
+  <nav>
+    <button data-tab="kr">🇰🇷 국내시장</button>
+    <button data-tab="us">🇺🇸 미국시장</button>
+    <button data-tab="perf">📈 성과추적</button>
+    <button data-tab="news">📰 뉴스</button>
+    <button data-tab="cal">🗓 경제지표</button>
+    <button data-tab="macro">🏦 거시</button>
+  </nav>
+</header>
 
-테마 강도 · 종목 상한가 수가 많은 테마 순 · 테마당 상위 5종목
-※ 강도: 상한가 3개 이상 강, 2개 중, 1개 보통, 0개 약. 📰는 근거 기사 링크입니다.
+<main>
 
-종목 순위 최근 종가 기준 · ETF/ETN 제외
-거래대금 상위 30 상한가 도달 순위
-국내 주요 기업 실적발표 일정 향후 60일 · 추정일 포함 (확정일은 IR·KIND 확인)
-지수 · 금리 · 원자재 · 코인 · VIX
-미국 M7
-산업군별 등락률
-미국 주요 기업 실적발표 일정 향후 60일 · 추정일
-상한가 눌림 성과 기록 종가 매수 가정 · D+1 기준 · 수수료·세금 제외
-※ 표본이 30건 미만이면 참고용입니다. 100건 이상 쌓여야 규칙을 판단할 수 있습니다.
+<div class="panel" id="p-kr">
+  <section>
+    <h2>주요 지수 <small id="kr-sub"></small></h2>
+    <div class="grid-idx" id="idx-kr"></div>
+  </section>
 
-기록 목록 최신 기록일순
-※ 수익률은 기록일 종가 대비 %입니다. 저가는 장중 눌림 깊이, 고가는 장중 최대 상승입니다.
+  <section>
+    <h2>수급 · 예탁금 · 신용잔고</h2>
+    <div class="flow-box" id="flow-box"></div>
+  </section>
 
-경제 뉴스 주요 헤드라인 · 기사 원문은 링크 참고
-속보
-주요 경제 일정
-전체 물가 금리 고용 기타
-※ 발표 시각은 한국시간(KST) 기준입니다. 일정은 발표 직전 공식 발표 기관에서 확인하세요.
+  <section>
+    <h2>상한가 눌림 후보 <small>상한가 마감 · 거래대금 500억↑ · 거래량 100만주↑ · 최대 10종목</small></h2>
+    <div class="tbl-wrap" id="big-box"></div>
+    <p class="note">※ 재료는 Google 뉴스 기사 제목 기준 자동 매칭입니다. 매수 전 원문을 확인하세요.</p>
+  </section>
 
-거시 유동성 연준 H.4.1 · 재무부 TGA 기준 · 순유동성 = 연준 자산 − TGA − 역레포
-주간 기록 단위 십억달러
-신용 리스크 CDS 프리미엄
-※ CDS는 자동 수집 출처를 확인하지 못해 data/manual.js에 직접 입력합니다. 상승은 한국 신용위험 확대(위험회피) 신호입니다.
+  <section>
+    <h2>테마 강도 · 종목 <small>상한가 수가 많은 테마 순 · 테마당 상위 5종목</small></h2>
+    <div class="grid-theme" id="theme-grid"></div>
+    <p class="note">※ 강도: 상한가 3개 이상 강, 2개 중, 1개 보통, 0개 약. 📰는 근거 기사 링크입니다.</p>
+  </section>
+
+  <section>
+    <h2>종목 순위 <small>최근 종가 기준 · ETF/ETN 제외</small></h2>
+    <div class="chips" id="rank-tabs">
+      <button class="chip on" data-rank="value">거래대금 상위 30</button>
+      <button class="chip" data-rank="limit">상한가 도달 순위</button>
+    </div>
+    <div class="tbl-wrap" id="rank-box"></div>
+  </section>
+
+  <section>
+    <h2>국내 주요 기업 실적발표 일정 <small>향후 60일 · 추정일 포함 (확정일은 IR·KIND 확인)</small></h2>
+    <div class="tbl-wrap" id="kr-earn"></div>
+  </section>
+</div>
+
+<div class="panel" id="p-us">
+  <section>
+    <h2>지수 · 금리 · 원자재 · 코인 · VIX <small id="us-sub"></small></h2>
+    <div class="grid-idx" id="us-cards"></div>
+  </section>
+
+  <section>
+    <h2>미국 M7</h2>
+    <div class="tbl-wrap" id="us-m7"></div>
+  </section>
+
+  <section>
+    <h2>산업군별 등락률</h2>
+    <div class="grid-theme" id="us-sectors"></div>
+  </section>
+
+  <section>
+    <h2>미국 주요 기업 실적발표 일정 <small>향후 60일 · 추정일</small></h2>
+    <div class="tbl-wrap" id="us-earn"></div>
+  </section>
+</div>
+
+<div class="panel" id="p-perf">
+  <section>
+    <h2>상한가 눌림 성과 <small>기록 종가 매수 가정 · D+1 기준 · 수수료·세금 제외</small></h2>
+    <div class="grid-idx" id="perf-cards"></div>
+    <p class="note">※ 표본이 30건 미만이면 참고용입니다. 100건 이상 쌓여야 규칙을 판단할 수 있습니다.</p>
+  </section>
+
+  <section>
+    <h2>기록 목록 <small>최신 기록일순</small></h2>
+    <div class="tbl-wrap" id="perf-tbl"></div>
+    <p class="note">※ 수익률은 기록일 종가 대비 %입니다. 저가는 장중 눌림 깊이, 고가는 장중 최대 상승입니다.</p>
+  </section>
+</div>
+
+<div class="panel" id="p-news">
+  <section>
+    <h2>경제 뉴스 <small>주요 헤드라인 · 기사 원문은 링크 참고</small></h2>
+    <div class="ticker"><b>속보</b><span id="ticker"></span></div>
+    <div class="two">
+      <div class="news-col" id="news-kr"></div>
+      <div class="news-col" id="news-gl"></div>
+    </div>
+    <div class="news-col" id="news-ec" style="margin-top:20px"></div>
+  </section>
+</div>
+
+<div class="panel" id="p-cal">
+  <section>
+    <h2>주요 경제 일정 <small id="cal-sub"></small></h2>
+    <div class="chips" id="chips">
+      <button class="chip on" data-cat="all">전체</button>
+      <button class="chip" data-cat="물가">물가</button>
+      <button class="chip" data-cat="금리">금리</button>
+      <button class="chip" data-cat="고용">고용</button>
+      <button class="chip" data-cat="기타">기타</button>
+    </div>
+    <div class="tbl-wrap" id="cal-tbl"></div>
+    <p class="note">※ 발표 시각은 한국시간(KST) 기준입니다. 일정은 발표 직전 공식 발표 기관에서 확인하세요.</p>
+  </section>
+</div>
+
+<div class="panel" id="p-macro">
+  <section>
+    <h2>거시 유동성 <small>연준 H.4.1 · 재무부 TGA 기준 · 순유동성 = 연준 자산 − TGA − 역레포</small></h2>
+    <div class="grid-idx" id="macro-cards"></div>
+    <h3>주간 기록 <small>단위 십억달러</small></h3>
+    <div class="tbl-wrap" id="macro-tbl"></div>
+    <div class="note" id="macro-note"></div>
+  </section>
+
+  <section>
+    <h2>신용 리스크 <small>CDS 프리미엄</small></h2>
+    <div class="grid-idx" id="cds-cards"></div>
+    <p class="note">※ CDS는 자동 수집 출처를 확인하지 못해 data/manual.js에 직접 입력합니다. 상승은 한국 신용위험 확대(위험회피) 신호입니다.</p>
+  </section>
+</div>
+
+</main>
+
+<script src="data/market.js"></script>
+<script src="data/calendar.js"></script>
+<script src="data/news/latest.js"></script>
+<script src="data/macro.js"></script>
+<script src="data/manual.js"></script>
+<script src="data/perf/picks.js"></script>
+<script>
+const MK = window.MARKET || {};
+const NEWS = window.NEWS || {};
+const CAL = window.CALENDAR || [];
+const EKR = window.EARNINGS_KR || [];
+const EUS = window.EARNINGS_US || [];
+const MAC = window.MACRO || null;
+const MAN = window.MANUAL || {};
+const PERF = window.PERF || null;
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cls = v => v == null ? "flat" : v > 0 ? "up" : v < 0 ? "down" : "flat";
+const pct = v => v == null ? "-" : `${v > 0 ? "+" : ""}${Number(v).toFixed(2)}%`;
+const num = v => v == null ? "-" : Number(v).toLocaleString();
+const arrow = v => v > 0 ? "▲" : v < 0 ? "▼" : "–";
+const empty = msg => `<div class="empty">${msg}</div>`;
+const fmtBn = v => v == null ? "-" : `<span class="${cls(v)}">${v > 0 ? "+" : ""}${Number(v).toLocaleString()}억</span>`;
+
+const todayStr = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+const TODAY = new Date(todayStr + "T00:00:00+09:00");
+function dday(s) {
+  const diff = Math.round((new Date(String(s).slice(0, 10) + "T00:00:00+09:00") - TODAY) / 86400000);
+  return diff === 0 ? "D-Day" : diff > 0 ? `D-${diff}` : `D+${-diff}`;
+}
+const ddayCls = s => dday(s).startsWith("D+") ? "dday past" : "dday";
+
+/* 탭 */
+function show(tab) {
+  if (!["kr", "us", "perf", "news", "cal", "macro"].includes(tab)) tab = "kr";
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
+  document.querySelectorAll(".panel").forEach(p => p.classList.toggle("on", p.id === "p-" + tab));
+  history.replaceState(null, "", "#" + tab);
+}
+document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => show(b.dataset.tab)));
+
+$("meta").textContent = MK.updated || "데이터 없음 (국내 마감 수집 실행 후 표시)";
+
+/* 지수 카드 (국내·미국 공용) */
+function idxCard(x) {
+  const c = x.bp ? cls(x.chg) : cls(x.pct ?? x.chg);
+  const chg = x.chg == null ? "" : x.bp
+    ? `${arrow(x.chg)} ${Math.abs(x.chg)}bp`
+    : `${arrow(x.chg)} ${Math.abs(x.chg).toLocaleString()}`;
+  const p = x.pct == null ? "" : ` (${pct(x.pct)})`;
+  const warn = x.stale ? ' <span class="warn" title="다른 기준일">⚠</span>' : "";
+  return `<div class="idx"><div class="name">${esc(x.name)}${warn}</div>
+    <div class="val">${esc(x.val)}</div>
+    <div class="chg ${c}">${chg}${p}</div>
+    <div class="date">${esc(x.date || "")}</div></div>`;
+}
+
+/* 국내 */
+$("kr-sub").textContent = MK.updated || "";
+$("idx-kr").innerHTML = (MK.kr_index || []).map(idxCard).join("") || empty("지수 데이터 없음");
+
+function renderFlow() {
+  const f = MK.flow || {};
+  let h = "";
+  if (f.KOSPI) {
+    const row = (lab, k) => `<tr><td class="l">${lab}</td><td>${fmtBn(f.KOSPI[k])}</td><td>${f.KOSDAQ ? fmtBn(f.KOSDAQ[k]) : "-"}</td></tr>`;
+    h += `<h3>투자자별 순매수 <small>${esc(f.KOSPI.bizdate || "")} · 억원</small></h3>
+      <div class="tbl-wrap"><table>
+        <tr><th class="l">구분</th><th>코스피</th><th>코스닥</th></tr>
+        ${row("개인", "personal")}${row("외국인", "foreign")}${row("기관", "institution")}
+      </table></div>`;
+  } else {
+    h += `<h3>투자자별 순매수</h3>${empty("수급 데이터 없음")}`;
+  }
+
+  const a = f.acc;
+  const accRow = (lab, o, need) => (!o || !o.days)
+    ? `<tr><td class="l">${lab}</td><td colspan="3" class="sub">누적 데이터 부족</td></tr>`
+    : `<tr><td class="l"><b>${lab}</b>${o.days < need ? ` <span class="sub">(${o.days}/${need}일)</span>` : ""}</td>
+       <td>${fmtBn(o.sum.personal)}</td><td>${fmtBn(o.sum.foreign)}</td><td>${fmtBn(o.sum.institution)}</td></tr>`;
+  if (a) {
+    h += `<h3>순매수 누적 <small>코스피+코스닥 · 가용 ${a.available_days}일</small></h3>
+      <div class="tbl-wrap"><table>
+        <tr><th class="l">기간</th><th>개인</th><th>외국인</th><th>기관</th></tr>
+        ${accRow("5일", a.d5, 5)}${accRow("20일", a.d20, 20)}
+      </table></div>`;
+  }
+
+  const d = f.deposit;
+  h += `<h3>고객예탁금 · 신용융자잔고 <small>${d && d.date ? esc(d.date) + " 기준 · 억원" : ""}</small></h3>`;
+  if (!d) {
+    h += empty("예탁금·신용잔고 데이터 없음");
+  } else {
+    const jo = v => `${(v / 10000).toFixed(2)}조`;
+    h += `<div class="grid-idx">
+      <div class="idx"><div class="name">고객예탁금</div><div class="val">${jo(d.deposit)}</div><div class="chg">${fmtBn(d.deposit_chg)}</div></div>
+      <div class="idx"><div class="name">신용융자잔고</div><div class="val">${jo(d.credit)}</div><div class="chg">${fmtBn(d.credit_chg)}</div></div>
+    </div>`;
+    const hist = (d.history || []).slice(0, 7).map(r => `<tr>
+      <td class="l">${esc(r.date)}</td><td>${num(r.deposit)}억</td><td>${fmtBn(r.deposit_chg)}</td>
+      <td>${num(r.credit)}억</td><td>${fmtBn(r.credit_chg)}</td></tr>`).join("");
+    if (hist) {
+      h += `<div class="tbl-wrap" style="margin-top:10px"><table>
+        <tr><th class="l">기준일</th><th>예탁금</th><th>전일대비</th><th>신용잔고</th><th>전일대비</th></tr>
+        ${hist}</table></div>`;
+    }
+  }
+  $("flow-box").innerHTML = h;
+}
+renderFlow();
+
+function matHtml(b) {
+  const text = b.m || b.nt;
+  if (!text) return `<span class="sub">기사 없음</span>`;
+  return b.url
+    ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(text)}</a>`
+    : esc(text);
+}
+function renderBig() {
+  const list = MK.big || [];
+  $("big-box").innerHTML = !list.length
+    ? empty("조건 충족 종목 없음 (상한가 마감 · 거래대금 500억↑ · 거래량 100만주↑)")
+    : `<table>
+      <tr><th class="rank">#</th><th class="l">종목</th><th>종가</th><th>등락률</th><th>거래대금</th>
+          <th>거래량(만주)</th><th class="l">테마</th><th class="l">주요 재료</th><th class="l">이력</th></tr>
+      ${list.map((b, i) => `<tr>
+        <td class="rank">${i + 1}</td>
+        <td class="l"><b>${esc(b.n)}</b>${b.u ? " 🔺" : ""}</td>
+        <td>${num(b.c)}원</td>
+        <td class="${cls(b.pct)}">${pct(b.pct)}</td>
+        <td>${esc(b.amt)}</td>
+        <td>${esc(b.vol)}</td>
+        <td class="l">${b.theme ? `<span class="tag">${esc(b.theme)}</span>` : `<span class="sub">-</span>`}</td>
+        <td class="l wrap">${matHtml(b)}</td>
+        <td class="l sub">${esc(b.hist || "")}</td>
+      </tr>`).join("")}
+    </table>`;
+}
+renderBig();
+
+function renderThemes() {
+  const all = (MK.themes || []).map(t => ({ ...t, s: t.s || [], up: (t.s || []).filter(x => x.u).length }));
+  const etcNames = ["동전주 (1,000원 미만)", "재료 미확인"];
+  const shown = all.filter(t => t.tot > 0 && !etcNames.includes(t.n))
+    .sort((a, b) => b.up - a.up || b.tot - a.tot);
+  const etc = all.filter(t => etcNames.includes(t.n) && t.tot > 0);
+  const strength = up => up >= 3 ? ["강", "s3"] : up === 2 ? ["중", "s2"] : up === 1 ? ["보통", "s1"] : ["약", ""];
+
+  const cards = shown.map(t => {
+    const [lab, c] = strength(t.up);
+    const body = t.s.length
+      ? `<ul>${t.s.map(x => {
+          const news = x.url ? ` <a href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.nt || "")}" style="text-decoration:none">📰</a>` : "";
+          return `<li><span>${x.u ? "🔺 " : ""}${esc(x.n)}${news}</span><b class="up">+${Number(x.pct).toFixed(2)}%</b></li>`;
+        }).join("")}</ul>`
+      : empty("해당 종목 없음");
+    return `<div class="box">
+      <h4>${esc(t.n)} <span class="str ${c}">상한가 ${t.up}개 · ${lab}</span></h4>
+      <div class="sub" style="margin-bottom:4px">${t.tot}종목 중 상위 ${t.s.length}</div>${body}</div>`;
+  }).join("");
+
+  const etcCard = etc.length
+    ? `<div class="box"><h4>기타</h4><div class="sub">${etc.map(t => `${esc(t.n)} ${t.tot}종목`).join(" · ")}</div></div>`
+    : "";
+  $("theme-grid").innerHTML = (cards + etcCard) || empty("테마 데이터 없음");
+}
+renderThemes();
+
+function renderRank(tab) {
+  const R = MK.rank || { value: [], limit: [] };
+  $("rank-box").innerHTML = tab === "value"
+    ? `<table>
+        <tr><th class="rank">#</th><th class="l">종목</th><th class="l">업종</th><th>종가</th><th>등락률</th><th>거래대금</th></tr>
+        ${(R.value || []).map((r, i) => `<tr><td class="rank">${i + 1}</td><td class="l"><b>${esc(r[0])}</b></td>
+          <td class="l sub">${esc(r[1])}</td><td>${num(r[2])}원</td><td class="${cls(r[3])}">${pct(r[3])}</td><td>${esc(r[4])}</td></tr>`).join("")}
+      </table>`
+    : `<table>
+        <tr><th class="rank">#</th><th class="l">종목</th><th class="l">시장</th><th>종가</th><th>등락률</th><th>거래량(주)</th><th class="l">메모</th></tr>
+        ${(R.limit || []).map((r, i) => `<tr><td class="rank">${i + 1}</td><td class="l"><b>${esc(r[0])}</b></td>
+          <td class="l sub">${esc(r[1])}</td><td>${num(r[2])}원</td><td class="up">${pct(r[3])}</td>
+          <td>${num(r[4])}</td><td class="l sub">${esc(r[5])}</td></tr>`).join("")}
+      </table>`;
+}
+renderRank("value");
+document.querySelectorAll("#rank-tabs .chip").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#rank-tabs .chip").forEach(x => x.classList.remove("on"));
+  b.classList.add("on");
+  renderRank(b.dataset.rank);
+}));
+
+function renderEarn(list, id) {
+  $(id).innerHTML = list.length
+    ? `<table>
+        <tr><th class="l">예정일</th><th class="l">종목</th><th class="l">코드</th><th>예상 EPS</th><th>D-day</th></tr>
+        ${list.map(x => `<tr>
+          <td class="l">${esc(x.date)}</td>
+          <td class="l"><b>${esc(x.name)}</b></td>
+          <td class="l sub">${esc(x.sym)}</td>
+          <td>${x.eps != null ? esc(x.eps) : "-"}</td>
+          <td><span class="${ddayCls(x.date)}">${dday(x.date)}</span></td></tr>`).join("")}
+      </table>`
+    : empty("향후 60일 내 예정된 일정 없음");
+}
+renderEarn(EKR, "kr-earn");
+
+/* 미국 */
+const US = MK.us_detail || {};
+$("us-sub").textContent = MK.updated || "";
+$("us-cards").innerHTML = (US.index || []).map(idxCard).join("") || empty("미국 데이터 없음 (미국 장 마감 수집 실행 후 표시)");
+
+$("us-m7").innerHTML = (US.m7 || []).length
+  ? `<table>
+      <tr><th class="l">종목</th><th class="l">티커</th><th>종가($)</th><th>등락률</th><th>기준일</th></tr>
+      ${US.m7.map(x => `<tr><td class="l">${esc(x.name)}</td><td class="l sub">${esc(x.sym)}</td>
+        <td>${esc(x.price)}${x.stale ? ' <span class="warn">⚠</span>' : ""}</td>
+        <td class="${cls(x.pct)}">${pct(x.pct)}</td><td class="sub">${esc(x.date)}</td></tr>`).join("")}
+    </table>`
+  : empty("데이터 없음");
+
+const SEC = US.sectors || {};
+$("us-sectors").innerHTML = Object.keys(SEC).map(k => `
+  <div class="box">
+    <h4>${esc(k)} <span>${SEC[k].length}종목</span></h4>
+    <ul>${SEC[k].map(x => `<li>
+      <span>${esc(x.name)} <span class="sub">${esc(x.sym)}</span>${x.stale ? ' <span class="warn">⚠</span>' : ""}</span>
+      <span>$${esc(x.price)} <b class="${cls(x.pct)}">${pct(x.pct)}</b></span></li>`).join("")}</ul>
+  </div>`).join("") || empty("데이터 없음");
+
+renderEarn(EUS, "us-earn");
+
+/* 성과추적 */
+function renderPerf() {
+  const cards = $("perf-cards");
+  if (!PERF) {
+    cards.innerHTML = empty("성과 데이터 없음 (국내 마감 수집 실행 후 표시)");
+    $("perf-tbl").innerHTML = "";
+    return;
+  }
+  const S = PERF.summary || {};
+  const c = (name, val, desc, k = "") =>
+    `<div class="idx"><div class="name">${name}</div><div class="val ${k}">${val}</div><div class="sub">${desc}</div></div>`;
+  if (!S.n) {
+    cards.innerHTML = empty(`아직 평가 완료 기록 없음 · 대기 ${S.pending || 0}건`);
+  } else {
+    cards.innerHTML = [
+      c("평가 건수", `${S.n}건`, `대기 ${S.pending}건`),
+      c("D+1 승률", `${S.win_rate}%`, "종가 > 기록 종가", S.win_rate >= 50 ? "up" : "down"),
+      c("평균 D+1 종가", pct(S.avg_close), "종가 기준", cls(S.avg_close)),
+      c("평균 D+1 저가", pct(S.avg_low), "장중 눌림 깊이", cls(S.avg_low)),
+      c("평균 D+1 고가", pct(S.avg_high), "장중 최대 상승", cls(S.avg_high)),
+      c("-5% 이하 밀림", `${S.loss_share}%`, "장중 저가 기준"),
+      c("최고", pct(S.best.close), `${esc(S.best.name)} (${esc(S.best.date)})`, "up"),
+      c("최악", pct(S.worst.close), `${esc(S.worst.name)} (${esc(S.worst.date)})`, "down"),
+    ].join("");
+  }
+
+  const picks = PERF.picks || [];
+  $("perf-tbl").innerHTML = picks.length
+    ? `<table>
+        <tr><th class="l">기록일</th><th class="l">종목</th><th class="l">테마</th><th>기록 종가</th>
+            <th>거래대금</th><th>거래량(만주)</th><th>D+1 시가</th><th>D+1 고가</th><th>D+1 저가</th><th>D+1 종가</th><th class="l">상태</th></tr>
+        ${picks.map(p => {
+          const d = p.d1;
+          const v = k => d ? `<span class="${cls(d[k])}">${pct(d[k])}</span>` : `<span class="sub">-</span>`;
+          const st = d ? `<span class="tag">${esc(d.date)} 확정</span>` : `<span class="tag gray">대기</span>`;
+          return `<tr>
+            <td class="l">${esc(p.date)}</td>
+            <td class="l"><b>${esc(p.name)}</b> <span class="sub">${esc(p.code)}</span></td>
+            <td class="l">${esc(p.theme)}</td>
+            <td>${num(p.close)}원</td><td>${num(p.amt_eok)}억</td><td>${num(p.vol_man)}</td>
+            <td>${v("open")}</td><td>${v("high")}</td><td>${v("low")}</td><td>${v("close")}</td>
+            <td class="l">${st}</td></tr>`;
+        }).join("")}
+      </table>`
+    : empty("기록 없음 (조건을 통과한 상한가 종목이 없었던 날은 기록되지 않습니다)");
+}
+renderPerf();
+
+/* 뉴스 */
+(function renderNews() {
+  const fl = NEWS.flash || [];
+  $("ticker").innerHTML = fl.length
+    ? fl.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.t)}</a>`).join(" · ")
+    : "최근 2시간 내 속보 없음";
+  const list = arr => (arr || []).map(n => `<div class="news-item">
+      <span class="tag ${/증시|반도체/.test(n.tag || "") ? "red" : ""}">${esc(n.tag)}</span>
+      <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.t)}</a>
+      <p>${esc(n.d)} · ${esc(n.s)}</p></div>`).join("") || empty("뉴스 없음");
+  $("news-kr").innerHTML = `<h3>국내 주요 뉴스</h3>` + list(NEWS.kr);
+  $("news-gl").innerHTML = `<h3>국외 주요 뉴스</h3>` + list(NEWS.gl);
+  $("news-ec").innerHTML = `<h3>경제지표 · 금리 · 환율</h3>` + list(NEWS.ec);
+})();
+
+/* 경제지표 일정 */
+let calCat = "all";
+function renderCal() {
+  $("cal-sub").textContent = `KST · 오늘 ${todayStr.replace(/-/g, ".")} 기준`;
+  const rows = CAL.filter(r => calCat === "all" || r[2] === calCat);
+  $("cal-tbl").innerHTML = rows.length
+    ? `<table>
+        <tr><th class="l">날짜</th><th class="l">시각</th><th class="l">구분</th><th class="l">지표 / 이벤트</th>
+            <th class="l">비고</th><th>D-day</th><th>중요도</th></tr>
+        ${rows.map(r => `<tr>
+          <td class="l">${String(r[0]).slice(5).replace("-", "/")}</td>
+          <td class="l">${esc(r[1])}</td>
+          <td class="l"><span class="tag gray">${esc(r[2])}</span></td>
+          <td class="l"><b>${esc(r[3])}</b></td>
+          <td class="l sub">${esc(r[4])}</td>
+          <td><span class="${ddayCls(r[0])}">${dday(r[0])}</span></td>
+          <td><span class="star">${"★".repeat(r[5] || 3)}</span></td></tr>`).join("")}
+      </table>`
+    : empty("해당 일정 없음");
+}
+document.querySelectorAll("#chips .chip").forEach(c => c.addEventListener("click", () => {
+  document.querySelectorAll("#chips .chip").forEach(x => x.classList.remove("on"));
+  c.classList.add("on");
+  calCat = c.dataset.cat;
+  renderCal();
+}));
+renderCal();
+
+/* 거시 */
+function renderMacro() {
+  const cards = $("macro-cards");
+  if (!MAC || !MAC.net) {
+    cards.innerHTML = empty("거시 데이터 없음 (macro.js 미생성)");
+    $("macro-tbl").innerHTML = "";
+    $("macro-note").textContent = "";
+  } else {
+    const weeks = Math.min(MAC.net.length - 1, 4);
+    const r = MAC.real10 || {};
+    const c = (name, val, desc, k = "") =>
+      `<div class="idx"><div class="name">${name}</div><div class="val ${k}">${val}</div><div class="sub">${desc}</div></div>`;
+    cards.innerHTML = [
+      c("순유동성", `${(MAC.net_latest / 1000).toFixed(2)}조 달러`,
+        `${num(MAC.net_latest)}십억달러 · 연준 자산 − TGA − 역레포`),
+      c(`${weeks}/4주 변화`, `${MAC.net_chg4w > 0 ? "+" : ""}${MAC.net_chg4w}십억달러`,
+        weeks < 4 ? "아직 추세 아님 (주간 기록 누적 중)" : esc(MAC.net_trend), cls(MAC.net_chg4w)),
+      c("미 10년 실질금리", r.val != null ? `${r.val}%` : "-",
+        `1개월 ${r.chg1m > 0 ? "+" : ""}${r.chg1m ?? "-"}%p · ${esc(r.date || "")}`, cls(r.chg1m)),
+    ].join("");
+
+    $("macro-tbl").innerHTML = `<table>
+      <tr><th class="l">기준일</th><th>순유동성</th><th>연준 자산</th><th>TGA</th><th>역레포</th></tr>
+      ${MAC.net.slice().reverse().map(x => `<tr>
+        <td class="l">${esc(x.date)}</td><td>${num(x.net)}</td><td>${num(x.walcl)}</td>
+        <td>${num(x.tga)}</td><td>${num(x.rrp)}</td></tr>`).join("")}
+    </table>`;
+
+    $("macro-note").textContent =
+      "해석: 순유동성 증가 = 시장에 돈이 풀림(우호적), 감소 = 흡수(부담). TGA 증가는 세금·국채 발행으로 시장 돈을 흡수합니다. " +
+      "역레포 감소는 MMF 자금이 시장으로 이동한다는 뜻입니다. 실질금리가 오르면 주식 밸류에이션에 부담입니다. " +
+      "1주 변화는 노이즈가 많으므로 4주 이상 같은 방향일 때 의미를 둡니다. " + (MAC.updated ? `(갱신 ${MAC.updated})` : "");
+  }
+
+  const cds = MAN.cds_kr5y || {};
+  $("cds-cards").innerHTML = `<div class="idx">
+    <div class="name">한국 5년 CDS 프리미엄</div>
+    <div class="val">${cds.bp != null ? `${cds.bp}bp` : "미입력"}</div>
+    <div class="sub">${cds.date ? esc(cds.date) : "data/manual.js에서 입력"}${cds.note ? " · " + esc(cds.note) : ""}</div>
+  </div>`;
+}
+renderMacro();
+
+/* 시작 */
+show(location.hash.slice(1));
+</script>
+</body>
+</html>
