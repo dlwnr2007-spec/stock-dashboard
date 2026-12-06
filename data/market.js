@@ -83,15 +83,15 @@ window.MARKET = {
   "unit": "억원",
   "KOSPI": {
    "bizdate": "20261204",
-   "personal": -4123,
-   "foreign": -9916,
-   "institution": 4634
+   "personal": -4142,
+   "foreign": -10079,
+   "institution": 4706
   },
   "KOSDAQ": {
    "bizdate": "20261204",
    "personal": 3196,
-   "foreign": 1225,
-   "institution": -4342
+   "foreign": 1247,
+   "institution": -4361
   },
   "deposit": {
    "date": "2026-12-02",
@@ -179,9 +179,9 @@ window.MARKET = {
     "from": "2026-12-03",
     "to": "2026-12-04",
     "sum": {
-     "personal": -27631,
-     "foreign": 87,
-     "institution": 8689
+     "personal": -27650,
+     "foreign": -54,
+     "institution": 8742
     }
    },
    "d20": {
@@ -189,417 +189,521 @@ window.MARKET = {
     "from": "2026-12-03",
     "to": "2026-12-04",
     "sum": {
-     "personal": -27631,
-     "foreign": 87,
-     "institution": 8689
+     "personal": -27650,
+     "foreign": -54,
+     "institution": 8742
     }
    }
   }
  },
+ "hist_days": 3,
  "rank": {
   "value": [
-   [
-    "SK하이닉스",
-    "-",
-    1255000,
-    -6.13,
-    "74,823억"
-   ],
-   [
-    "삼성전자",
-    "-",
-    189900,
-    -5.52,
-    "50,903억"
-   ],
-   [
-    "삼성전자우",
-    "-",
-    157100,
-    -4.73,
-    "10,164억"
-   ],
-   [
-    "엑스게이트",
-    "-",
-    31600,
-    22.24,
-    "5,777억"
-   ],
-   [
-    "LG씨엔에스",
-    "-",
-    84200,
-    -7.27,
-    "5,354억"
-   ],
-   [
-    "지니언스",
-    "-",
-    55100,
-    11.2,
-    "3,452억"
-   ],
-   [
-    "주성엔지니어링",
-    "-",
-    156200,
-    -8.87,
-    "3,221억"
-   ],
-   [
-    "아이씨티케이",
-    "-",
-    33700,
-    -6.39,
-    "2,964억"
-   ],
-   [
-    "두산에너빌리티",
-    "-",
-    50000,
-    -8.59,
-    "2,482억"
-   ],
-   [
-    "하나에어로",
-    "-",
-    8440,
-    8.21,
-    "2,456억"
-   ],
-   [
-    "삼성E&A",
-    "-",
-    67000,
-    1.98,
-    "2,022억"
-   ],
-   [
-    "드림시큐리티",
-    "-",
-    3590,
-    3.76,
-    "1,887억"
-   ],
-   [
-    "SK텔레콤",
-    "-",
-    70500,
-    -0.84,
-    "1,697억"
-   ],
-   [
-    "심텍",
-    "-",
-    112500,
-    -9.64,
-    "1,633억"
-   ],
-   [
-    "에이엘로봇",
-    "-",
-    14060,
-    -11.13,
-    "1,234억"
-   ],
-   [
-    "한컴위드",
-    "-",
-    5890,
-    21.82,
-    "1,217억"
-   ],
-   [
-    "대한전선",
-    "-",
-    21400,
-    -9.89,
-    "1,185억"
-   ],
-   [
-    "동양고속",
-    "-",
-    39700,
-    6.58,
-    "1,047억"
-   ],
-   [
-    "케이씨에스",
-    "-",
-    13700,
-    -1.3,
-    "1,031억"
-   ],
-   [
-    "아톤",
-    "-",
-    7140,
-    1.28,
-    "1,026억"
-   ],
-   [
-    "HPSP",
-    "-",
-    41450,
-    -7.89,
-    "996억"
-   ],
-   [
-    "브이엠",
-    "-",
-    41350,
-    5.62,
-    "968억"
-   ],
-   [
-    "빛과전자",
-    "-",
-    3760,
-    -2.97,
-    "961억"
-   ],
-   [
-    "한화솔루션",
-    "-",
-    23600,
-    -3.87,
-    "960억"
-   ],
-   [
-    "한국정보인증",
-    "-",
-    8420,
-    29.94,
-    "916억"
-   ],
-   [
-    "엑시콘",
-    "-",
-    65600,
-    5.13,
-    "898억"
-   ],
-   [
-    "원익홀딩스",
-    "-",
-    28150,
-    -10.21,
-    "867억"
-   ],
-   [
-    "삼성중공업",
-    "-",
-    15410,
-    -7.17,
-    "783억"
-   ],
-   [
-    "대한광통신",
-    "-",
-    14110,
-    -3.82,
-    "694억"
-   ],
-   [
-    "미래에셋증권",
-    "-",
-    25900,
-    -5.99,
-    "672억"
-   ]
+   {
+    "n": "SK하이닉스",
+    "sector": "-",
+    "c": 1268000,
+    "pct": -5.16,
+    "vol": 570,
+    "amt": 76046,
+    "m": "[특징주] 삼성전자, 장 초반 3.1% 급등…SK하이닉스는 5.1% 껑충",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6LTNSVnVlaXNIT21hZThKNEh6ZjV2WHFMWDlhNW5EWW9IbWlsZXM5S095bDlwX0tuTUVLSXB6b3VBNXhrb3NLbWM1U01JdkZSQTh5LTZNc19sM2PSAWBBVV95cUxNWmsxYnY3MjNxOEF5Q0pHZEltS0VJX08zdGFiaWw0ZG1kcUlUM1daeEhnTmhsOVVPVnhjdWdmb2x5eGNwcnFaaVZNOFAxTGR0dGNrdXBEYnl4aFE3OHZMWUk?oc=5"
+   },
+   {
+    "n": "삼성전자",
+    "sector": "-",
+    "c": 190900,
+    "pct": -5.02,
+    "vol": 2606,
+    "amt": 51671,
+    "m": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급등에 '강세'",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdzB3R3p3aXh4RnlMSmxldGhkRENuM2gtZUdnS1Z5dXVKRGVpenItTzdhUFF5WVc3UGViS2tEdzB2TU5INkNEb2hrQW9XRHJibGhadDNaYm1kQmN1ajhZMzlDSFdXTFhCX1pZalR0WWNXZFQ4cGdnQ0I1Ymp0N0ItaXIwUGZhcTYw?oc=5"
+   },
+   {
+    "n": "삼성전자우",
+    "sector": "-",
+    "c": 158500,
+    "pct": -3.88,
+    "vol": 636,
+    "amt": 10446,
+    "m": "삼성전자우(005935) : 씽크풀",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53dU91a19FVHVwTllOaFVrd19sNWQyZlFsUjhpRE56S0FXdjRLVl9jMDRKYm9mU3lYanJGeGNXMTltaS0wekZTTXpKcw?oc=5"
+   },
+   {
+    "n": "엑스게이트",
+    "sector": "-",
+    "c": 31650,
+    "pct": 22.44,
+    "vol": 1855,
+    "amt": 5934,
+    "m": "엑스게이트 주가 장중 27%대 상승, 미국 보안주 강세에 파수AI도 17%대 강세",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vMmpCNFpqUjFqNFpRQ2hfSWpPZHZkWmJhM3ZhaGt0V2FLZWotSm9vcmxwaC0yMGxHSGR5eERha1NPQUV0WGs2LUZsbDdzRWJpZ28wOXpaSWZxOHp4aFFiMEdTYkl0VTlEVGdBTlpGU1Y3Y2c?oc=5"
+   },
+   {
+    "n": "LG씨엔에스",
+    "sector": "-",
+    "c": 84800,
+    "pct": -6.61,
+    "vol": 606,
+    "amt": 5434,
+    "m": "LG씨엔에스 하루 만에 20% 급등…양자컴퓨팅·앤트로픽 타고 기대감 '쑥'",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85NVI0VUVhZzZmb044RVhPTk9LTDZCUWVaczFvb3pEbzB3ZUN3OFhWN0ItYVJXdDdyRlNKaG9MZlJEeTRZUmdRbkJJRV9UNUl3Q2cxbW9Rbm10dw?oc=5"
+   },
+   {
+    "n": "지니언스",
+    "sector": "-",
+    "c": 54800,
+    "pct": 10.6,
+    "vol": 640,
+    "amt": 3581,
+    "m": "[특징주] 지니언스 주가, '양자보안주' 강세 속 장 초반 17%↑",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BaE5QV0F1YTlPR1FnM0FFMkp4NkdrMlhWeXVobFN1VDAtT1V4UGJnMnNkSDdZMGhlWEZrX2RrRzVzSHAwUnBBOHlDRlVXZkxFRkhHLVJuZGpoR3I3ZlFuSXRNMldRMWtiT1E?oc=5"
+   },
+   {
+    "n": "주성엔지니어링",
+    "sector": "-",
+    "c": 157600,
+    "pct": -8.05,
+    "vol": 200,
+    "amt": 3347,
+    "m": "[특징주] 주성엔지니어링, 2.54% 상승한 169,700원에 거래",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sWVZpLURYeUVnM3A3RVJ2TVkwbEQ2YUVZNktDNTJaX01hZkxHRUtZMXhOVGxYWGg2SjFoWFhUVkFzYkYzMUJJMHlRRHlkQUdVZnNZ?oc=5"
+   },
+   {
+    "n": "아이씨티케이",
+    "sector": "-",
+    "c": 33700,
+    "pct": -6.39,
+    "vol": 802,
+    "amt": 2964,
+    "m": "[특징주] 금융권 잇단 해킹에 보안주 강세…아이씨티케이 22% 급등",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EQmQtZEUxSTBfak1QRGwwRm9aODdsLVlYZGREOUs1YUlhbjc0UTA4ZUpDRUtWTW5ObVA4NlA5WXBMTmpuWjJ5bFprOEYyM01ySkFXX1hIQjd1emYz?oc=5"
+   },
+   {
+    "n": "두산에너빌리티",
+    "sector": "-",
+    "c": 50500,
+    "pct": -7.68,
+    "vol": 488,
+    "amt": 2528,
+    "m": "특징주, 두산에너빌리티-데이터센터 테마 상승세에 4.2% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96RlNmczNBWmdQQndmVnpCcmw1UzZYNmxvUFVFVXJ6YVg5TXhXOVFsRUFPOEI3OExHRXZtSlNDS1Bhd3g4cVg5R3BjOTRXeXk2Nmc?oc=5"
+   },
+   {
+    "n": "하나에어로",
+    "sector": "-",
+    "c": 8310,
+    "pct": 6.54,
+    "vol": 2757,
+    "amt": 2489,
+    "m": "하나에어로 상한가, 보잉 차세대 여객기 관련 수주 성사",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzVEVVLVpRTFFyVThteXU1amliaHpfbGxuS1ZHOXcyLUtoSE95U1V1QkJBLXY2dWxoZ3JqeXp3Qm1nQm91NDdvcW9kWkNlT2pjcWhBcUhmOFNWWE5uRUlnX19YaTgweU9O0gFuQVVfeXFMT3ZiWV9JalQ5R1NrdWZsS1dPSVNvdTJFUVk3QUZJOWZlMkJpdzNNbmhvdXlaTGcwMWxpWDdaeC1tT1MzdHAxeU4xWWtJcFRoWmhqb2pWZ05OQzJmUHZQdVZERjRXcVV2cGNmbWROY1E?oc=5"
+   },
+   {
+    "n": "삼성E&A",
+    "sector": "-",
+    "c": 67100,
+    "pct": 2.13,
+    "vol": 305,
+    "amt": 2055,
+    "m": "[특징주] 삼성E&A, 3조6천억원대 초대형 공사 본계약…주가 6.48% 급등",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ESloyLUFBQnFEQjZCbGtmMVZuaXZKcUJmZ0lfWGxzNURycm10RlM5OEt4MXdvcncweXlVYng2YTR3SlNjY2NqOG93MVpodnhIZHhlQzVaZVNTV29JNWZHR2NvSkV6THFpYmc?oc=5"
+   },
+   {
+    "n": "드림시큐리티",
+    "sector": "-",
+    "c": 3545,
+    "pct": 2.46,
+    "vol": 5128,
+    "amt": 1921,
+    "m": "[특징주] 드림시큐리티, '매직 ICAM' 공개·양자암호 및 보안주 강세에 25%대 급등",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wSDkxWlM0dl9OeXkzTGwwX0FPaHY2Y04wZkUwVlVMalAzaUlKRnBkUHRza2NaUURCaGVySi1lZDdMRDAzellza25oSnkxS0VHMXVNaWR0SG15aU5VUGpHbFJkX25pZk9abGtUQg?oc=5"
+   },
+   {
+    "n": "SK텔레콤",
+    "sector": "-",
+    "c": 70600,
+    "pct": -0.7,
+    "vol": 235,
+    "amt": 1712,
+    "m": "[1202시황레이더] SK텔레콤, 통신요금 인상 가능성 및 배당 매력 분석 등",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yRHdGUGFleDVtWXprazI4OW92eFdBNkJJMENlYWN1d25WTGJ1VEpvZjZOUWhxRVhFUUhkb001Q2NzcURqYWEzelo3NHlmNkh3TnU3T3REN0M5akRTRUx5WkRqRkNzcTd4NDVXRVE3aU10SnJLMUE?oc=5"
+   },
+   {
+    "n": "심텍",
+    "sector": "-",
+    "c": 113400,
+    "pct": -8.92,
+    "vol": 140,
+    "amt": 1679,
+    "m": "특징주, 심텍홀딩스-반도체 기판(FC-BGA/PCB/MLB 등) 테마 상승세에 6.54% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNeUlzUHJhVFJac3hlNFlZWEZuLXZRa3E1ODVxQ3d0aGZpSEN4QmtLbjNuTG1KQWpQTmJvcktnaWxzbnZ4ZmgwTXRCbWZfYVFMVWc?oc=5"
+   },
+   {
+    "n": "한컴위드",
+    "sector": "-",
+    "c": 5670,
+    "pct": 17.27,
+    "vol": 2241,
+    "amt": 1269,
+    "m": "특징주, 한컴위드-양자암호/양자컴퓨팅 테마 상승세에 15.2% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14M040S0tOQzhSZGlrVEF1a3hxb0p6Y2FmYWQ1TGo1Qi1oOGg5TDVsQzZSVWRjY1dYSlBMMHYxWHc5Yk5sRmdVT3I1M2NMenlLRmc?oc=5"
+   },
+   {
+    "n": "에이엘로봇",
+    "sector": "-",
+    "c": 14350,
+    "pct": -9.29,
+    "vol": 804,
+    "amt": 1249,
+    "m": "[특징주] 에이엘로봇, 美 휴머노이드 시장 진출 추진·로봇주 강세에 13%대 급등",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yMTlYaDZPTTY4dmloOC02RnVtR2V3aTJQQjZEMUt6QWdDdlZfVzZKaGRGS0R2MXFqRkZNeEVrbFhRcjdYOEhYYnVFS3hXN3NWeER3cm9pMEtMSWRPa1Zjd3RUSUpTN0JIYXh4dg?oc=5"
+   },
+   {
+    "n": "대한전선",
+    "sector": "-",
+    "c": 21650,
+    "pct": -8.84,
+    "vol": 556,
+    "amt": 1242,
+    "m": "[특징주] 대한전선 주가, 8%대↑... 전선주 '훈퐁'",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlZkcxbk1GSzhlR3RJRHZBV2g2QkxlTXFHSV9SREhrMDdZa3hQNFpLcjRONGQyemZ1QUdQa1dtRnVUaVBzZUpGRm54WjJHekdLNmY4OVNibmhRbV93N0dkbjZHbUJVaGhpblE?oc=5"
+   },
+   {
+    "n": "동양고속",
+    "sector": "-",
+    "c": 40400,
+    "pct": 8.46,
+    "vol": 247,
+    "amt": 1057,
+    "m": "",
+    "url": ""
+   },
+   {
+    "n": "아톤",
+    "sector": "-",
+    "c": 7140,
+    "pct": 1.28,
+    "vol": 1427,
+    "amt": 1056,
+    "m": "아이씨티케이 상한가·아톤 급등…사이버 보안 투자 확대에 정보보안주 투심 춤추네",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PbDBNVnIxZUJacjNXUzZ1TTlQa2NNY2hJeU5NTU5wSXBUMzNlSGdoUUZhUGVDNnpOaWhkZGJJTFpOckd5Y0poN1doLWtsWWVUcEcyLWRmNzZLb21CbE9oZVJ1amNUMHJJWWJuY2RYY0U4WGvSAXdBVV95cUxOdGluSlpPWmFjTE1vTHBBX0kwOFlkTDJJSHZxakU0NVNRMW9KSEliN04xaWE4S0NHaTd1SnF6VUh6SjJfUDc1c2J2OHlTQThGeVdpelQ0ZUZjcVk1blAyX0FicDJ4cmNxMm1VTDhxdTJtVGRoMEYtVQ?oc=5"
+   },
+   {
+    "n": "케이씨에스",
+    "sector": "-",
+    "c": 13790,
+    "pct": -0.65,
+    "vol": 679,
+    "amt": 1040,
+    "m": "특징주, 케이씨에스-양자암호/양자컴퓨팅 테마 상승세에 9.55% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVWFRMdmxkaE13WGgzeWJiTURWbVRDZTVybHZpUDlLQ1RSSzVwbXBycU9Sako0SDRlQXlxMUFYcmVySlJQaUZ1ZTVCMlpSaS1KMVE?oc=5"
+   },
+   {
+    "n": "한화솔루션",
+    "sector": "-",
+    "c": 24050,
+    "pct": -2.04,
+    "vol": 420,
+    "amt": 1023,
+    "m": "특징주, 한화솔루션-태양광에너지 테마 상승세에 0.96% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12ODFhRl9BWk85Qi1jYld5UlZiY0ZvR1BISVB2SG9QS1FnVjU4dkt6ZjVhbTEzdWstX0ZrMVhBSlQ1QUtEdzh1QmZtWmNIcFlaanc?oc=5"
+   },
+   {
+    "n": "HPSP",
+    "sector": "-",
+    "c": 41600,
+    "pct": -7.56,
+    "vol": 234,
+    "amt": 1017,
+    "m": "[장중수급포착] HPSP, 외국인/기관 동시 순매수… 주가 +8.75%",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43RG5ZLWFxODA4Qzk1U1VDdTdQUVJhYnVRbXg3b2ljVGJ4MHJyX3RUUHViUlI1VVdUYWp3WFhVbVM3QWRSdFdlVFhqaDg0T1FuNVMwNnBfTHpINkVn?oc=5"
+   },
+   {
+    "n": "브이엠",
+    "sector": "-",
+    "c": 42100,
+    "pct": 7.54,
+    "vol": 227,
+    "amt": 989,
+    "m": "특징주, 에이치브이엠-스페이스X(SpaceX) 테마 상승세에 5.8% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zeUxCWDd1SXFvU20tZ3pYa1Vlb1o4alF5eTVkeThRTEhGZVhQeVY3WGd5MXd0dmpfY2FnejhtcGZ1aGI0S0tBUE05VEtOQU1zc3c?oc=5"
+   },
+   {
+    "n": "빛과전자",
+    "sector": "-",
+    "c": 3815,
+    "pct": -1.55,
+    "vol": 2451,
+    "amt": 977,
+    "m": "빛과전자, 美 광통신주 따라 13%대 '급등'",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jalE1ajJyb0FpSGRaWHZ5amRLMHNvSVFKaFliZ3A5UUgtTHhqMjFZMUs1Vm1XbENxeHIyT0JsaFR0ZzBqbHJVV3VFeVFpX29HX2ZsRTZWMER0QQ?oc=5"
+   },
+   {
+    "n": "한국정보인증",
+    "sector": "-",
+    "c": 8420,
+    "pct": 29.94,
+    "vol": 1225,
+    "amt": 923,
+    "m": "특징주, 한국정보인증-정보보안 테마 상승세에 4.57% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VSW43U1Fkc2NKeTBhZ1BmVWJFZVMtbGVSOU5RdmNpVFJEamdpTFJyUFVlelJoMnZXLURwa1FiOFNjZURJaWtvQ29VYTNESVRyclE?oc=5"
+   },
+   {
+    "n": "엑시콘",
+    "sector": "-",
+    "c": 65900,
+    "pct": 5.61,
+    "vol": 134,
+    "amt": 912,
+    "m": "엑시콘 주가 장중 18%대 상승, 미국 장비주 강세에 반도체 소부장 오름세",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VNVdqLWxTZGZvZTM0R08wYzhRd0E5OHA2YUNYNWllQjNwVDFYT1JvQVFvaEtCSWVNT2xzSTdpTmx1ejd6Ym5pRzFwMjkzaVVOQ3hEYy1NOTdGUE5ZeG1oZGZnRkVBcVBhTENwdWJ5YS1feXM?oc=5"
+   },
+   {
+    "n": "원익홀딩스",
+    "sector": "-",
+    "c": 28450,
+    "pct": -9.25,
+    "vol": 308,
+    "amt": 899,
+    "m": "증시 반등에 지주사 재평가 주주환원 기대 커졌다...원익홀딩스 급등에 SK스퀘어·두산도 '폭풍질주'",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oemM1LUF2VkZyRmdLN05qeURoaXRwMVNVUnhCcVA4VHFUVTdZbmpvOGU0Uk9ubmdHN1h2ZVhNaUMwUEMzWGNjZnhHVXFobVZKRnZBNThfSEVVTGlnNnkxSUh0UDdwQkRUNmowbFUxMmdLT2_SAXdBVV95cUxPeHl6UUo5OUVrc3EtOTNIRFJaTmZWcFRaRlc0c2Y1aUJxQ05kaVVkVkpoSWhvYUJ1bjJpYTZ0cDd4TnhWV2MyZzY4UlZiZWVreVpWSTF1d0JRTWl0MEtNTWVURkpvcXV6R2Nram04c01MbEdYT2Zxdw?oc=5"
+   },
+   {
+    "n": "삼성중공업",
+    "sector": "-",
+    "c": 15440,
+    "pct": -6.99,
+    "vol": 501,
+    "amt": 795,
+    "m": "[특징주] 삼성중공업 LNG선 수주·자사주 소각 발표에 7%↑",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZaTVYcDFtelpYbW56a1g1bkR5RWRFM2JjYmYzQjI1M2xQaWNiT18wTHlMc1NiM2NmR0o3NFhZR2lKRUlocURPZ2M3d2MtbDBJVFMyQ3RSZHJTNFJLMjJMOERXN2R3ZU13dzZDUVFFONIBc0FVX3lxTFBPaGh4V0NTazkzbkFpQ0N4TldGWnRHNzVIWGxHcEt4b05Ib1VZVlZFeUR2RDNaMzQ2R2dNUlJLbzdDUUxOcEhFWnliX3I1em1IblY5VnUtSU9yMlNFMnN1RDl1eE8xeUZDUXdyQV80dFRMZjQ?oc=5"
+   },
+   {
+    "n": "대한광통신",
+    "sector": "-",
+    "c": 14110,
+    "pct": -3.82,
+    "vol": 479,
+    "amt": 694,
+    "m": "특징주, 대한광통신-광통신(광케이블/광섬유 등) 테마 상승세에 4.35% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuZk5zYUZrRTk0NVptNUpMUkdZSHpvamdFTzVyRTFTanh5QUJxQjA3TGRnWG43UzhQNU40Mk0zTm5CZ3dXdkpwelBtSGtfdlU5cUE?oc=5"
+   },
+   {
+    "n": "미래에셋증권",
+    "sector": "-",
+    "c": 26100,
+    "pct": -5.26,
+    "vol": 253,
+    "amt": 679,
+    "m": "특징주, 미래에셋증권-증권 테마 상승세에 5.51% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GRnpxeXBIamRDVGdnUnVwaUlJLVZvVzMzdjlzLS1yZ2o3MjJTV1BsV1ctbHYtVmllX2FMQmx1RlJLR05TOFlNdEFKeGFxUk9HMUE?oc=5"
+   }
   ],
   "limit": [
-   [
-    "라닉스",
-    "코스닥",
-    1738,
-    29.99,
-    812122,
-    "",
-    "양자암호주 희비…파인텍·라닉스 상한가, 엑스게이트 22%대 상승",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NSzNQekNLTjFJX2E3S2MwZ2VCLXJWdDh1b3BLR3dtS3k2WUhUY1IxM3FpcXU2emd1X3ZvUjZJTlZOT3hqU1ZwWVJZcVljS0g1WG1kUGRmd0FHSjRCbXBiSkpPQU1tQmtU?oc=5",
-    ""
-   ],
-   [
-    "파인텍",
-    "코스닥",
-    1474,
-    29.98,
-    1032703,
-    "",
-    "양자암호주 희비…파인텍·라닉스 상한가, 엑스게이트 22%대 상승",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NSzNQekNLTjFJX2E3S2MwZ2VCLXJWdDh1b3BLR3dtS3k2WUhUY1IxM3FpcXU2emd1X3ZvUjZJTlZOT3hqU1ZwWVJZcVljS0g1WG1kUGRmd0FHSjRCbXBiSkpPQU1tQmtU?oc=5",
-    ""
-   ],
-   [
-    "신성델타테크",
-    "코스닥",
-    42500,
-    29.97,
-    1114780,
-    "",
-    "초전도체 관련주 일제히 급등…신성델타테크·파워로직스 상한가",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyX3NURFFSNWhYWkpieTd4cm9UU2NTTFRiNEpXLWwwZ0NEODBpaFZ5UVIzZFQxeFVnUlhmYmNEVktPMXNiNWs1RFFLZWZRNUJrZndHVXRZMnVJTmtrMHRyLTVheEVLZG5E?oc=5",
-    ""
-   ],
-   [
-    "한국정보인증",
-    "코스닥",
-    8420,
-    29.94,
-    12162652,
-    "",
-    "특징주, 한국정보인증-정보보안 테마 상승세에 4.57% ↑",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VSW43U1Fkc2NKeTBhZ1BmVWJFZVMtbGVSOU5RdmNpVFJEamdpTFJyUFVlelJoMnZXLURwa1FiOFNjZURJaWtvQ29VYTNESVRyclE?oc=5",
-    ""
-   ],
-   [
-    "비츠로시스",
-    "코스닥",
-    955,
-    29.93,
-    3070526,
-    "",
-    "특징주, 비츠로시스-CCTV＆DVR 테마 상승세에 13.06% ↑",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1weDZRaHo2cU12UG1QNW00OWVzcnRvbjdRbklCWk5fek9CUHhJOF9hTkJxSUVZR0owREQ4VUxoM1F3OWJSNHpMcnB0dEF1N1REVWc?oc=5",
-    "동전주 (1,000원 미만)"
-   ],
-   [
-    "퀀텀레일",
-    "코스닥",
-    439,
-    29.88,
-    892433,
-    "",
-    "퀀텀레일 30% 급등…코스닥 장 초반 상승률 TOP 3는?",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wM2hRZ0JsMTQ0ZUsxQXc3R2pHa09NaHNuSm5GaHp3cjF6ZWxSYzEtYmw1bnVUSkM0MWdOaTcyclhsbU4wOTVnRGNXV0pmRFZfQUNEZ3NsOEtXMU1ZU2FzYmVwUXFLQXctNGdF0gFrQVVfeXFMTXAzaFFnQmwxNDRlSzFBdzdHakdrT01oc25KbkZoendyMXplbFJjMS1ibDVudVRKQzQxZ05pNzJyWGxtTjA5NWdEY1dXSmZEVl9BQ0Rnc2w4S1cxTVlTYXNiZXBRcUtBdy00Z0U?oc=5",
-    "동전주 (1,000원 미만)"
-   ],
-   [
-    "부산산업",
-    "코스피",
-    50800,
-    29.76,
-    88072,
-    "",
-    "부산산업, 부산 역대 최대 국비 확보에 상한가…가덕도신공항 수혜 기대",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OVmhIWEtzdWJUMlg2YW5pbUZCNkdfQ05URWJoMHU2dDM3Vk9YQ1prTlQ1UWRzdXNhUmFKUkxJcDNiWENVWlU4dXdsUlV1U3ZfcXdoMXhGVjNvVDhxeUx5aXd0MHFkNmM4NHc?oc=5",
-    ""
-   ],
-   [
-    "서울전자통신",
-    "코스닥",
-    2520,
-    29.76,
-    662452,
-    "",
-    "부산산업-신성델타테크 이어 서울전자통신 등 마감",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaT2RZX0djVFNJaE5kSWtTYnFNUm5iVG81SXBpVkxYN1MxTGNxZnhzLXRDRHFmOU44SFBmQXpoQjVuNlpFcVNyQUpxZ0VRVHZfYkctQWJKa3h0V2xMb3ZRdnduTXVkYURKT1BXVEF2RQ?oc=5",
-    ""
-   ],
-   [
-    "파워로직스",
-    "코스닥",
-    3680,
-    29.58,
-    8054381,
-    "상한가 미달 · 10%↑ 보충",
-    "초전도체 관련주 일제히 급등…신성델타테크·파워로직스 상한가",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyX3NURFFSNWhYWkpieTd4cm9UU2NTTFRiNEpXLWwwZ0NEODBpaFZ5UVIzZFQxeFVnUlhmYmNEVktPMXNiNWs1RFFLZWZRNUJrZndHVXRZMnVJTmtrMHRyLTVheEVLZG5E?oc=5",
-    ""
-   ],
-   [
-    "엑스게이트",
-    "코스닥",
-    31600,
-    22.24,
-    18050573,
-    "상한가 미달 · 10%↑ 보충",
-    "양자암호주 희비…파인텍·라닉스 상한가, 엑스게이트 22%대 상승",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NSzNQekNLTjFJX2E3S2MwZ2VCLXJWdDh1b3BLR3dtS3k2WUhUY1IxM3FpcXU2emd1X3ZvUjZJTlZOT3hqU1ZwWVJZcVljS0g1WG1kUGRmd0FHSjRCbXBiSkpPQU1tQmtU?oc=5",
-    ""
-   ],
-   [
-    "한컴위드",
-    "코스닥",
-    5890,
-    21.82,
-    21498984,
-    "상한가 미달 · 10%↑ 보충",
-    "특징주, 한컴위드-양자암호/양자컴퓨팅 테마 상승세에 15.2% ↑",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14M040S0tOQzhSZGlrVEF1a3hxb0p6Y2FmYWQ1TGo1Qi1oOGg5TDVsQzZSVWRjY1dYSlBMMHYxWHc5Yk5sRmdVT3I1M2NMenlLRmc?oc=5",
-    ""
-   ],
-   [
-    "파수AI",
-    "코스닥",
-    10260,
-    20.42,
-    5989038,
-    "상한가 미달 · 10%↑ 보충",
-    "파수AI, 14.91% 오르며 9,790원에 거래 중",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Sb2J3SVJ4em5JSVZYOVQ0UUdxUVlKZnBWSDRfMWNfdEFxLV9uRldqNnY3WkVua1lLcVZsNWNwNG5kWlNKT3JTSVJRZEhCVUVTZGhv?oc=5",
-    ""
-   ],
-   [
-    "카티스",
-    "코스닥",
-    2940,
-    17.6,
-    4871052,
-    "상한가 미달 · 10%↑ 보충",
-    "카티스 두 자릿수 급등하며 2915원 마감",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41WHpXeExqWTRsdHVnOURieTNWcmU0VV9Sc2dwU01VSXJMMjd6MGZ4Y2o0WExYbnk0d21RcXUyUGNtc3R6SWNvZXhyZldlT1pEQUM0?oc=5",
-    ""
-   ],
-   [
-    "누리플랜",
-    "코스닥",
-    1724,
-    16.88,
-    481789,
-    "상한가 미달 · 10%↑ 보충",
-    "누리플랜 1661원…1~9월 영업이익 58억원",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE1MMEM2RUdKUEVwbDVtVm5pLVg1U3BZXzJRb1phWWJUeTBnaXpGZkJyM1FiQzIyb21CU1FDbUtCVm5TQzFLZUdHYXR0bjlNekdOanZDR2V6Slc5QWxvX0ZUSzY0ajBfMkFYVExuakNOZXFEZ9IBckFVX3lxTE1MMEM2RUdKUEVwbDVtVm5pLVg1U3BZXzJRb1phWWJUeTBnaXpGZkJyM1FiQzIyb21CU1FDbUtCVm5TQzFLZUdHYXR0bjlNekdOanZDR2V6Slc5QWxvX0ZUSzY0ajBfMkFYVExuakNOZXFEZw?oc=5",
-    ""
-   ],
-   [
-    "그린리소스",
-    "코스닥",
-    6050,
-    16.57,
-    3396661,
-    "상한가 미달 · 10%↑ 보충",
-    "그린리소스, 美 필라델피아 반도체 급등·초전도체 테마 1위 질주 속 6,450원 돌파",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRXNOSmZoN2pGRjZXby1hNkxtVVRRakpyRm0wTFhmcmw3eHlObGlzUUJIRnZ1QU9VVWFUeDlJTVhEb2xTRlFIc0RBR3A2Y3NpYkp3UUw1TmpKWGdlbUhiUUJYVzVKZDk4dVpzRg?oc=5",
-    ""
-   ]
+   {
+    "n": "라닉스",
+    "market": "코스닥",
+    "c": 1738,
+    "pct": 29.99,
+    "vol": 82,
+    "amt": 14,
+    "note": "",
+    "hist": "2일 연속 상한가",
+    "m": "엑스게이트·라닉스 줄줄이 상한가…양자보안주 '들썩'",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zUjdKS3Jab013NkhJeElzVDVTS0R6VldtWTlMeGFUODdzUVFiaXNJcnkzZGJxQ0dZeXRETkdsNlpldFZ0LVBUY1JHdnhnc2lfRWhXM29MN0g1QQ?oc=5"
+   },
+   {
+    "n": "파인텍",
+    "market": "코스닥",
+    "c": 1474,
+    "pct": 29.98,
+    "vol": 103,
+    "amt": 14,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "특징주, 파인텍-양자암호/양자컴퓨팅 테마 상승세에 9.9% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FakF0MEl3MmVGZkFTYUlCRzlSWlFvMmFDOG92Y0IxUUIzNU9ybU4tYVFDRktTQVpiU3dJaF9TZmxab3NINWN3aGc3NzJSUWZxaFE?oc=5"
+   },
+   {
+    "n": "신성델타테크",
+    "market": "코스닥",
+    "c": 42500,
+    "pct": 29.97,
+    "vol": 112,
+    "amt": 469,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "[특징주] 신성델타테크·파워로직스 상한가…AI 전력난에 초전도체 테마 재점화",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWXhjbmJHSi1sVGh3UXoyeDNUSHZwSzhWRWdvdnlNMW15RVhvYU9WNFFnT29ZRV9kVl9oZXdEUnMyeVQxSVN1c2Q3cGh0Ti1TNDczMThoYVBpNEMya0VkYzl2NVZFOEhGRkE?oc=5"
+   },
+   {
+    "n": "한국정보인증",
+    "market": "코스닥",
+    "c": 8420,
+    "pct": 29.94,
+    "vol": 1225,
+    "amt": 923,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "특징주, 한국정보인증-정보보안 테마 상승세에 4.57% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VSW43U1Fkc2NKeTBhZ1BmVWJFZVMtbGVSOU5RdmNpVFJEamdpTFJyUFVlelJoMnZXLURwa1FiOFNjZURJaWtvQ29VYTNESVRyclE?oc=5"
+   },
+   {
+    "n": "파워로직스",
+    "market": "코스닥",
+    "c": 3690,
+    "pct": 29.93,
+    "vol": 833,
+    "amt": 299,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "[특징주] 신성델타테크·파워로직스 상한가…AI 전력난에 초전도체 테마 재점화",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWXhjbmJHSi1sVGh3UXoyeDNUSHZwSzhWRWdvdnlNMW15RVhvYU9WNFFnT29ZRV9kVl9oZXdEUnMyeVQxSVN1c2Q3cGh0Ti1TNDczMThoYVBpNEMya0VkYzl2NVZFOEhGRkE?oc=5"
+   },
+   {
+    "n": "비츠로시스",
+    "market": "코스닥",
+    "c": 955,
+    "pct": 29.93,
+    "vol": 307,
+    "amt": 28,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "특징주, 비츠로시스-CCTV＆DVR 테마 상승세에 13.06% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1weDZRaHo2cU12UG1QNW00OWVzcnRvbjdRbklCWk5fek9CUHhJOF9hTkJxSUVZR0owREQ4VUxoM1F3OWJSNHpMcnB0dEF1N1REVWc?oc=5"
+   },
+   {
+    "n": "퀀텀레일",
+    "market": "코스닥",
+    "c": 439,
+    "pct": 29.88,
+    "vol": 89,
+    "amt": 4,
+    "note": "",
+    "hist": "2일 연속 상한가",
+    "m": "특징주, 퀀텀레일-유심(USIM) 테마 상승세에 23.01% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMZVl6ZUtjYmtwaGRJTDN2Q1lYRTRVM3pDdzczeDZWeUhpbHlGNXRDZDJMR0Vid3o1QkgtbHdzejFFaDZkajRQVzJZdk5lVURCNUE?oc=5"
+   },
+   {
+    "n": "부산산업",
+    "market": "코스피",
+    "c": 50800,
+    "pct": 29.76,
+    "vol": 9,
+    "amt": 42,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "[특징주] 부산산업, 부산 역대 최대 국비 확보에 상한가…가덕도신공항 수혜 기대",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OVmhIWEtzdWJUMlg2YW5pbUZCNkdfQ05URWJoMHU2dDM3Vk9YQ1prTlQ1UWRzdXNhUmFKUkxJcDNiWENVWlU4dXdsUlV1U3ZfcXdoMXhGVjNvVDhxeUx5aXd0MHFkNmM4NHc?oc=5"
+   },
+   {
+    "n": "서울전자통신",
+    "market": "코스닥",
+    "c": 2520,
+    "pct": 29.76,
+    "vol": 66,
+    "amt": 17,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "[상한가 종목] 부산산업-신성델타테크 이어 서울전자통신 등 마감",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaT2RZX0djVFNJaE5kSWtTYnFNUm5iVG81SXBpVkxYN1MxTGNxZnhzLXRDRHFmOU44SFBmQXpoQjVuNlpFcVNyQUpxZ0VRVHZfYkctQWJKa3h0V2xMb3ZRdnduTXVkYURKT1BXVEF2RQ?oc=5"
+   },
+   {
+    "n": "카티스",
+    "market": "코스닥",
+    "c": 3085,
+    "pct": 23.4,
+    "vol": 524,
+    "amt": 161,
+    "note": "상한가 미달 · 10%↑ 보충",
+    "hist": "",
+    "m": "[마감분석] 카티스 두 자릿수 급등하며 2915원 마감",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41WHpXeExqWTRsdHVnOURieTNWcmU0VV9Sc2dwU01VSXJMMjd6MGZ4Y2o0WExYbnk0d21RcXUyUGNtc3R6SWNvZXhyZldlT1pEQUM0?oc=5"
+   },
+   {
+    "n": "엑스게이트",
+    "market": "코스닥",
+    "c": 31650,
+    "pct": 22.44,
+    "vol": 1855,
+    "amt": 5934,
+    "note": "상한가 미달 · 10%↑ 보충",
+    "hist": "",
+    "m": "엑스게이트 주가 장중 27%대 상승, 미국 보안주 강세에 파수AI도 17%대 강세",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vMmpCNFpqUjFqNFpRQ2hfSWpPZHZkWmJhM3ZhaGt0V2FLZWotSm9vcmxwaC0yMGxHSGR5eERha1NPQUV0WGs2LUZsbDdzRWJpZ28wOXpaSWZxOHp4aFFiMEdTYkl0VTlEVGdBTlpGU1Y3Y2c?oc=5"
+   },
+   {
+    "n": "파수AI",
+    "market": "코스닥",
+    "c": 10250,
+    "pct": 20.31,
+    "vol": 621,
+    "amt": 631,
+    "note": "상한가 미달 · 10%↑ 보충",
+    "hist": "",
+    "m": "[핫스톡] 美 암호체계 전환 ‘경고’에 보안주 강세…파수AI 13%↑",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GZmY2Yi14c0szbmQ4RVJ3YlFuQTJTeWpNbG9uM1JUYURhMzZjRVRPWlFGR0hXYWJOQnlDUTFEVDNrcTBEOWdSZDIzdDh2YmNCWUk3ZWVmcVlWTThLQ2h4ZEIxTzlqRUZ1UEdQUw?oc=5"
+   },
+   {
+    "n": "신성에스티",
+    "market": "코스닥",
+    "c": 24800,
+    "pct": 18.1,
+    "vol": 37,
+    "amt": 95,
+    "note": "상한가 미달 · 10%↑ 보충",
+    "hist": "",
+    "m": "",
+    "url": ""
+   },
+   {
+    "n": "한컴위드",
+    "market": "코스닥",
+    "c": 5670,
+    "pct": 17.27,
+    "vol": 2241,
+    "amt": 1269,
+    "note": "상한가 미달 · 10%↑ 보충",
+    "hist": "",
+    "m": "특징주, 한컴위드-양자암호/양자컴퓨팅 테마 상승세에 15.2% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14M040S0tOQzhSZGlrVEF1a3hxb0p6Y2FmYWQ1TGo1Qi1oOGg5TDVsQzZSVWRjY1dYSlBMMHYxWHc5Yk5sRmdVT3I1M2NMenlLRmc?oc=5"
+   },
+   {
+    "n": "그린리소스",
+    "market": "코스닥",
+    "c": 6070,
+    "pct": 16.96,
+    "vol": 348,
+    "amt": 219,
+    "note": "상한가 미달 · 10%↑ 보충",
+    "hist": "",
+    "m": "[특징주] 그린리소스, 美 필라델피아 반도체 급등·초전도체 테마 1위 질주 속 6,450원 돌파",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRRXNOSmZoN2pGRjZXby1hNkxtVVRRakpyRm0wTFhmcmw3eHlObGlzUUJIRnZ1QU9VVWFUeDlJTVhEb2xTRlFIc0RBR3A2Y3NpYkp3UUw1TmpKWGdlbUhiUUJYVzVKZDk4dVpzRg?oc=5"
+   }
   ]
  },
  "big": [
   {
    "n": "한국정보인증",
+   "market": "코스닥",
    "c": 8420,
    "pct": 29.94,
-   "u": true,
-   "amt": "916억",
-   "vol": "1,216",
+   "vol": 1225,
+   "amt": 923,
+   "note": "",
+   "hist": "20일 내 첫 상한가",
    "m": "특징주, 한국정보인증-정보보안 테마 상승세에 4.57% ↑",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VSW43U1Fkc2NKeTBhZ1BmVWJFZVMtbGVSOU5RdmNpVFJEamdpTFJyUFVlelJoMnZXLURwa1FiOFNjZURJaWtvQ29VYTNESVRyclE?oc=5",
-   "theme": ""
+   "theme": "재료 미확인",
+   "u": true
   }
  ],
- "big_rule": {
-  "upper_only": true,
-  "min_amount_eok": 500,
-  "min_volume": 1000000,
-  "n": 10
- },
  "themes": [
   {
    "n": "동전주 (1,000원 미만)",
    "tot": 4,
+   "up": 2,
    "s": [
     {
      "n": "비츠로시스",
@@ -615,9 +719,9 @@ window.MARKET = {
     },
     {
      "n": "이엠앤아이",
-     "pct": 12.4,
+     "pct": 10.98,
      "u": false,
-     "c": 952
+     "c": 940
     },
     {
      "n": "엔피케이",
@@ -629,7 +733,8 @@ window.MARKET = {
   },
   {
    "n": "재료 미확인",
-   "tot": 28,
+   "tot": 27,
+   "up": 7,
    "s": [
     {
      "n": "라닉스",
@@ -656,10 +761,10 @@ window.MARKET = {
      "c": 8420
     },
     {
-     "n": "서울전자통신",
-     "pct": 29.76,
+     "n": "파워로직스",
+     "pct": 29.93,
      "u": true,
-     "c": 2520
+     "c": 3690
     }
    ]
   }
