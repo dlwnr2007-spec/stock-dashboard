@@ -60,9 +60,9 @@ window.MARKET = {
   },
   {
    "name": "달러인덱스",
-   "val": "104.94",
-   "chg": -0.1,
-   "pct": -0.09,
+   "val": "104.90",
+   "chg": -0.14,
+   "pct": -0.13,
    "sym": "DX-Y.NYB",
    "date": "12/4 종가",
    "stale": false,
@@ -70,9 +70,9 @@ window.MARKET = {
   },
   {
    "name": "WTI",
-   "val": "83.07",
-   "chg": -1.29,
-   "pct": -1.53,
+   "val": "83.15",
+   "chg": -1.21,
+   "pct": -1.43,
    "sym": "CL=F",
    "date": "12/4 종가",
    "stale": false,
@@ -417,8 +417,8 @@ window.MARKET = {
     29.99,
     812122,
     "",
-    "양자보안·초전도체주 무더기 상한가…라닉스ㆍ신성델타테크 등 ↑",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wc3pZc09EZ29QTFlSNjUta2p0NFctRldRZElWSFpPdkt0bDFSLXRLaFYxNHFlbV93UXVIUVJNNnppRGFUMkFsRngyalBwMV9DMEx1SQ?oc=5",
+    "양자암호주 희비…파인텍·라닉스 상한가, 엑스게이트 22%대 상승",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NSzNQekNLTjFJX2E3S2MwZ2VCLXJWdDh1b3BLR3dtS3k2WUhUY1IxM3FpcXU2emd1X3ZvUjZJTlZOT3hqU1ZwWVJZcVljS0g1WG1kUGRmd0FHSjRCbXBiSkpPQU1tQmtU?oc=5",
     ""
    ],
    [
@@ -428,8 +428,8 @@ window.MARKET = {
     29.98,
     1032703,
     "",
-    "특징주, 파인텍-양자암호/양자컴퓨팅 테마 상승세에 9.9% ↑",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FakF0MEl3MmVGZkFTYUlCRzlSWlFvMmFDOG92Y0IxUUIzNU9ybU4tYVFDRktTQVpiU3dJaF9TZmxab3NINWN3aGc3NzJSUWZxaFE?oc=5",
+    "양자암호주 희비…파인텍·라닉스 상한가, 엑스게이트 22%대 상승",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NSzNQekNLTjFJX2E3S2MwZ2VCLXJWdDh1b3BLR3dtS3k2WUhUY1IxM3FpcXU2emd1X3ZvUjZJTlZOT3hqU1ZwWVJZcVljS0g1WG1kUGRmd0FHSjRCbXBiSkpPQU1tQmtU?oc=5",
     ""
    ],
    [
@@ -439,8 +439,8 @@ window.MARKET = {
     29.97,
     1114780,
     "",
-    "부산산업-신성델타테크 이어 서울전자통신 등 마감",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaT2RZX0djVFNJaE5kSWtTYnFNUm5iVG81SXBpVkxYN1MxTGNxZnhzLXRDRHFmOU44SFBmQXpoQjVuNlpFcVNyQUpxZ0VRVHZfYkctQWJKa3h0V2xMb3ZRdnduTXVkYURKT1BXVEF2RQ?oc=5",
+    "초전도체 관련주 일제히 급등…신성델타테크·파워로직스 상한가",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyX3NURFFSNWhYWkpieTd4cm9UU2NTTFRiNEpXLWwwZ0NEODBpaFZ5UVIzZFQxeFVnUlhmYmNEVktPMXNiNWs1RFFLZWZRNUJrZndHVXRZMnVJTmtrMHRyLTVheEVLZG5E?oc=5",
     ""
    ],
    [
@@ -483,8 +483,8 @@ window.MARKET = {
     29.76,
     88072,
     "",
-    "부산산업-신성델타테크 이어 서울전자통신 등 마감",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaT2RZX0djVFNJaE5kSWtTYnFNUm5iVG81SXBpVkxYN1MxTGNxZnhzLXRDRHFmOU44SFBmQXpoQjVuNlpFcVNyQUpxZ0VRVHZfYkctQWJKa3h0V2xMb3ZRdnduTXVkYURKT1BXVEF2RQ?oc=5",
+    "부산산업, 부산 역대 최대 국비 확보에 상한가…가덕도신공항 수혜 기대",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OVmhIWEtzdWJUMlg2YW5pbUZCNkdfQ05URWJoMHU2dDM3Vk9YQ1prTlQ1UWRzdXNhUmFKUkxJcDNiWENVWlU4dXdsUlV1U3ZfcXdoMXhGVjNvVDhxeUx5aXd0MHFkNmM4NHc?oc=5",
     ""
    ],
    [
@@ -505,8 +505,8 @@ window.MARKET = {
     29.58,
     8054381,
     "상한가 미달 · 10%↑ 보충",
-    "특징주, 파워로직스-초전도체 테마 상승세에 13.15% ↑",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxUTVhUzBxaXduMEJrZ1VvaER4MEVTQ2JVVF9oUHl2NWd1YVA3SFBwMXZwWXlpZm9scmZzRXhHWW8wa05HN3hrMjI5QVBtVFV0cFE?oc=5",
+    "초전도체 관련주 일제히 급등…신성델타테크·파워로직스 상한가",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyX3NURFFSNWhYWkpieTd4cm9UU2NTTFRiNEpXLWwwZ0NEODBpaFZ5UVIzZFQxeFVnUlhmYmNEVktPMXNiNWs1RFFLZWZRNUJrZndHVXRZMnVJTmtrMHRyLTVheEVLZG5E?oc=5",
     ""
    ],
    [
@@ -516,8 +516,8 @@ window.MARKET = {
     22.24,
     18050573,
     "상한가 미달 · 10%↑ 보충",
-    "엑스게이트·라닉스 줄줄이 상한가…양자보안주 '들썩'",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zUjdKS3Jab013NkhJeElzVDVTS0R6VldtWTlMeGFUODdzUVFiaXNJcnkzZGJxQ0dZeXRETkdsNlpldFZ0LVBUY1JHdnhnc2lfRWhXM29MN0g1QQ?oc=5",
+    "양자암호주 희비…파인텍·라닉스 상한가, 엑스게이트 22%대 상승",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NSzNQekNLTjFJX2E3S2MwZ2VCLXJWdDh1b3BLR3dtS3k2WUhUY1IxM3FpcXU2emd1X3ZvUjZJTlZOT3hqU1ZwWVJZcVljS0g1WG1kUGRmd0FHSjRCbXBiSkpPQU1tQmtU?oc=5",
     ""
    ],
    [
@@ -527,8 +527,8 @@ window.MARKET = {
     21.82,
     21498984,
     "상한가 미달 · 10%↑ 보충",
-    "한컴위드 22%대 급등하며 5900원 마감",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XWVNjekNUTVkzRWR2bDdtMFM5X3VBZTVtT3BxMDU4R1pmV21WM0pUUVN1VWdsU21YazhJTkNhY3o3cGhDR3hXblpRMHhsUERrZFJz?oc=5",
+    "특징주, 한컴위드-양자암호/양자컴퓨팅 테마 상승세에 15.2% ↑",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14M040S0tOQzhSZGlrVEF1a3hxb0p6Y2FmYWQ1TGo1Qi1oOGg5TDVsQzZSVWRjY1dYSlBMMHYxWHc5Yk5sRmdVT3I1M2NMenlLRmc?oc=5",
     ""
    ],
    [
@@ -538,8 +538,8 @@ window.MARKET = {
     20.42,
     5989038,
     "상한가 미달 · 10%↑ 보충",
-    "파수AI 18%대 급등 1만90원 마감",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rd21GODhSenV3WDRlV2pkTDVrbW43TDNYU1VYVUdhS3BFSXpTcWlXX3l6T1VxWVZUNWhYR25iU2lYU0ZJbldqU1djVTRGQ1VBbDdz?oc=5",
+    "파수AI, 14.91% 오르며 9,790원에 거래 중",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Sb2J3SVJ4em5JSVZYOVQ0UUdxUVlKZnBWSDRfMWNfdEFxLV9uRldqNnY3WkVua1lLcVZsNWNwNG5kWlNKT3JTSVJRZEhCVUVTZGhv?oc=5",
     ""
    ],
    [
@@ -656,10 +656,10 @@ window.MARKET = {
      "c": 8420
     },
     {
-     "n": "부산산업",
+     "n": "서울전자통신",
      "pct": 29.76,
      "u": true,
-     "c": 50800
+     "c": 2520
     }
    ]
   }
@@ -731,9 +731,9 @@ window.MARKET = {
    },
    {
     "name": "달러인덱스",
-    "val": "104.94",
-    "chg": -0.1,
-    "pct": -0.09,
+    "val": "104.90",
+    "chg": -0.14,
+    "pct": -0.13,
     "sym": "DX-Y.NYB",
     "date": "12/4 종가",
     "stale": false,
@@ -741,9 +741,9 @@ window.MARKET = {
    },
    {
     "name": "WTI",
-    "val": "83.07",
-    "chg": -1.29,
-    "pct": -1.53,
+    "val": "83.15",
+    "chg": -1.21,
+    "pct": -1.43,
     "sym": "CL=F",
     "date": "12/4 종가",
     "stale": false,
@@ -751,9 +751,9 @@ window.MARKET = {
    },
    {
     "name": "금",
-    "val": "3,820.10",
-    "chg": 49.2,
-    "pct": 1.3,
+    "val": "3,783.30",
+    "chg": 12.4,
+    "pct": 0.33,
     "sym": "GC=F",
     "date": "12/4 종가",
     "stale": false,
@@ -771,13 +771,13 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "45,169.64",
-    "chg": -7591.25,
-    "pct": -14.39,
+    "val": "43,136.86",
+    "chg": -2221.43,
+    "pct": -4.9,
     "sym": "BTC-USD",
-    "date": "12/4 종가",
-    "stale": false,
-    "bar_date": "2026-12-04"
+    "date": "12/6 종가",
+    "stale": true,
+    "bar_date": "2026-12-06"
    },
    {
     "name": "VIX",
@@ -1095,6 +1095,24 @@ window.MARKET = {
    ],
    "코인": [
     {
+     "name": "솔라나",
+     "sym": "SOL-USD",
+     "price": "56.66",
+     "pct": -1.6,
+     "date": "12/6",
+     "stale": true,
+     "bar_date": "2026-12-06"
+    },
+    {
+     "name": "이더리움",
+     "sym": "ETH-USD",
+     "price": "1,333.49",
+     "pct": -5.58,
+     "date": "12/6",
+     "stale": true,
+     "bar_date": "2026-12-06"
+    },
+    {
      "name": "로빈후드",
      "sym": "HOOD",
      "price": "69.06",
@@ -1131,28 +1149,10 @@ window.MARKET = {
      "bar_date": "2026-12-04"
     },
     {
-     "name": "이더리움",
-     "sym": "ETH-USD",
-     "price": "1,423.44",
-     "pct": -11.64,
-     "date": "12/4",
-     "stale": false,
-     "bar_date": "2026-12-04"
-    },
-    {
      "name": "마라 홀딩스",
      "sym": "MARA",
-     "price": "5.07",
-     "pct": -12.8,
-     "date": "12/4",
-     "stale": false,
-     "bar_date": "2026-12-04"
-    },
-    {
-     "name": "솔라나",
-     "sym": "SOL-USD",
-     "price": "57.45",
-     "pct": -16.49,
+     "price": "5.08",
+     "pct": -12.71,
      "date": "12/4",
      "stale": false,
      "bar_date": "2026-12-04"
