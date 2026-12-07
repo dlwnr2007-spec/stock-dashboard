@@ -60,9 +60,9 @@ window.MARKET = {
   },
   {
    "name": "달러인덱스",
-   "val": "104.64",
-   "chg": -0.26,
-   "pct": -0.24,
+   "val": "104.68",
+   "chg": -0.22,
+   "pct": -0.21,
    "sym": "DX-Y.NYB",
    "date": "12/7 종가",
    "stale": false,
@@ -70,9 +70,9 @@ window.MARKET = {
   },
   {
    "name": "WTI",
-   "val": "81.23",
-   "chg": -1.92,
-   "pct": -2.31,
+   "val": "81.12",
+   "chg": -2.03,
+   "pct": -2.44,
    "sym": "CL=F",
    "date": "12/7 종가",
    "stale": false,
@@ -216,8 +216,8 @@ window.MARKET = {
     "pct": -0.48,
     "vol": 1544,
     "amt": 28953,
-    "m": "[특징주] 삼성전자 20만원 돌파…SK하이닉스 132만원대 회복",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpZmI0bU9Ub04xLU5BQllIVE9FeGxReF9TZmxObllSM3pfc0MyM3A4cEZRR203TXlFeHF1UHNTbWJscUEtZ0RMc0FKTFItRlJLUGxSU3pvWTRBbFdl?oc=5"
+    "m": "[특징주] SK하이닉스, 한 달 만에 140만원 회복…삼성전자도 3%대 상승",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11c2d4M09waWJsbHJxMlNWYlBaUkR6SFd0T0UyTVVMRzM5X2VMcHNYWGhCWmJCaWRWWGgybzFkRTE5cUpoaUFhLWVBM1NFbjROUEpXR0xxSTl1SW8x?oc=5"
    },
    {
     "n": "삼성전자우",
@@ -256,8 +256,8 @@ window.MARKET = {
     "pct": 29.96,
     "vol": 597,
     "amt": 3878,
-    "m": "[특징주] 지니언스 주가, '양자보안주' 강세 속 장 초반 17%↑",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BaE5QV0F1YTlPR1FnM0FFMkp4NkdrMlhWeXVobFN1VDAtT1V4UGJnMnNkSDdZMGhlWEZrX2RrRzVzSHAwUnBBOHlDRlVXZkxFRkhHLVJuZGpoR3I3ZlFuSXRNMldRMWtiT1E?oc=5"
+    "m": "보안주 일제히 상한가…파이오링크·지니언스 급등 [특징주]",
+    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUlN5WGpWSXRkLXp0NDZXRFpKaloyTzM2QjZPc2FQVkVWOEtGTVZTUlJULWp0ZWhLVTRWWU53TnlmUHVHMGtXbHB5YUhsOW12M0QtWEhyLXd2X2kxQnJLM2dGM0RldWtWZ0l3aWhNRl9VTndDWTg3YWVKQjhnWWlPTUU0MVY0c3hpaHRjX3l2SzVKMmcxYjJhRnBmZWNsQ21ZMGFSLUZ4QUYwcUdYWlRsRkc2NG1iV1ZhNmQ2NlY2T2ZwSzJoMkV0YnA5UTZ2by1xRGd0Tld6bTJtVjZ4a2xQMU5NTS0tdVQxaFM4RUVESmNCS2RfVFdjS2dhMm5jTXh2QXd4Njd4WVlwTUlFZ3pQdjEyNlo4OW1BY1lxV00tNm5DTnFHc21OTE1sYUV0cF9DQk94dDNtT0g?oc=5"
    },
    {
     "n": "한국정보인증",
@@ -336,8 +336,8 @@ window.MARKET = {
     "pct": 2.57,
     "vol": 181,
     "amt": 1231,
-    "m": "[ET특징주]삼성E&A, 3분기 실적 호조에 상승세",
-    "url": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxQMmk4aklXRXhpcTJnM1hKY1NoTkc2TzdhVGlpN0FuV0hQYXB1OUplWFJ3T1VuLTRjanNCOXJsSGhWUDJCQTdQUWE2cEpqcGtsWEhYVXlYYk1pQ2ZNVTNzV0h5S1RITXRINzZjMGdmNlcxdE1kZXI5bnI3M0hTWTI3ZDJuOEFhdDllakpTZk9lQVRSdDFyYUtpNUl3N1REQWE1MGpjTlZWUVI1dmd6UTNyTHUwVVNjOXhjelNyT0F5a21QT2JsMmRpaUZKS3ZtRWo2SFJVNzVpNzREbk9tbWRUQmhhLW0xMldQN0dkb2lNdDNsc01oT0xsTGV5YXF0N18yOHlrTUdlVWFmM3pWWS1LTlFLM0xGbTdrQWZBb3c2aGJSYU56TUQ5Um1nMmdxMFN3RkpQLU0xbjJ4Uzg1aHlXSFJIenlVb3p6TG43ckZMOFJnTWNDZ1VoWFRqUW56dEh2Y0xNZ2NCY2I1dWZmSWdEeEs3UFF5RzVDMktXRmpnbko5TS1OMV9fYWNBY3VzQklqWXBibVNuaFlqQkJ0Y2c1X1BGdWJFZ3Q3OElVdFJuWlA4OXhXbnVLUzdPbm5JQVg4eFBaSklhRFVJYUdNLXBFYjJ2Z2tDU2tzWWJMTGxicExPRDlDMm10WXFFbENoYzhDaDI5TFJBMFVsbDh6TVF2bnE2S0lfbWQzTm0tRkNzVG52aFJHZTVMS0dWN0ZjS1VkeDBzNW4xYTlWN3lvM29USEZTeEhGdkZBb2l4OFUtekhNN2tfbUt5cUxNakFyTzJoOVI2Z2RMSDQ1QTdibXU1T3dnNXNscWhrUjR2Um9iSG5VdjFObGR1WnBJaTk5Zks1bDU0U2hqNkdGS2RlOGwxcVMtbnBtUUg5ZzY3V3JKbDMxUzhHWDMtYjRpMHNoLWJwSWZNcjBFMmhaUkdTSFhSRw?oc=5"
+    "m": "[특징주] 삼성E&A, 3.6조원 공사 수주·‘AA-’ 신용등급 획득에 6% 강세",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51Zk8zQ1Z1Q3NWNmRMOTYteUQyRzFELTRheFJBbjNyQmF5WkJuT0MtVjNYWjYtUFZDTjNqMmoycTJuR3RFZF9jZ1A1a3lDXzltdGVvMA?oc=5"
    },
    {
     "n": "두산에너빌리티",
@@ -346,8 +346,8 @@ window.MARKET = {
     "pct": 1.41,
     "vol": 236,
     "amt": 1171,
-    "m": "특징주, 두산에너빌리티-데이터센터 테마 상승세에 4.2% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96RlNmczNBWmdQQndmVnpCcmw1UzZYNmxvUFVFVXJ6YVg5TXhXOVFsRUFPOEI3OExHRXZtSlNDS1Bhd3g4cVg5R3BjOTRXeXk2Nmc?oc=5"
+    "m": "[특징주] 한화에어로스페이스, 방산 강세에 4%대 상승…두산에너빌리티도 전력 인프라 기대에 강세",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EQnNBV0phbWp6bm55YzdlR1Vhc2hXTjVNNEpqOU9LU1l6ekJ4VzlLek9LZG02bjZPRjZ0VjNWQjE5cmZzbjBCSnROUXZ3dG95cDRTbnlHQ1ZtUEdFbWlrdzlHNTVQRU0tU0xZYw?oc=5"
    },
    {
     "n": "한국전자인증",
@@ -416,8 +416,8 @@ window.MARKET = {
     "pct": 4.89,
     "vol": 241,
     "amt": 769,
-    "m": "나신평, 대한항공 신용등급 'A+'로 상향…한진칼·한진도 올라",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01WEN6Q3JEQzdFWXd4Nmlzdzk0TzU1aGdXWDA2S0ZHQ19GSEVBNndpV3EyWVRyQW1jUUN6b2xjbGp6cGpjZnNsQzNZd2VZX2hYd2hzTHVsZmVScVNO?oc=5"
+    "m": "미래에셋증권 “항공유 하락에 원화 강세…대한항공·진에어 주목”",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pQndOVTY4dG4wWXdVUlFSeFVMNUlyRG5Iem5oaXRqaU9DV1dFNHotRGkxNUxLQm9OVDVGT2xfcUhCNWQxaUhrMHZhRjd1bk9acjBDSXd4eGx2NVdmVDB6aDBiRFVqTW8wMlc3VlhRVdIBckFVX3lxTE1PUWw4cmx3d2xwdmQ5WUUwRGlZSTFKYllvZWt2dEI1YUVWRjJ4QzdPQXBvd0VVaE4zS1h4eXI5YkZTeXgyRmo5T1M3UzVXNkVJSm5UN09vVG5oUk9raFF6cnpSaHpYb09Xb2hmcjA4dURTQQ?oc=5"
    },
    {
     "n": "원익홀딩스",
@@ -546,8 +546,8 @@ window.MARKET = {
     "amt": 3878,
     "note": "",
     "hist": "20일 내 첫 상한가",
-    "m": "[특징주] 지니언스 주가, '양자보안주' 강세 속 장 초반 17%↑",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BaE5QV0F1YTlPR1FnM0FFMkp4NkdrMlhWeXVobFN1VDAtT1V4UGJnMnNkSDdZMGhlWEZrX2RrRzVzSHAwUnBBOHlDRlVXZkxFRkhHLVJuZGpoR3I3ZlFuSXRNMldRMWtiT1E?oc=5"
+    "m": "보안주 일제히 상한가…파이오링크·지니언스 급등 [특징주]",
+    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUlN5WGpWSXRkLXp0NDZXRFpKaloyTzM2QjZPc2FQVkVWOEtGTVZTUlJULWp0ZWhLVTRWWU53TnlmUHVHMGtXbHB5YUhsOW12M0QtWEhyLXd2X2kxQnJLM2dGM0RldWtWZ0l3aWhNRl9VTndDWTg3YWVKQjhnWWlPTUU0MVY0c3hpaHRjX3l2SzVKMmcxYjJhRnBmZWNsQ21ZMGFSLUZ4QUYwcUdYWlRsRkc2NG1iV1ZhNmQ2NlY2T2ZwSzJoMkV0YnA5UTZ2by1xRGd0Tld6bTJtVjZ4a2xQMU5NTS0tdVQxaFM4RUVESmNCS2RfVFdjS2dhMm5jTXh2QXd4Njd4WVlwTUlFZ3pQdjEyNlo4OW1BY1lxV00tNm5DTnFHc21OTE1sYUV0cF9DQk94dDNtT0g?oc=5"
    },
    {
     "n": "한국정보인증",
@@ -594,8 +594,8 @@ window.MARKET = {
     "amt": 28,
     "note": "",
     "hist": "20일 내 첫 상한가",
-    "m": "개장 직후 30% 육박 급등…파이오링크·오브젠·타임X AI",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92ZURpdVhuX2dyZHozQlFUVFdIdzMwWWhmcmV4NjRnVUJMdGNabTlPM2p5ZGt4cmFZV0xrODdaZnY3eVhQbXBERGVDNW9JZFBnNHFZUF9QWGoweENmT0IyZGczRy1nQ21fcFBLVkxQcDZSRVpOQVHSAXZBVV95cUxPdmVEaXVYbl9ncmR6M0JRVFRXSHczMFloZnJleDY0Z1VCTHRjWm05TzNqeWRreHJhWVdMazg3WmZ2N3lYUG1wRERlQzVvSWRQZzRxWVBfUFhqMHhDZk9CMmRnM0ctZ0NtX3BQS1ZMUHA2UkVaTkFR?oc=5"
+    "m": "타임X AI 주가, 상한가... 이유는?",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2LWlSUjQ4UnNXWEt4UEotN0t3NG1ZLWszbjNVdVdSbWVWYlNRYU9zUndFWnZkVjFjWVRzcko5V2Vta09INmJJZ2xFdE1hTURfaDkxQUVJNHVhZXBIQkZ4QjBwQ0hsWXJHQXc?oc=5"
    },
    {
     "n": "휴네시온",
@@ -693,8 +693,8 @@ window.MARKET = {
    "amt": 3878,
    "note": "",
    "hist": "20일 내 첫 상한가",
-   "m": "[특징주] 지니언스 주가, '양자보안주' 강세 속 장 초반 17%↑",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BaE5QV0F1YTlPR1FnM0FFMkp4NkdrMlhWeXVobFN1VDAtT1V4UGJnMnNkSDdZMGhlWEZrX2RrRzVzSHAwUnBBOHlDRlVXZkxFRkhHLVJuZGpoR3I3ZlFuSXRNMldRMWtiT1E?oc=5",
+   "m": "보안주 일제히 상한가…파이오링크·지니언스 급등 [특징주]",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUlN5WGpWSXRkLXp0NDZXRFpKaloyTzM2QjZPc2FQVkVWOEtGTVZTUlJULWp0ZWhLVTRWWU53TnlmUHVHMGtXbHB5YUhsOW12M0QtWEhyLXd2X2kxQnJLM2dGM0RldWtWZ0l3aWhNRl9VTndDWTg3YWVKQjhnWWlPTUU0MVY0c3hpaHRjX3l2SzVKMmcxYjJhRnBmZWNsQ21ZMGFSLUZ4QUYwcUdYWlRsRkc2NG1iV1ZhNmQ2NlY2T2ZwSzJoMkV0YnA5UTZ2by1xRGd0Tld6bTJtVjZ4a2xQMU5NTS0tdVQxaFM4RUVESmNCS2RfVFdjS2dhMm5jTXh2QXd4Njd4WVlwTUlFZ3pQdjEyNlo4OW1BY1lxV00tNm5DTnFHc21OTE1sYUV0cF9DQk94dDNtT0g?oc=5",
    "theme": "재료 미확인",
    "u": true
   },
@@ -880,9 +880,9 @@ window.MARKET = {
    },
    {
     "name": "달러인덱스",
-    "val": "104.64",
-    "chg": -0.26,
-    "pct": -0.24,
+    "val": "104.68",
+    "chg": -0.22,
+    "pct": -0.21,
     "sym": "DX-Y.NYB",
     "date": "12/7 종가",
     "stale": false,
@@ -890,9 +890,9 @@ window.MARKET = {
    },
    {
     "name": "WTI",
-    "val": "81.23",
-    "chg": -1.92,
-    "pct": -2.31,
+    "val": "81.12",
+    "chg": -2.03,
+    "pct": -2.44,
     "sym": "CL=F",
     "date": "12/7 종가",
     "stale": false,
@@ -900,9 +900,9 @@ window.MARKET = {
    },
    {
     "name": "금",
-    "val": "3,805.70",
-    "chg": 22.4,
-    "pct": 0.59,
+    "val": "3,801.40",
+    "chg": 18.1,
+    "pct": 0.48,
     "sym": "GC=F",
     "date": "12/7 종가",
     "stale": false,
@@ -920,9 +920,9 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "47,821.32",
-    "chg": 1412.37,
-    "pct": 3.04,
+    "val": "47,528.94",
+    "chg": 1119.99,
+    "pct": 2.41,
     "sym": "BTC-USD",
     "date": "12/7 종가",
     "stale": false,
@@ -1253,19 +1253,19 @@ window.MARKET = {
      "bar_date": "2026-12-07"
     },
     {
-     "name": "이더리움",
-     "sym": "ETH-USD",
-     "price": "1,455.40",
-     "pct": 1.69,
+     "name": "마이크로스트래티지",
+     "sym": "MSTR",
+     "price": "65.07",
+     "pct": 1.04,
      "date": "12/7",
      "stale": false,
      "bar_date": "2026-12-07"
     },
     {
-     "name": "마이크로스트래티지",
-     "sym": "MSTR",
-     "price": "65.07",
-     "pct": 1.04,
+     "name": "이더리움",
+     "sym": "ETH-USD",
+     "price": "1,445.71",
+     "pct": 1.01,
      "date": "12/7",
      "stale": false,
      "bar_date": "2026-12-07"
@@ -1282,8 +1282,8 @@ window.MARKET = {
     {
      "name": "솔라나",
      "sym": "SOL-USD",
-     "price": "59.28",
-     "pct": -3.22,
+     "price": "59.30",
+     "pct": -3.18,
      "date": "12/7",
      "stale": false,
      "bar_date": "2026-12-07"
