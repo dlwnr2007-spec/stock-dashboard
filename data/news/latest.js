@@ -52,10 +52,10 @@ window.NEWS = {
    "tag": "반도체"
   },
   {
-   "t": "\"마이크론 수익성 방어에서 삼성전자 SK하이닉스보다 불리\" 평가, D램 가격 상승세 둔화",
-   "d": "12/08 10:46",
-   "s": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iaGhZbmV1OFNjY3hwNlJMTmo5d0VpcUFWWmFKWmt0MjdTZmlERWg0MXc3QUhQTHBPVFlfOEp0ZS1vSlNLYW5ldVFNLThHbmtVVGdnb05kckMxY3hYYXpmSDB1QkoyWWh1eHE1bXJDZ2pzWE0?oc=5",
+   "t": "삼성전자·SK하이닉스 67만원·470만원 부르더니…노무라가 돌연 바꾼 전망",
+   "d": "12/08 10:51",
+   "s": "위키트리",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9COW1MaW5FQXZTSkdGLURuamVHWHdycWxWdkFIeVA4bmZHUTdNUzhSSHRFZnFGdzNHLUJmRzRnMk44V1F4cEZ1OUtZN1BGYjcwUE1jd3pB?oc=5",
    "tag": "반도체"
   }
  ],
@@ -177,6 +177,13 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "[분석] 2027년 자동차산업, 수출·생산 동반 감소 전망…국내 생산 400만대 사수 관건",
+   "d": "12/08 13:30",
+   "s": "에너지데일리",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pLTFoMWRiSTZVaXhPd2RiVkRuT2pSQ3Z5V0dMdm5fN3RJSHNCSUI2M29wblJIMy1MV0Vqc3NUMGJ4VW9ZQWl0QXNzNFUxSWFGUDZhRTNFRTd3RGVDM1VyTkJPY0s2X1JYejFYbkNzV2hNZw?oc=5",
+   "tag": "자동차"
+  },
+  {
    "t": "\"서초 신축이 마포보다 싸다\"…분상제가 뒤집은 서울 분양가 지도",
    "d": "12/08 11:33",
    "s": "매일일보",
@@ -184,11 +191,25 @@ window.NEWS = {
    "tag": "건설·부동산"
   },
   {
-   "t": "화성시, 내년 상반기 반도체 육성 종합계획 수립…자문회의 개최",
-   "d": "12/08 11:24",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CQVdqT2x6NUVZc1VndnlZVFNmbVVac2dWaUpURGhuQ3l0ZV8wb19lUkFUeWUySUVMS1hnVWktcVBPSlRkaXlCSWYydzE5ZWhxX2x2bXFUOHRNbzTSAWBBVV95cUxPeFdVZ2FCRmUzTV84cVlUWGFuX2dJaU9CMTMydXE0SEg3TG9BdUVhbU9BSll3Z05uckRodl9SQnJtcWd3eTRjUGxQNTJFNkpLMno4X2FhUDJiWGdvYVBFQmM?oc=5",
+   "t": "농림축산식품부·한국농수산식품유통공사, 전통주 판로 확대 '우리술담다' 기획전",
+   "d": "12/08 11:27",
+   "s": "내외경제TV",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCTEJ5LTZvellfTEdUdUJXX0czODFodXM5RERHVjdtbGwxWC0zcklqZldYQmNjRjV2eU91UUJtRkN4VVBOR1dUNDZtb005c01xTF9SSlVZN3FpaC1TLU9FN2tlZVV1bUhsOHZV?oc=5",
+   "tag": "소비재·유통"
+  },
+  {
+   "t": "한자연 \"K-차량용 반도체 시장 5년새 3.7배 성장…메모리 편중은 숙제\"",
+   "d": "12/08 11:23",
+   "s": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85UVhENWw3c25SWGs0VW5EMlI4c2U4eXFQVFhhdmlfdHBGeThJZzlnVjQ5enJNWnh4UGs5ZzFmX3ZIOTN2V2UtNE5Yc3lHb0ZMVE1yaFZ4UkJYZw?oc=5",
    "tag": "반도체"
+  },
+  {
+   "t": "삼정건설산업, 강남권 1·2인 가구 중심 '브릭스 방배' 분양",
+   "d": "12/08 11:23",
+   "s": "현대경제신문",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQODJOdmNMcmdMN0FSU1RyMFRLVHR1YUF2ZkliNmxrclVBNDhhUTN4MTVnbEdQR1JRcF9xVWV0eGVsczBsV0J0al9wS3lQSmVhbXZiemprd0g2cng3RVF4NmxldFVUNEXSAWtBVV95cUxQUXhWVTYtam9GM1UwM3VsV0FpOFVfM1pLa2NlNnRlRnh6c2RCTGo0dXRpd3JvMjVjVGxnSmNHMFg1UkE2aHg0ZkdIVlFpMkFrNnVwbDVfdW1CTGFWakVlcWtJMnZkbWE1Y3NsMA?oc=5",
+   "tag": "건설·부동산"
   },
   {
    "t": "SAS, 데이터·AI 플랫폼 ‘바이야’로 소버린 AI 시장 공략",
@@ -254,13 +275,6 @@ window.NEWS = {
    "tag": "자동차"
   },
   {
-   "t": "KCC건설, 못 받은 '공사비' 부동산으로 회수…손실 '환입'",
-   "d": "12/08 07:00",
-   "s": "FETV",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMXFwQW9WTW5yWUJhckpUWHI3QTFXQnlnd3JlNFMzYXBLcTZHVGVhOFgtTjAtX3FvSjF0dDYxcFdVbC1jTVNJOC1PTWdGMDVMWURUbWljQXVybGg2UnJVelNqNTFnakVD?oc=5",
-   "tag": "건설·부동산"
-  },
-  {
    "t": "중국 로봇 기업 줄도산… 2년 새 29곳 무너졌다",
    "d": "12/08 03:00",
    "s": "조선일보",
@@ -275,20 +289,6 @@ window.NEWS = {
    "tag": "로봇·자동화"
   },
   {
-   "t": "K-푸드, 내수 한파 뚫고 매출 앞자리 교체… 동원F&B ‘5조’·삼양식품 ‘3조’ 눈앞",
-   "d": "12/07 18:02",
-   "s": "내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSlNHQzRtZkRYdFpTLW5QTHBNSjV1V2xhamJiNFU3dnpxSlBCZHJka0hSdTlON1BQU0taaFBYZVZmOWs5ajdQc09aRWZpblRxTEViZVF1Rk1jZndiQ1ozWE1vR2h1bGRNWUtR?oc=5",
-   "tag": "소비재·유통"
-  },
-  {
-   "t": "[칼럼] 세계 전기차 시장의 변화, 자동차 산업의 새로운 경쟁 과제",
-   "d": "12/07 12:41",
-   "s": "모터매거진",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhLWpfZ1c2TkRDQ3g2elpvVVFnUFFkZlhvcFBsRXdGQ2xIaXdxTXRFQ3lrc3d1bjEtV1Z6bTg4ZU9oX1l2aE5TZ0l1WDlZemx1YkRrMzRPang1aDVLSWVBN2FfMmhnbmN0VzA2cw?oc=5",
-   "tag": "자동차"
-  },
-  {
    "t": "수주 감소 먹구름… 호황 끝에 선 K조선·방산",
    "d": "12/07 06:57",
    "s": "조선일보",
@@ -299,7 +299,7 @@ window.NEWS = {
    "t": "잘 나가던 K방산·조선, 수주절벽에 ‘빨간불`…성장세 꺾이나",
    "d": "12/06 17:19",
    "s": "부산일보",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTGdWV2x5YWJXRzcyLWpxYjRBY2N5WGdxU1lHUkNRSTl3WHNsTTV4UUNKMDhLa3lWZXU0RFJYZHdsZ3ZTV2doSzlxNzJJVGF0SGxLWjV0M3hlTGN5dHpHU19ERTI2OFVncDZ4UXMxNU4xWFBIdWo0Sw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JNU9yX3NGN29jbWFnTnZnTjV0YkpxUjh0eFpQNzhCNE1vTXRPZXlYNTNBUHkxekplVURCS1VfbUZ1Wl9KZ0tWeEthMkE4c0pqZy14QU80WEo1YnJIRk9uRnF4eTdiUUpldmFucDJiMkVWSmFI?oc=5",
    "tag": "조선·방산"
   },
   {
