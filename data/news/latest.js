@@ -1,66 +1,137 @@
 window.NEWS = {
- "date": "2026-12-08",
- "label": "12/8 장전뉴스",
+ "date": "2026-12-09",
+ "label": "12/9 장전뉴스",
  "kr": [
   {
-   "t": "'AI·로봇·무인체계' 미래전력 한자리에…아시아 최대 지상방산展 'K-DEX' 개막",
-   "d": "12/08 14:38",
-   "s": "뉴시스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JanoyR2lhdTdzSjNHZmdpWW5wVzhVQ2paMWQxRFpaSFNNcmJTT0taUWlDbzZIeGExaXhaWG9OWm5OelpISXBZY2dCOEZSZG1NWHh3Q1NkMWprR1RhajR4WtIBeEFVX3lxTE1PTXhxOTlHNGJ5LUtwNS0wbmpZZ1A3VHlfbW84OVU2VEVQSUFUbHRKdEFwLUo0Q3c1Y0FQRlBsOF81eG1aWGhDUXUwQWYxU2ZPUlk1Z1YyRC1nTENCS1d6NGVsTEZTd3BreFZDcU1URmlfVnZwZWs5Rw?oc=5",
-   "tag": "산업"
-  },
-  {
-   "t": "최태원 만난 추경호 대구시장 \"대구에 투자해달라\"",
-   "d": "12/08 14:14",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KMUJ3ajlXcWQyTzRnZWhKWGYtVnZXYkVtVE94M3JTX0t0akpidTdOUG1Nemc1Z0k3bTRDeFk3M2dFX24yQUt4b29yRGh1WmhCYy02YmRLNEx3VknSAWBBVV95cUxPOFdfM1c1Q0N6VldhWHg3OGp2R2tRbjI0VjVOZWZ3aTN6bnhYVkpHRTRzV0lLYkp0bDdIZHA5MTl3MXp2aGNCVi16a3hCYzczZVgyUDFVT0VqNzNrRVVrenc?oc=5",
-   "tag": "산업"
-  },
-  {
-   "t": "KB자산운용, CES 2027 관전지도 공개…AI·로봇·반도체 등 ETF 16종 소개",
-   "d": "12/08 09:24",
-   "s": "https://www.ppss.kr/",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrUFBIdGVBcFhUOXhpOGFEZk5lUElSbmNxODVhelFjNE9xVnFsbWdXdmFjMm5zTzNtREFnaEIxM29KQTFWWWhFaF81dnFFbERHV0JjSEVuZGx6cWNWNHZIVjVqc24?oc=5",
-   "tag": "산업"
-  },
-  {
-   "t": "전력 인프라·로봇 투자가 기계株 깨웠다… 대성하이텍·레인보우로보틱스 '함박웃음'",
-   "d": "12/07 09:17",
+   "t": "SK하이닉스와 다른 삼성전자 공매도 잔고…숏커버링 매수세 들어오나",
+   "d": "12/09 08:23",
    "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuOFdFekVWM0Vuajl2WUh0Vi1IaEtwUm50bGJoblh4X1RmN1RQdWg1bUgtNW4yUFY0MzZnZlUyejhpd3paS1Z4dUtYV2lUaUo5TUR5R2tlVVhyektkUlY3SjN0dDhGeGk1S1RocWYxc2JDMlnSAXdBVV95cUxNU2tDYnllSDRuR1R0dzRsU2VwbVZzenp3YVBPMWVVbXNqZmVkMnFpODdibHlneGlCclZZR1dJSFF0bm1KT3dFdUtsdXR4SjVnOFdDcUY4eTdBSHJ4Vy1qMmxWd0ZyOFQ3SUpOYnBDWkU1Q29BaXRxYw?oc=5",
-   "tag": "산업"
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RXzE2OFMxZUlsd1RnajRaNDRDMTE2ZXEwbk40alNIdWZxU3BqTkJ4UVFELS1Zc2xOME9XMXBBWUlTNG4zSV9ZNjFFdEZCd2E0UWw0YzJPRXRNdHNXR3NKMmowUDVQNUVVN1pVRjFDZU5OS0HSAXdBVV95cUxOU2tSVkNxUXpmel84V3VFeFdGZHZRcFNsbGw3d1BXbzI5cVhOQ0UtMmF4WjRnWUR6VWh6bGdqN0ZtcVRtSjlQbVZsaFNuZl8tRHROMmdlYkRCY3NhZm1aRXp2N2JnNEdrNThUbkQ3T2RSbU9UbzJRMA?oc=5",
+   "tag": "반도체"
   },
   {
-   "t": "[CES 2027 전망] AI가 바꾸는 산업의 미래…반도체부터 로봇까지 ‘AI 경제’ 열린다",
-   "d": "12/07 08:41",
-   "s": "뉴시안",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQeFB0c3pqTHhTQXZoT0dMck9kMG1kM29ubFZ1UDBEWTN2aTdYdkZGSmQwS0tBVmxQZ0g3Z255WEg1Yll2Z01oS1dRVWQ1YUIwVk5BVVFDNVBnc3ZhSFdqOG9hMjJ4UXZpU1dXeA?oc=5",
-   "tag": "산업"
-  },
-  {
-   "t": "30주년 中 주하이 에어쇼 개막, 스텔스기·무인전력 총출동",
-   "d": "12/07 07:54",
+   "t": "[특징주] 美 FOMC 경계감에 'S7' 프리마켓 약세",
+   "d": "12/09 08:09",
    "s": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tUGFGbXp3OEk2QS11dm9XMmFKZzZ1UTBnMW12a1FVckFmOFlJOHFkSEh0VjR4V3QycTI2NkxjSnlBQjhGRldXV0xpVlR2SXhkcWJCWHphVi1xT3BN?oc=5",
-   "tag": "산업"
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ORHJoZlR3SmFaV2RLVmM4SkxDd0VqalJDSmM5Smp6cXJTQWEtOHlXUGJmWXBSTWFFSkJfN1RTd1Q2enRValRTUkFWdng4cmVWcC1VbWtBV0dFa3lO?oc=5",
+   "tag": "반도체"
   },
   {
-   "t": "중, 에어쇼서 ‘미래전력’ 과시한다…로봇 병사·스텔스 무인기까지",
-   "d": "12/06 22:52",
-   "s": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWbFotdnFzR0JpdXZzaUhZN0tvVE1FdTIyM1JtTXhRY0xQZUdNVFZPaC1TbVVmSTRwalBTcExyWEozRjJPYjktcDVTMlNlVXJDbU9kc1VldGtJRW1ZNHdZVl9OQmVKXzlBZnBTVQ?oc=5",
-   "tag": "산업"
+   "t": "[아주증시포커스] 5년 전보다 더 두려운 반도체의 겨울",
+   "d": "12/09 08:02",
+   "s": "아주경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QYVhSZURrR21OYWVtd1dEeEd1MlVuNWRNZUJIUS1tMlhMUGJPQkZVWHVudE1aczZ1Z2Y0TmJjS3IxOU9Tckwzc3F6QlFOQmdmbDd5MFBMT3I4Z9IBWEFVX3lxTE8xUW9jREhuM0NfMVF3bkxkbk5TaHlzeDdrUnF2RjJBSHF6eEs1US1CdUQyZFY2LW5SMldhV0w4TmpNU2cybGt2Y2FGeXhmRHUyYlBWMUE4dkk?oc=5",
+   "tag": "반도체"
   },
   {
-   "t": "삼성전자 로봇 손에 폴더블 기술 심었다… 에스피지·에스비비테크 주목",
-   "d": "11/29 10:23",
+   "t": "엔비디아 두 달 새 46% 폭락…삼성전자·SK하이닉스까지 불똥 튀나",
+   "d": "12/09 07:55",
    "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DVW5NMVBLaHNPYWJlaldyVFAyRUdaWi1RMkJ6VS1OZUJ3YlVnaUJqRGhVVkpOYmlucXRucjlta0tIczFIZHR0SXUyV19GQmFXdno5dDR0TlhLNEZaUzU2cW1RMEZpdnZSQTRyaTBlVXVOZU3SAXdBVV95cUxPdE1iV0xOMGV3YmlHaWg4b0dlNDdSLWpnT1ltSWRGNHFTZFNzcVRaYnozdWlYZVlheE4xdm5xbGpqNC1WYk0xOXFBREdab1AtNUJzOWJFMXg5WlNlbGFOQ0JPX09oa0lyTWh1RU4za2VENWdIX3ZYMA?oc=5",
-   "tag": "산업"
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSWU5rYWFGcG91NGNjWjBhWUl1Rm12eEZneDRZLWlab0U1Z3hyMDBzdk43MEVYQ3Q1aDB1VDdEQk1LN0tfdUJZa0hXZnI3NGZXQTBtQmVZTWluaVh6ODZ6QkJZMF9WNXU3dU4wTmwtNE00THPSAXdBVV95cUxOUVJMLVRiWmJSOS1zVXhvRG0yY0FmWWJydzVhN1dOcDIxR1NMV3loMTRXbzBpNW0tN1VSTklUdTU0MWs5dFNHRm9zWjdBY2ZJMTNpVFFjRUFvQ2xxajJLNm03eS1HZDJYNTdBUEpXbVFRam5Cbjg0UQ?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "코스피·뉴욕증시 반등.. 삼성전자·SK하이닉스 동반 상승 > 뉴스",
+   "d": "12/09 06:50",
+   "s": "지데일리",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwMmxlaTE3aFJfMFVJRlBBQVhGQVNVVXFsLWVyNlVWV0I4cTI2VVh3MEVxZE04RTJSRElPVjNuWkVaR29TNlY2aHVJQTBoaTV3OC1lc193ZFd1YWpuV2NEM1pxVDVqM1V3YVdqSQ?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "법 밖의 잣대 들이댄 자대위…M&A 불확실성 키웠다 [자본시장 정책 엇박자]",
+   "d": "12/09 06:00",
+   "s": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lWG80SXFxenZrN1ROMG1oZnNxVjljaUtQeW1NeVkyQmtHODBJRU5la2IyYXMzbTBLTEFCcGxfSkNsTmd1MnBRT0Zfdkx4UmRVZkQxbg?oc=5",
+   "tag": "정책"
+  },
+  {
+   "t": "\"메모리 가격 정점 임박\" 美반도체주 '뚝'…삼전닉스 평가는 달랐다",
+   "d": "12/09 05:46",
+   "s": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GbnpNR3Rpa2kyNU9qM2t6T3BYX3J1ekpuWk9LWGd2MmVDbUpnZ19uV0dzMks5Q0FsWEY0UGZ5LVNFNzZVcGI3Q0diazdhbTdEVTlYWUE1c0tOTFloWVB5X2NlakpGQUpf0gFuQVVfeXFMTl9hX1VhcjkxNDFPT3BQdHJ5MkxjcWVlT3ZIR3R0ak9WNlRiY0VKVU5LOUI3cUsxWnVyY3E4ZV9GWkNhZGRTcTZTYlp1YTlDVFRxN0tOU2pRWXd5OHB1OUhlSDJzamY0T3lMTU5kUkE?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "삼성전자 23만 vs 59만원, SK하이닉스 160만 vs 380만원…같은 주식에 왜 이렇게 갈렸나",
+   "d": "12/09 00:15",
+   "s": "데일리25",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aTXBRMXZtbERkYzdWYWlteU5DQ3ZtNUdwcjBXSzNyT2ZvemljN3poT3VUWm5YcWU0VGZUSHdMTWxZRmk0amxsV2RhdnRjVUFqaGVCT2o0eGMyaGhfeGFjSUtFaGpzUmRiMXp1cA?oc=5",
+   "tag": "반도체"
   }
  ],
- "gl": [],
+ "gl": [
+  {
+   "t": "[3분증시] 뉴욕증시, 기술주 강세에 사흘만에 반등 마감",
+   "d": "12/09 07:53",
+   "s": "연합뉴스 한민족센터",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EUzJnb1ZWa0hlcXNmbmZDcmU1S0ltQndHbElZc3dpVnZiSEt6a3Y0UUF2OXZmQjA3eHRJdnVSM0tyRTAzaGtIV09ZR3JTVUFTeFlNcGVRdGxhRGs1NHJRVDJZNUZ4M2x5VHplMTVxMUdFTFps?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "[오늘의 글로벌마켓] 뉴욕증시, FOMC 대기심리 속 AI 보안주 중심 상승",
+   "d": "12/09 07:43",
+   "s": "오피니언뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WNzg2OTlDdjl3SGdZWmdCOHkzemVwX0pLM2hBTXlKbW1aLWE3WnpuT3ZwSm5nanVhTXd6bjdJZkxUc3l6WnhyZGljOWxTbDFCNHRhemM5VzR5R3NVZjM5d3ZLcVV4YWdvYmdQQ01tYlB6Zw?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "뉴욕증시, 기술주 반등에 3대 지수 상승…FOMC 주목",
+   "d": "12/09 07:40",
+   "s": "전남일보|진일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FUVJrSFd4RHZMUjI0SGFza05wMW9iQ0dLdlBBcXBPaFNlVmdNekxPeHBHbW9PREZFRnVXckpKbWVUTlNaMlhaRXU2c09DbHNHSjY3LUdQd0RDQjB4VHdzX2h6NTJUby02SGxzVE8xYw?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "뉴욕증시, 기술주 강세에 일제히 상승 마감...나스닥 0.8% 올라",
+   "d": "12/09 07:40",
+   "s": "조세일보",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yYktoTkVOUlpySlVuN3RKMjdBX3A5Ny1IRlZybnhkeEExb0U4TFQtbjM3NUNiZzdSbkVTcFlMXzBSZmw4VnU3Y3RtOU40NHZIa25kUjk3Y0NISDlBbG93?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "뉴욕증시, 반도체 지고 소프트웨어 뜨고…3대 지수 상승 마감",
+   "d": "12/09 07:33",
+   "s": "https://www.theconnectmoney.com/",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4U1hzV3d0QURrU1pyeWZhMlA0MDFVZTkwVF9OYzl6MFJOWExMLWs3NTBMdGxucWhmZnZFbExXcVpNWjEwQ09nQzZkREl1T0FUUUNtZkhBTGExeWdOYzI1TQ?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "\"악재 또 터졌다\"...'합병 무산' 테슬라 10% 급락, 엔비디아도 6%↓[뉴욕마감]",
+   "d": "12/09 07:19",
+   "s": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zeDR5V014cFBvR2NVdmIzMnpXNUk3S08wbmNDRkhSbGlGNWo1Y2lmeG52MmloMmNLR21wWkVLNVBtYWs5R1Q0ODlEQUZfbWVmRFBUT1BTb0VlZWFMMG52bzJKUGFoNnhk0gFuQVVfeXFMTVYwNHRMeXFWMzBCZGtYYkNDa3l6V0xPTzJudDNpcHItdHg3ZXZKaEM3Zm4yMkNYb0Y2Sy0wYjIybDlrc2hSTko5Um9OZ3RaNmd3UWx3TlNIQ0lVWnNuN1ZuM1RnU3BKaFR3OEgzM2c?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "[뉴욕증시 마감] 美 금리 결정 앞두고 일제히 상승…소프트웨어주 강세",
+   "d": "12/09 07:18",
+   "s": "아주경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YUng3b1NUWVc5OGRHR2VZeUVVSVU4SU84MTRrakswNkNYQXU1T29QcENSZWdONE9NVEduVFNNWnExVHJpdU9JajRmS1V0Mzd6Z3BJT2s2aFQxZ9IBWEFVX3lxTFA1c2U0aHJXdWN5dVRNeTJFVG9BX0VDdll0OTBVMnJrQmRESmczZTE2V1l3TkcyOXAwU0kzNUx2WFhSMjlwN2pEcnd0Mjk4d2drVDAzNEV0UzU?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "뉴욕증시, 기술주 강세에 일제히 상승…엔비디아 등 반도체주는 하락",
+   "d": "12/09 07:06",
+   "s": "더팩트",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82YnQtZUw2eHB3aGRmOTJFV0ViY2FGSzFrbDliNjZsWU4xYVlJY01nY3ZiM0pzVXdtNTlkNzQ0a0k3U2NsUXBrcXZsbzRkSGdPajhTZnJVWdIBUkFVX3lxTE5RVURKcWgtNGJpVU9lNVRyX0hnNV9ZSUY2UVVkTWRyd1RWVjltS2tyanJFbXBZRW9zbGpWZUR2bHc5X1RhUE1mamhlMEZvOFhablE?oc=5",
+   "tag": "미국 증시"
+  }
+ ],
  "ec": [
+  {
+   "t": "금리·환율 해설: 외환보유액이 두 달 새 87.0억달러 늘었습니다, 환율과는 다른 칸입니다",
+   "d": "12/08 19:03",
+   "s": "네이버 프리미엄콘텐츠",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUWQxbEwyZDRKeDl4eHNpZjVCeW9QNk5zWHYzZ1FRUE1Fem8wcl82UEgzem5SMWFSSERORkpuYmFFY2dwRG5CLUFsZXkydl9hb3hBcEJTQ1ZXSUZBcXFiRmsweXRWR25ZZmYwYzNibDh5dF9jTkNxRzl2T0Y5dVpNcTRiRTNpTklXcU82SlJTeVp1c2xPZFZXWXpmdw?oc=5",
+   "tag": "금리·환율"
+  },
+  {
+   "t": "[매일 금리·환율 브리핑] 12월 8일, 원/달러 환율 5.8원 상승",
+   "d": "12/08 17:41",
+   "s": "데일리팝",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VV012NGV5OGpvTk1zZG1EcnZnYkw3Qk1XWWxjRlJkcDE4Z1hUTDNGTDNrbGVvek9za3A0VFBpMDVBY1NPN3dzTG85ZWJUdUJQSW9VdEJFMlpOYVItUWpzQkhzeG5nX25k?oc=5",
+   "tag": "금리·환율"
+  },
   {
    "t": "원화, 엔화 대비 19년 만에 최고…수출 1조 달러·금리 힘",
    "d": "12/08 05:15",
@@ -69,18 +140,18 @@ window.NEWS = {
    "tag": "금리·환율"
   },
   {
+   "t": "미국 CPI 발표, 11월분은 한국시간 12월 10일 밤 10시 30분",
+   "d": "12/07 21:35",
+   "s": "티스토리",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPZ2F1RVBSTnlfcm5iUW0xdi1oOWtUbGJpYkVRWGhoYkNpZHlTbkVTQ0psaElrOXlvXzlKRF85S092eGxyRWFOcHJhaG9qZWpDY1RaeUM2U3dpNVhjSjBNT0QxcE9PclVBeld5QkRFdmpqeWRWR0g1YjlZMWlvMzBGVkFXT21fMi1hQ1dfbFhZdzl3RXZIYjZyZUxUTG5BOXlWZDZ6dExFd1hnYzgwQzFVdnNoSnJiUkJOR0hnOV9lcVhya1pYY3dlV0sxR2lUaTc4OTdOWHBpalh4REF3Rlg0cF80eGpQOURkWVEzdlJsZVdpNDU1RkIxYl84UGFscktnRjcySVdpNFpDVnNhYVZRRG1fR0xrWUZON2hxSVRUd3hkaUItTVg4VFFZVQ?oc=5",
+   "tag": "일정"
+  },
+  {
    "t": "[매일 금리·환율 브리핑] 12월 7일, 원/달러 환율 8.3원 하락",
    "d": "12/07 17:33",
    "s": "데일리팝",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVRjJhcVZpNkJ1N0c5bmhJQzJyN0gyU3QxU0d0amVweTNOY0VzRWlxQUFWa1pvVV9xdHhGajlleWlsM01Pc1BnblhCakRYT2ExM0ZWT3NOemRUYXV0ZUpsWlFJX3ZpenpO?oc=5",
    "tag": "금리·환율"
-  },
-  {
-   "t": "[주간경제일정] 美 FOMC 금리 결정…美 CPI·中 물가·韓 성장률 발표",
-   "d": "12/07 10:21",
-   "s": "SBS Biz",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MdnA0ZWdzR2NpcmZocVliNkpDR0RFazNoM1ZnVV9wTHBkRHp4b29VMU81Umd2b0VPa08ycl8wT29Yd3VDSTZZMGQxS1I5NEdhSjVV0gFYQVVfeXFMT3gyVlJ4RnZOaUg5QVhlNFdsNFNLbklEd2N6QnhtM3RMVEg4THpqRUJIaVFRT0lnakRSQlAtOHBEMnE0WHNJUjNsbldzTVVHel9feUhjbGNuLQ?oc=5",
-   "tag": "일정"
   },
   {
    "t": "엔비디아 보고서·FOMC·네 마녀의 날… 코스피, 이틀에 몰린 '세 관문' 앞에 섰다",
@@ -102,23 +173,51 @@ window.NEWS = {
    "s": "서플 뉴스",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IYm9kd0hJdHYwZlpSdm80cVJldzNuSXlncEJGbkw1a0RldjNZSi1vakdBVUlLaGhnd3M1Z3dPNGZUcmRuaUpEMVMwaVhxQUMwZUtUOEdyYUtfNllM?oc=5",
    "tag": "일정"
-  },
-  {
-   "t": "[미리보는 증시재료] 美 FOMC에 쏠린 눈…테슬라·스페이스X 합병 '촉각'",
-   "d": "12/07 06:00",
-   "s": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVUy1ETTI4VGswTHZqU1lhQUhWWW1BQ2pyamxpQU9LcXlDWDdzcEp6dXF6WVVCbTM3bVZIYmpvZ2I4VWtteXFyM2tVYjdCNVFQSUVid3hheVF1Vjdj?oc=5",
-   "tag": "일정"
-  },
-  {
-   "t": "유로존 인플레이션 둔화와 견조한 미국 지표에 달러, 연준 결정 앞두고 강세 예상",
-   "d": "12/07 05:12",
-   "s": "VT Markets",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVzU2MFRYTjhXRDVSZVdLdnJHMGZQZ2I2R2Z1c0RwdWNPSVFCODlSeWhNRnl4c1hQLXE5ZHJHVUo5ZzgyMnRaSU5kMTZSVkoyX05VWG1HMHhJMk9GaDFlOWNQZTdMRWh0Q05DM2s3MTdYYzB2TTZvLUp0WFNMSzNuUlJuQjBXbGxIN0xYUFQ1OTZZSDFBazF3OVNVMkNSZUZ2SUQxSXhiVTQ2VDltR2VSWXVvcGFuMndTSHdfRlJnbGsxa2VFTG95OWNCdU9MdjB2UmY0?oc=5",
-   "tag": "경제지표"
   }
  ],
  "ind": [
+  {
+   "t": "[분석] 글로벌 자동차 환경규제 ‘산업경쟁력 중심’ 재편…국내 생산·공급망 연계해야",
+   "d": "12/09 08:12",
+   "s": "에너지데일리",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCR3VJNHpVbXk0ck03SnVySVZWeXpya0UyRUFnRTczM2o4WG9PUUtady1CQ1g1MjlsMEhrV0pMZXVqRjRPLUFQTHNKVlM4aFJMbWpEQllsRjJvTUR1RTNLR1JkSEJya1ptNGNrb0pQbTVRQQ?oc=5",
+   "tag": "자동차"
+  },
+  {
+   "t": "큐롬바이오사이언스와 임상 의약품 생산 MOU",
+   "d": "12/08 20:58",
+   "s": "영남신문",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CQVV4dVpsNnQ0U3dYMDY0d2l4d2dNMVo2TkRtbEo3NW1hdUJ4OWpKNzhHZGI5ajZMNklGZ0FWVThYTjg3OFEzZDVyZzNfMHR5c2FTOVU3b1p4NXQ3MTA5cDZXVVlCeG9Mc0ZNY1NB?oc=5",
+   "tag": "바이오·헬스"
+  },
+  {
+   "t": "은행에서 증권과 주주로…KB금융의 자본배분 전략",
+   "d": "12/08 16:58",
+   "s": "팝콘뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBacUxKamRCZnQzTXpBYlNZMTRYVnlDckd0WVA1bUtLRkJwRVhGc001c2J4TkthMm52TDlHZHhZU1MwQmp4NzZaM0tOd3ByS0EyQUY3VG5vRE5fMFlYbWdXQ0J1SUFZOVNYQlBIVmJ30gFyQVVfeXFMTll2Y3JaQmFlOWhrVlJpbkJoZHVmRldQaVFaMXlSRVptUlFwemZnQ210REJBaWJVb1FtenBUY0gteGp6X3ZjY09VTm5mak4yaGNKYm9XbVBXOUJoU1pFd3Z1OF9zRFZubi02QWZPSkdwNG9B?oc=5",
+   "tag": "금융·지주"
+  },
+  {
+   "t": "증시 안정엔 한목소리, 출자 부담엔 온도차···은행·증권 깊어지는 신경전",
+   "d": "12/08 16:20",
+   "s": "시사저널e",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92UlR0cjFVRU1yWmhzSl9zcXdyVEhUMW4wOHJpODU0TXY4NGlEVm1wNnlqX2UyZnlaSmtUNV9rY1hYQ1g4NnNDNF9mNDlMOUlPUHFDZXpzR3Rib2lFOFZXdDVvUVpDZ181ZzBGcXpmalpIUdIBdkFVX3lxTE9UQ0pLdUZVX3E2TktXOWphSmZhQ1NJekpTalVOZzJGUk9WN1dBY1kwWjdIcVZMaDhtVVJnNUQ3ZGU2TEY2czlQNFhIYTM2dGJXVjI0WC1pbzdsYkhsZmpKVnFON0Y3akRua2Z1Tk5mREtHZC1pQ2c?oc=5",
+   "tag": "금융·지주"
+  },
+  {
+   "t": "식품업계, GMO 완전표시제 시행 앞두고 유예 촉구…정부는 원안 추진",
+   "d": "12/08 15:47",
+   "s": "내외경제TV",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9icjVxbktNemNUTnRjMGs4ZWZ3ZWFPSmxaNlBheHRMbG5UUnhSUUI4aDVSdXpZaG8taGZtMjlIM1ZvNzQxYlJ4Sm5DaUdEVms4dElsVnRDNl9ORi1iNlBoMzdmV1VjVERkTnFB?oc=5",
+   "tag": "소비재·유통"
+  },
+  {
+   "t": "코오롱티슈진, 'TG-C' 임상 3상 데이터 기반 후속 개발 전략 모색",
+   "d": "12/08 15:17",
+   "s": "매경헬스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85WWVTWkRxcXQ0ekJGTURHejdVNDZzMExidjljaUktRl9wQ3dabjE4SWFpV1V3c0d1d09JcmdvZGtLRkJraXRPVmJxaHdzYi1FRjBsaTdjSHNWSEV4QzBmTElLYkhWUWh5LVFtRg?oc=5",
+   "tag": "바이오·헬스"
+  },
   {
    "t": "12월 아파트 분양전망 72.9…4개월째 하락",
    "d": "12/08 14:44",
@@ -127,25 +226,11 @@ window.NEWS = {
    "tag": "건설·부동산"
   },
   {
-   "t": "[분석] 2027년 자동차산업, 수출·생산 동반 감소 전망…국내 생산 400만대 사수 관건",
-   "d": "12/08 13:30",
-   "s": "에너지데일리",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pLTFoMWRiSTZVaXhPd2RiVkRuT2pSQ3Z5V0dMdm5fN3RJSHNCSUI2M29wblJIMy1MV0Vqc3NUMGJ4VW9ZQWl0QXNzNFUxSWFGUDZhRTNFRTd3RGVDM1VyTkJPY0s2X1JYejFYbkNzV2hNZw?oc=5",
-   "tag": "자동차"
-  },
-  {
-   "t": "\"서초 신축이 마포보다 싸다\"…분상제가 뒤집은 서울 분양가 지도",
-   "d": "12/08 11:33",
-   "s": "매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrcTEyUURpdGl6ck5BNzFoSjlidTVISHZfOTRsLXRZVEk3MWhxWU1Xdy1JRTAxb09RZ3ZGdUh5UzdMQm9IanBYeVY5UVR6R21IVVVCdG9nMGJWR2pkemttRVR4M08?oc=5",
-   "tag": "건설·부동산"
-  },
-  {
-   "t": "농림축산식품부·한국농수산식품유통공사, 전통주 판로 확대 '우리술담다' 기획전",
-   "d": "12/08 11:27",
-   "s": "내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCTEJ5LTZvellfTEdUdUJXX0czODFodXM5RERHVjdtbGwxWC0zcklqZldYQmNjRjV2eU91UUJtRkN4VVBOR1dUNDZtb005c01xTF9SSlVZN3FpaC1TLU9FN2tlZVV1bUhsOHZV?oc=5",
-   "tag": "소비재·유통"
+   "t": "세계 1위 로봇기업 수원행 '밀착'",
+   "d": "12/08 11:43",
+   "s": "인천일보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QYllLSUVUQVRDMnZJV3pBSU1zZDFyWGNYN0JvUWs4UDV0Q0VxdmNkSU95LVZuUkM4MDh2UGtYTi1yYmdaWkZYQjV6RmxxRjBzS0xiU0pCdXh6MDBuNk40VGVYTTJHSHF6b2N1WnFkVmY?oc=5",
+   "tag": "로봇·자동화"
   },
   {
    "t": "SAS, 데이터·AI 플랫폼 ‘바이야’로 소버린 AI 시장 공략",
@@ -153,27 +238,6 @@ window.NEWS = {
    "s": "데이터넷",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUbDRwcEdzREdCWF8ycDdZWURUclhkOTBqUFBmcDNxek55N0dXbl9BaDZDUERNMXVwSk5aQnlBMEVLeWszR2J4VlZxblZyU1paM2tlc1kzVTFETF91SnVILXBGZVVqRUlDSTRNWg?oc=5",
    "tag": "인터넷·소프트웨어"
-  },
-  {
-   "t": "케이메디허브, 큐롬바이오사이언스와 임상시험용 의약품 생산 협약",
-   "d": "12/08 11:01",
-   "s": "매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wSUJCX0k2MGRydHNaMUlzUXB2Um9UdUVNYmlqdEw3R0NWRUkzQWo2QW5PcUxlM19teVBkZkFsZXNQd0xMNjNDNS1yM25GT2V6R0FsVGlUZWxVWG5IM04zY0xpRUE?oc=5",
-   "tag": "바이오·헬스"
-  },
-  {
-   "t": "은행장서 증권사 대표로…정상혁, 신한 비은행 강화 '시험대'",
-   "d": "12/08 10:08",
-   "s": "뉴스웍스",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjVFNHLVBPdEdaOHIzR0M2RzZXSWgyVzBhbHhuVjd6UDhLVjNPYlRncU9qNHZLTkxYM2Znd095WnZKa1VDVGNRVUEzcVFMNnpFcjlCOGRpcXhBVVA2aUZSQTJfU3RwaHczTEpnSVh1SdIBc0FVX3lxTE43dFN3ZVdVX3BXLXMtZU1lSDJwejNqMVBNdmE4a3ZFRzB3enJqaDRhWTBudTd4ZllpNmZPS0dQbDhrV1BodzFNWFBQcE84UmZtY3A0OENrM01COEdiSEtRUkx6NTdTZjhpM0ZlTEo4dWo1eHM?oc=5",
-   "tag": "금융·지주"
-  },
-  {
-   "t": "2027년 STO 시대 열린다… 금융지주·증권주에 매수 봇물",
-   "d": "12/08 09:55",
-   "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yUm5DVjIzUWZUaFBwZkFtaUV6b1BMRnFBM05FdXllY2o5U0N3ajE5NGh5RFBST0Y3OEd0X3N3Um5NNkdLM3hvNF9wU1ZjbFl3ZjNVb0FOVXBON0UzV0JTOFBCVGxjVS1FT0lzckpnYXVKcknSAXdBVV95cUxPOVZkVDB2b3pDbGY4bVFOb1BMRlJTdVdPQl90dWFJZVJXTHQxWVI1SnhMc2VleFI0d09zRjRPdkFBU3UyMXlCampRQTlIX2taZm1jUFc3TW1xNEl4cmRkU09BUmt5ZjJWOEoxTjBVUEEwTzF0V3d1RQ?oc=5",
-   "tag": "금융·지주"
   },
   {
    "t": "저가 매수세 유입된 석유화학주…금호석유화학·한화솔루션 '룰루랄라'",
@@ -190,25 +254,11 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   },
   {
-   "t": "케이메디허브, 큐롬바이오사이언스와 ‘임상시험용 의약품 생산’ MOU 체결",
-   "d": "12/08 09:13",
-   "s": "더바이오",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SmJCaW5Kb3JMTWlKeFN1T2ZERmRtanVLSFNiYmJ1enhURU9Da1RsSUNvUHgtNmYyRlhoSEdsbHY5OEJhakt5c0twNHpSQTA5QlJEcnhrdVdIZmtJRGoxSWtZWDdhTnR4dmdUaNIBcEFVX3lxTE04Mml4WmlTMWkwNVNNLUEwN2JJdDJjQ2gyd1VBclVEa09kb1daaXhxYVgxQlNEZXZBYkY4ejlHZUxXbWZVb0pvWW5OV2NGaXJwdmdRTjRNNUFtdXpaYThpSl9NbTV4eUxkMGxfLTFIdWE?oc=5",
-   "tag": "바이오·헬스"
-  },
-  {
    "t": "화성시, 반도체산업 육성 종합계획…전문가 최종 점검",
    "d": "12/08 08:59",
    "s": "뉴시스",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UZnp2Qnp2NkVoUFR4eFFnR245WTU5TlFUbnlrVkEyQTBGdDVGRS1Gc2J2Vld2MkxCRTZXMXVFUmRBX3FEbEViRk8yVFZlRnBZTTM3UFJ4ZTF3Yk8yRHFZM9IBeEFVX3lxTE5LMUdnRldPc1k0X25IOEFOMXY4WlJ5cmsxbGNHWmZqZzMzVDFEQ08wUDc0ZkktdHB0ejE3UWRIZXYtc1lmNzRCbHVNYjdkZDEzQzVSVkxjTkFuT2pTN1Q4RWJldF9XWkFRLWQ4VzRXcHJXV0NPeDBULQ?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "자동차 산업, 수출 281만대·10년 내 최대..내수는 전기차 확산 속 ‘침체’",
-   "d": "12/08 08:15",
-   "s": "데일리카",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9paTJDMlpDajNNeXJnVk5ZZkZJMTBmTk1MUGl2TGszSExjWW13NlBCZUZJV3dVeGRkX1J0NXNIbTNEWmx3Tm81ZE90SVpqX1BCVE11ZGVVbEh5ZDItajZFbE9FNkdPRHdTd2RkcVowWnBJRWd5OGc?oc=5",
-   "tag": "자동차"
   },
   {
    "t": "중국 로봇 기업 줄도산… 2년 새 29곳 무너졌다",
@@ -218,25 +268,46 @@ window.NEWS = {
    "tag": "로봇·자동화"
   },
   {
-   "t": "세계 1위 로봇기업 수원행 '밀착'",
-   "d": "12/07 20:00",
-   "s": "인천일보",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QYllLSUVUQVRDMnZJV3pBSU1zZDFyWGNYN0JvUWs4UDV0Q0VxdmNkSU95LVZuUkM4MDh2UGtYTi1yYmdaWkZYQjV6RmxxRjBzS0xiU0pCdXh6MDBuNk40VGVYTTJHSHF6b2N1WnFkVmY?oc=5",
-   "tag": "로봇·자동화"
+   "t": "롯데건설 이달 ‘서초 롯데캐슬 아트팰리스’ 분양",
+   "d": "12/07 13:00",
+   "s": "매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10ZTd5N1JVN2U0U1NXdVJIaG15M0tkbWRkTlJqbjhpcUl1c3FOWGtCeEptWmt3MGYycHVYVm5ORzR0YUc1bmQ3SXgySXB0UWUzVnNSSDRDdU4xMTdpV1p4dUJoVC0?oc=5",
+   "tag": "건설·부동산"
   },
   {
-   "t": "호남 반도체산업 이끌 투톱 나왔다…삼성·하이닉스 출신 임원 영입",
-   "d": "12/07 13:39",
-   "s": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16LTljYks5bW9tSjlWbHdGdXNFYVlhUDRZYUFGRTdFWm1oR1YtdTVJU09FR0Z5NFVKZF81Qm1WRHNBandpV3pZWVNiT3BCZ081blRPUVoySk9tRW1YY3RVNFF6SEFZWS1rUFHSAW9BVV95cUxOWGxPbzQwS1JWTDFCOHVKOUk3OEhHZUQ0YVRxV2Z1dGpJMUpXM3hJNUdvRVBsZUNoanhVSXRBNHJ5N2VxNDBqbmtLWmcxSTVXaDdYM3BCT3JPejF5LWF6ZFJzNnJLbU84aER1eEItUTg?oc=5",
+   "t": "[칼럼] 세계 전기차 시장의 변화, 자동차 산업의 새로운 경쟁 과제",
+   "d": "12/07 12:41",
+   "s": "모터매거진",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhLWpfZ1c2TkRDQ3g2elpvVVFnUFFkZlhvcFBsRXdGQ2xIaXdxTXRFQ3lrc3d1bjEtV1Z6bTg4ZU9oX1l2aE5TZ0l1WDlZemx1YkRrMzRPang1aDVLSWVBN2FfMmhnbmN0VzA2cw?oc=5",
+   "tag": "자동차"
+  },
+  {
+   "t": "티에스모스트, ESS·배터리팩 버스바 사업 확장",
+   "d": "12/07 09:39",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uTHVJSk9tT2EyRzhQV3RTS2ZlTEozdVl1V1ItZ3paQTN6NGU5bHlYaVJ1RE9Td1NvUkNHYU9JS3lQNXRnc1Z2OGJpSURtWTEyaTVpNlh3ek1Ddw?oc=5",
+   "tag": "2차전지·ESS"
+  },
+  {
+   "t": "수주 감소 먹구름… 호황 끝에 선 K조선·방산",
+   "d": "12/07 06:57",
+   "s": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMDM2V0t6ZzlIak16REJ1em9rWWdMdzdEdUp2LVZHWGtXVFM1NVVQZ2ZGYmRKX3VoM012bkYza3hhYTJOTTZhLTJGZTIydzdQb1VETWlCeU4yLTB6RlVYNTUzaDZ5eC1MdXhOS01PS3h5cFo4SHRBNlVuek9IQ2g1ZHNqN0hxQjlKUzlOMk5CRQ?oc=5",
+   "tag": "조선·방산"
+  },
+  {
+   "t": "잘 나가던 K방산·조선, 수주절벽에 ‘빨간불`…성장세 꺾이나",
+   "d": "12/06 17:19",
+   "s": "부산일보",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JNU9yX3NGN29jbWFnTnZnTjV0YkpxUjh0eFpQNzhCNE1vTXRPZXlYNTNBUHkxekplVURCS1VfbUZ1Wl9KZ0tWeEthMkE4c0pqZy14QU80WEo1YnJIRk9uRnF4eTdiUUpldmFucDJiMkVWSmFI?oc=5",
+   "tag": "조선·방산"
+  },
+  {
+   "t": "한국 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상",
+   "d": "12/06 10:46",
+   "s": "KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3bENueDRfRjZJVjVkMzdXMmxYcnRvN21EUk4xUk1lZ1l4STdmcml1QlFqRUsycTFYak0tRWRRNWdDTkt4VHJHSUl6TVZLUm83YU82S3JlMDhEdWs?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "화학·소재 산업 38년 외길··· 백종훈 금호석유화학 대표, 국제상 수상자로",
-   "d": "12/04 10:23",
-   "s": "그린포스트코리아",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15Z2VrU1VRd0pEZjUyRXFMV0lRNFlzLXh0SzhIQThWR1A3OFZicHBzek1yZDZ2Vjkyc3BxTF8wcHU2bzFyT1NGTjkxeEFzMlBITXBfU2VfMDVhM2h1MDk1TXpBZEdSUTctSGJSd0JLS2V3dGVXZ0HSAXpBVV95cUxNTmpraDBFSlRSeUFzNUkzSzhkS3hRRXNTbEtpRUtuNFIwTzQ0OTVWNEx4RTcySy1FQjZKOWFCVDVYTDZlajBZTzNGV0hFRndXZDh4LUVhUFJldHhsb0ZXeEtReU1odGNCSzAydldfVXlBU2taVXZtNmVGZw?oc=5",
-   "tag": "화학·소재"
   },
   {
    "t": "도쿄전력(9501 JP), 비원전 사업 경영권 외부에 넘긴다…소프트뱅크·KKR 등과 협상",
@@ -244,22 +315,15 @@ window.NEWS = {
    "s": "메디컬투데이",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOZWpZQUFSRDZrVTdaQVBoMG1DWTNsTkdWVS1RT2F6MU1oTFI3QlhNSjRBZWkxV3ZFT1BRd1lIREc1UEdmanl2OU96cHJjQVcxUXZGRGxLWTIwN0M2ajBoNFRqWm16THk1MDNTXw?oc=5",
    "tag": "전력·원전"
-  },
-  {
-   "t": "[모닝 리포트] \"2차전지, 전기차 수요 부진에 ESS 수혜주 주목\"",
-   "d": "12/04 09:13",
-   "s": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Gc3lOZDFzb245RVBqeUNTRW9lTW5Ea1EybnRCMG9pQkxTM3B5QkM4WnFJWXFidjM5cTd4czZBZFd6dDI2NDg1T09nTm56b1h2TTd2ZzQyTDlHYnZT?oc=5",
-   "tag": "2차전지·ESS"
-  },
-  {
-   "t": "K-유통·소비재 몽골 진출 확대…유통물류 정책회의",
-   "d": "12/03 11:00",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00U01rcFBtd3BYZ0s0M2VXRlg5enBmbFhxUzdTVjZrSEd6WDZzZ2c3SlJqSUJJNXBTaWtYc203d0M3a1o5QVl2U3NQWWtNNFpIdTBYYThpcmF2czDSAWBBVV95cUxNLTZZZ0xWc3ZRWXp3S2h2WkNHVENhQ25qdHBibGJvU1hfV3pLQy1pb1ZHZWU5X3U3aFJ0Q09SSWVwVHpsWkowVzR2UHNkZ1NteXFGbnVUbTdRTllRTktSUkY?oc=5",
-   "tag": "소비재·유통"
   }
  ],
- "flash": [],
- "ticker": "속보 없음"
+ "flash": [
+  {
+   "t": "[속보] 뉴욕증시, 기술주 강세에 반등 마감⋯나스닥 0.84%↑",
+   "d": "06:40",
+   "s": "데일리안",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUHZHMGUzZ1hZZlZ3M2MtX0c1eGY1Qm5hblJicnYwR20zbDZlUTBKd1JxQUxLaXo5cUxsSFZDUWwyQ2VoTDZDdWpWbHlhQlpRaFBiMEp0X29NNDZDMUlLLUgwajhEdGpFNHFRdVVnaHNyUE12ZW9pdEVaM0p4ZDV4ZExrVDhWZ01sNV9hVWNjOW1vSGdFQlpXRjlZSU93cGRlSVhxVkZqcWFLcHRza0RydVhvX0JOTXVDNHlxTG5jZWVPT0ZiampJRHpOSTdxY2pjS3I3b2xxNnlRcDkzbUh6amJFUWVkQWMyVHB2VUkwbmJLZEZ5Z3hLbGlMeExWaUV6akh6aGE5QmpoMWg0MERNcGJnbkRrcmlK?oc=5"
+  }
+ ],
+ "ticker": "[속보] 뉴욕증시, 기술주 강세에 반등 마감⋯나스닥 0.84%↑"
 };
