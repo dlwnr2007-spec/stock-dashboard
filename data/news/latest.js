@@ -3,6 +3,13 @@ window.NEWS = {
  "label": "12/9 장전뉴스",
  "kr": [
   {
+   "t": "번스타인, 삼성전자 목표가 23만원으로 47.7% 하향 조정",
+   "d": "12/09 08:38",
+   "s": "데이터투자",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fS0lCa3FwOVJaNWdaNTZrMVgxZ1lwSElXcFJnLWd3MWp3VDZDN0xPanBqcWtpSVBrWTF3ME1UaW1LUFNfNjM5RFFnZWR5aVJrTDRJRE50eDVGR2QwUUJ5ck1qaEpqeF9MYzBMN3Z4R0c3TFE?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "SK하이닉스와 다른 삼성전자 공매도 잔고…숏커버링 매수세 들어오나",
    "d": "12/09 08:23",
    "s": "핀포인트뉴스",
@@ -50,16 +57,16 @@ window.NEWS = {
    "s": "머니투데이",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GbnpNR3Rpa2kyNU9qM2t6T3BYX3J1ekpuWk9LWGd2MmVDbUpnZ19uV0dzMks5Q0FsWEY0UGZ5LVNFNzZVcGI3Q0diazdhbTdEVTlYWUE1c0tOTFloWVB5X2NlakpGQUpf0gFuQVVfeXFMTl9hX1VhcjkxNDFPT3BQdHJ5MkxjcWVlT3ZIR3R0ak9WNlRiY0VKVU5LOUI3cUsxWnVyY3E4ZV9GWkNhZGRTcTZTYlp1YTlDVFRxN0tOU2pRWXd5OHB1OUhlSDJzamY0T3lMTU5kUkE?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "삼성전자 23만 vs 59만원, SK하이닉스 160만 vs 380만원…같은 주식에 왜 이렇게 갈렸나",
-   "d": "12/09 00:15",
-   "s": "데일리25",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aTXBRMXZtbERkYzdWYWlteU5DQ3ZtNUdwcjBXSzNyT2ZvemljN3poT3VUWm5YcWU0VGZUSHdMTWxZRmk0amxsV2RhdnRjVUFqaGVCT2o0eGMyaGhfeGFjSUtFaGpzUmRiMXp1cA?oc=5",
-   "tag": "반도체"
   }
  ],
  "gl": [
+  {
+   "t": "[뉴욕증시]금리 인상 전망 속 소프트웨어株 강세에 상승 마감",
+   "d": "12/09 08:02",
+   "s": "아시아경제",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JYlZrZjBSTWxENTlzcVpQWHdRWkNUdC1GX3hQUVZJWFBoWHRyVndBTVRPN1BMN2dOVU9xdUhLQmN3cWdhNDBqdy1hUjByWjBIR0hBRG0xalA1eDAwcVNDMw?oc=5",
+   "tag": "미국 증시"
+  },
   {
    "t": "[3분증시] 뉴욕증시, 기술주 강세에 사흘만에 반등 마감",
    "d": "12/09 07:53",
@@ -107,13 +114,6 @@ window.NEWS = {
    "d": "12/09 07:18",
    "s": "아주경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YUng3b1NUWVc5OGRHR2VZeUVVSVU4SU84MTRrakswNkNYQXU1T29QcENSZWdONE9NVEduVFNNWnExVHJpdU9JajRmS1V0Mzd6Z3BJT2s2aFQxZ9IBWEFVX3lxTFA1c2U0aHJXdWN5dVRNeTJFVG9BX0VDdll0OTBVMnJrQmRESmczZTE2V1l3TkcyOXAwU0kzNUx2WFhSMjlwN2pEcnd0Mjk4d2drVDAzNEV0UzU?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "뉴욕증시, 기술주 강세에 일제히 상승…엔비디아 등 반도체주는 하락",
-   "d": "12/09 07:06",
-   "s": "더팩트",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82YnQtZUw2eHB3aGRmOTJFV0ViY2FGSzFrbDliNjZsWU4xYVlJY01nY3ZiM0pzVXdtNTlkNzQ0a0k3U2NsUXBrcXZsbzRkSGdPajhTZnJVWdIBUkFVX3lxTE5RVURKcWgtNGJpVU9lNVRyX0hnNV9ZSUY2UVVkTWRyd1RWVjltS2tyanJFbXBZRW9zbGpWZUR2bHc5X1RhUE1mamhlMEZvOFhablE?oc=5",
    "tag": "미국 증시"
   }
  ],
@@ -177,6 +177,13 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "[車산업 HOT 뉴스] 내년 韓 자동차 ‘내수 반등·수출 주춤’…연산 400만대 사수 시험대",
+   "d": "12/09 08:25",
+   "s": "비즈월드",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nLVJ6bGtVZ05IQndhQ2M4ZnBOZXprZFBOUmhqdWowNjllbmdyb0NtTGI4b1M3TkFWa0VPUHBkeXdWNkY1MlV4bWp1UkVfS3drOUYzMjF5Y0JTdkFHOTNuX3lMT0FDTy1NRExF?oc=5",
+   "tag": "자동차"
+  },
+  {
    "t": "[분석] 글로벌 자동차 환경규제 ‘산업경쟁력 중심’ 재편…국내 생산·공급망 연계해야",
    "d": "12/09 08:12",
    "s": "에너지데일리",
@@ -233,6 +240,13 @@ window.NEWS = {
    "tag": "로봇·자동화"
   },
   {
+   "t": "한자연 \"K-차량용 반도체 시장 5년새 3.7배 성장…메모리 편중은 숙제\"",
+   "d": "12/08 11:23",
+   "s": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85UVhENWw3c25SWGs0VW5EMlI4c2U4eXFQVFhhdmlfdHBGeThJZzlnVjQ5enJNWnh4UGs5ZzFmX3ZIOTN2V2UtNE5Yc3lHb0ZMVE1yaFZ4UkJYZw?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "SAS, 데이터·AI 플랫폼 ‘바이야’로 소버린 AI 시장 공략",
    "d": "12/08 11:03",
    "s": "데이터넷",
@@ -275,13 +289,6 @@ window.NEWS = {
    "tag": "건설·부동산"
   },
   {
-   "t": "[칼럼] 세계 전기차 시장의 변화, 자동차 산업의 새로운 경쟁 과제",
-   "d": "12/07 12:41",
-   "s": "모터매거진",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhLWpfZ1c2TkRDQ3g2elpvVVFnUFFkZlhvcFBsRXdGQ2xIaXdxTXRFQ3lrc3d1bjEtV1Z6bTg4ZU9oX1l2aE5TZ0l1WDlZemx1YkRrMzRPang1aDVLSWVBN2FfMmhnbmN0VzA2cw?oc=5",
-   "tag": "자동차"
-  },
-  {
    "t": "티에스모스트, ESS·배터리팩 버스바 사업 확장",
    "d": "12/07 09:39",
    "s": "한국경제",
@@ -299,15 +306,8 @@ window.NEWS = {
    "t": "잘 나가던 K방산·조선, 수주절벽에 ‘빨간불`…성장세 꺾이나",
    "d": "12/06 17:19",
    "s": "부산일보",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JNU9yX3NGN29jbWFnTnZnTjV0YkpxUjh0eFpQNzhCNE1vTXRPZXlYNTNBUHkxekplVURCS1VfbUZ1Wl9KZ0tWeEthMkE4c0pqZy14QU80WEo1YnJIRk9uRnF4eTdiUUpldmFucDJiMkVWSmFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTGdWV2x5YWJXRzcyLWpxYjRBY2N5WGdxU1lHUkNRSTl3WHNsTTV4UUNKMDhLa3lWZXU0RFJYZHdsZ3ZTV2doSzlxNzJJVGF0SGxLWjV0M3hlTGN5dHpHU19ERTI2OFVncDZ4UXMxNU4xWFBIdWo0Sw?oc=5",
    "tag": "조선·방산"
-  },
-  {
-   "t": "한국 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상",
-   "d": "12/06 10:46",
-   "s": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3bENueDRfRjZJVjVkMzdXMmxYcnRvN21EUk4xUk1lZ1l4STdmcml1QlFqRUsycTFYak0tRWRRNWdDTkt4VHJHSUl6TVZLUm83YU82S3JlMDhEdWs?oc=5",
-   "tag": "반도체"
   },
   {
    "t": "도쿄전력(9501 JP), 비원전 사업 경영권 외부에 넘긴다…소프트뱅크·KKR 등과 협상",
@@ -317,13 +317,6 @@ window.NEWS = {
    "tag": "전력·원전"
   }
  ],
- "flash": [
-  {
-   "t": "[속보] 뉴욕증시, 기술주 강세에 반등 마감⋯나스닥 0.84%↑",
-   "d": "06:40",
-   "s": "데일리안",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUHZHMGUzZ1hZZlZ3M2MtX0c1eGY1Qm5hblJicnYwR20zbDZlUTBKd1JxQUxLaXo5cUxsSFZDUWwyQ2VoTDZDdWpWbHlhQlpRaFBiMEp0X29NNDZDMUlLLUgwajhEdGpFNHFRdVVnaHNyUE12ZW9pdEVaM0p4ZDV4ZExrVDhWZ01sNV9hVWNjOW1vSGdFQlpXRjlZSU93cGRlSVhxVkZqcWFLcHRza0RydVhvX0JOTXVDNHlxTG5jZWVPT0ZiampJRHpOSTdxY2pjS3I3b2xxNnlRcDkzbUh6amJFUWVkQWMyVHB2VUkwbmJLZEZ5Z3hLbGlMeExWaUV6akh6aGE5QmpoMWg0MERNcGJnbkRrcmlK?oc=5"
-  }
- ],
- "ticker": "[속보] 뉴욕증시, 기술주 강세에 반등 마감⋯나스닥 0.84%↑"
+ "flash": [],
+ "ticker": "속보 없음"
 };
