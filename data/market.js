@@ -70,9 +70,9 @@ window.MARKET = {
   },
   {
    "name": "WTI",
-   "val": "82.18",
-   "chg": 0.59,
-   "pct": 0.72,
+   "val": "82.15",
+   "chg": 0.56,
+   "pct": 0.69,
    "sym": "CL=F",
    "date": "12/8 종가",
    "stale": false,
@@ -216,8 +216,8 @@ window.MARKET = {
     "pct": 1.02,
     "vol": 1119,
     "amt": 20644,
-    "m": "[특징주] 삼성전자, 장 초반 3.1% 급등…SK하이닉스는 5.1% 껑충",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6LTNSVnVlaXNIT21hZThKNEh6ZjV2WHFMWDlhNW5EWW9IbWlsZXM5S095bDlwX0tuTUVLSXB6b3VBNXhrb3NLbWM1U01JdkZSQTh5LTZNc19sM2PSAWBBVV95cUxNWmsxYnY3MjNxOEF5Q0pHZEltS0VJX08zdGFiaWw0ZG1kcUlUM1daeEhnTmhsOVVPVnhjdWdmb2x5eGNwcnFaaVZNOFAxTGR0dGNrdXBEYnl4aFE3OHZMWUk?oc=5"
+    "m": "[특징주] 삼성전자·SK하이닉스, 美 기술주 급락.. 동반 '약세'",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTU81QVFHTlFMM0R6MFRsRkhiUkNwYlNMdE40LTZTMm05YjNBejZ6NDJKUTlCOGZRTThJdHNKSlhZdFU5Y0Jaa0ZjM0JoU3plX0F1MGVFWHVTNXNGSTJBUk5Ya3RGNGlLOE1Fdmg0aWtWTDEzdTZQLVlTNjFGUzFEVUZ3SQ?oc=5"
    },
    {
     "n": "삼성전자우",
@@ -287,7 +287,7 @@ window.MARKET = {
     "vol": 2165,
     "amt": 1684,
     "m": "[서울데이터랩]코스닥 거래상위 종목 혼조…에스피소프트·하나에어로 급등, 보안주 약세",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xVmdONjRrRXhWNjB3RFEwa3F4blp1WDJrVzg2WjVwSEVWb1piRDE5aXFHZ2w1UHRpbXJNODI3d1h3U0FSTWhGWDJ2MkRxY0xjT1BjMmJ4Tkh5NkxTbTRpNlhFeHM?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mQWh0MUJtemRtR1FkRHo0cmhoNHlhenZCdHd0bVJTeFBBZUlmQUVYNGJXWllmUGQ4NENrNzl2eks4bl94dUc1a3BqSzJuVkhFdFYwbjBkOXFzWGJXNk50ZE50TGRlUklzdm9nVmpYUEJtVlhVb2JQQmlTLWNGZw?oc=5"
    },
    {
     "n": "주성엔지니어링",
@@ -326,8 +326,8 @@ window.MARKET = {
     "pct": 28.51,
     "vol": 1086,
     "amt": 1205,
-    "m": "특징주, 이글루-정보보안 테마 상승세에 4.35% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KZ2RxVVRUU3h1cmZGWFBsSFFJQUdMa3J1SWpoeE9WTjRDOEdsT0dmc3Bsc2lSVENQMHcyMUZ2OG10MFlmVGRBNDJCZU5kelNRR0E?oc=5"
+    "m": "특징주, 이글루-핀테크 테마 상승세에 18.79% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04OGJrcHlfNlZCQlZuajQ3UDJUTkUxdWkwdjFRVzJPVWZLOXV2X21OXzZQZDlNdDhMQXYyelFxNHBOaUlTZmptaTVHOTVNV1NQNkE?oc=5"
    },
    {
     "n": "삼성E&A",
@@ -386,8 +386,8 @@ window.MARKET = {
     "pct": 3.31,
     "vol": 736,
     "amt": 849,
-    "m": "[마감] 선도전기·대원전선 상한가…전력기기주 '불기둥'",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hWURGNkROMUF4cVpwWTQ4d1NWejg5dUh6eHQzRlZkNmRNUFlSN3Mzel9qSGo0RzdSME43ZkJlUWZnNDV3Uk9VaHFOQVpWQkNRb0VTUzVjQkRMRGNpU2dIa3dqb21jQ3hQQ1FR0gFvQVVfeXFMTjdOQ0w4WkdoMUcyY2RCZ1RCSDNtOEZBSzVTTkJYdjJWWmluT2FrOWFuSG5pX2c3dzJQSFVIMzFXaTJCWEE4VG9vWGVjNm9kUlE4Q2YzVTFuX3J1MFFsWDkxNTVkVVRMcTR2bjVSXy00?oc=5"
+    "m": "특징주, 대원전선-전선 테마 상승세에 10.44% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RZ1ExeHJDcmNHRlNJREFxZXp3QmFxYlhXVl9WZmszUmZUYnlLckpjZlFxd1RuMFVBTE81ZmM5R2laT0Z1QnlUS3dVaUJkektBSFE?oc=5"
    },
    {
     "n": "휴림로봇",
@@ -486,8 +486,8 @@ window.MARKET = {
     "pct": 13.32,
     "vol": 163,
     "amt": 506,
-    "m": "[특징주] 철강株 실적 회복 기대…현대제철 7%↑",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Va0xuTGdjemg3dzR5elVsc09rZEstVlVUMVB1cE9McUROdVdyRWMyUzJvRVdmd2pVaWtYbEVLRG5Pblc3OFlRM3JkZm9pdkplRXVxTFI5eTVSRUJ0?oc=5"
+    "m": "[서울데이터랩]코스피 거래상위 종목 혼조…현대제철 11%대 강세, STX그린로지스 상한가",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aQ3BpTS1WdVktZWxoSkE0YmpSOEw5Nm9VaFdTa2R2OVNTVFUyYkVxWjdHZlhhNHNJYkZkQWFOM3c0MU9sZWFSYlF1NGpJQjR1cFdMa1BJcVJMWUZMWmlsd2VWdXpraXg5QzF0U1RRbXFVZXlqOGgxTEJwTHdqdw?oc=5"
    },
    {
     "n": "빅웨이브로보틱스",
@@ -618,8 +618,8 @@ window.MARKET = {
     "amt": 1205,
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
-    "m": "특징주, 이글루-정보보안 테마 상승세에 4.35% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KZ2RxVVRUU3h1cmZGWFBsSFFJQUdMa3J1SWpoeE9WTjRDOEdsT0dmc3Bsc2lSVENQMHcyMUZ2OG10MFlmVGRBNDJCZU5kelNRR0E?oc=5"
+    "m": "특징주, 이글루-핀테크 테마 상승세에 18.79% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04OGJrcHlfNlZCQlZuajQ3UDJUTkUxdWkwdjFRVzJPVWZLOXV2X21OXzZQZDlNdDhMQXYyelFxNHBOaUlTZmptaTVHOTVNV1NQNkE?oc=5"
    },
    {
     "n": "솔트룩스",
@@ -866,9 +866,9 @@ window.MARKET = {
    },
    {
     "name": "WTI",
-    "val": "82.18",
-    "chg": 0.59,
-    "pct": 0.72,
+    "val": "82.15",
+    "chg": 0.56,
+    "pct": 0.69,
     "sym": "CL=F",
     "date": "12/8 종가",
     "stale": false,
@@ -876,9 +876,9 @@ window.MARKET = {
    },
    {
     "name": "금",
-    "val": "3,778.00",
-    "chg": -6.8,
-    "pct": -0.18,
+    "val": "3,781.30",
+    "chg": -3.5,
+    "pct": -0.09,
     "sym": "GC=F",
     "date": "12/8 종가",
     "stale": false,
@@ -896,9 +896,9 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "47,408.36",
-    "chg": 4.93,
-    "pct": 0.01,
+    "val": "47,235.92",
+    "chg": -167.51,
+    "pct": -0.35,
     "sym": "BTC-USD",
     "date": "12/8 종가",
     "stale": false,
@@ -1222,8 +1222,8 @@ window.MARKET = {
     {
      "name": "솔라나",
      "sym": "SOL-USD",
-     "price": "59.92",
-     "pct": 1.13,
+     "price": "59.66",
+     "pct": 0.7,
      "date": "12/8",
      "stale": false,
      "bar_date": "2026-12-08"
@@ -1256,19 +1256,19 @@ window.MARKET = {
      "bar_date": "2026-12-08"
     },
     {
-     "name": "이더리움",
-     "sym": "ETH-USD",
-     "price": "1,433.02",
-     "pct": -0.63,
+     "name": "마이크로스트래티지",
+     "sym": "MSTR",
+     "price": "64.40",
+     "pct": -1.03,
      "date": "12/8",
      "stale": false,
      "bar_date": "2026-12-08"
     },
     {
-     "name": "마이크로스트래티지",
-     "sym": "MSTR",
-     "price": "64.40",
-     "pct": -1.03,
+     "name": "이더리움",
+     "sym": "ETH-USD",
+     "price": "1,426.90",
+     "pct": -1.05,
      "date": "12/8",
      "stale": false,
      "bar_date": "2026-12-08"
