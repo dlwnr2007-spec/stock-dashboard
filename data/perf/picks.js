@@ -1,26 +1,52 @@
 window.PERF = {
- "updated": "2026-12-07 18:34 KST",
+ "updated": "2026-12-08 16:14 KST",
  "summary": {
-  "n": 1,
-  "pending": 5,
-  "win_rate": 100.0,
-  "avg_open": 5.23,
-  "avg_high": 29.93,
-  "avg_low": 4.75,
-  "avg_close": 29.93,
-  "loss_share": 0.0,
+  "n": 6,
+  "pending": 2,
+  "win_rate": 50.0,
+  "avg_open": -1.65,
+  "avg_high": 10.38,
+  "avg_low": -8.13,
+  "avg_close": 3.9,
+  "loss_share": 83.3,
   "best": {
    "name": "한국정보인증",
    "date": "2026-12-04",
    "close": 29.93
   },
   "worst": {
-   "name": "한국정보인증",
-   "date": "2026-12-04",
-   "close": 29.93
+   "name": "한국전자인증",
+   "date": "2026-12-07",
+   "close": -7.8
   }
  },
  "picks": [
+  {
+   "date": "2026-12-08",
+   "code": "443670",
+   "name": "에스피소프트",
+   "sym": "443670.KQ",
+   "close": 9980,
+   "pct": 29.95,
+   "amt_eok": 3391,
+   "vol_man": 3731,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
+   "date": "2026-12-08",
+   "code": "042000",
+   "name": "카페24",
+   "sym": "042000.KQ",
+   "close": 22100,
+   "pct": 29.77,
+   "amt_eok": 580,
+   "vol_man": 287,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
   {
    "date": "2026-12-07",
    "code": "263860",
@@ -31,8 +57,14 @@ window.PERF = {
    "amt_eok": 3878,
    "vol_man": 597,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-08",
+    "open": -4.95,
+    "high": -3.11,
+    "low": -17.11,
+    "close": -6.65
+   }
   },
   {
    "date": "2026-12-07",
@@ -44,8 +76,14 @@ window.PERF = {
    "amt_eok": 2857,
    "vol_man": 2810,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-08",
+    "open": 0.73,
+    "high": 8.96,
+    "low": -5.76,
+    "close": 0.55
+   }
   },
   {
    "date": "2026-12-07",
@@ -57,8 +95,14 @@ window.PERF = {
    "amt_eok": 2414,
    "vol_man": 2823,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-08",
+    "open": -4.91,
+    "high": 4.58,
+    "low": -10.8,
+    "close": 0.0
+   }
   },
   {
    "date": "2026-12-07",
@@ -70,8 +114,14 @@ window.PERF = {
    "amt_eok": 1151,
    "vol_man": 2549,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-08",
+    "open": -2.29,
+    "high": -1.77,
+    "low": -11.95,
+    "close": -7.8
+   }
   },
   {
    "date": "2026-12-07",
@@ -83,8 +133,14 @@ window.PERF = {
    "amt_eok": 521,
    "vol_man": 321,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-08",
+    "open": -3.68,
+    "high": 23.71,
+    "low": -7.88,
+    "close": 7.36
+   }
   },
   {
    "date": "2026-12-04",
