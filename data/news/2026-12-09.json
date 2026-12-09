@@ -3,6 +3,27 @@
  "label": "12/9 장전뉴스",
  "kr": [
   {
+   "t": "[서학개미 레이더] 마이크론 주가, 54% 깎인 목표가도…월가 갈렸다",
+   "d": "12/09 14:55",
+   "s": "코인리더스",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LMkhneUpXcGN6S1ptOHdDWV9RLTdINF9fakU1ZEFYYktNWnJWNTBiSUE2SVliODNGdHpSUHJIa081SFc0ZVoyb0NR?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "메모리 슈퍼사이클 균열 조짐… 삼성전자·SK하이닉스 다음 변수는 AI 투자",
+   "d": "12/09 13:58",
+   "s": "핀포인트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HcVEyVmwybjlxODVlcFdvT1BLcmRfN0FBaWhST0dISnduVVh1MHpPczIyaHBKMWh0bl81RW9kRm9WVTV2OXNkYllQeFFwemxncmwxTXZNWjNNT1dOQ2Y5YkRIRXQzbThsVE9lbTdxbjllWkXSAXdBVV95cUxPS1kzam9CMHpkYWNRY3RiVWF6bHRrYWVpM0tvem5jQmx5Y2U3dXVwVGJiZXZvT04xcnpnV0hmMGZmanhfWFB5eFlHVFFEUmpuZ3p0SFJDZS13ZHRJemxodzQ2X1J0eTQzTE1RNDQyM3lvNzUwWlMwOA?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "'삼전닉스 주가 어쩌나'…개미들 떨게 한 '이상신호' 포착 [분석+]",
+   "d": "12/09 13:33",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ObV9CWkc1bmhEZXpNNjBfVmtPS1V0WGU1YmxoRm96b3A0Q1RXR2w2LUx0clJ4YTA5cFFyRUFVTXpZeTZub05weW1sejNOcHBWOXlUOTBpNkRYQQ?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "삼전닉스 목표주가 줄하향…2028년 공급 확대 경고",
    "d": "12/09 12:42",
    "s": "딜사이트",
@@ -36,30 +57,16 @@
    "s": "아이뉴스24",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fNENFVE55MUhlNng5VmV4NkJxOGpJZ3I1MjFuQ1hucEZCc1lVc0s3NVpwMzhxSkt3anFsdWkxNnRrTlYtT2NYekZuNA?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "중국 국가전력망, 1조원대 AI 로봇 구매…전력 유지보수 무인화 속도",
-   "d": "12/09 09:37",
-   "s": "아주경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yTVVfM0pFRlRDYjQ4TW85RDVMQWtibGNfazlZQkpQM1FwSk14UmJic1VsbGh1R05XWmFHM2p4S1hfaEhKRERFN1RRR2RpVmFKWkZMOV9qODZOd9IBWEFVX3lxTE9TYnk5TWs4Q215cFJNTU5GN2RKWmUzeTV3OFotaVpRRkk4OXNORGRGbFh1djRnaHhULTF1OUNYMXNkZlpsOW5TOU03UTJLQXNadkQyVTJ0U24?oc=5",
-   "tag": "산업"
-  },
-  {
-   "t": "번스타인, 삼성전자 목표가 23만원으로 47.7% 하향 조정",
-   "d": "12/09 08:38",
-   "s": "데이터투자",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fS0lCa3FwOVJaNWdaNTZrMVgxZ1lwSElXcFJnLWd3MWp3VDZDN0xPanBqcWtpSVBrWTF3ME1UaW1LUFNfNjM5RFFnZWR5aVJrTDRJRE50eDVGR2QwUUJ5ck1qaEpqeF9MYzBMN3Z4R0c3TFE?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "SK하이닉스와 다른 삼성전자 공매도 잔고…숏커버링 매수세 들어오나",
-   "d": "12/09 08:23",
-   "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RXzE2OFMxZUlsd1RnajRaNDRDMTE2ZXEwbk40alNIdWZxU3BqTkJ4UVFELS1Zc2xOME9XMXBBWUlTNG4zSV9ZNjFFdEZCd2E0UWw0YzJPRXRNdHNXR3NKMmowUDVQNUVVN1pVRjFDZU5OS0HSAXdBVV95cUxOU2tSVkNxUXpmel84V3VFeFdGZHZRcFNsbGw3d1BXbzI5cVhOQ0UtMmF4WjRnWUR6VWh6bGdqN0ZtcVRtSjlQbVZsaFNuZl8tRHROMmdlYkRCY3NhZm1aRXp2N2JnNEdrNThUbkQ3T2RSbU9UbzJRMA?oc=5",
-   "tag": "반도체"
   }
  ],
  "gl": [
+  {
+   "t": "[해외주식 Click] 흔들리는 엔비디아에 뭉칫돈…서학개미, 보안주에도 눈독",
+   "d": "12/09 12:29",
+   "s": "메트로신문",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IZ2tXQjNLVzAzcFR2LXRVcjl5ZF9HN3RxRC02b1U1bmJkSXpXUUVackZzMVNjN3lXYzJZSFZsVE1LNGgxZzY2aTZHNUlVZ2FnRWU3OGdvdFJMd1NRRWdFZA?oc=5",
+   "tag": "AI·반도체"
+  },
   {
    "t": "[뉴욕 증시] 美 금리 결정 앞두고 보안·기술株 강세 … 3대 지수 상승 마감",
    "d": "12/09 09:46",
@@ -72,13 +79,6 @@
    "d": "12/09 09:03",
    "s": "메디컬투데이",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoQkc2dXphaG9VWkJkcVJpTkZjUGlGdE5NOW90UmNGQlRDVGtDWEJjdXhKVjlmZ0FFb1JUeWFRUGJUQUExQkdfcjV0TTVCZ2I2Z2RuSTlPSDhWUXdnb2V4NW91OFVQU1dKUmxUSg?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "뉴욕증시, 기술주 반등에 상승...AI 소프트웨어·보안주 상승",
-   "d": "12/09 08:21",
-   "s": "SBS Biz",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3N1U5cjZUMHBJQjRYbUh2N195X0dHMWctMUFXS3NXTTF4ZFE2MFhvdWZKVHA5dG54T0JqMzcwc3dIbmN3aE5ocV9UdkZrRXVmczBB0gFYQVVfeXFMUE5uVUNiT24xWExRb3Q5UVJFd1lPZm5LeTI5VDRWbldITDBleVIzZXo0X2ZLMXlIMlN1Q3NvcGlzY0ZhM3pFWGNHa1ZhTndZd1AxQmtDTEpBbg?oc=5",
    "tag": "미국 증시"
   },
   {
@@ -177,6 +177,41 @@
  ],
  "ind": [
   {
+   "t": "덴마크 오덴세 대표단, 강남 로봇플러스 테스트필드 방문",
+   "d": "12/09 14:56",
+   "s": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBId1hRTTl1bXQ2VENubUVMZjVqTVZTR0t1eFkxbnl5VmgyWlAzM3ZtZnNUbG9rTWJDX21wSWJWV0NLaXlxV19GTENZV3UxMFp5ZkhnVE1rS282b1JwcDJCRtIBeEFVX3lxTE5oWmtxMzlfdDU0NmxkYTE2NzBtR1laN1RvU25YdGxIOVBKSDNkVTZneUZ1RzlYT09WVlMxYy1hUkdZLURyT0ZrcEw2R1g4N2NvUHBCRFBMQTNVbzMzX2diSndEZlBZRFdJd3ZHbFNGX0E2X182ZVo4bQ?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
+   "t": "서영학 시장, 여수산단 반도체 소재기업 현장 행보…첨단소재 공급망 선점 나서",
+   "d": "12/09 14:39",
+   "s": "광주in",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54a3dBc3lFdkIzV3VSd3ZJS3dhUk52Uld0VXdVRV82bWhySG4wMUIwMEFWbkpBZFoxcTRza1hkc1F0QkdyckNZNkFpNjVKMGJiUldFY2NUZzNvVDg3eF8wNnc2dFhoN3ZaRWdObQ?oc=5",
+   "tag": "화학·소재"
+  },
+  {
+   "t": "[금융의 진화②] 은행의 경계를 넘어…KB금융, 종합금융의 경쟁력을 증명하다",
+   "d": "12/09 13:50",
+   "s": "데일리팝",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tZ3RRUnZMS2ZxYk5uWUtzMzIxb3BwN2tsWnBJaG91blpZMGxWNThQeGlHVmpURHVaejM3M3pQYy1aVW9sRk1ULUk1b3l2SXBGNGFWc3lkclExdXBDcFZQd2JaT0lKcEFs?oc=5",
+   "tag": "금융·지주"
+  },
+  {
+   "t": "AI·친환경 고부가 소재 기대감에…LG화학·SK케미칼 등 오름폭 확대",
+   "d": "12/09 13:48",
+   "s": "핀포인트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OZ21mVUhacWZCbnREc21Tb3BQYzVmWC1fVlBrQndVY3N2YWlFdkVLbTNJcERmbnhVNUpNUzZPMkxIMkc5V0ZOV2FlbEFRdU96aGVLTlNfU3E0b3JfT2x0US1UWnlwNGxsTU9UbTFxdFZBT2fSAXdBVV95cUxQTWN5SFEwNlM0WUQzWVlnZnJwQTZZMUZmT1F4RjVtTlZRNHl6XzU2LXNxRlJKOTRVUXNFd2tHRjBPajBXN1dUTWVtMWMtaUtnQms5Y2Uwd1dDb2IyWEdpN1BHRDFIV085VkFMYVJIUUpUeF9zMjdBbw?oc=5",
+   "tag": "화학·소재"
+  },
+  {
+   "t": "완성형 인프라 품은 ‘검단 서해그랑블 라비에’ 12월 분양",
+   "d": "12/09 13:45",
+   "s": "뉴스로드",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VWUdEdXh4aGVDTkhKZnNmSWdWaDBHTmZsYkl6V052Ym5ETnB4VXVZNnkwNFpVOVlPM0dRalpDNXRRTFU4RktyWVBVQ1hnNjViYVItTzJoRkRET29fRGJqQW1SYlYwM1RLNTlJ0gFvQVVfeXFMUGVpdnU4WTkyYUVEWGNXaGp5b0EzcjVEVG42QWZpWWlHWWl6bFR0dGQtMlU4R1RRQk1rcGlFZy1QRkNrSEo3U0k2UDN4bmVkbTZRcUdLN01YTU9GRTk0WllObV95bjFKd1BRSWdLR2FF?oc=5",
+   "tag": "건설·부동산"
+  },
+  {
    "t": "[분양맵] 롯데건설, '서초 롯데캐슬 아트팰리스' 146가구 공급",
    "d": "12/09 12:55",
    "s": "한스경제",
@@ -184,32 +219,25 @@
    "tag": "건설·부동산"
   },
   {
-   "t": "첫 산업용지 26필지 푼 인천로봇랜드… 첨단 로봇 클러스터 시동",
-   "d": "12/09 12:18",
-   "s": "녹색경제신문",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1emFEcndyN013ZGpRT3lSUU1PQ0JiMmk0WndLSmpIZ1JibHloYS1EVll2bGtSOWxxRHJXcElqaWdYNFdkWU1XbndCZFFtWmZIZ1VkM084VTlhUHFaNFZJWThqQ0ExUldJ?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
    "t": "전기차 수요에 ESS 변수 더했다…LG에너지솔루션·대성하이텍 호재 들여다 보니",
-   "d": "12/09 11:10",
+   "d": "12/09 11:14",
    "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnVHRMQklvOU9LYzFKd1FzTmpTZnBpR2Q2S3hYNGZlSkRwWmVPZzV5b2NqV3FJY3ZnYU1oeWlldGlERWpiM0JHR3M1Yjd6cVo4LU5mUnEzd1VNbS0zOWtVaUw3QXptN3ozS2FaaDh1NFNhOTjSAXdBVV95cUxOWm5hZGtiLUV0UnVENC1semFlZEZ3Nm1Cd1NGaWpEQXFQaE9GQkxNLUlyOVg1QWFMUGN6dGQ3b1dQSHhWbE9SZHN0UnlpMkszYmlFTkZadmpGMkNTSUlvTVZmblUzY1E0UVpGdjVxVDU2NmNfbnA4Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5abmFka2ItRXRSdUQ0LWx6YWVkRnc2bUJ3U0ZpakRBcVBoT0ZCTE0tSXI5WDVBYUxQY3p0ZDdvV1BIeFZsT1Jkc3RSeWkySzNiaUVORlp2akYyQ1NJSW9NVmZuVTNjUTRRWkZ2NXFUNTY2Y19ucDhn0gF3QVVfeXFMTlpuYWRrYi1FdFJ1RDQtbHphZWRGdzZtQndTRmlqREFxUGhPRkJMTS1JcjlYNUFhTFBjenRkN29XUEh4VmxPUmRzdFJ5aTJLM2JpRU5GWnZqRjJDU0lJb01WZm5VM2NRNFFaRnY1cVQ1NjZjX25wOGc?oc=5",
    "tag": "2차전지·ESS"
   },
   {
    "t": "\"자동차 환경규제, 국내 생산·공급망 경쟁력 강화와 연계해야\"",
    "d": "12/09 10:22",
    "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hdUo1Wmp3OXZWOEg1djZkSUV1RWNod3VESlY1NEZkSnZmbG54NFVNRGhzNGFDWlBfdU1qOFJvakdWdURYQmRocW1TNXFPS2t6V1NJdzNTaU14NWvSAWBBVV95cUxPTzd5b05kSUwzVFlPeXFWSXNMS0ZuNVAyUGo5MXNIOU5HOWh1RnlodG5FWGRzNnBKbS1vM2d5RFpBbXpBUVJTeFp0XzhmRkFmRWdUajdGcUZsQWU0OHJmekY?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PN3lvTmRJTDNUWU95cVZJc0xLRm41UDJQajkxc0g5Tkc5aHVGeWh0bkVYZHM2cEptLW8zZ3lEWkFtekFRUlN4WnRfOGZGQWZFZ1RqN0ZxRmxBZTQ4cmZ6RtIBYEFVX3lxTE9PN3lvTmRJTDNUWU95cVZJc0xLRm41UDJQajkxc0g5Tkc5aHVGeWh0bkVYZHM2cEptLW8zZ3lEWkFtekFRUlN4WnRfOGZGQWZFZ1RqN0ZxRmxBZTQ4cmZ6Rg?oc=5",
    "tag": "자동차"
   },
   {
-   "t": "하나금융, 기금형 퇴직연금 선점 채비…은행·증권 역량 결집한다",
-   "d": "12/09 10:07",
-   "s": "뉴스투데이",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oQkNoYlVIN1g1QjF4XzJHanVlMlVkVzlGQUs1Tk9meW95S0R5RkpNYjUtSVhXdEtTUUd4SVdXU3dSSTlaWTVtX3A3UnhHeHZqYko5V3VQMEV3ZDMtOUE?oc=5",
-   "tag": "금융·지주"
+   "t": "\"한국 반도체, 선수는 있지만 팀이 없어…시스템적 경쟁력 필요\"",
+   "d": "12/09 10:04",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSGtIbjExeWZxbVh4RFN2aXR3QTl1RGd2VVgzTVVYVGNScHNlVXBsVWQ3bm85dGMxcFFOcFVtaDdnOUZRbWxlOWl3V1IwblR1QVUtMm9WXzRzWUXSAWBBVV95cUxOSl9IdFdyUjFZVDlhN0VBcWxaU1lZblBodGd1OXYzUFl5amp0bXNpYkc2OWxnUUFQdWJxTUZrNUFVVzlsS3JZdWFCTHZxOG1PZFdOZmt2ZnlkcFdETUdYMjg?oc=5",
+   "tag": "반도체"
   },
   {
    "t": "증권사 대표에서 은행장으로…강성묵, 김정태와 다른 시간표",
@@ -219,18 +247,18 @@
    "tag": "금융·지주"
   },
   {
-   "t": "전기차 보급만으론 부족…국내 생산·공급망 경쟁력 키워야",
-   "d": "12/09 08:59",
-   "s": "에너지신문",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByaW5ncDZ2bGNGOHp3dF9XSUtlWlVyVXR4T2lDOHFEMjhFYUZPMWYyRnJVc1ZMeDJjdkUyeHM1dE44ZURCdmNibWV2UnNvWENMcW5YWWVpNXRqU09oSFI3QUhiRHk2QWljaFNfcHE0RFVzQQ?oc=5",
-   "tag": "자동차"
-  },
-  {
    "t": "[기획] 유통·식품업계, 연말 나눔 ‘온기’ 확산… 성금 기탁부터 고객 참여 기부까지",
    "d": "12/09 08:30",
    "s": "내외경제TV",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43czNPQjBJZ1BuTHZBekRBNUExMkRheUMtSnJnS2N4dmhzNkRNT05ZM2tlaG96WG5wWXJGWW1aZWlnLVFweFdBMzQwTU1FMW0wMjFfbUR4ZGswZjhnQzlUcGRIckZYWnZOTHgw?oc=5",
    "tag": "소비재·유통"
+  },
+  {
+   "t": "[분석] 글로벌 자동차 환경규제 ‘산업경쟁력 중심’ 재편…국내 생산·공급망 연계해야",
+   "d": "12/09 08:12",
+   "s": "에너지데일리",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCR3VJNHpVbXk0ck03SnVySVZWeXpya0UyRUFnRTczM2o4WG9PUUtady1CQ1g1MjlsMEhrV0pMZXVqRjRPLUFQTHNKVlM4aFJMbWpEQllsRjJvTUR1RTNLR1JkSEJya1ptNGNrb0pQbTVRQQ?oc=5",
+   "tag": "자동차"
   },
   {
    "t": "큐롬바이오사이언스와 임상 의약품 생산 MOU",
@@ -240,18 +268,18 @@
    "tag": "바이오·헬스"
   },
   {
+   "t": "강릉영동대·강릉과학산업진흥원, 피지컬 AI 특수 반도체 산업 육성 맞손",
+   "d": "12/08 17:17",
+   "s": "강원일보",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16N212X0xvS0FJT09adkNNRzF4ODJsSmpoTnhIUzhhTnRmWUhiZmQ0am84WGlIN2FSN216N2Q1V1FmT1Mya0VhSVYyM1pMYmVOTjNSXzlPdzkyRWM?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "SAS, 데이터·AI 플랫폼 ‘바이야’로 소버린 AI 시장 공략",
    "d": "12/08 11:03",
    "s": "데이터넷",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUbDRwcEdzREdCWF8ycDdZWURUclhkOTBqUFBmcDNxek55N0dXbl9BaDZDUERNMXVwSk5aQnlBMEVLeWszR2J4VlZxblZyU1paM2tlc1kzVTFETF91SnVILXBGZVVqRUlDSTRNWg?oc=5",
    "tag": "인터넷·소프트웨어"
-  },
-  {
-   "t": "저가 매수세 유입된 석유화학주…금호석유화학·한화솔루션 '룰루랄라'",
-   "d": "12/08 09:52",
-   "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9COXVGOFNFVFMyNl95d3pEeE5ZUWYzUkRIc01oOVR2SDlCaFYwcnFNMmp0RXBweHN2NkhmV2ZYRFY4RUxNekxpQXN6M19FZTA1V3N0cE5DTzNycDczSTBkR01aclZSQV8wNXYySGxzSm9UYnc1bUtn0gF3QVVfeXFMT0I5dUY4U0VUUzI2X3l3ekR4TllRZjNSREhzTWg5VHZIOUJoVjBycU0yanRFcHB4c3Y2SGZXZlhEVjhFTE16TGlBc3ozX0VlMDVXc3RwTkNPM3JwNzNJMGRHTVpyVlJBXzA1djJIbHNKb1RidzVtS2c?oc=5",
-   "tag": "화학·소재"
   },
   {
    "t": "중국 로봇 기업 줄도산… 2년 새 29곳 무너졌다",
@@ -266,13 +294,6 @@
    "s": "메디칼업저버",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mY25Bc3BZR0RESlFpS3hXTjlGcWpLQldfYWp2ekJkNXU0NkhHNnk2Ulp5b1d5OE94N3U5WTByTm5hMHJQLVdBRXpCQzVpbUNaSTFlalo4UUFhV3RMT1lIV0Y5UzgwSlpQWF9R?oc=5",
    "tag": "바이오·헬스"
-  },
-  {
-   "t": "롯데건설 이달 ‘서초 롯데캐슬 아트팰리스’ 분양",
-   "d": "12/07 13:00",
-   "s": "매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10ZTd5N1JVN2U0U1NXdVJIaG15M0tkbWRkTlJqbjhpcUl1c3FOWGtCeEptWmt3MGYycHVYVm5ORzR0YUc1bmQ3SXgySXB0UWUzVnNSSDRDdU4xMTdpV1p4dUJoVC0?oc=5",
-   "tag": "건설·부동산"
   },
   {
    "t": "티에스모스트, ESS·배터리팩 버스바 사업 확장",
@@ -292,29 +313,8 @@
    "t": "잘 나가던 K방산·조선, 수주절벽에 ‘빨간불`…성장세 꺾이나",
    "d": "12/06 17:19",
    "s": "부산일보",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTGdWV2x5YWJXRzcyLWpxYjRBY2N5WGdxU1lHUkNRSTl3WHNsTTV4UUNKMDhLa3lWZXU0RFJYZHdsZ3ZTV2doSzlxNzJJVGF0SGxLWjV0M3hlTGN5dHpHU19ERTI2OFVncDZ4UXMxNU4xWFBIdWo0Sw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JNU9yX3NGN29jbWFnTnZnTjV0YkpxUjh0eFpQNzhCNE1vTXRPZXlYNTNBUHkxekplVURCS1VfbUZ1Wl9KZ0tWeEthMkE4c0pqZy14QU80WEo1YnJIRk9uRnF4eTdiUUpldmFucDJiMkVWSmFI?oc=5",
    "tag": "조선·방산"
-  },
-  {
-   "t": "금호석유화학, 백종훈 대표 '2027 IISRP 어워드' 수상자 선정…합성고무 산업 기여 인정",
-   "d": "12/04 15:23",
-   "s": "팝콘뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04eFg5cjZ4eU4xdWFRd2pYeGVJVG1ZUkJfZTJVM3JRMGVsUU5Yc211V3F3NFk5X2RzeldGLWF4VGxqazRwcnBwckpjY0xrcmozZ0h0NDhFVGtrWWtBcVNPTE45THR1UVQ0T2VodjVn0gFyQVVfeXFMTk56eUQtRThLQlhkdi1CSGRxRko3cG1qU2M0cWs1VzFael8yWXRPRVd6Yzh2N0otUS0xSElwNld0RUQyRkRIRzl4V2tvOWIwX2lkdFFBSkl0SkdZeHBsckt0dGZSRnB2djNLcENrS2tocjV3?oc=5",
-   "tag": "화학·소재"
-  },
-  {
-   "t": "K-유통·소비재 몽골 진출 확대…유통물류 정책회의",
-   "d": "12/03 11:00",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00U01rcFBtd3BYZ0s0M2VXRlg5enBmbFhxUzdTVjZrSEd6WDZzZ2c3SlJqSUJJNXBTaWtYc203d0M3a1o5QVl2U3NQWWtNNFpIdTBYYThpcmF2czDSAWBBVV95cUxNLTZZZ0xWc3ZRWXp3S2h2WkNHVENhQ25qdHBibGJvU1hfV3pLQy1pb1ZHZWU5X3U3aFJ0Q09SSWVwVHpsWkowVzR2UHNkZ1NteXFGbnVUbTdRTllRTktSUkY?oc=5",
-   "tag": "소비재·유통"
-  },
-  {
-   "t": "엔비디아, AI 소프트웨어 플랫폼 허깅 페이스 인수",
-   "d": "09/04 16:00",
-   "s": "머니네버슬립",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wV0lDbDFzYXZpNl9UaGdTd25mY3R3SF8xci00V3VVRTFFdFkwRHpDZGNQVVhaLVY4ZHlQVW1XLVpxWUxlWkV0WG52dHRrdG5xaGNBTlVGWG1RMFdYRzc1NU1BUFJ2TWhjODZJSGtKVF8tMHPSAXdBVV95cUxNQU4xNTNnY2lwTnZoSS10aHZ5V3hsOGVnbzBJbGptUU9tODNCNG1zbk5MSUNLRzV6ekFiUEFlRXNaSU8yM0Npb2tzeWkycURRX3diOXBYX2E1c3pERkRKVFJYMDdSWGttS004MmNPQmpFTXZCTGNLSQ?oc=5",
-   "tag": "인터넷·소프트웨어"
   }
  ],
  "flash": [],
