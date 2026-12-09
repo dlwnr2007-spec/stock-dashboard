@@ -1,14 +1,14 @@
 window.PERF = {
- "updated": "2026-12-08 18:12 KST",
+ "updated": "2026-12-09 18:57 KST",
  "summary": {
-  "n": 6,
-  "pending": 2,
+  "n": 8,
+  "pending": 1,
   "win_rate": 50.0,
-  "avg_open": -1.65,
-  "avg_high": 10.38,
-  "avg_low": -8.13,
-  "avg_close": 3.9,
-  "loss_share": 83.3,
+  "avg_open": -1.33,
+  "avg_high": 8.96,
+  "avg_low": -7.61,
+  "avg_close": 2.31,
+  "loss_share": 75.0,
   "best": {
    "name": "한국정보인증",
    "date": "2026-12-04",
@@ -22,6 +22,19 @@ window.PERF = {
  },
  "picks": [
   {
+   "date": "2026-12-09",
+   "code": "004310",
+   "name": "현대약품",
+   "sym": "004310.KS",
+   "close": 8380,
+   "pct": 29.92,
+   "amt_eok": 1680,
+   "vol_man": 2122,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-08",
    "code": "443670",
    "name": "에스피소프트",
@@ -31,8 +44,14 @@ window.PERF = {
    "amt_eok": 3391,
    "vol_man": 3731,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-09",
+    "open": -0.8,
+    "high": 1.2,
+    "low": -11.02,
+    "close": -5.81
+   }
   },
   {
    "date": "2026-12-08",
@@ -44,8 +63,14 @@ window.PERF = {
    "amt_eok": 580,
    "vol_man": 287,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-09",
+    "open": 0.0,
+    "high": 8.14,
+    "low": -1.13,
+    "close": 0.9
+   }
   },
   {
    "date": "2026-12-07",
