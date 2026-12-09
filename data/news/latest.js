@@ -3,6 +3,13 @@ window.NEWS = {
  "label": "12/9 장전뉴스",
  "kr": [
   {
+   "t": "삼전닉스 목표주가 줄하향…2028년 공급 확대 경고",
+   "d": "12/09 12:42",
+   "s": "딜사이트",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9raEttQXNxc044c01jeHJrSHhqQ2hKUXA0QXZkSTd2U0dSc25ydjhTdzhieEgzMk5wUkp2RmNyMlhSQkNVMUZWZ2RlUHJ1WXM?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "“반도체 슈퍼사이클 벌써 끝?”…목표가 반토막 속 삼성의 19조 승부수 [이슈+]",
    "d": "12/09 11:27",
    "s": "에너지경제신문",
@@ -49,13 +56,6 @@ window.NEWS = {
    "d": "12/09 08:23",
    "s": "핀포인트뉴스",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RXzE2OFMxZUlsd1RnajRaNDRDMTE2ZXEwbk40alNIdWZxU3BqTkJ4UVFELS1Zc2xOME9XMXBBWUlTNG4zSV9ZNjFFdEZCd2E0UWw0YzJPRXRNdHNXR3NKMmowUDVQNUVVN1pVRjFDZU5OS0HSAXdBVV95cUxOU2tSVkNxUXpmel84V3VFeFdGZHZRcFNsbGw3d1BXbzI5cVhOQ0UtMmF4WjRnWUR6VWh6bGdqN0ZtcVRtSjlQbVZsaFNuZl8tRHROMmdlYkRCY3NhZm1aRXp2N2JnNEdrNThUbkQ3T2RSbU9UbzJRMA?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "[특징주] 美 FOMC 경계감에 'S7' 프리마켓 약세",
-   "d": "12/09 08:09",
-   "s": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ORHJoZlR3SmFaV2RLVmM4SkxDd0VqalJDSmM5Smp6cXJTQWEtOHlXUGJmWXBSTWFFSkJfN1RTd1Q2enRValRTUkFWdng4cmVWcC1VbWtBV0dFa3lO?oc=5",
    "tag": "반도체"
   }
  ],
@@ -177,18 +177,25 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "[분양맵] 롯데건설, '서초 롯데캐슬 아트팰리스' 146가구 공급",
+   "d": "12/09 12:55",
+   "s": "한스경제",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TcE5Uei1iZFR1NTBKOGpOV0lZTkZhZWMyYXpha2YyTGVMMWQ1UHhMcGN6TGdaZjhZejBHcnJmc1B4ck5WMXFkdnA2TFJsaWUxQWo0M1laYTBJWXhtTnhSRFBRbURySEhEcUNz0gFvQVVfeXFMTzh6U2N4Q1pQZ09TZDVycjRGTUlaUDNtOU9rVE95NExKVXBuT0VDTzVaR2Z0dm1NMXp0bmVsOEx6bzNzUkFxU2RBZl9sWTZkVEktSFVpTTRfeHBETXpQU0I5aUtFcGkxMGZ4X1d2endV?oc=5",
+   "tag": "건설·부동산"
+  },
+  {
+   "t": "첫 산업용지 26필지 푼 인천로봇랜드… 첨단 로봇 클러스터 시동",
+   "d": "12/09 12:18",
+   "s": "녹색경제신문",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1emFEcndyN013ZGpRT3lSUU1PQ0JiMmk0WndLSmpIZ1JibHloYS1EVll2bGtSOWxxRHJXcElqaWdYNFdkWU1XbndCZFFtWmZIZ1VkM084VTlhUHFaNFZJWThqQ0ExUldJ?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
    "t": "전기차 수요에 ESS 변수 더했다…LG에너지솔루션·대성하이텍 호재 들여다 보니",
    "d": "12/09 11:10",
    "s": "핀포인트뉴스",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnVHRMQklvOU9LYzFKd1FzTmpTZnBpR2Q2S3hYNGZlSkRwWmVPZzV5b2NqV3FJY3ZnYU1oeWlldGlERWpiM0JHR3M1Yjd6cVo4LU5mUnEzd1VNbS0zOWtVaUw3QXptN3ozS2FaaDh1NFNhOTjSAXdBVV95cUxOWm5hZGtiLUV0UnVENC1semFlZEZ3Nm1Cd1NGaWpEQXFQaE9GQkxNLUlyOVg1QWFMUGN6dGQ3b1dQSHhWbE9SZHN0UnlpMkszYmlFTkZadmpGMkNTSUlvTVZmblUzY1E0UVpGdjVxVDU2NmNfbnA4Zw?oc=5",
    "tag": "2차전지·ESS"
-  },
-  {
-   "t": "최종현학술원 \"한국 반도체, 선수는 있지만 팀 없어… 기업들 역량 집결 필요\"",
-   "d": "12/09 10:39",
-   "s": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSGQwdm4ycDhJTVBKZl9ZWXhtSk5OYTZkY0lORVdnWmZlLVZhTEQza1JjZjFpTnlkMjNleDFCWndjZEhvWFRDWFJXR296SGp4WEcyM2hzcnlyNVdSUHhFRVlxdmhpNWhGcTJUX2paUGJwcUF5SE45MDByMUdBWDVxcWxfQU5TaGozTmJ5NVNsaw?oc=5",
-   "tag": "반도체"
   },
   {
    "t": "\"자동차 환경규제, 국내 생산·공급망 경쟁력 강화와 연계해야\"",
@@ -205,25 +212,11 @@ window.NEWS = {
    "tag": "금융·지주"
   },
   {
-   "t": "대구, AI·로봇 산업 대전환 비전 전국에 알린다",
-   "d": "12/09 10:00",
-   "s": "한국일보",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pV1hYQnRGQXZ2d1ZWVlNFNE94Qm0xN2Z0RlB1MHZBcTRlbXlfZWdyZVU5b3JsTHNvel90NG9YZWliSUlMVlR3d3ZNQm9ZWUItTEhuSTNkdmEzcnZaVGZwc3JGbzEyMmwxbGdtZXFB0gFzQVVfeXFMTkpPNUlwMmdfc2pkMTdJNGwzMjR2dHdxcm5wRDhwaUE5ZUp0cmotQ01Jd19qY1Y4UTZHb1RzeUFSNmt5a3VjQjMyNjdLblpfNVZ0cVJPTXBFdkFXWkpfckx0cEl1Qk1FaXlRTE12QVhnWjZUZw?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
    "t": "증권사 대표에서 은행장으로…강성묵, 김정태와 다른 시간표",
    "d": "12/09 10:00",
    "s": "뉴스웍스",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TVkQyQVhydDRnbE1IaWx6QzcxdFhFSm93SEVTZ2twd0hET1RlZHM4UjYyVXVTTk5YalVFSnhqamhmdmdycEd2QkVqdzB3dGtpbDZDcVo5ZElZUEF3dlgyV0RXSFplOXR6clcteUNKRdIBc0FVX3lxTE9fWTRJOFkyM2NsZ01QWjZDeXd3OXVVRHk0cXRGRF9UOHpzaFVtNlRZYXY4NjVxSEFvSGE0emhGeUQyMmxSa3JGeWNNb08xRk16QjlVY1VuaFRRY0xqMFZEeVRDTERyczVadGhwcVFEazM3UzA?oc=5",
    "tag": "금융·지주"
-  },
-  {
-   "t": "전국 아파트 분양가 또 역대 최고…㎡당 877만원 돌파",
-   "d": "12/09 09:43",
-   "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LSmQ5NjhhOWxXVTRFbEN6c2xyRHl0VlhkNWxyTHIwWDNYdlNlOHlBTU9CRjZUZ2JTZ3lkWmt0aEdUWFA4Y3p4S1AzOVhmdmtxa0UwR3lBT0Q1N3hFTDFkeDVybTFjeTZjNEh5TFNWUHg3UU3SAXdBVV95cUxQai0ya3RIM2RzNlNCdTVKU3M1N09HWHZyNVhCRHpNTFBGQ2NJaEl4UmdTZVJxb19XRlJ2bzZ6TkZ4emlZXzZwdUNMRkRuaTIxckpfQk9sVm5XajdjejR2U1BodDVHd2hBM0V2bVJpbk5oaDVBTm1tVQ?oc=5",
-   "tag": "건설·부동산"
   },
   {
    "t": "전기차 보급만으론 부족…국내 생산·공급망 경쟁력 키워야",
@@ -247,20 +240,6 @@ window.NEWS = {
    "tag": "바이오·헬스"
   },
   {
-   "t": "코오롱티슈진, 'TG-C' 임상 3상 데이터 기반 후속 개발 전략 모색",
-   "d": "12/08 15:17",
-   "s": "매경헬스",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85WWVTWkRxcXQ0ekJGTURHejdVNDZzMExidjljaUktRl9wQ3dabjE4SWFpV1V3c0d1d09JcmdvZGtLRkJraXRPVmJxaHdzYi1FRjBsaTdjSHNWSEV4QzBmTElLYkhWUWh5LVFtRg?oc=5",
-   "tag": "바이오·헬스"
-  },
-  {
-   "t": "화성시, 내년 상반기 반도체 육성 종합계획 수립…자문회의 개최",
-   "d": "12/08 11:24",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CQVdqT2x6NUVZc1VndnlZVFNmbVVac2dWaUpURGhuQ3l0ZV8wb19lUkFUeWUySUVMS1hnVWktcVBPSlRkaXlCSWYydzE5ZWhxX2x2bXFUOHRNbzTSAWBBVV95cUxPeFdVZ2FCRmUzTV84cVlUWGFuX2dJaU9CMTMydXE0SEg3TG9BdUVhbU9BSll3Z05uckRodl9SQnJtcWd3eTRjUGxQNTJFNkpLMno4X2FhUDJiWGdvYVBFQmM?oc=5",
-   "tag": "반도체"
-  },
-  {
    "t": "SAS, 데이터·AI 플랫폼 ‘바이야’로 소버린 AI 시장 공략",
    "d": "12/08 11:03",
    "s": "데이터넷",
@@ -280,6 +259,13 @@ window.NEWS = {
    "s": "조선일보",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMV80UGRXbzg2M2xLNnVDbng2MmRJdVNMUnYxY3Rwc1Bsb0d2enExT2R5MEVBVmhtTlhNWEQ1VlViclZzbEd3WWNNbzBqTTUwNExYbHhLQ3BMeUVmekQzYzdGTkNVOWdZUk5xMkRQbFhOekU1WEJGV05fbWRLaDZVU2hGcTA2aVJw?oc=5",
    "tag": "로봇·자동화"
+  },
+  {
+   "t": "코오롱티슈진 TG-C, 두 번째 美 임상3상도 1차 목표점 충족 실패",
+   "d": "12/07 18:25",
+   "s": "메디칼업저버",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mY25Bc3BZR0RESlFpS3hXTjlGcWpLQldfYWp2ekJkNXU0NkhHNnk2Ulp5b1d5OE94N3U5WTByTm5hMHJQLVdBRXpCQzVpbUNaSTFlalo4UUFhV3RMT1lIV0Y5UzgwSlpQWF9R?oc=5",
+   "tag": "바이오·헬스"
   },
   {
    "t": "롯데건설 이달 ‘서초 롯데캐슬 아트팰리스’ 분양",
@@ -306,7 +292,7 @@ window.NEWS = {
    "t": "잘 나가던 K방산·조선, 수주절벽에 ‘빨간불`…성장세 꺾이나",
    "d": "12/06 17:19",
    "s": "부산일보",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JNU9yX3NGN29jbWFnTnZnTjV0YkpxUjh0eFpQNzhCNE1vTXRPZXlYNTNBUHkxekplVURCS1VfbUZ1Wl9KZ0tWeEthMkE4c0pqZy14QU80WEo1YnJIRk9uRnF4eTdiUUpldmFucDJiMkVWSmFI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTGdWV2x5YWJXRzcyLWpxYjRBY2N5WGdxU1lHUkNRSTl3WHNsTTV4UUNKMDhLa3lWZXU0RFJYZHdsZ3ZTV2doSzlxNzJJVGF0SGxLWjV0M3hlTGN5dHpHU19ERTI2OFVncDZ4UXMxNU4xWFBIdWo0Sw?oc=5",
    "tag": "조선·방산"
   },
   {
@@ -315,6 +301,20 @@ window.NEWS = {
    "s": "팝콘뉴스",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04eFg5cjZ4eU4xdWFRd2pYeGVJVG1ZUkJfZTJVM3JRMGVsUU5Yc211V3F3NFk5X2RzeldGLWF4VGxqazRwcnBwckpjY0xrcmozZ0h0NDhFVGtrWWtBcVNPTE45THR1UVQ0T2VodjVn0gFyQVVfeXFMTk56eUQtRThLQlhkdi1CSGRxRko3cG1qU2M0cWs1VzFael8yWXRPRVd6Yzh2N0otUS0xSElwNld0RUQyRkRIRzl4V2tvOWIwX2lkdFFBSkl0SkdZeHBsckt0dGZSRnB2djNLcENrS2tocjV3?oc=5",
    "tag": "화학·소재"
+  },
+  {
+   "t": "K-유통·소비재 몽골 진출 확대…유통물류 정책회의",
+   "d": "12/03 11:00",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00U01rcFBtd3BYZ0s0M2VXRlg5enBmbFhxUzdTVjZrSEd6WDZzZ2c3SlJqSUJJNXBTaWtYc203d0M3a1o5QVl2U3NQWWtNNFpIdTBYYThpcmF2czDSAWBBVV95cUxNLTZZZ0xWc3ZRWXp3S2h2WkNHVENhQ25qdHBibGJvU1hfV3pLQy1pb1ZHZWU5X3U3aFJ0Q09SSWVwVHpsWkowVzR2UHNkZ1NteXFGbnVUbTdRTllRTktSUkY?oc=5",
+   "tag": "소비재·유통"
+  },
+  {
+   "t": "엔비디아, AI 소프트웨어 플랫폼 허깅 페이스 인수",
+   "d": "09/04 16:00",
+   "s": "머니네버슬립",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wV0lDbDFzYXZpNl9UaGdTd25mY3R3SF8xci00V3VVRTFFdFkwRHpDZGNQVVhaLVY4ZHlQVW1XLVpxWUxlWkV0WG52dHRrdG5xaGNBTlVGWG1RMFdYRzc1NU1BUFJ2TWhjODZJSGtKVF8tMHPSAXdBVV95cUxNQU4xNTNnY2lwTnZoSS10aHZ5V3hsOGVnbzBJbGptUU9tODNCNG1zbk5MSUNLRzV6ekFiUEFlRXNaSU8yM0Npb2tzeWkycURRX3diOXBYX2E1c3pERkRKVFJYMDdSWGttS004MmNPQmpFTXZCTGNLSQ?oc=5",
+   "tag": "인터넷·소프트웨어"
   }
  ],
  "flash": [],
