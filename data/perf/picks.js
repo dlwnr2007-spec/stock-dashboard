@@ -1,14 +1,14 @@
 window.PERF = {
- "updated": "2026-12-10 15:34 KST",
+ "updated": "2026-12-10 15:51 KST",
  "summary": {
-  "n": 8,
+  "n": 9,
   "pending": 1,
-  "win_rate": 50.0,
-  "avg_open": -1.33,
-  "avg_high": 8.96,
-  "avg_low": -7.61,
-  "avg_close": 2.31,
-  "loss_share": 75.0,
+  "win_rate": 44.4,
+  "avg_open": -0.63,
+  "avg_high": 8.74,
+  "avg_low": -7.18,
+  "avg_close": 1.79,
+  "loss_share": 66.7,
   "best": {
    "name": "한국정보인증",
    "date": "2026-12-04",
@@ -22,6 +22,19 @@ window.PERF = {
  },
  "picks": [
   {
+   "date": "2026-12-10",
+   "code": "950160",
+   "name": "코오롱티슈진",
+   "sym": "950160.KQ",
+   "close": 13260,
+   "pct": 30.0,
+   "amt_eok": 1481,
+   "vol_man": 1191,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-09",
    "code": "004310",
    "name": "현대약품",
@@ -31,8 +44,14 @@ window.PERF = {
    "amt_eok": 1680,
    "vol_man": 2122,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-10",
+    "open": 5.01,
+    "high": 7.04,
+    "low": -3.7,
+    "close": -2.39
+   }
   },
   {
    "date": "2026-12-08",

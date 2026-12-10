@@ -1,6 +1,19 @@
 {
  "picks": [
   {
+   "date": "2026-12-10",
+   "code": "950160",
+   "name": "코오롱티슈진",
+   "sym": "950160.KQ",
+   "close": 13260,
+   "pct": 30.0,
+   "amt_eok": 1481,
+   "vol_man": 1191,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-09",
    "code": "004310",
    "name": "현대약품",
@@ -10,8 +23,14 @@
    "amt_eok": 1680,
    "vol_man": 2122,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-10",
+    "open": 5.01,
+    "high": 7.04,
+    "low": -3.7,
+    "close": -2.39
+   }
   },
   {
    "date": "2026-12-08",
