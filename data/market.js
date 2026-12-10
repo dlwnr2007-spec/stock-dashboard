@@ -70,9 +70,9 @@ window.MARKET = {
   },
   {
    "name": "WTI",
-   "val": "82.32",
-   "chg": 0.03,
-   "pct": 0.04,
+   "val": "82.22",
+   "chg": -0.07,
+   "pct": -0.09,
    "sym": "CL=F",
    "date": "12/9 종가",
    "stale": false,
@@ -206,8 +206,8 @@ window.MARKET = {
     "pct": -3.07,
     "vol": 208,
     "amt": 25837,
-    "m": "[특징주] SK하이닉스, 한 달 만에 140만원 회복…삼성전자도 3%대 상승",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11c2d4M09waWJsbHJxMlNWYlBaUkR6SFd0T0UyTVVMRzM5X2VMcHNYWGhCWmJCaWRWWGgybzFkRTE5cUpoaUFhLWVBM1NFbjROUEpXR0xxSTl1SW8x?oc=5"
+    "m": "[특징주] 삼성전자·SK하이닉스, 美 기술주 급락.. 동반 '약세'",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTU81QVFHTlFMM0R6MFRsRkhiUkNwYlNMdE40LTZTMm05YjNBejZ6NDJKUTlCOGZRTThJdHNKSlhZdFU5Y0Jaa0ZjM0JoU3plX0F1MGVFWHVTNXNGSTJBUk5Ya3RGNGlLOE1Fdmg0aWtWTDEzdTZQLVlTNjFGUzFEVUZ3SQ?oc=5"
    },
    {
     "n": "삼성전자",
@@ -246,8 +246,8 @@ window.MARKET = {
     "pct": 0.91,
     "vol": 459,
     "amt": 3070,
-    "m": "[오늘의 특징주] 삼성SDI·에스피소프트·지니언스",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZTExDeFVjeGlfSlk2eUNic2VlVWx4Y2poN1pSc2lOc2YyZVBsOTBrNU1vN1JNdU9sdTdIMG5NSUZOVC15dUczWFQ5ZTRacnpxVHNCcFFxNmdHTW9oaG9Kc2xDNFBvcEU?oc=5"
+    "m": "[ET특징주] '3분기 영업익 3.5배 ↑' 지니언스, 호실적에 주가 이틀째 강세",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrTDVHdUNXUDdST1N5WFpWLUlsTlVuSW5ld201UnVfQnl3SHcxM3h5M0s5eHpqVmFVRElQQkRFUEdpLTJGSHZxNlNBYzQyZw?oc=5"
    },
    {
     "n": "LG씨엔에스",
@@ -266,8 +266,8 @@ window.MARKET = {
     "pct": 5.08,
     "vol": 895,
     "amt": 2303,
-    "m": "\"삼성중공업에 휴머노이드 공급\"…빅웨이브로보틱스 '上'",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tOTJMVjBQOFhfcnVCRDJQZ3dfck84d0xqTXk4WFd2RmFKS24tM0RDN1hSLUJiNTdGVzZzR2x3elFFTnVaUWJ1cnZnQ3A2MWN2U1hTbnJqRXdDUQ?oc=5"
+    "m": "빅웨이브로보틱스 주가, 상한가... 이유는?",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90M3E5cHVYY1UzN1VvQnVLckcxQWY5WUtIZzd2ek5PWXNDeDNGcXUxTW5UeW5FSnhjWG95MVRnQ0QxNmFXNVNCMEJramdVN2hIRlhuV1F4NTJJUkVtQl91QVRmaG5mTWxG?oc=5"
    },
    {
     "n": "아톤",
@@ -276,8 +276,8 @@ window.MARKET = {
     "pct": -0.87,
     "vol": 2186,
     "amt": 2106,
-    "m": "특징주, 아톤-스테이블코인 테마 상승세에 17.99% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PQ0hKcnRId0FLQTVoc2FObDVrUHVJeEpEbW5iZ0R1UHVkdWVmMlBxUUlXTWoxQW9EZmNubk5fTzMwMTVYVXVLc0RRMUNZV21mcUE?oc=5"
+    "m": "[장중수급포착] 아톤, 외국인/기관 동시 순매수… 주가 +5.39%",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Xd2JEd1pwQ0ZXN1VFdHJyZW5MeUhGd2ZjUl91NU5mOG40MVNSTldCby1JTkJUQXBZd1ZzOVhvYVBGTkZibERHVW05QW51UjlIWUFJaUg4anh5cUdK?oc=5"
    },
    {
     "n": "코오롱티슈진",
@@ -426,8 +426,8 @@ window.MARKET = {
     "pct": -7.72,
     "vol": 891,
     "amt": 844,
-    "m": "[오늘의 특징주] 삼성SDI·에스피소프트·지니언스",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZTExDeFVjeGlfSlk2eUNic2VlVWx4Y2poN1pSc2lOc2YyZVBsOTBrNU1vN1JNdU9sdTdIMG5NSUZOVC15dUczWFQ5ZTRacnpxVHNCcFFxNmdHTW9oaG9Kc2xDNFBvcEU?oc=5"
+    "m": "[서울데이터랩]코스닥 거래상위 종목 혼조…에스피소프트·하나에어로 급등, 보안주 약세",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xVmdONjRrRXhWNjB3RFEwa3F4blp1WDJrVzg2WjVwSEVWb1piRDE5aXFHZ2w1UHRpbXJNODI3d1h3U0FSTWhGWDJ2MkRxY0xjT1BjMmJ4Tkh5NkxTbTRpNlhFeHM?oc=5"
    },
    {
     "n": "한국정보통신",
@@ -446,8 +446,8 @@ window.MARKET = {
     "pct": -14.41,
     "vol": 206,
     "amt": 734,
-    "m": "[주식] 디앤디파마텍 8%대 급락...앱클론·지투지도 동반 약세",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14bGdYVlJxWDNMclN6M0VRTWl2YktHcFpvZzl0d1hoU2V6M0l6X1ZQUmt2Q0FvX05FckFuSHRQdUNVdlpRNGQwaXVEWDAwOVg1NHp1RkhhSDdjcGctRnVBbTllc1hYU0daTHZF?oc=5"
+    "m": "[특징주] 디앤디파마텍, 비만치료제 기술이전 계약 해지 절차 돌입 소식에…급락",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczJlVFVnUDdFZjdoSm1jTnQxNzExZjJIeDBWSmFqUnBZVVZ6VW11NXk5Z25pLVNTN2hKY2JfWk01U0ZuMExsRzEwSk5od2hMNEtoWXpnTldfMjM2Ri1RU0dCUi1LN2UwTzNCTlBwdjlTWlh2Q1hqYk1pdVVrSnBiNmtFajNMdmpI0gGcAUFVX3lxTE51YmN1MVFKRTNFbHZFOXRoRHZtUmJfXzQtSUlxUHN0ZmtCTmFyX1NjMWF5RVppbTJYTVFZOEViM2dkTUEyNFJOSGdCemdqcW9yN3JSNjhYbHF1SXpNa0kwaWtScFhBQmZaSHA5NlM3S3U1dkFILWNhOUFWM1Q0VWF5WmF6Ujc0R1NyQ3ZyZkFiZm1kenFWTFNTSUctSg?oc=5"
    },
    {
     "n": "두산에너빌리티",
@@ -828,9 +828,9 @@ window.MARKET = {
    },
    {
     "name": "WTI",
-    "val": "82.32",
-    "chg": 0.03,
-    "pct": 0.04,
+    "val": "82.22",
+    "chg": -0.07,
+    "pct": -0.09,
     "sym": "CL=F",
     "date": "12/9 종가",
     "stale": false,
@@ -838,9 +838,9 @@ window.MARKET = {
    },
    {
     "name": "금",
-    "val": "3,863.10",
-    "chg": 66.0,
-    "pct": 1.74,
+    "val": "3,844.00",
+    "chg": 46.9,
+    "pct": 1.24,
     "sym": "GC=F",
     "date": "12/9 종가",
     "stale": false,
@@ -858,13 +858,13 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "50,424.69",
-    "chg": 3127.17,
-    "pct": 6.61,
+    "val": "49,869.31",
+    "chg": 2571.79,
+    "pct": 5.44,
     "sym": "BTC-USD",
-    "date": "12/9 종가",
-    "stale": false,
-    "bar_date": "2026-12-09"
+    "date": "12/10 종가",
+    "stale": true,
+    "bar_date": "2026-12-10"
    },
    {
     "name": "VIX",
@@ -1229,20 +1229,20 @@ window.MARKET = {
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,509.70",
-     "pct": 5.66,
-     "date": "12/9",
-     "stale": false,
-     "bar_date": "2026-12-09"
+     "price": "1,497.78",
+     "pct": 4.83,
+     "date": "12/10",
+     "stale": true,
+     "bar_date": "2026-12-10"
     },
     {
      "name": "솔라나",
      "sym": "SOL-USD",
-     "price": "62.38",
-     "pct": 4.58,
-     "date": "12/9",
-     "stale": false,
-     "bar_date": "2026-12-09"
+     "price": "61.54",
+     "pct": 3.17,
+     "date": "12/10",
+     "stale": true,
+     "bar_date": "2026-12-10"
     }
    ],
    "AI 소프트웨어": [
