@@ -206,8 +206,8 @@ window.MARKET = {
     "pct": -3.07,
     "vol": 208,
     "amt": 25837,
-    "m": "[특징주] 삼성전자·SK하이닉스, 美 기술주 급락.. 동반 '약세'",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTU81QVFHTlFMM0R6MFRsRkhiUkNwYlNMdE40LTZTMm05YjNBejZ6NDJKUTlCOGZRTThJdHNKSlhZdFU5Y0Jaa0ZjM0JoU3plX0F1MGVFWHVTNXNGSTJBUk5Ya3RGNGlLOE1Fdmg0aWtWTDEzdTZQLVlTNjFGUzFEVUZ3SQ?oc=5"
+    "m": "[특징주] SK하이닉스, 한 달 만에 140만원 회복…삼성전자도 3%대 상승",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11c2d4M09waWJsbHJxMlNWYlBaUkR6SFd0T0UyTVVMRzM5X2VMcHNYWGhCWmJCaWRWWGgybzFkRTE5cUpoaUFhLWVBM1NFbjROUEpXR0xxSTl1SW8x?oc=5"
    },
    {
     "n": "삼성전자",
@@ -226,8 +226,8 @@ window.MARKET = {
     "pct": 17.41,
     "vol": 2082,
     "amt": 4177,
-    "m": "",
-    "url": ""
+    "m": "[특징주] 에이엘로봇, 로봇주 전반 강세 속 대규모 거래대금 유입에 19%대 급등",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfS3BxbmNpZzdVQXRIQk9GdFVCZDA5X09JLUtINHlEM0pIUDNTLUc5SE95cHk4cE9IMmxmSWc0d2NwcDVMX2xHZmVDZGF0QjNXQ29qQTZGVUFrd3FhajNzTVh2OXNxcVZ4cE9pZA?oc=5"
    },
    {
     "n": "삼성전자우",
@@ -246,8 +246,8 @@ window.MARKET = {
     "pct": 0.91,
     "vol": 459,
     "amt": 3070,
-    "m": "[ET특징주] '3분기 영업익 3.5배 ↑' 지니언스, 호실적에 주가 이틀째 강세",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrTDVHdUNXUDdST1N5WFpWLUlsTlVuSW5ld201UnVfQnl3SHcxM3h5M0s5eHpqVmFVRElQQkRFUEdpLTJGSHZxNlNBYzQyZw?oc=5"
+    "m": "[급등주 핵심체크] 지니언스, 민간·공공 정보보안 예산 확대로 주가 고공행진?",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wTEV5NHBaZ2tLNHJsNFd2bGxabFhva09QTm14cFBDc08zeExaV0w2dmlsWVE0LWxHdjFkVHN2NjY1NjZDWTYyaG1DWmhZVFlaVDFvcktJck9paWxwUGJTVlNheHRNNl92bkVqaNIBb0FVX3lxTFAwc2cwNkhFeUZZTk5TVmtNUkVGN3dJUk1XLVZMVlVfbVNnSGpRRXFPNWw3SEh0cnAyUmlIakNoY2hqbTFMZFBRd1lrM3hweUVaWFRHZ0R0V0o5a0k5V3hHZHNUd3VybzhoYk1GZlVfYw?oc=5"
    },
    {
     "n": "LG씨엔에스",
@@ -266,8 +266,8 @@ window.MARKET = {
     "pct": 5.08,
     "vol": 895,
     "amt": 2303,
-    "m": "빅웨이브로보틱스 주가, 상한가... 이유는?",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90M3E5cHVYY1UzN1VvQnVLckcxQWY5WUtIZzd2ek5PWXNDeDNGcXUxTW5UeW5FSnhjWG95MVRnQ0QxNmFXNVNCMEJramdVN2hIRlhuV1F4NTJJUkVtQl91QVRmaG5mTWxG?oc=5"
+    "m": "\"삼성중공업에 휴머노이드 공급\"…빅웨이브로보틱스 '上'",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tOTJMVjBQOFhfcnVCRDJQZ3dfck84d0xqTXk4WFd2RmFKS24tM0RDN1hSLUJiNTdGVzZzR2x3elFFTnVaUWJ1cnZnQ3A2MWN2U1hTbnJqRXdDUQ?oc=5"
    },
    {
     "n": "아톤",
@@ -276,8 +276,8 @@ window.MARKET = {
     "pct": -0.87,
     "vol": 2186,
     "amt": 2106,
-    "m": "[장중수급포착] 아톤, 외국인/기관 동시 순매수… 주가 +5.39%",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Xd2JEd1pwQ0ZXN1VFdHJyZW5MeUhGd2ZjUl91NU5mOG40MVNSTldCby1JTkJUQXBZd1ZzOVhvYVBGTkZibERHVW05QW51UjlIWUFJaUg4anh5cUdK?oc=5"
+    "m": "특징주, 아톤-스테이블코인 테마 상승세에 17.99% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PQ0hKcnRId0FLQTVoc2FObDVrUHVJeEpEbW5iZ0R1UHVkdWVmMlBxUUlXTWoxQW9EZmNubk5fTzMwMTVYVXVLc0RRMUNZV21mcUE?oc=5"
    },
    {
     "n": "코오롱티슈진",
@@ -427,7 +427,7 @@ window.MARKET = {
     "vol": 891,
     "amt": 844,
     "m": "[서울데이터랩]코스닥 거래상위 종목 혼조…에스피소프트·하나에어로 급등, 보안주 약세",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xVmdONjRrRXhWNjB3RFEwa3F4blp1WDJrVzg2WjVwSEVWb1piRDE5aXFHZ2w1UHRpbXJNODI3d1h3U0FSTWhGWDJ2MkRxY0xjT1BjMmJ4Tkh5NkxTbTRpNlhFeHM?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mQWh0MUJtemRtR1FkRHo0cmhoNHlhenZCdHd0bVJTeFBBZUlmQUVYNGJXWllmUGQ4NENrNzl2eks4bl94dUc1a3BqSzJuVkhFdFYwbjBkOXFzWGJXNk50ZE50TGRlUklzdm9nVmpYUEJtVlhVb2JQQmlTLWNGZw?oc=5"
    },
    {
     "n": "한국정보통신",
@@ -446,8 +446,8 @@ window.MARKET = {
     "pct": -14.41,
     "vol": 206,
     "amt": 734,
-    "m": "[특징주] 디앤디파마텍, 비만치료제 기술이전 계약 해지 절차 돌입 소식에…급락",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczJlVFVnUDdFZjdoSm1jTnQxNzExZjJIeDBWSmFqUnBZVVZ6VW11NXk5Z25pLVNTN2hKY2JfWk01U0ZuMExsRzEwSk5od2hMNEtoWXpnTldfMjM2Ri1RU0dCUi1LN2UwTzNCTlBwdjlTWlh2Q1hqYk1pdVVrSnBiNmtFajNMdmpI0gGcAUFVX3lxTE51YmN1MVFKRTNFbHZFOXRoRHZtUmJfXzQtSUlxUHN0ZmtCTmFyX1NjMWF5RVppbTJYTVFZOEViM2dkTUEyNFJOSGdCemdqcW9yN3JSNjhYbHF1SXpNa0kwaWtScFhBQmZaSHA5NlM3S3U1dkFILWNhOUFWM1Q0VWF5WmF6Ujc0R1NyQ3ZyZkFiZm1kenFWTFNTSUctSg?oc=5"
+    "m": "[특징주] 디앤디파마텍, 비만치료제 기술이전 해지 소식에 10%대 급락",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wdG1IUUV4X3ZVcmxaNHlxMXUydUcyVkY5MXJIZl8tRG12YlZkbnkxeEVjSmhNMzZRSFdYNk5FV2EwQU9nTW5CNU4xRmUxUGwycG1QWXdSRmlwZTTSAWBBVV95cUxNNll2aTRJVjR1MnotZUtyYzJmTm1zemJZcUN2M0ZoZWVRTXRzWXFZZFktdHhqVUpoRjBNa25RSUlxcWJoN0luM1hibHNfRXh0cnBxSnAyNWlGVjdIV3VsYks?oc=5"
    },
    {
     "n": "두산에너빌리티",
@@ -456,8 +456,8 @@ window.MARKET = {
     "pct": 0.3,
     "vol": 146,
     "amt": 726,
-    "m": "[특징주] 한화에어로스페이스, 방산 강세에 4%대 상승…두산에너빌리티도 전력 인프라 기대에 강세",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EQnNBV0phbWp6bm55YzdlR1Vhc2hXTjVNNEpqOU9LU1l6ekJ4VzlLek9LZG02bjZPRjZ0VjNWQjE5cmZzbjBCSnROUXZ3dG95cDRTbnlHQ1ZtUEdFbWlrdzlHNTVQRU0tU0xZYw?oc=5"
+    "m": "[오늘의 주목주] 'AI 수익성 우려' 두산에너빌리티 주가 9%대 내려, 코스피 5%대 하락",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MdEJCajh3UFlaQ1E3UFZXZ3NWTVRZUVNLZldtYm81ZFFSNXBocUxaT29JS1lJUXhrSUlkc3dtNWNVX05yYkpFQVlRQ2lyOVBsWWdLcXo4Z1lfSWxRZVlqOGdIaGotOEs5d2twZFVVY2t3Yms?oc=5"
    },
    {
     "n": "매드업",
@@ -466,8 +466,8 @@ window.MARKET = {
     "pct": 16.0,
     "vol": 652,
     "amt": 704,
-    "m": "매드업 주가, 급등세... 이유는?",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4YkN2S3FTY3JUNmNGMmJjUmlrcGRGTkZ0T2xGNlJ4WF9fcjZLRk1YM1ZpelZFWWxvb3NmTEU2YW1VV28tb3ZoSDM3bUprWS03ZjJFR3FsZVprZkdjcGJHR2xWUGtDcUZXanc?oc=5"
+    "m": "[N2 증시 풍향계] 매드업·에스피지, 실적 성장 기대에 급등…SK케미칼·자이언트스텝도 강세",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zdC1KNm4wc3RCNFZSWXRQOG1QWWdHblJPY0JtM0dBWW5zX3VsRHRvaml5RnR3a2Z3OFMyRi1xMElZcElrOVpRYkppWDhGOEtQSEtZMWNzY05zVjROYmc?oc=5"
    },
    {
     "n": "하나에어로",
@@ -477,7 +477,7 @@ window.MARKET = {
     "vol": 838,
     "amt": 677,
     "m": "[서울데이터랩]코스닥 거래상위 종목 혼조…에스피소프트·하나에어로 급등, 보안주 약세",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xVmdONjRrRXhWNjB3RFEwa3F4blp1WDJrVzg2WjVwSEVWb1piRDE5aXFHZ2w1UHRpbXJNODI3d1h3U0FSTWhGWDJ2MkRxY0xjT1BjMmJ4Tkh5NkxTbTRpNlhFeHM?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mQWh0MUJtemRtR1FkRHo0cmhoNHlhenZCdHd0bVJTeFBBZUlmQUVYNGJXWllmUGQ4NENrNzl2eks4bl94dUc1a3BqSzJuVkhFdFYwbjBkOXFzWGJXNk50ZE50TGRlUklzdm9nVmpYUEJtVlhVb2JQQmlTLWNGZw?oc=5"
    },
    {
     "n": "우리금융지주",
@@ -510,8 +510,8 @@ window.MARKET = {
     "amt": 27,
     "note": "",
     "hist": "20일 내 첫 상한가",
-    "m": "[특징주] 삼성전자 AI 안경 출시 앞두고 XR株 강세…자이언트스텝 상한가",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RUjFEb0JUTkVlMFgxUnNfYUJmSWZCUGlGRWNUUVRUOENWdWttb0kwVGNqNUEtanVrS2RxUnUtU0YyakZ5eFM1SjFGdkZ6Vm5aLS1QemdtWkZTWHh0?oc=5"
+    "m": "[특징주] 자이언트스텝, 삼성 AI 안경 출시에 이틀째 상한가",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16eXRCS1pGOFFwY19tV3l3RHRQTUIzMFd1TFJHc0h2c0xDNEtZNUpaRVhLRnhYRVBIYVYwc1JjWDEzVW1VVnJGYVROdUVKZEdSVWplRE1mQnFkVmI5?oc=5"
    },
    {
     "n": "깨끗한나라우",
@@ -547,7 +547,7 @@ window.MARKET = {
     "note": "",
     "hist": "20일 내 첫 상한가",
     "m": "동양우 7,340원 상한가, 단일가매매 예비 명단에 포함",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GMThLWGtHWWVVQzNsQjI1cVFqdkNKZ0RNVDdjV2Vqd18ydkdncE4tb3NiYnVGWS02NU5pYVpTdjJRUVNpMlFuODFhWVk2VkpScG9SZlJaSjJ3WkhsOUtrUXpxR1JSWVFCTjhZa3N30gFyQVVfeXFMT0tkb2RTVG1DVElQTHgxOERPckRPZk9IeC1HN1FZVkRIenBBbUFEZjAwZWdmTjE4UTZzSEdDX2hNTjY5YWNzMUZrdl9oNGZaazFQQzZoRHZsSlpVWjhLVW1tTE5oUXY3ZG4tLWJyclBUa1Zn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LZG9kU1RtQ1RJUEx4MThET3JET2ZPSHgtRzdRWVZESHpwQW1BRGYwMGVnZk4xOFE2c0hHQ19oTU42OWFjczFGa3ZfaDRmWmsxUEM2aER2bEpaVVo4S1VtbUxOaFF2N2RuLS1icnJQVGtWZ9IBckFVX3lxTE9LZG9kU1RtQ1RJUEx4MThET3JET2ZPSHgtRzdRWVZESHpwQW1BRGYwMGVnZk4xOFE2c0hHQ19oTU42OWFjczFGa3ZfaDRmWmsxUEM2aER2bEpaVVo4S1VtbUxOaFF2N2RuLS1icnJQVGtWZw?oc=5"
    },
    {
     "n": "깨끗한나라",
@@ -618,8 +618,8 @@ window.MARKET = {
     "amt": 4177,
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
-    "m": "",
-    "url": ""
+    "m": "[특징주] 에이엘로봇, 로봇주 전반 강세 속 대규모 거래대금 유입에 19%대 급등",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfS3BxbmNpZzdVQXRIQk9GdFVCZDA5X09JLUtINHlEM0pIUDNTLUc5SE95cHk4cE9IMmxmSWc0d2NwcDVMX2xHZmVDZGF0QjNXQ29qQTZGVUFrd3FhajNzTVh2OXNxcVZ4cE9pZA?oc=5"
    },
    {
     "n": "한국전자인증",
@@ -642,8 +642,8 @@ window.MARKET = {
     "amt": 66,
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
-    "m": "에이전트AI 3260원 상한가…50억원 전환사채 발행 결정",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdm0wNGhhQnljdDlmQ2lwTUNkVExPeDFwVkRyV0lLTmxqSFdlMUVoNmVIUlVleUJjLTNiR094RW4tbUp0NVVmVDYyUWtjZHpjM2k4aWpBeVZNZWRPb19QY19QaTdVaTRmOG9FTW1R0gFyQVVfeXFMT2dONEx6UkdhYzl0S0ZSZ0lfWkN5cXZVMmVrYTRDUUg1NkRER0N4QWtFYzZpSnhHdmxnQ2NqdDdLRFFoZ0dzYzlyaWMxXzI0NHVWZDlieFh5YXpubDNmTE5oY1NFWHk5a2dSOUpabXhtNDJB?oc=5"
+    "m": "",
+    "url": ""
    },
    {
     "n": "코오롱티슈진",
@@ -666,8 +666,8 @@ window.MARKET = {
     "amt": 704,
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
-    "m": "매드업 주가, 급등세... 이유는?",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4YkN2S3FTY3JUNmNGMmJjUmlrcGRGTkZ0T2xGNlJ4WF9fcjZLRk1YM1ZpelZFWWxvb3NmTEU2YW1VV28tb3ZoSDM3bUprWS03ZjJFR3FsZVprZkdjcGJHR2xWUGtDcUZXanc?oc=5"
+    "m": "[N2 증시 풍향계] 매드업·에스피지, 실적 성장 기대에 급등…SK케미칼·자이언트스텝도 강세",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zdC1KNm4wc3RCNFZSWXRQOG1QWWdHblJPY0JtM0dBWW5zX3VsRHRvaml5RnR3a2Z3OFMyRi1xMElZcElrOVpRYkppWDhGOEtQSEtZMWNzY05zVjROYmc?oc=5"
    },
    {
     "n": "케이엔솔",
