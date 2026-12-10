@@ -1,5 +1,5 @@
 window.PERF = {
- "updated": "2026-12-10 15:51 KST",
+ "updated": "2026-12-10 19:09 KST",
  "summary": {
   "n": 9,
   "pending": 1,
