@@ -1,23 +1,23 @@
 window.PERF = {
- "updated": "2026-12-10 19:09 KST",
+ "updated": "2026-12-11 18:54 KST",
  "summary": {
-  "n": 9,
-  "pending": 1,
-  "win_rate": 44.4,
-  "avg_open": -0.63,
-  "avg_high": 8.74,
-  "avg_low": -7.18,
-  "avg_close": 1.79,
-  "loss_share": 66.7,
+  "n": 10,
+  "pending": 0,
+  "win_rate": 40.0,
+  "avg_open": -0.55,
+  "avg_high": 8.01,
+  "avg_low": -8.17,
+  "avg_close": 0.15,
+  "loss_share": 70.0,
   "best": {
    "name": "한국정보인증",
    "date": "2026-12-04",
    "close": 29.93
   },
   "worst": {
-   "name": "한국전자인증",
-   "date": "2026-12-07",
-   "close": -7.8
+   "name": "코오롱티슈진",
+   "date": "2026-12-10",
+   "close": -14.56
   }
  },
  "picks": [
@@ -31,8 +31,14 @@ window.PERF = {
    "amt_eok": 1481,
    "vol_man": 1191,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-11",
+    "open": 0.15,
+    "high": 1.43,
+    "low": -17.12,
+    "close": -14.56
+   }
   },
   {
    "date": "2026-12-09",
