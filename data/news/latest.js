@@ -3,60 +3,60 @@ window.NEWS = {
  "label": "12/11 장전뉴스",
  "kr": [
   {
-   "t": "역대급 수출 무색… AI 자금난 우려에 삼전닉스 급락",
-   "d": "12/11 12:59",
-   "s": "IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZUWFaQ1hsOENJT1NfX3BfUkQ2TjVMRm04TDZobHdjcW9JaThyWkxmX25STzlEUFlOaEZ5VkZhcWc2WmNNZ0xkQU1QalBmMkhJdVVXamx4OVE2X1NzaWZzX282YWMxSERHdkM3VGYwd1DSAXRBVV95cUxQdkk3MEhnOHZjdFhFeHROS1ltZkZUOWl1YVVFNzFPUWlDbzBDOFV1MHBtUk1kNjJOUmd6R3Jxc0tBV1RvUkIyallzV25nRXdlY08xQ3ZEMTVqZlBWTVBWR21wRlc5eWZrSzhMODlncUQ0LTdUMg?oc=5",
-   "tag": "반도체"
+   "t": "(마감시황) 코스피, 5%대 급락에 5,060선 후퇴…반도체 투톱 '급락'",
+   "d": "12/11 16:24",
+   "s": "뉴스투데이",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SZm9YOURmUmxGMWxsamM4VS1OR2VDNk5PN25FckkzYmlQcXVKbVhPa0VfY2NwZ0x2RU9nM1FLeVgzTzJKRXU5aTFWN29JM3pnNl8za0l6REUwUElsRGc?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "반도체 이익 지속성 의심한 외국인…삼성전자·SK하이닉스 매도 압력 커지나",
-   "d": "12/11 12:10",
-   "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RMV9YN0JtWDI5aWJKNXNKU243TUs0aTh5Vl9ldjh5YVV5clBwTEJYUHVId3NHMlhncGgtaG5oZWVteHNLLXJhQjdJY1dKZjhVNGllS0ZzSENaemdYSVZpTVFkVTdpOUFqdTBVWGJtZWJfaXPSAXdBVV95cUxQNS1Bb3pJVG92Rk9qMUg3Mm1YSDF3b2RDS0R1TmhiU3pRSk01MlFQbnphaWhNWXM4b2hFQTF6MHJqMFhwdEJJNDN0a2dxdkFNc21IdWx6aUNqZVNaNEV3VG9ENllwbk5lbkdoWEMwMHJvcG9PaG5VOA?oc=5",
-   "tag": "반도체"
+   "t": "코스피 5100선 붕괴…외국인 2.7조 투매에 5.36% 폭락 마감",
+   "d": "12/11 16:10",
+   "s": "포인트데일리",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKRlBUeXhsUTNOQzRtODk5MDc3TmxMUzdWcGRXTTdQWmJ0MEZKSWdVNU93dzZhZXBQcTFqOWtsU3AtUFlHdERPcmMwTjVNcWNFVUNEeDFDWkJ1b0MxNkRNYmhPV0hCUXBqdHNFTlE1cnPSAXRBVV95cUxOUk1GM3Bjd21KSGRjSkc5Q3lMR3Q5djBNZ2FrODhCdnFYNjF4RDRVVEZXb0cyeWkwSmoydWExUFk1cFk5YnE3X0phYV9ZRnpweUtaSnFsOXRxSG1aYzQtZWFER3JCY2hqXzl4TjNaemplWjNiRQ?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "상위 1%, 반도체 급락에 ‘삼전닉스’ 집중매수 [주식 초고수는 지금]",
-   "d": "12/11 11:49",
-   "s": "서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtak9QVkQxX0UySXVRMmJOMEk1V2JUbXpLczdKQ0pPTHBUY3V2M0R3MjdZTFVfRnJJSDRzTzh4Y1hfazAybHZ2SzlfMVo3VkFQSEHSAVNBVV95cUxOM0t2THNQUUJDckdONDRrM1FXWVRnam1XTzFtbHE3RVE1MXVYbHRWazBCMDNiMkduOFdmOTA1QnVGV0NBUHZmeUVzRlpQbG1zSS1ldw?oc=5",
-   "tag": "반도체"
+   "t": "[증시-마감] 美CPI 충격에 코스피 '와르르' 5%대 급락…2주래 최저",
+   "d": "12/11 16:06",
+   "s": "연합인포맥스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmQ1VucWFXNkFDQkpfS1hCU2RoWlE2MWNqMlJOWEZRdmp5QXpKamxjYkJ5RGh2M0Q3T28xbm5SbkNlQW01ZkpmSGM4Q1NGa1dxNExjUUk4RG9tS3dZVVdTb3p3SW1fX2gzbkpWRk1Yd3k?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "삼성 반도체 기술 빼낸 로펌 대표, 中 진출까지 노렸다",
-   "d": "12/11 11:22",
+   "t": "코스피, 5%대 떨어진 5000선 마감…외국인 2.7조 순매도",
+   "d": "12/11 16:05",
+   "s": "아시아경제",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tWjBSeERNN2I2Yk96QnV0TUd5VXB5ckk3ako3Q3FaS244M0hINnZUWWNPUEZtd2VQZDV3UlhVTFBpb2lQU2pLNklzcUlEQVlwSDBWWUF3RDVlQmVKaVJ0Tw?oc=5",
+   "tag": "국내 증시"
+  },
+  {
+   "t": "[속보] 코스피, 5.36% 내린 5,064.32 마감…삼전닉스 급락",
+   "d": "12/11 16:05",
+   "s": "연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93aVZPRENPV0NZa2ZNeG9VOVZtWDhvQ1MwZkE5YUJfX2NmeGFSQjFraWtlTzBlZW9jSXJkeUJYWFRtblJnMGhzM3VUck1WdDRQSVV4dkhyOFM3VTVGaHJaSGNQN1hxbjA?oc=5",
+   "tag": "국내 증시"
+  },
+  {
+   "t": "[ETF 시황] ETF도 직격탄…SK하이닉스 레버리지 16%↓",
+   "d": "12/11 16:01",
    "s": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85Y1REWkFsQks0OEdrcjNvT3ByYUtGYnhWVldhTUJaSHNYRlc2NGJYMHY5cmtWcEJiLW1nSDB1OGEzNndiaXRZRVJCNFJGVlhaZWJmWk9RNUs0N3NC?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JRnJ1NElCX3I1dXliU3M4MF8zYlZHWS1nN2NWaTVDWjFtWEVnbHUxeGcwSW42MG5VdG5yalZCR0U4NkxFbVFrUE9BdEc1Y3lvRXV0eHgxWWp6eTl1?oc=5",
    "tag": "반도체"
   },
   {
-   "t": "삼성전자·SK하이닉스 주가 동반 급락…美 금리 인상에 반도체주 '휘청'",
-   "d": "12/11 11:15",
-   "s": "CBC뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPQTBqbEpUanRPVUhsVmlEbnpjbWxOMkhtblNIdE1ZdnU3cHY3TFJHcGJKVkFQbnlCYkV0NHVUbUNLT1RGMWFEQnpfU0hqOVY4VXptRzlSa3VkYUdma2dONnBDNFVtVjlQ?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "[정책포커스] 금융위, 국민성장펀드 출범 1주년 목표 조기 달성...2027년도 3차 주력 프로젝트에 우주항공·양자 추가",
-   "d": "12/11 11:08",
-   "s": "시사캐스트",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJWk1nZzBibTEwWE5tMU9JQTI0cTd0Z29WQlNuMThkNHRqUDEzSGF4dFZ2bFhxTEk2UHQ2V2JJMUF1b0lQNUZGb2x0cDdIU3F0ZURNWEQ0Q2VXWEFKMXF5UzU4QTd0REkx?oc=5",
-   "tag": "정책"
-  },
-  {
-   "t": "코스피 이대로 내려앉나...삼성전자·SK하이닉스 일제히 급락 > 뉴스",
-   "d": "12/11 11:06",
-   "s": "지데일리",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52RDVzN3VBMjlNdlpSUE4xdTlpSjRTQTBickhiYlVqak9TZTF4Nll5Z2FTSTNVMGhxVlVKa0FVYUdzUmpHSURaNHFxWUZlSVRfTWx2SXRYWU5XWk5HLXBGcW9ndDJMMW53QUlaNw?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "\"금융정책에 당신의 아이디어를\"…금융위, 혁신제안창구 개설",
-   "d": "12/11 10:30",
+   "t": "코스피, 하락 마감",
+   "d": "12/11 16:00",
    "s": "뉴시스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGNjlJTmNhQm9JY01EX01hd0s2VVVheURxQTJ4eV91NXJ1MGNDbmMzcXhnQVE3NmVibGh1MElCX3k1RnBtTmVOTUw0YkMzTTlHWmx0Ymt1THc1dUxzSDQ0N9IBeEFVX3lxTE5VaFByOTFWQkJJTFEwNU9PdzNhS0w5Wkl5aXh6aTZUN0l2b0p0dXBxZGRvZGtuNlVkbXRQYzdPelpCWjBTU2ZUWDRuNlJ1OW82N2NWMTF1UEFRWWZaQ3ROSW95M0pIMlFEMFJCa0t0bVZCZTVyVzFvZQ?oc=5",
-   "tag": "정책"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YUE95Z1g5bTFxS0k1ZUJjSWdxLVhfa1dMelExOXJWMzJNdEppUFE4WTRzTWV2cXgwUEJHeTN2aTY3NDNwVW1HemVkVnk4TEliVVc4SGF0NTVEcjlsSTdVOA?oc=5",
+   "tag": "국내 증시"
+  },
+  {
+   "t": "하락 마감한 코스피",
+   "d": "12/11 16:00",
+   "s": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xbDVMcXBQelNmRkZtLXpycHU1OHVfQWZucEs0NGtVNlNWNTBLZ3JjbmNrZlJ6RW5ZSTR5NGg4YXJpdHZKdGhrWmlJQnhuRVZsVkRGSkwwcXlIT203amM2cQ?oc=5",
+   "tag": "국내 증시"
   }
  ],
  "gl": [
@@ -79,6 +79,13 @@ window.NEWS = {
    "d": "12/11 07:09",
    "s": "머니투데이",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vLXNpVzFaa2lJVWQ2V3RnWElwU2F1WEhxc1VxRUxNb2ZXdGxkUzNubEtaZjRqU2M3alltUTNqdzZHNTV6bFhPbGdMQ1pQZ2RPSlh0TTJqUkZWeXVHMFU4NnNLYTNET3Ny0gFuQVVfeXFMTVBmQ1QySzRiZDVoZjhDTDJYN0hKSXhXLWFpTkZTcGhJM0xUckxCd0FyT2UzdUdHa1JNdjJuY2ltNV9PeHJWSE56Sk5ucUE4ZDlNZTlYQTc0WlRoY0V3dVdWblozRXZlLXNxS2I1eHc?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "[지난밤 뉴욕에선] 3대지수 3%대 급락 마감",
+   "d": "12/11 06:57",
+   "s": "스트레이트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hUnkwQUVUQTJyZktidDJiYlNvSFFJZlhhaUszOHRyNENUcmJoTU14TW9rX1QySmRUdjk0Rk1nWkxCczRDc2hwTTNpRDJxbW5vZTZKcnkxa3Jfd3IwUkdzWkh4bENLaEpNcFdTM2V4SHJ6bzjSAXdBVV95cUxQaDgwVGo2VWlTV1VMMU9KWXpQZEZxRmpzR01rTVV0WDZTbnVoRm1qakZZUGRCaERmbEFNc2lXU3NNc3lBVXpMSDFfdldvVWZaN0hsbGtRYmVUcjl0MjlJZnhCUG44UVl3TDI0OUhtUU1hdWpBa2Rpbw?oc=5",
    "tag": "미국 증시"
   },
   {
@@ -107,13 +114,6 @@ window.NEWS = {
    "d": "12/11 06:43",
    "s": "뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lYzY0TDlvYUJ1QWRmSWlfcGRWNld6ME8wYUtTUjY4aEFSY2VGNGpTRDNPMFlsS3plWjEtdmR1ck5FN3VZLWRnVldjZTRlZU9iYndpNzlGekpneHFleElnQW9WSUpVVWc?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "[서울데이터랩] 미 뉴욕증시 급락 마감…다우 3.13%↓·나스닥 3.03%↓",
-   "d": "12/11 06:29",
-   "s": "서울신문",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVmlPa2k1WVBFb05oR21XZExmNEhUbEtEbGVrX0s1c20xZTF3TUtvYjVTVmxmbmJGeFlncHdoZnJ0b3BzbzBnZE10Tl9YUlI3REl4NWJHSTRseVg2Q1RON0JjeHd6Ym40OWRSVUVHdw?oc=5",
    "tag": "미국 증시"
   }
  ],
@@ -177,6 +177,41 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "인천로봇랜드 17년 만에 첫 산업용지 분양…로봇산업 집적화 본격화",
+   "d": "12/11 15:45",
+   "s": "기호일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LNDlFZHdiSnFnZDdib0JiQ0dzYVJJckJWd0I1Yjd4NnlPdU4td3hFWEhCYk9yWjlrQ2FSMEh4UGFwdlYyY2I0eTR6S2FRYmdqXzF4Zk9fUEl3cXVVX0dDZ2c5WGpRRm44ajh2VUI0bw?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
+   "t": "17년 기다림 끝…인천로봇랜드 “청라에 로봇기업 생산기지 들어설 길 열렸다”",
+   "d": "12/11 15:33",
+   "s": "주간한국",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fNzlZOWt2YmcydFU5VFhkSzJBSkpOOUhkYmhkc19KWlBBYUtwV083UUl3dlhXa0JSYVBBT0VFZnFDV3NlTG9FQnFZOGlJUzBaQjNjUXlaX2hCWDZSTGdGRHJ4NXBsSXBrYm8xMnhCQUrSAXRBVV95cUxQZ25pUzRwQnJZWWptZGJZeHRrblRRSVZ5ajRoTlVPRFNmd1pIazk0UkFXV2dqd0JSbl9uMlZRUkI0eURwNm10MmU1dlZ5Z2o0bnhqYU9VRm15V3NuQmxJbER0dmZaczNENE1NT1pJaWg3bmFoQg?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
+   "t": "한국투자금융지주, 카디프생명 인수 계약 체결",
+   "d": "12/11 15:28",
+   "s": "뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95cmV4NWRUNDZFRGo2WkJsMUY4LXdvbzFUN3FxeDNUNGJweGhocjFEdGltdmdIM0xFeXdRMVNyeGpBMDhITFkzeHMwWmMyTENhOUJmLXo3WmQzUURu?oc=5",
+   "tag": "금융·지주"
+  },
+  {
+   "t": "[분양 스케치] 대방산업개발, 엘리움 더 루체 완판 눈앞",
+   "d": "12/11 15:07",
+   "s": "블로터",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oTDdSV0hmS3V3QlRCc05MSzZXeWptSmdvZmZOTVR2T3FRM0lGU0ZlbDlNQ1NjRmJNN3RrTjFYTGZGT2tSTDVFTlhZSXlmeTFSMDl0bFRKaEFaTlJ3SHFmR285WjJ2Z1p40gFsQVVfeXFMTmJraFNuZVlBUzBRM2dQUGR0SWp2em54S1Z3U3VKVHlLX3E3X21sbGtRZjZReGJXY1FwNGNJZmFPVWRER0ZfNkpEeTl1VGFzMVZzc3YtQ1Y1eml2MmRkVmp5MHpwUDFWSDJyMGhK?oc=5",
+   "tag": "건설·부동산"
+  },
+  {
+   "t": "현대건설, 평택 고덕국제신도시에 1,922가구 분양",
+   "d": "12/11 14:40",
+   "s": "디스커버리뉴스(DISCOVERYNEWS)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2S3BFaUIyZ0JUWDJaUlduZm5aaS1nUlZNS3ozb19ZcWFlc2o2QWFEdTVsZTVhWlItbDNkY2RBaUZrM0t6dTZZRHpZclRiRFlyaGVjanY1Z0FyMkY2TUNUT2kyZE4wdlhkc21xS0ExS1poQQ?oc=5",
+   "tag": "건설·부동산"
+  },
+  {
    "t": "용인시, 반도체 산업단지 대응 위해 조직개편",
    "d": "12/11 14:00",
    "s": "아주경제",
@@ -198,13 +233,6 @@ window.NEWS = {
    "tag": "바이오·헬스"
   },
   {
-   "t": "인천로봇랜드 17년 만에 첫 산업용지 분양…로봇산업 집적화 본격화",
-   "d": "12/11 12:45",
-   "s": "기호일보",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LNDlFZHdiSnFnZDdib0JiQ0dzYVJJckJWd0I1Yjd4NnlPdU4td3hFWEhCYk9yWjlrQ2FSMEh4UGFwdlYyY2I0eTR6S2FRYmdqXzF4Zk9fUEl3cXVVX0dDZ2c5WGpRRm44ajh2VUI0bw?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
    "t": "韓 배터리 내년 전망 부정적, 돌파구는 美 ESS 시장",
    "d": "12/11 11:37",
    "s": "한국신용신문",
@@ -212,17 +240,10 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   },
   {
-   "t": "충남·세종 분양가 최고…대전은 두 달째 분양 없어",
-   "d": "12/11 11:16",
-   "s": "금강일보",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10b2hTYWZ5MUFUd1pDNGstcG51ckVzRURSR3duU1JoalNyQjludmVNUWFKTldzN3ppT0NwMnliUGlzaUwwQkRILUlzNklGMloyMVo2ZmwtcjNRWXJ1R0R5cXJpOVNUM2dyOGc?oc=5",
-   "tag": "건설·부동산"
-  },
-  {
    "t": "충남TP, 서산 석유화학 기업 성과 공유…미래 경쟁력 강화 지원",
-   "d": "12/11 11:04",
-   "s": "아산포커스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiZzZkNl9BOGl4Qk1GRGIxTW5OVE5tQVNIalY5bktsT21uNjBOZTJ1YllfMVRkRTJkUDZCVkc4TDZoTmtPOW5pckJ2aktmTXFHV2d0Sk1OZllDR0JNSUFUdFlPLTR0c1VNc3VicEhB?oc=5",
+   "d": "12/11 10:51",
+   "s": "메가충청뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ic0ZRRzRPR21mTkNoRzFndWtMc1Y0clFTandXOGJ0UXdqdE04c2swTU1RY21ROURTeno0d004c01LdWE0YUl5YmVQMU80UWF6dlcxdmxubW43c2dBWnQ5TDdSNFQ2RzlEbXNyeg?oc=5",
    "tag": "화학·소재"
   },
   {
@@ -233,27 +254,6 @@ window.NEWS = {
    "tag": "화학·소재"
   },
   {
-   "t": "[CEO리더십] 5. 함영주 하나금융지주 회장",
-   "d": "12/11 10:36",
-   "s": "팍스경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iN3UxNEJabzJ1MTJOaXVZT1VwUG9jVzRpREZuNVBUTjRreXV6bng4QjRFeWhiSm1YZExseFhkUl91cXR3V25vMmtJU3BPb0lJYTR3YzdpZV9Vb21TTnhBcUZYazNfckU?oc=5",
-   "tag": "금융·지주"
-  },
-  {
-   "t": "[분양맵] 한신공영, ‘남한산성입구역 한신더휴 아르크엘’ 분양",
-   "d": "12/11 09:20",
-   "s": "한스경제",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4cFZKMC1DQ2lBRXk0ajVlWE1GRFFNdmtBV2VaUF9WbUpPWmg5aEdlSDdJU21la3hRYVRhSG1ubXpwY3BSbWV6VjZyeTN4MmpTSnlULUlpcW0yQzkxdHpEU2FGdlBBa3pzZDNR0gFvQVVfeXFMUGh2c0RPUGZJV1duelNLWTktY1R1Z2V1d0xLUHFzQ1ZCNW1Wc0hsMmRnWi1lNmd5MFRtUnV5Y2FzNWNuUmJnVU9qdDBsa0RnUWNHbkJVR0ZPS1dZUER1ZjRSdlhabDVGNHIzbWV3UVRB?oc=5",
-   "tag": "건설·부동산"
-  },
-  {
-   "t": "로봇산업진흥원-경북대, 로봇·AI 융합 혁신인재 양성 협약",
-   "d": "12/11 08:54",
-   "s": "뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50bmNTclgxdEFwZWFHZmJLLWJzS0Z1X19RbWFzZnFSZjY2SERhQlJ1T3Z0ZnY5XzdiZGF2aDJtMm5jTExRZEJ3ZGt0c2l1a0pqUkJTNHFqRlNCcjdaaWM4?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
    "t": "대신증권 \"1월 금융주, 은행 가장 선호…하나금융지주 최선호\"",
    "d": "12/11 08:50",
    "s": "연합뉴스",
@@ -261,10 +261,10 @@ window.NEWS = {
    "tag": "금융·지주"
   },
   {
-   "t": "딥엑스, CES 2027서 삼성 2나노 AI칩·로봇 플랫폼 공개",
-   "d": "12/10 17:59",
-   "s": "아이뉴스24",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fVWU0U2JMYVNqdXFpLTVfTkFVMEtiZkZ3bjF0NUNNTXR5ZFFDNHg4aE00eTZjeUpNcGZqUDFSSFNUQlZHczdjekNscw?oc=5",
+   "t": "[정구민의 테크읽기] SDV 소프트웨어 플랫폼, 비용·속도·통합(CSI)을 향한 진화",
+   "d": "12/10 16:00",
+   "s": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKUHBlUVZwMVo4ck9USzNtdWt3aHJVd1kwR1BYV1NUMHp1SmplYlZHbldDd1JNZDdhMHh3V2J0TGI4eFA4YXZHT2pIb1hIQQ?oc=5",
    "tag": "인터넷·소프트웨어"
   },
   {
@@ -273,6 +273,13 @@ window.NEWS = {
    "s": "디일렉",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lOTRyVzdwM3AtNHgyUzJ2M1RGLTBGMHJHMVB1MkxMYjhCejhiaU9aVTFtblFjdGsyRFVZTUJiLVdGbThaYkFuUXJPcExNeV85ZXBYZDBxdzhvMnNuQ1RvTUV1WlpIdw?oc=5",
    "tag": "인터넷·소프트웨어"
+  },
+  {
+   "t": "잘나가던 한화 ‘급브레이크’⋯방산 수주 급감, 순차입금도 10조 육박",
+   "d": "12/10 11:27",
+   "s": "엠투데이",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XaE5MTlZrNlB6STNXakQyYV9WV3VjQUpMSUpyWUpiajZ5YThVVTQ3Ni1BcERaODBuQlYweWI3bEhnMDE5WkR5WjkybEplV1k4b2Y1cjhVOWFMOGRxc3dQQU95ZldnaFFNdTN2NUN6TQ?oc=5",
+   "tag": "조선·방산"
   },
   {
    "t": "반도체 주춤한 사이 기지개 켠 2차전지株…ESS가 구원투수 될까",
@@ -308,15 +315,51 @@ window.NEWS = {
    "s": "메디파나뉴스",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LeENEcTQ4NFFoS3QyOVhYUURFdlEyZlZJQTZraU81dW96OWFZUEdUWkxONjQyZWJRdm0xS3JPazlEcTI1V2dDWUhqajQ3ZVpiaDVodXFzczJVY3p1ZC1pZVFyZXN0eno3c25r?oc=5",
    "tag": "바이오·헬스"
-  },
-  {
-   "t": "“조선·방산, 수주가 실적으로 이어지는 과정 봐야” [2026 AI 애널리스트 어워즈]",
-   "d": "12/07 08:37",
-   "s": "이코노미스트",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kQ2RydVBTVEtjNGRiRFZqemt1Qk5ud09TQzluaHBld0xRQkRvWjFaVW5FOGl1bWVMMDJydnN2d2JCdUtqNmpUMXJEd2E2NXB2WEFsRDROeWt6eF9zcmhnazB3?oc=5",
-   "tag": "조선·방산"
   }
  ],
- "flash": [],
- "ticker": "속보 없음"
+ "flash": [
+  {
+   "t": "[속보] 코스피, 5.36% 내린 5,064.32 마감…삼전닉스 급락",
+   "d": "16:05",
+   "s": "연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93aVZPRENPV0NZa2ZNeG9VOVZtWDhvQ1MwZkE5YUJfX2NmeGFSQjFraWtlTzBlZW9jSXJkeUJYWFRtblJnMGhzM3VUck1WdDRQSVV4dkhyOFM3VTVGaHJaSGNQN1hxbjA?oc=5"
+  },
+  {
+   "t": "[속보] 또 ‘검은 금요일’…코스피, 5.4% 급락한 5064 마감",
+   "d": "15:36",
+   "s": "미주중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WaXQ5TXlFVlVmVjREVUhicGlvRlJZYU1IM1c4RTM0LVhsVE1saF9nRVN6dHVneFdiZmtBWU1QazFtRTI1LWNBYTlVOXZGalp2V2NqTFFsTnFYcGVUUy0xS0VB?oc=5"
+  },
+  {
+   "t": "[속보] 또 ‘검은 금요일’…코스피, 5.4% 급락한 5,064 마감",
+   "d": "15:35",
+   "s": "브릿지경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wbDI4UzZEX3pVSEliYXM0aVYzOGNhNzdJQVR3empNaDI1ak1iVERrQXkxT0JRTV9URFpIQkRlSmlqemZGNlZvVllBZGFkc1l4dkNtNS1BX28zdw?oc=5"
+  },
+  {
+   "t": "[속보] 코스피 286.77p(5.36%) 내린 5064.32(마감)",
+   "d": "15:35",
+   "s": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41dDNqdTNQNnBJUjBKc3ZPcHI5S2lMR3dCVE1FS19vc1lmbGtldW1KYVhIMEloSVl4bG1FTldaS3V6SW5uMFhINlB1am1HTzVFNFR1SA?oc=5"
+  },
+  {
+   "t": "[속보] 또 '검은 금요일'…코스피, 5.36% 급락한 5064.32 마감",
+   "d": "15:34",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ONHZhTkpiVGEyN3h4bVF2azB3bE41bjhCaF9kODdPa2ZqUXVtT3dNc3NPRWRNVmIzbEJFaE5LekpCSGkyUzFJd1dxa2hYZ2RhRUItSTJzUGlZZw?oc=5"
+  },
+  {
+   "t": "[속보] SK하이닉스 -8%‘ 털썩’…코스피 5%대 급락 마감",
+   "d": "15:33",
+   "s": "서울신문",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRElKQmpQRDhBV2ExZEJWUUFWRkVXN0xYSXV0dlJFeXVuSFRjQXFoc0Y3QTl1SEM5cEdxY2tCa1RrdGpPazhlWWFjSzhKN0ZaRDE5LTNzb0NQd1FDRDNXRmw5YU1TNHRKUVpodl81MmpWUzM1a2pVeWdzSFd4Zw?oc=5"
+  },
+  {
+   "t": "[속보]'검은 금요일' 코스피, 5%대 급락 마감…5100선 '붕괴'",
+   "d": "15:31",
+   "s": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mU2NSUlZwejhaN0JWMTd3eEtmRlNaVkxLbS00RWN1a2wxYnI5cThYV0xoVjgxT2Z3VEdUTlV4OW9kSktLendwbzREcHRUYlRZM2dCNXp5dFp1OHVGR3VLcFZR?oc=5"
+  }
+ ],
+ "ticker": "[속보] 코스피, 5.36% 내린 5,064.32 마감…삼전닉스 급락 · [속보] 또 ‘검은 금요일’…코스피, 5.4% 급락한 5064 마감 · [속보] 또 ‘검은 금요일’…코스피, 5.4% 급락한 5,064 마감 · [속보] 코스피 286.77p(5.36%) 내린 5064.32(마감) · [속보] 또 '검은 금요일'…코스피, 5.36% 급락한 5064.32 마감 · [속보] SK하이닉스 -8%‘ 털썩’…코스피 5%대 급락 마감 · [속보]'검은 금요일' 코스피, 5%대 급락 마감…5100선 '붕괴'"
 };
