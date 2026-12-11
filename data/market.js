@@ -1,5 +1,5 @@
 window.MARKET = {
- "updated": "KR 2026-12-11 종가 · US 2026-12-10 종가",
+ "updated": "KR 2026-12-11 종가 · US 2026-12-11 종가",
  "kr_index": [
   {
    "name": "코스피",
@@ -19,64 +19,64 @@ window.MARKET = {
  "gl_index": [
   {
    "name": "S&P 500",
-   "val": "7,046.57",
-   "chg": -211.5,
-   "pct": -2.91,
+   "val": "7,066.17",
+   "chg": 19.6,
+   "pct": 0.28,
    "sym": "^GSPC",
-   "date": "12/10 종가",
+   "date": "12/11 종가",
    "stale": false,
-   "bar_date": "2026-12-10"
+   "bar_date": "2026-12-11"
   },
   {
    "name": "나스닥 종합",
-   "val": "23,334.34",
-   "chg": -729.04,
-   "pct": -3.03,
+   "val": "23,587.96",
+   "chg": 253.62,
+   "pct": 1.09,
    "sym": "^IXIC",
-   "date": "12/10 종가",
+   "date": "12/11 종가",
    "stale": false,
-   "bar_date": "2026-12-10"
+   "bar_date": "2026-12-11"
   },
   {
    "name": "다우",
-   "val": "49,148.59",
-   "chg": -1586.58,
-   "pct": -3.13,
+   "val": "48,993.88",
+   "chg": -154.71,
+   "pct": -0.31,
    "sym": "^DJI",
-   "date": "12/10 종가",
+   "date": "12/11 종가",
    "stale": false,
-   "bar_date": "2026-12-10"
+   "bar_date": "2026-12-11"
   },
   {
    "name": "미 10년 국채 금리",
-   "val": "4.93%",
-   "chg": -0.8,
+   "val": "4.88%",
+   "chg": -4.6,
    "pct": null,
    "bp": true,
    "sym": "^TNX",
-   "date": "12/10 종가",
+   "date": "12/11 종가",
    "stale": false,
-   "bar_date": "2026-12-10"
+   "bar_date": "2026-12-11"
   },
   {
    "name": "달러인덱스",
-   "val": "105.70",
-   "chg": 1.05,
-   "pct": 1.0,
+   "val": "105.49",
+   "chg": -0.18,
+   "pct": -0.17,
    "sym": "DX-Y.NYB",
-   "date": "12/10 종가",
+   "date": "12/11 종가",
    "stale": false,
-   "bar_date": "2026-12-10"
+   "bar_date": "2026-12-11"
   },
   {
    "name": "WTI",
-   "val": "81.12",
-   "chg": -0.89,
-   "pct": -1.09,
+   "val": "76.95",
+   "chg": -4.96,
+   "pct": -6.06,
    "sym": "CL=F",
-   "date": "12/10 종가",
+   "date": "12/11 종가",
    "stale": false,
-   "bar_date": "2026-12-10"
+   "bar_date": "2026-12-11"
   }
  ],
  "flow": {
@@ -216,8 +216,8 @@ window.MARKET = {
     "pct": -4.65,
     "vol": 1512,
     "amt": 26785,
-    "m": "[특징주] 삼성전자 19조 냉각기업 인수에 공조株 급등…삼성공조 상한가",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRMkdISGpIUV8wUkJRSEhXZjVQbDdleU5VdVgydXdybDNkcUV3YkVxTS15d2hTcElqemJURTZYalpyYUx1Y3ZrMjloRGxVLVozTlk5blcyN19idmI1?oc=5"
+    "m": "[특징주] 자이언트스텝, 삼성전자 AI 안경 출시 효과에 28%대 급등",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSzhjQ04yWG9pUXNvXy1MOGM1bjhHTHJsNlpYS1FTcnU0V1U1NXVWUzlwUkFQd3Y4WEROM21FaWRLQnh1QmRhcnExRkQxekdtemJZTDV6WU1fTk5xVUQ2b3FVazY3Q2t3bnFWdlFqNG1qUnR0ZlRqQUZ3c0JxNVo1cXVkLUZzRWYt0gGcAUFVX3lxTFBUR0NUX1ZjRGlSN0tYYmk4QTZaOXJEaDRlYjBLdllTVHNUQnZ0cUpYUEk4R0pROVpxZWdBYm9qQnBJdEx0RHRJUnQ5ZlItbXU3VEZfakpVR1VGQVUxaEJvX19IXzE4cUMyczlVLTJRQTh1TGl4aGEyS1ZUQlE0R1l5dzR5NWJhbkRWQUJRNmdhTERNWXBiejFiVUFrUQ?oc=5"
    },
    {
     "n": "엔키화이트햇",
@@ -226,8 +226,8 @@ window.MARKET = {
     "pct": 230.3,
     "vol": 2609,
     "amt": 12819,
-    "m": "[특징주] 사이버보안 기업 엔키화이트햇, 상장 첫날 187% 급등",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWpoeDdjaUNNQlZkTUpDMFFJbzAtcFY4ZUJ3ZGZ0aks1YzZ4THNzWm55WlMwSUFvU291U0dvRkxlX3B6a3RiOTd4bmw0cjYxN18xelRjQVVXeC1nMGdUUHp1akt5cVNCS0NlT243T1pWVHhGMTlxWkp5RDdEdDh4VHZvS3VBMVhD0gGcAUFVX3lxTE5iZE9ydnJDZHdycFc4TjQ0djRwRk0wMkdYOGtYTFo3Q0NTMWhoNGZ2U1ByNmJNUmlRcjVoT3hQaW14Z29SV01QcExTcFN0am9vU2N2dE0yVHRGV0ZMTzhpcVM1RWl0UEJCRVVrXzVROXVjZmpqYTdQeVFFOEVKcWxrSVhKTGtXdFFfVHBsTC1YcWNXMHllR1NtaDV4Sw?oc=5"
+    "m": "[특징주] 엔키화이트햇, 코스닥 입성 첫날 장 초반 180%대 급등",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85QXJiTmh2NTdVdGdvSjJRcExYNjcwWU9wR2NqbmRMd3dLcTdVTVhmQ0E4Y2RJUkR2U3pwbzI0Z0hka040QU1KOEt2TDQwTUJXSGo4N3ROUXdzRmfSAWBBVV95cUxNNFQzWHlhRXUxU2ladWNGODRwVW04RTRmYjFCQm94cDROcEs0VkdQclB3dk1EdWUyME9JRXc5cGkyR0dnZDdyZldHcVNhZTdnT19ZTTVyTGdmRVU5QWZlMWs?oc=5"
    },
    {
     "n": "삼성전자우",
@@ -256,8 +256,8 @@ window.MARKET = {
     "pct": -6.28,
     "vol": 141,
     "amt": 2229,
-    "m": "[오늘의 특징주] 한미반도체·제테마·코오롱티슈진",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RN0xoZ0NkUWpYekR4NjFibW13OUhhNDBYX3JhT3U2QkdVUjZjYTFKbkRnOEk4LW85eU4wOXBkRXNTNWxaQlF3Nl9KREt4UWtaemsxNnlNY3R6cDlQdWl3ell1bVdCV1E?oc=5"
+    "m": "[특징주] 한미반도체, 美 반도체주 급락에 6%↓",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yeExKR0NiSW9YVHM0aDQ4eDdEVEd1QUl2UlhST2drUnlBa25iTjRjbXNPMGdJSjhTLUpqWkFFQjFNeFpYQU9pN3B0VUFFd2o1QU1UWQ?oc=5"
    },
    {
     "n": "한라캐스트",
@@ -286,8 +286,8 @@ window.MARKET = {
     "pct": -4.19,
     "vol": 159,
     "amt": 1459,
-    "m": "LG씨엔에스, 증권사 목표가 상향에 강세…3.45%",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYUmoyTnJvSzV6ZGI5Y3hMdEhyVXEtaXlCbzJFeTQ4aUNhZ194VUhjaTYtVzBqQ1RvWkdaNWs2UzhpSDF6QVRjOUxwb0l0N0Frd1E?oc=5"
+    "m": "[특징주] 삼성에스디에스 5%·LG씨엔에스 2%대 강세…보안 투자 확대 기대",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WTndSeEM2YWhnZHZZTm9CSzg4NUNLaXB4Y183VjBNMXBiWEtwNTF3TUJSdXFYMmMtclBBYmdVX0FEcFlQOUhpNWNzQ192UHhQNW9GbA?oc=5"
    },
    {
     "n": "대한광통신",
@@ -387,7 +387,7 @@ window.MARKET = {
     "vol": 180,
     "amt": 868,
     "m": "원전주 장초반 동반 강세…두산에너빌리티 5만원선 유지",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSVFg2b1FQWklQaUF0QXgzcXlLYkQzX2tYTmtHcGUwQW83T0w0RTVqRWZEdGpRU0ZDRUlWVUxBSTd4ZEdzYldGcGN6VjdULWpOS2piM1RDWEtvaTFKaV9GYWQ0dzdJZGx4?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpZ3kxZmtIR19MSGw3ZEdGNVBxNGp6T0N0bGZPaDhpOTlYeVNWT2N3bFdjU3pGeER6OG5RaEpzbTBzTi1QMk94cmNtNWRnQ0pTQ05QNkcxcjM0eDBVNjQ4OXhwOVcxVHc?oc=5"
    },
    {
     "n": "화신정공",
@@ -466,8 +466,8 @@ window.MARKET = {
     "pct": -0.8,
     "vol": 242,
     "amt": 605,
-    "m": "NH투자증권, AI 중심 조직개편…기업금융·운용 경쟁력 강화",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wMmtndG5NSjdVWmMzSFdfY1BoMk52UlJVZmVZaFU5LThfMlJ2dHREa3FKRlZTNlVrSTkyVWVGc1hCQk5KNEk3NUR0S0ZDLXlJckNhamtLTTVXVDV3?oc=5"
+    "m": "NH투자증권, 임직원 성금으로 영등포 쪽방촌 '온기창고'에 생필품 지원",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5SkdlQ2JEX2tZUkVReURIcU1mX3d3RWZ4STUyb19rYXlzdVU1Zl9zdFhIaFVpS1RjNVpTcHZYcWRyN1NJUzlmYVdwTjJVQjFtLXIxTVFKdGUyS3FR?oc=5"
    },
    {
     "n": "현대약품",
@@ -510,8 +510,8 @@ window.MARKET = {
     "amt": 10,
     "note": "",
     "hist": "2일 연속 상한가",
-    "m": "이스트에이드 주가, 상한가... 왜?",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mczExME1oREJ0azFpcnRHUjRIWWFTRkk5MGlxbWJac3YtVlpLRDFoTjhRLU5pdTJNZ1ZESFgzZWx5WlhBUlY4VHBMZl9FV2NVbndGU09fcDJjV19pdUhsVTVaNzJDUXFEN3c?oc=5"
+    "m": "코스닥 장 초반 엔키화이트햇 195%↑…이스트에이드 30% 급등",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85cVRnakFVc2w0U0ZlTHJPOXBKT21qUDFjcm1heHROQUpZbTh4aDRob3RxbzhpeFAwNlBDbi1jczNZbDBuSmRkd0V2VVJ4a2JvaWpWdmxDX1kwOTBEbHFwMTRHekZZT3JyQ1g00gFrQVVfeXFMTzlxVGdqQVVzbDRTRmVMck85cEpPbWpQMWNybWF4dE5BSlltOHhoNGhvdHFvOGl4UDA2UENuLWNzM1lsMG5KZGR3RXZVUnhrYm9palZ2bENfWTA5MERscXAxNEd6RllPcnJDWDQ?oc=5"
    },
    {
     "n": "인텔리빅스",
@@ -522,8 +522,8 @@ window.MARKET = {
     "amt": 240,
     "note": "",
     "hist": "20일 내 첫 상한가",
-    "m": "[특징주] 인텔리빅스, 로봇·드론 AI 두뇌 공급 검토 및 피지컬 AI 강세에 상한가",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wMENmZmJCNHJFdnNKeEU2WFFwZUUtZjRzSTlQWUhzTzJaVTZuZFBvTnRfdGNNYlBIdDJlRkVldFB5bzdnb0g5V1g3QkdkbVJ2dlBmbDg2bjZuckx4eHF2b1c5bHF2Y2NpVWhJRw?oc=5"
+    "m": "[상한가 종목] 인텔리빅스 이어 이스트에이드 마감",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoWVk0S1Ztd21lTmRUUFB2X1h3TDJJTnRxWnFIZ3hBY2tWdkp1OG9JM090TmlJdFJuSk1pWmtYYUZLVHBaa3dJQVJKUmc2RGh2aFhBRUduRk1YWFVCMDNnUHU2MzI0dXQtQzdlWE0wMA?oc=5"
    },
    {
     "n": "웰킵스하이텍",
@@ -546,8 +546,8 @@ window.MARKET = {
     "amt": 12819,
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
-    "m": "[특징주] 사이버보안 기업 엔키화이트햇, 상장 첫날 187% 급등",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWpoeDdjaUNNQlZkTUpDMFFJbzAtcFY4ZUJ3ZGZ0aks1YzZ4THNzWm55WlMwSUFvU291U0dvRkxlX3B6a3RiOTd4bmw0cjYxN18xelRjQVVXeC1nMGdUUHp1akt5cVNCS0NlT243T1pWVHhGMTlxWkp5RDdEdDh4VHZvS3VBMVhD0gGcAUFVX3lxTE5iZE9ydnJDZHdycFc4TjQ0djRwRk0wMkdYOGtYTFo3Q0NTMWhoNGZ2U1ByNmJNUmlRcjVoT3hQaW14Z29SV01QcExTcFN0am9vU2N2dE0yVHRGV0ZMTzhpcVM1RWl0UEJCRVVrXzVROXVjZmpqYTdQeVFFOEVKcWxrSVhKTGtXdFFfVHBsTC1YcWNXMHllR1NtaDV4Sw?oc=5"
+    "m": "[특징주] 엔키화이트햇, 코스닥 입성 첫날 장 초반 180%대 급등",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85QXJiTmh2NTdVdGdvSjJRcExYNjcwWU9wR2NqbmRMd3dLcTdVTVhmQ0E4Y2RJUkR2U3pwbzI0Z0hka040QU1KOEt2TDQwTUJXSGo4N3ROUXdzRmfSAWBBVV95cUxNNFQzWHlhRXUxU2ladWNGODRwVW04RTRmYjFCQm94cDROcEs0VkdQclB3dk1EdWUyME9JRXc5cGkyR0dnZDdyZldHcVNhZTdnT19ZTTVyTGdmRVU5QWZlMWs?oc=5"
    },
    {
     "n": "브릴스",
@@ -594,8 +594,8 @@ window.MARKET = {
     "amt": 525,
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
-    "m": "특징주, 하이젠알앤엠-로봇(산업용/협동로봇 등) 테마 상승세에 7.8% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oRUlNcmRLc2s2bjlRbEhCRXFNeElGUDdWZ0taSjlwYXpLYWlXSEowb3RNbHRCemdjWEc1OVVjcFd6WWJxb2lET0JKOHgzUUp1RkE?oc=5"
+    "m": "[특징주] CES發 로봇주 기대감…하이젠알앤엠 20%↑",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyb0tkNnVPOXVPcF9JUkI2bzFMN3hlZnR4UGJDWEdVdWpZVlRRcmhSajUwSExIVDVKRXFTWUhWbjRLY2ZsbU9CNUVmZlh5Y3RCZWhUUDIwdkg4ZnBL?oc=5"
    },
    {
     "n": "유비벨록스",
@@ -666,8 +666,8 @@ window.MARKET = {
     "amt": 202,
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
-    "m": "정부 불법 K-콘텐츠 사이트 폐쇄에 토종 OTT 애니플러스 웃었다...가입자 급증",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MQlplclVhd1g4NkpfQUVGREVRMS16cERDLXVHcjA4VDg3T29KaEJsVEhsUWVfTUo0WTQ2UkFYQ0IxWlRoZ0ZDQS01NUhCdXNONERiLQ?oc=5"
+    "m": "애니플러스, 16%대 강세 보이며 거래 중",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oRWRpWXQ0RVZyaWZhMGZqUUVIOVVlTFpiaDZKWVBGMW9tRE5KQjdTelpFUHNaNmVkNV9ORmtwZjRVMk9mSHA2NHhwOA?oc=5"
    },
    {
     "n": "NHN KCP",
@@ -746,191 +746,191 @@ window.MARKET = {
   "index": [
    {
     "name": "S&P 500",
-    "val": "7,046.57",
-    "chg": -211.5,
-    "pct": -2.91,
+    "val": "7,066.17",
+    "chg": 19.6,
+    "pct": 0.28,
     "sym": "^GSPC",
-    "date": "12/10 종가",
+    "date": "12/11 종가",
     "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
    },
    {
     "name": "나스닥 종합",
-    "val": "23,334.34",
-    "chg": -729.04,
-    "pct": -3.03,
+    "val": "23,587.96",
+    "chg": 253.62,
+    "pct": 1.09,
     "sym": "^IXIC",
-    "date": "12/10 종가",
+    "date": "12/11 종가",
     "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
    },
    {
     "name": "다우",
-    "val": "49,148.59",
-    "chg": -1586.58,
-    "pct": -3.13,
+    "val": "48,993.88",
+    "chg": -154.71,
+    "pct": -0.31,
     "sym": "^DJI",
-    "date": "12/10 종가",
+    "date": "12/11 종가",
     "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
    },
    {
     "name": "미 2년 국채 금리",
-    "val": "4.78%",
-    "chg": 0.0,
+    "val": "4.74%",
+    "chg": -4.0,
     "pct": null,
     "bp": true,
     "sym": "UST2Y",
-    "date": "12/10 종가",
+    "date": "12/11 종가",
     "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
    },
    {
     "name": "미 10년 국채 금리",
-    "val": "4.93%",
-    "chg": -0.8,
+    "val": "4.88%",
+    "chg": -4.6,
     "pct": null,
     "bp": true,
     "sym": "^TNX",
-    "date": "12/10 종가",
+    "date": "12/11 종가",
     "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
    },
    {
     "name": "미 30년 국채 금리",
-    "val": "5.30%",
-    "chg": -1.0,
+    "val": "5.26%",
+    "chg": -4.0,
     "pct": null,
     "bp": true,
     "sym": "UST30Y",
-    "date": "12/10 종가",
+    "date": "12/11 종가",
     "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
    },
    {
     "name": "달러인덱스",
-    "val": "105.70",
-    "chg": 1.05,
-    "pct": 1.0,
+    "val": "105.49",
+    "chg": -0.18,
+    "pct": -0.17,
     "sym": "DX-Y.NYB",
-    "date": "12/10 종가",
+    "date": "12/11 종가",
     "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
    },
    {
     "name": "WTI",
-    "val": "81.12",
-    "chg": -0.89,
-    "pct": -1.09,
+    "val": "76.95",
+    "chg": -4.96,
+    "pct": -6.06,
     "sym": "CL=F",
-    "date": "12/10 종가",
+    "date": "12/11 종가",
     "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
    },
    {
     "name": "금",
-    "val": "3,689.50",
-    "chg": -112.3,
-    "pct": -2.95,
+    "val": "3,753.40",
+    "chg": 7.6,
+    "pct": 0.2,
     "sym": "GC=F",
-    "date": "12/10 종가",
+    "date": "12/11 종가",
     "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
    },
    {
     "name": "SOXX (반도체 ETF)",
-    "val": "128.74",
-    "chg": -6.81,
-    "pct": -5.02,
+    "val": "133.75",
+    "chg": 5.01,
+    "pct": 3.89,
     "sym": "SOXX",
-    "date": "12/10 종가",
+    "date": "12/11 종가",
     "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
    },
    {
     "name": "비트코인",
-    "val": "46,924.85",
-    "chg": -3495.28,
-    "pct": -6.93,
+    "val": "46,939.61",
+    "chg": 62.98,
+    "pct": 0.13,
     "sym": "BTC-USD",
     "date": "12/11 종가",
-    "stale": true,
+    "stale": false,
     "bar_date": "2026-12-11"
    },
    {
     "name": "VIX",
-    "val": "26.23",
-    "chg": 5.5,
-    "pct": 26.53,
+    "val": "23.25",
+    "chg": -2.98,
+    "pct": -11.36,
     "sym": "^VIX",
-    "date": "12/10 종가",
+    "date": "12/11 종가",
     "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
    }
   ],
   "m7": [
    {
     "name": "메타",
     "sym": "META",
-    "price": "649.34",
-    "pct": -0.28,
-    "date": "12/10",
+    "price": "687.34",
+    "pct": 5.85,
+    "date": "12/11",
     "stale": false,
-    "bar_date": "2026-12-10"
-   },
-   {
-    "name": "테슬라",
-    "sym": "TSLA",
-    "price": "347.87",
-    "pct": -0.33,
-    "date": "12/10",
-    "stale": false,
-    "bar_date": "2026-12-10"
-   },
-   {
-    "name": "아마존",
-    "sym": "AMZN",
-    "price": "249.89",
-    "pct": -2.97,
-    "date": "12/10",
-    "stale": false,
-    "bar_date": "2026-12-10"
-   },
-   {
-    "name": "애플",
-    "sym": "AAPL",
-    "price": "341.43",
-    "pct": -3.08,
-    "date": "12/10",
-    "stale": false,
-    "bar_date": "2026-12-10"
-   },
-   {
-    "name": "마이크로소프트",
-    "sym": "MSFT",
-    "price": "441.60",
-    "pct": -3.56,
-    "date": "12/10",
-    "stale": false,
-    "bar_date": "2026-12-10"
-   },
-   {
-    "name": "알파벳",
-    "sym": "GOOGL",
-    "price": "271.98",
-    "pct": -3.74,
-    "date": "12/10",
-    "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
    },
    {
     "name": "엔비디아",
     "sym": "NVDA",
-    "price": "125.57",
-    "pct": -5.46,
-    "date": "12/10",
+    "price": "127.53",
+    "pct": 1.56,
+    "date": "12/11",
     "stale": false,
-    "bar_date": "2026-12-10"
+    "bar_date": "2026-12-11"
+   },
+   {
+    "name": "아마존",
+    "sym": "AMZN",
+    "price": "252.39",
+    "pct": 1.0,
+    "date": "12/11",
+    "stale": false,
+    "bar_date": "2026-12-11"
+   },
+   {
+    "name": "테슬라",
+    "sym": "TSLA",
+    "price": "349.17",
+    "pct": 0.37,
+    "date": "12/11",
+    "stale": false,
+    "bar_date": "2026-12-11"
+   },
+   {
+    "name": "마이크로소프트",
+    "sym": "MSFT",
+    "price": "439.91",
+    "pct": -0.38,
+    "date": "12/11",
+    "stale": false,
+    "bar_date": "2026-12-11"
+   },
+   {
+    "name": "애플",
+    "sym": "AAPL",
+    "price": "338.65",
+    "pct": -0.81,
+    "date": "12/11",
+    "stale": false,
+    "bar_date": "2026-12-11"
+   },
+   {
+    "name": "알파벳",
+    "sym": "GOOGL",
+    "price": "268.85",
+    "pct": -1.15,
+    "date": "12/11",
+    "stale": false,
+    "bar_date": "2026-12-11"
    }
   ],
   "sectors": {
@@ -938,340 +938,340 @@ window.MARKET = {
     {
      "name": "브로드컴",
      "sym": "AVGO",
-     "price": "322.66",
-     "pct": 1.99,
-     "date": "12/10",
+     "price": "350.80",
+     "pct": 8.72,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "마이크론",
      "sym": "MU",
-     "price": "709.77",
-     "pct": -3.97,
-     "date": "12/10",
+     "price": "756.75",
+     "pct": 6.62,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
-    },
-    {
-     "name": "TSMC",
-     "sym": "TSM",
-     "price": "324.26",
-     "pct": -5.03,
-     "date": "12/10",
-     "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "AMD",
      "sym": "AMD",
-     "price": "407.45",
-     "pct": -6.94,
-     "date": "12/10",
+     "price": "420.28",
+     "pct": 3.15,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
+    },
+    {
+     "name": "TSMC",
+     "sym": "TSM",
+     "price": "330.97",
+     "pct": 2.07,
+     "date": "12/11",
+     "stale": false,
+     "bar_date": "2026-12-11"
     }
    ],
    "반도체소부장": [
     {
      "name": "ASML",
      "sym": "ASML",
-     "price": "1,247.01",
-     "pct": -4.75,
-     "date": "12/10",
+     "price": "1,313.11",
+     "pct": 5.3,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
-    },
-    {
-     "name": "KLA",
-     "sym": "KLAC",
-     "price": "136.25",
-     "pct": -5.12,
-     "date": "12/10",
-     "stale": false,
-     "bar_date": "2026-12-10"
-    },
-    {
-     "name": "램리서치",
-     "sym": "LRCX",
-     "price": "177.87",
-     "pct": -7.22,
-     "date": "12/10",
-     "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "어플라이드머티리얼즈",
      "sym": "AMAT",
-     "price": "296.90",
-     "pct": -8.92,
-     "date": "12/10",
+     "price": "309.87",
+     "pct": 4.37,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
+    },
+    {
+     "name": "KLA",
+     "sym": "KLAC",
+     "price": "142.10",
+     "pct": 4.29,
+     "date": "12/11",
+     "stale": false,
+     "bar_date": "2026-12-11"
+    },
+    {
+     "name": "램리서치",
+     "sym": "LRCX",
+     "price": "182.15",
+     "pct": 2.41,
+     "date": "12/11",
+     "stale": false,
+     "bar_date": "2026-12-11"
     }
    ],
    "보안": [
     {
      "name": "포티넷",
      "sym": "FTNT",
-     "price": "171.39",
-     "pct": -2.51,
-     "date": "12/10",
+     "price": "173.11",
+     "pct": 1.0,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "팔로알토",
      "sym": "PANW",
-     "price": "439.12",
-     "pct": -3.67,
-     "date": "12/10",
+     "price": "439.82",
+     "pct": 0.16,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "크라우드스트라이크",
      "sym": "CRWD",
-     "price": "234.57",
-     "pct": -4.79,
-     "date": "12/10",
+     "price": "231.40",
+     "pct": -1.35,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     }
    ],
    "로봇": [
     {
-     "name": "록웰오토메이션",
-     "sym": "ROK",
-     "price": "384.37",
-     "pct": -3.74,
-     "date": "12/10",
+     "name": "테라다인",
+     "sym": "TER",
+     "price": "225.77",
+     "pct": 6.78,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "인튜이티브서지컬",
      "sym": "ISRG",
-     "price": "395.64",
-     "pct": -4.12,
-     "date": "12/10",
+     "price": "402.67",
+     "pct": 1.78,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
-     "name": "테라다인",
-     "sym": "TER",
-     "price": "211.44",
-     "pct": -7.53,
-     "date": "12/10",
+     "name": "록웰오토메이션",
+     "sym": "ROK",
+     "price": "386.16",
+     "pct": 0.47,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "시모보틱스",
      "sym": "SYM",
-     "price": "31.97",
-     "pct": -10.17,
-     "date": "12/10",
+     "price": "31.48",
+     "pct": -1.53,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     }
    ],
    "에너지(전력·원전·연료전지)": [
     {
-     "name": "콘스텔레이션",
-     "sym": "CEG",
-     "price": "233.16",
-     "pct": -3.78,
-     "date": "12/10",
+     "name": "뉴스케일",
+     "sym": "SMR",
+     "price": "2.74",
+     "pct": -1.44,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
-    },
-    {
-     "name": "비스트라",
-     "sym": "VST",
-     "price": "131.62",
-     "pct": -3.96,
-     "date": "12/10",
-     "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "오클로",
      "sym": "OKLO",
-     "price": "18.40",
-     "pct": -6.6,
-     "date": "12/10",
+     "price": "18.13",
+     "pct": -1.47,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "블룸에너지",
      "sym": "BE",
-     "price": "180.31",
-     "pct": -6.86,
-     "date": "12/10",
+     "price": "175.94",
+     "pct": -2.42,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
-     "name": "뉴스케일",
-     "sym": "SMR",
-     "price": "2.78",
-     "pct": -9.45,
-     "date": "12/10",
+     "name": "콘스텔레이션",
+     "sym": "CEG",
+     "price": "225.93",
+     "pct": -3.1,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
+    },
+    {
+     "name": "비스트라",
+     "sym": "VST",
+     "price": "125.45",
+     "pct": -4.69,
+     "date": "12/11",
+     "stale": false,
+     "bar_date": "2026-12-11"
     }
    ],
    "우주": [
     {
-     "name": "플래닛랩스",
-     "sym": "PL",
-     "price": "12.36",
-     "pct": 4.57,
-     "date": "12/10",
+     "name": "로켓랩",
+     "sym": "RKLB",
+     "price": "55.84",
+     "pct": -1.46,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "버진갤럭틱",
      "sym": "SPCE",
-     "price": "1.20",
-     "pct": -0.83,
-     "date": "12/10",
+     "price": "1.16",
+     "pct": -3.33,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
-    },
-    {
-     "name": "로켓랩",
-     "sym": "RKLB",
-     "price": "56.67",
-     "pct": -2.39,
-     "date": "12/10",
-     "stale": false,
-     "bar_date": "2026-12-10"
-    },
-    {
-     "name": "인튜이티브머신즈",
-     "sym": "LUNR",
-     "price": "9.87",
-     "pct": -3.71,
-     "date": "12/10",
-     "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "AST스페이스모바일",
      "sym": "ASTS",
-     "price": "24.93",
-     "pct": -7.39,
-     "date": "12/10",
+     "price": "23.91",
+     "pct": -4.09,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
+    },
+    {
+     "name": "플래닛랩스",
+     "sym": "PL",
+     "price": "11.85",
+     "pct": -4.13,
+     "date": "12/11",
+     "stale": false,
+     "bar_date": "2026-12-11"
+    },
+    {
+     "name": "인튜이티브머신즈",
+     "sym": "LUNR",
+     "price": "9.41",
+     "pct": -4.66,
+     "date": "12/11",
+     "stale": false,
+     "bar_date": "2026-12-11"
     }
    ],
    "코인": [
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,448.66",
-     "pct": -4.04,
+     "price": "1,448.57",
+     "pct": 0.04,
      "date": "12/11",
-     "stale": true,
+     "stale": false,
+     "bar_date": "2026-12-11"
+    },
+    {
+     "name": "솔라나",
+     "sym": "SOL-USD",
+     "price": "57.29",
+     "pct": -1.02,
+     "date": "12/11",
+     "stale": false,
+     "bar_date": "2026-12-11"
+    },
+    {
+     "name": "로빈후드",
+     "sym": "HOOD",
+     "price": "67.13",
+     "pct": -2.99,
+     "date": "12/11",
+     "stale": false,
+     "bar_date": "2026-12-11"
+    },
+    {
+     "name": "코인베이스",
+     "sym": "COIN",
+     "price": "97.53",
+     "pct": -3.04,
+     "date": "12/11",
+     "stale": false,
+     "bar_date": "2026-12-11"
+    },
+    {
+     "name": "마이크로스트래티지",
+     "sym": "MSTR",
+     "price": "60.16",
+     "pct": -6.48,
+     "date": "12/11",
+     "stale": false,
      "bar_date": "2026-12-11"
     },
     {
      "name": "라이엇 플랫폼",
      "sym": "RIOT",
-     "price": "17.81",
-     "pct": -5.67,
-     "date": "12/10",
-     "stale": false,
-     "bar_date": "2026-12-10"
-    },
-    {
-     "name": "코인베이스",
-     "sym": "COIN",
-     "price": "100.59",
-     "pct": -6.33,
-     "date": "12/10",
-     "stale": false,
-     "bar_date": "2026-12-10"
-    },
-    {
-     "name": "로빈후드",
-     "sym": "HOOD",
-     "price": "69.20",
-     "pct": -6.93,
-     "date": "12/10",
-     "stale": false,
-     "bar_date": "2026-12-10"
-    },
-    {
-     "name": "솔라나",
-     "sym": "SOL-USD",
-     "price": "58.00",
-     "pct": -7.03,
+     "price": "16.47",
+     "pct": -7.52,
      "date": "12/11",
-     "stale": true,
+     "stale": false,
      "bar_date": "2026-12-11"
     },
     {
      "name": "마라 홀딩스",
      "sym": "MARA",
-     "price": "5.08",
-     "pct": -7.97,
-     "date": "12/10",
+     "price": "4.64",
+     "pct": -8.66,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
-    },
-    {
-     "name": "마이크로스트래티지",
-     "sym": "MSTR",
-     "price": "64.33",
-     "pct": -8.23,
-     "date": "12/10",
-     "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     }
    ],
    "AI 소프트웨어": [
     {
      "name": "오라클",
      "sym": "ORCL",
-     "price": "96.76",
-     "pct": -2.61,
-     "date": "12/10",
+     "price": "97.18",
+     "pct": 0.43,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "팔란티어",
      "sym": "PLTR",
-     "price": "180.87",
-     "pct": -4.0,
-     "date": "12/10",
+     "price": "179.83",
+     "pct": -0.57,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
-    },
-    {
-     "name": "코어위브",
-     "sym": "CRWV",
-     "price": "43.93",
-     "pct": -6.41,
-     "date": "12/10",
-     "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
     },
     {
      "name": "네비우스",
      "sym": "NBIS",
-     "price": "90.23",
-     "pct": -9.87,
-     "date": "12/10",
+     "price": "84.29",
+     "pct": -6.58,
+     "date": "12/11",
      "stale": false,
-     "bar_date": "2026-12-10"
+     "bar_date": "2026-12-11"
+    },
+    {
+     "name": "코어위브",
+     "sym": "CRWV",
+     "price": "40.75",
+     "pct": -7.24,
+     "date": "12/11",
+     "stale": false,
+     "bar_date": "2026-12-11"
     }
    ]
   }
