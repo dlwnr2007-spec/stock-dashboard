@@ -60,9 +60,9 @@ window.MARKET = {
   },
   {
    "name": "달러인덱스",
-   "val": "105.49",
-   "chg": -0.18,
-   "pct": -0.17,
+   "val": "105.51",
+   "chg": -0.16,
+   "pct": -0.15,
    "sym": "DX-Y.NYB",
    "date": "12/11 종가",
    "stale": false,
@@ -70,9 +70,9 @@ window.MARKET = {
   },
   {
    "name": "WTI",
-   "val": "76.95",
-   "chg": -4.96,
-   "pct": -6.06,
+   "val": "77.20",
+   "chg": -4.71,
+   "pct": -5.75,
    "sym": "CL=F",
    "date": "12/11 종가",
    "stale": false,
@@ -296,8 +296,8 @@ window.MARKET = {
     "pct": -0.36,
     "vol": 167,
     "amt": 1371,
-    "m": "특징주, 삼현-로봇(산업용/협동로봇 등) 테마 상승세에 3.78% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzd2Zla1pOcDlHdEpKYUFFNDNkT3ZXU2N3OHN4TW15TmFQYUZKS3hLOXphaFVQSFItcmxKazVDNWQwSmt6ZXFrbldHbF9aRTd1aVE?oc=5"
+    "m": "[애프터마켓 리뷰] 삼현, 휴머노이드 양산 기대에 급등",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IbW9iaVJaTlVjYXplTFA3M1N2WFN3SFY5clJtcmF4YzdYZTAzMGc3T1FmdmtLMUpDWmNGQjdvZGpfQm8xT1dKUXB5S3g3V015VG1n0gFYQVVfeXFMUGlLbHZnVjVCOGN1NDBWMkhlX3ZGenA0YkpFcHI5VURVTmpXOVBxMXhTUUl1OThFbFRMbG41d1VKQzV1bm9QQl9YLTVSRXVKU21JNEtGMXhQbw?oc=5"
    },
    {
     "n": "한국피아이엠",
@@ -824,9 +824,9 @@ window.MARKET = {
    },
    {
     "name": "달러인덱스",
-    "val": "105.49",
-    "chg": -0.18,
-    "pct": -0.17,
+    "val": "105.51",
+    "chg": -0.16,
+    "pct": -0.15,
     "sym": "DX-Y.NYB",
     "date": "12/11 종가",
     "stale": false,
@@ -834,9 +834,9 @@ window.MARKET = {
    },
    {
     "name": "WTI",
-    "val": "76.95",
-    "chg": -4.96,
-    "pct": -6.06,
+    "val": "77.20",
+    "chg": -4.71,
+    "pct": -5.75,
     "sym": "CL=F",
     "date": "12/11 종가",
     "stale": false,
@@ -844,9 +844,9 @@ window.MARKET = {
    },
    {
     "name": "금",
-    "val": "3,753.40",
-    "chg": 7.6,
-    "pct": 0.2,
+    "val": "3,743.70",
+    "chg": -2.1,
+    "pct": -0.06,
     "sym": "GC=F",
     "date": "12/11 종가",
     "stale": false,
@@ -864,13 +864,13 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "46,939.61",
-    "chg": 62.98,
-    "pct": 0.13,
+    "val": "48,184.95",
+    "chg": 582.89,
+    "pct": 1.22,
     "sym": "BTC-USD",
-    "date": "12/11 종가",
-    "stale": false,
-    "bar_date": "2026-12-11"
+    "date": "12/13 종가",
+    "stale": true,
+    "bar_date": "2026-12-13"
    },
    {
     "name": "VIX",
@@ -1190,20 +1190,20 @@ window.MARKET = {
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,448.57",
-     "pct": 0.04,
-     "date": "12/11",
-     "stale": false,
-     "bar_date": "2026-12-11"
+     "price": "1,482.98",
+     "pct": 1.73,
+     "date": "12/13",
+     "stale": true,
+     "bar_date": "2026-12-13"
     },
     {
      "name": "솔라나",
      "sym": "SOL-USD",
-     "price": "57.29",
-     "pct": -1.02,
-     "date": "12/11",
-     "stale": false,
-     "bar_date": "2026-12-11"
+     "price": "57.84",
+     "pct": 1.32,
+     "date": "12/13",
+     "stale": true,
+     "bar_date": "2026-12-13"
     },
     {
      "name": "로빈후드",
