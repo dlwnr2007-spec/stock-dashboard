@@ -1,8 +1,8 @@
 window.PERF = {
- "updated": "2026-12-11 18:54 KST",
+ "updated": "2026-12-13 18:02 KST",
  "summary": {
   "n": 10,
-  "pending": 0,
+  "pending": 1,
   "win_rate": 40.0,
   "avg_open": -0.55,
   "avg_high": 8.01,
@@ -21,6 +21,19 @@ window.PERF = {
   }
  },
  "picks": [
+  {
+   "date": "2026-12-11",
+   "code": "468670",
+   "name": "브릴스",
+   "sym": "468670.KQ",
+   "close": 16790,
+   "pct": 29.95,
+   "amt_eok": 691,
+   "vol_man": 444,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
   {
    "date": "2026-12-10",
    "code": "950160",
