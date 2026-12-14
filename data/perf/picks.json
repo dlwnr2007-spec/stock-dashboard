@@ -1,6 +1,45 @@
 {
  "picks": [
   {
+   "date": "2026-12-14",
+   "code": "0091L0",
+   "name": "엔키화이트햇",
+   "sym": "0091L0.KQ",
+   "close": 72800,
+   "pct": 30.0,
+   "amt_eok": 3988,
+   "vol_man": 622,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
+   "date": "2026-12-14",
+   "code": "041460",
+   "name": "한국전자인증",
+   "sym": "041460.KQ",
+   "close": 6150,
+   "pct": 29.88,
+   "amt_eok": 1788,
+   "vol_man": 3104,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
+   "date": "2026-12-14",
+   "code": "411080",
+   "name": "샌즈랩",
+   "sym": "411080.KQ",
+   "close": 10060,
+   "pct": 29.97,
+   "amt_eok": 803,
+   "vol_man": 858,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-11",
    "code": "468670",
    "name": "브릴스",
@@ -10,8 +49,14 @@
    "amt_eok": 691,
    "vol_man": 444,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-14",
+    "open": 2.44,
+    "high": 4.59,
+    "low": -5.9,
+    "close": -3.81
+   }
   },
   {
    "date": "2026-12-10",

@@ -1,14 +1,14 @@
 window.PERF = {
- "updated": "2026-12-13 18:02 KST",
+ "updated": "2026-12-14 19:27 KST",
  "summary": {
-  "n": 10,
-  "pending": 1,
-  "win_rate": 40.0,
-  "avg_open": -0.55,
-  "avg_high": 8.01,
-  "avg_low": -8.17,
-  "avg_close": 0.15,
-  "loss_share": 70.0,
+  "n": 11,
+  "pending": 3,
+  "win_rate": 36.4,
+  "avg_open": -0.28,
+  "avg_high": 7.7,
+  "avg_low": -7.97,
+  "avg_close": -0.21,
+  "loss_share": 72.7,
   "best": {
    "name": "한국정보인증",
    "date": "2026-12-04",
@@ -22,6 +22,45 @@ window.PERF = {
  },
  "picks": [
   {
+   "date": "2026-12-14",
+   "code": "0091L0",
+   "name": "엔키화이트햇",
+   "sym": "0091L0.KQ",
+   "close": 72800,
+   "pct": 30.0,
+   "amt_eok": 3988,
+   "vol_man": 622,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
+   "date": "2026-12-14",
+   "code": "041460",
+   "name": "한국전자인증",
+   "sym": "041460.KQ",
+   "close": 6150,
+   "pct": 29.88,
+   "amt_eok": 1788,
+   "vol_man": 3104,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
+   "date": "2026-12-14",
+   "code": "411080",
+   "name": "샌즈랩",
+   "sym": "411080.KQ",
+   "close": 10060,
+   "pct": 29.97,
+   "amt_eok": 803,
+   "vol_man": 858,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-11",
    "code": "468670",
    "name": "브릴스",
@@ -31,8 +70,14 @@ window.PERF = {
    "amt_eok": 691,
    "vol_man": 444,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-14",
+    "open": 2.44,
+    "high": 4.59,
+    "low": -5.9,
+    "close": -3.81
+   }
   },
   {
    "date": "2026-12-10",
