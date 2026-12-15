@@ -54,9 +54,9 @@
   },
   {
    "name": "WTI",
-   "val": "77.30",
-   "chg": 0.1,
-   "pct": 0.13,
+   "val": "77.26",
+   "chg": 0.06,
+   "pct": 0.08,
    "sym": "CL=F",
    "date": "12/14 종가",
    "stale": false,
@@ -140,9 +140,9 @@
    },
    {
     "name": "WTI",
-    "val": "77.30",
-    "chg": 0.1,
-    "pct": 0.13,
+    "val": "77.26",
+    "chg": 0.06,
+    "pct": 0.08,
     "sym": "CL=F",
     "date": "12/14 종가",
     "stale": false,
@@ -150,9 +150,9 @@
    },
    {
     "name": "금",
-    "val": "3,680.60",
-    "chg": -63.1,
-    "pct": -1.69,
+    "val": "3,684.80",
+    "chg": -58.9,
+    "pct": -1.57,
     "sym": "GC=F",
     "date": "12/14 종가",
     "stale": false,
@@ -170,13 +170,13 @@
    },
    {
     "name": "비트코인",
-    "val": "45,714.06",
-    "chg": -1871.71,
-    "pct": -3.93,
+    "val": "45,725.67",
+    "chg": -1860.1,
+    "pct": -3.91,
     "sym": "BTC-USD",
-    "date": "12/14 종가",
-    "stale": false,
-    "bar_date": "2026-12-14"
+    "date": "12/15 종가",
+    "stale": true,
+    "bar_date": "2026-12-15"
    },
    {
     "name": "VIX",
@@ -521,19 +521,19 @@
      "bar_date": "2026-12-14"
     },
     {
+     "name": "솔라나",
+     "sym": "SOL-USD",
+     "price": "55.82",
+     "pct": -2.88,
+     "date": "12/15",
+     "stale": true,
+     "bar_date": "2026-12-15"
+    },
+    {
      "name": "코인베이스",
      "sym": "COIN",
      "price": "94.69",
      "pct": -2.91,
-     "date": "12/14",
-     "stale": false,
-     "bar_date": "2026-12-14"
-    },
-    {
-     "name": "솔라나",
-     "sym": "SOL-USD",
-     "price": "55.73",
-     "pct": -3.03,
      "date": "12/14",
      "stale": false,
      "bar_date": "2026-12-14"
@@ -550,11 +550,11 @@
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,383.68",
-     "pct": -5.84,
-     "date": "12/14",
-     "stale": false,
-     "bar_date": "2026-12-14"
+     "price": "1,382.51",
+     "pct": -5.92,
+     "date": "12/15",
+     "stale": true,
+     "bar_date": "2026-12-15"
     }
    ],
    "AI 소프트웨어": [
