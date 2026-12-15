@@ -3,6 +3,48 @@
  "label": "12/15 장전뉴스",
  "kr": [
   {
+   "t": "[마감시황]코스피, 장중 4%대 급락 뒤 낙폭 줄여 2.36% 하락…5,010.04 마감",
+   "d": "12/15 16:28",
+   "s": "남도일보",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpTjVuVEdKamFnMDBsWG1qZTVyUmN4MzlQc0RhcVFsTm5JY0xhbTB5eVpDSlMxT1ZpZDZhR0hGWEVDNlZLbi1OczNKZHJpS1lTWGh0LUhkVEFwU1BfWnAzd1V1TUhTRC03eFdfNtIBcEFVX3lxTE9DTkh5N3FGcEhOVEQ5VGZUTy1EX2RCZm9Ra0xla1hxd0JXNFp4SmF5ZHBWUjA5WktRT0FpR2pDTGZET1ZOck9ReThNSjBsYzBveEFhbGZFaTlvcHdZa2owMXJGVkxZQXBLc1hDRXJpakQ?oc=5",
+   "tag": "국내 증시"
+  },
+  {
+   "t": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 15일)",
+   "d": "12/15 16:24",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VNktQemhOQXFYWmtDMmo1c0VtRW82VkVSc1lNQWdhY1QzY2phTS1pbzV6MFdGWDBxNjdleEtHSlNrczc5di12VnRVVmYyeHg0ZWtLZzM1Tk9jQQ?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "[마감시황]코스피 2.36% 급락해 5010.04 마감…장중 4899.99까지 밀려",
+   "d": "12/15 16:23",
+   "s": "서울신문",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpRkplX3RrQnROYjlFQmVRRnhjTEwteS00Mm9NMGdLeWdIVHJVMFVmV0NaWTN2eGNUd19DNldCSTlYTU41dDhaYWpYdmM2MjFhRjEtUXBGZy1STTdheTExSmlpU0VlT2xhaVVmNjZQQ3haWkFRelM1cmxUUHZEZw?oc=5",
+   "tag": "국내 증시"
+  },
+  {
+   "t": "[마감시황] 환율 1344원·외국인 8일 연속 매도… 코스피 5000선 위태",
+   "d": "12/15 16:19",
+   "s": "중앙이코노미뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GeXcxZ3F1Ym56M2wxNF9YWDBrbWNPd3hLUERsMVAwWXltb2cwNEswTC04TFVnaENKTDFFWFBOeXFGVUJ3TkRKSHctMXFRZ0s1YTE1dHBFOGVxUE1WTU9jM0dSdEQ5aDA0OUk2Q2hfbDR3dw?oc=5",
+   "tag": "국내 증시"
+  },
+  {
+   "t": "[마감 시황] 15일 코스피 5,010.04 2.36% 하락 마감",
+   "d": "12/15 16:10",
+   "s": "데이터투자",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92NVp2SmNCWnNoUHpGTFhBSFJXNVIwSGdWTWtyY1FQVElVVzNJTGFSalFwQVZVT1BPNmxVN0hMZEMyXzVkNG5yQldjVE1OaUVpcFpPZENmcFBpQU5oQmR5RFdQa3VVMmFaNWNiS183THZ4U0E?oc=5",
+   "tag": "국내 증시"
+  },
+  {
+   "t": "코스피, AI 불안에 경기 둔화 우려까지…5000선 턱걸이 마감",
+   "d": "12/15 16:07",
+   "s": "스트레이트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yT1lmRUZNYUxDMmh4MDN5LUROY19CQ015UHVubU9OMm11d3JrYzlyNWtucmRuc2lJRWtQVkVJYmt3U2V4T3g2YVZKZlJpQkEwZVg5bERxRnQ0WUN3cGozS20wRy04UlB6dE9BRHEwbW40eGPSAXdBVV95cUxOdVB2eTNtYkZXMkVuVzYyZmxPdUd4RHNsanhoOHBmbmxJQUZKQ1FWWWVlQk9XSFVTZjdOZFBxcGhmMkUxYUVsYmZiS045V081cmE3UW5ZOTdRaXRMUDUyVjNFWWczckpzMm1zOVdva082aVNrQW91MA?oc=5",
+   "tag": "국내 증시"
+  },
+  {
    "t": "[마감시황] 동학개미의 반격…외인 3조 '팔자'에도 코스피 5000선 탈환",
    "d": "12/15 16:04",
    "s": "뉴스핌",
@@ -15,48 +57,6 @@
    "s": "한국경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GT0tZTFlabWRxRFRzQ2VxTVZTT3dpa3dNS3dxbjYtaXE2a2VTcl8yMVBpMUlzUUpvclV0c09kN3ZmRGlEVVlYa291NXhYZW5vZUhfNnVSNl9zQQ?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "[마감시황] 코스피, 121.20포인트(-2.36%) 내린 5010.04 마감",
-   "d": "12/15 15:57",
-   "s": "라이센스뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iOFJUTTRhaFl2Qk91OEUyX0E1Q3pHWVJUTjJIUE1CXzZFTU42aFNPRXFJanp4ZzdvQ3RJdDlvVnFWR3d3MGttSjloWC1TZVE4OGh1SHRadG0wVnREb0ltUVV5cXdsT08ySUZB?oc=5",
-   "tag": "국내 증시"
-  },
-  {
-   "t": "[마감시황] 외국인 2.8조 매도에 코스피 5010선 마감…코스닥은 상승 전환",
-   "d": "12/15 15:55",
-   "s": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9icWpWTTduOHc4ZlpZTkJRamtzT1VPVUc4LWN2V3JYV0Fkei1MNHRJTVNWa09jeW9semRJRzBTOFFsZ1gtT3JmWlFKUzdpX1k1SGhkdS1YT1hrUQ?oc=5",
-   "tag": "국내 증시"
-  },
-  {
-   "t": "[증시-마감] 코스피 2.36% 하락…막판 뒷심에 5,000선은 지켰다",
-   "d": "12/15 15:55",
-   "s": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rTjRiYWljUVZnd1NQdkNtWnJWMks2Z2dyT184bVNVenBKMDB0N0hGN0JEeXFqcDl1S3B1SGZPeW5ISVpvSTFrSjU5dkNJbC1TeWt5bTFyMjhteEM3LTZJeThmdmhjYkdIMzdySnoybXg?oc=5",
-   "tag": "국내 증시"
-  },
-  {
-   "t": "외국인 2.8조 매도에 휘청...코스피, 5000선 겨우 지켰다 [마감시황]",
-   "d": "12/15 15:53",
-   "s": "매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jaXJKclZzR2xZeF9DcXpRX0Z1dnRrVVRuQUZUd2x3Y2d3MDl5NUYtbUtRRVRGT0dsMExiLXU3cVRUVFVaRTh3bmJ0RUFPRlRFMlpHZmlsc0Z3ME10TG9DbmlvNU4?oc=5",
-   "tag": "국내 증시"
-  },
-  {
-   "t": "코스피, 5000선 겨우 지킨 채 2%대 하락 마감…코스닥도 내려",
-   "d": "12/15 15:48",
-   "s": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kNmVlU1JnajVtUDQ4UHo0ZTN2blp6VlpqbGZGLVJvM2JMWjVLQmlBVVlCaGYwMVVybW5EaV9rZHp5RUY4QUV2WExqN3NIdTZHRFE?oc=5",
-   "tag": "국내 증시"
-  },
-  {
-   "t": "코스피 장중 4900 붕괴 후 반등…2.36% 내린 5010 마감",
-   "d": "12/15 15:48",
-   "s": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzaTFsdjF6NzJJUzdXcUVvVmpjM0hEbXhxdFdqQTNuSnBvODJCWGRXZXktN09tRE5Vd1pXNkYyYzQ3amU0OHBMcERQVjN5eUtMNjBybWFCNDVkZmM4cDhuS0JacUpzeEVv0gFuQVVfeXFMTUZvV1ZCTnBCNWhkRUp2eGtOeW10RGo0T2FTVVpaU3JXZVBqMnFMdEJ1MU55NENJMVFHYUlVMzRFUm9PWEhLcHVmU3k3d010SHJQREdxZWtEem90MmZzWUl6azVxVmc0dExEYXBneEE?oc=5",
-   "tag": "국내 증시"
   }
  ],
  "gl": [
@@ -177,11 +177,18 @@
  ],
  "ind": [
   {
-   "t": "[기획] 수탁법인 선점전 돌입한 금융지주…은행·증권·운용 '원팀' 총력전",
-   "d": "12/15 15:23",
-   "s": "매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42TGlFdlNvMzVQSFFpZkF4ZzBGbkQ4cENGYVozMG5kTXNQX2ZSNkRnSjRJZC1ad1ZySXcwVTk0TEhqNEZVd3BDcXBhZml4NEgzSmZ1TjhaNzBodHVibjJOSmtYUzY?oc=5",
-   "tag": "금융·지주"
+   "t": "로봇산업진흥원·탄소산업진흥원 맞손…로봇·탄소소재 융합 생태계 키운다",
+   "d": "12/15 16:33",
+   "s": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82cTVoamZWMjZ5RkF5Z0E3c01OVzR5QlZzY2c1TVIxZFdCWXRKWUFNVjFLY2lrN2FHTkZUb1g2cVFRbC1rQTdSTGJwZDM0Zw?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
+   "t": "탄소소재로 더 가볍고 강한 로봇 만든다…탄소산업진흥원·로봇산업진흥원 맞손",
+   "d": "12/15 15:40",
+   "s": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wdTA2RkZNdVpwUVA4NWZZSUZKU0E5VjlDbmlXWnFOeHBSRTNpejRoMDFGdWo1aGgzWWE5Wld6RDFNR2hEQnM1N2FxMzB1T0lJbmp1U1l0SC1pdw?oc=5",
+   "tag": "로봇·자동화"
   },
   {
    "t": "해외 기업 품는 일본…반도체 산업 재건 속도",
@@ -189,13 +196,6 @@
    "s": "뉴스토마토",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpRmYzY3E4eWNXY2pvdVhPTndBWS1SMFAyeVFMWFhYTzF3VFlCNHF2TktXRnBhZURHZXE4VGFNTFZKMzZRbTAxRmoxVjBHYUlnZkRwZ0RpT0JTdFZILVVR?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "“슈퍼앱에 다 모았다는데”...고객은 왜 토스·미래에셋으로 갈까",
-   "d": "12/15 15:04",
-   "s": "에너지경제신문",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05dzBieHVXcExMd1NwbVJpYnNYNld0WUpkRmxYSk93Yk9HTEVIbEZGTEZNaWhKeFphcVNiRktWMzRNZGQ0QnZ1UERPV2t3R2VDTVQ0X2IzNnFHcXJhQ09xeHhZUQ?oc=5",
-   "tag": "금융·지주"
   },
   {
    "t": "석유화학 위기 돌파 나선 여수시... 첨단소재·친환경 신산업 국비 948억 확보",
@@ -212,6 +212,13 @@
    "tag": "반도체"
   },
   {
+   "t": "JW중외제약 ‘헴리브라’ 경쟁자 등장 시간 문제…노보, 약물 전환 임상 결과 공개",
+   "d": "12/15 11:59",
+   "s": "헬스코리아뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uXzd3QUw1ZDhsSjd5RlotdDVCbUduMlJ3NWZReGIyaG55UlBqcGVhbmpBYTVmUnRETUdGQnhua1R5R1RGWmlXYlYycTM5UFdLVFltT2JzVnhuTUdGNDdZSmhsbnFaT0E?oc=5",
+   "tag": "바이오·헬스"
+  },
+  {
    "t": "여수석유화학 산업 구조적 위기...고부가 첨단소재·친환경 산업구조 대전환",
    "d": "12/15 11:28",
    "s": "브레이크뉴스",
@@ -223,13 +230,6 @@
    "d": "12/15 10:41",
    "s": "라이센스뉴스",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CcUNBeVVobUxMVGxfZXpxXzJ3N0lOX3hzT3UzUXF0OXYxS1o5WTd1ZFFLaF93clBySmdpVmFYT1pEQm9WVGM3QzloY1Q1akVqZXJESUZleFA4cy1oR2Rybk8wcE5HZUQyVFVN?oc=5",
-   "tag": "바이오·헬스"
-  },
-  {
-   "t": "현대바이오, 전립선암 임상계획 변경 모두 완료",
-   "d": "12/15 10:27",
-   "s": "이머니뉴스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIbUhNMUEtVWZYd0FjOHdNQkttaklZZzFJSU9ndTc0LTFzbW90dEZ1RFRCT0ppRDY2WGw4OEdvZXVYSklqWkFHTWdtcXFWXzc1R3hpQ29pc2hfUFhBVklkUFc4cnlOV01ISGhEeVViM3U?oc=5",
    "tag": "바이오·헬스"
   },
   {
@@ -247,13 +247,6 @@
    "tag": "건설·부동산"
   },
   {
-   "t": "인천로봇랜드 ‘피지컬AI’ 거점 키운다",
-   "d": "12/15 07:38",
-   "s": "서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HWHpXeVp3b1dXMFBFcDB1ZndhdXdvYUl5aFBsb2xqYjFCVGRGaE9QY2U5VnhRSFM2R3B3QXBvZVhUYjUxMUJlRjBtbUVyZnRFeGfSAVNBVV95cUxQak5QM1p5aDlpRUNqUlpLQjJiRXhCaXdCUXBPOGlxaDFnOVF1STJuVWlVS0VlbkgxazUzSksyc0stX0lEWFo3MnVkT282bHZOT19Cdw?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
    "t": "[초점] 전기차 120만대 시대, 보급 넘어 산업 경쟁력·안전·에너지 융합으로 대전환",
    "d": "12/15 07:00",
    "s": "에너지데일리",
@@ -266,13 +259,6 @@
    "s": "매일노동뉴스",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MYXRiTnVGVEQ2X3QtYTAzdUxTR0d3ekpYUk9IeGdmekRUbDdXa2t0TGRaaExIVGRtajVES2hzTnZyRUNIUlFEUW0wdEI5cm1ES1dQT2oycVhNT2RzZFBlejZzcHNsZHR6MEN3THdpdlg?oc=5",
    "tag": "자동차"
-  },
-  {
-   "t": "“인천 로봇랜드, 전략산업 특화 로봇 집중해야”",
-   "d": "12/14 19:52",
-   "s": "인천일보",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzSzcyeGJtZ1c2WXMxZkt3YWZLaXgyanR3cjBlcGRzRWMybDU0Vjkwci15QmVRV1dJdXlhVUpzb2dmTDRsX3VjVXhiN1VNd2ZXclVyR1R1dU54cmZNLVA2NnR6RmdUZVdZdHFRZ1Z4Y2s?oc=5",
-   "tag": "로봇·자동화"
   },
   {
    "t": "[전기차 관련주 동향] 12월 2주, ESS와 LFP 확장에 배터리주 강세",
@@ -315,9 +301,29 @@
    "s": "뉴스버스",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNFhKS1hiLW9oLXBXb19TaDhpWkFCR2FfZS1EYmNMMnB5STZBczZjYjZzRGpUTGZDTDdJZE1qT0wyT0JYaFpYNDNucW9sWk1mSGY1aGRFWHRkVmRsWmdwQS1jc1Z6UzlHM0HSAW5BVV95cUxNcTBzeWJ4WjYtR0cxaDQwOC0zZmR5Sjh0NjJBcl85bVZuU3VfWFBiS3pGVkNZWlFRcVNkTGpjSmc3dXJsUl90dTd1bW9HdUsydnNpdF8tdDI0RUZLWUExTTZuWkRudFBQdXV2QkU1UQ?oc=5",
    "tag": "조선·방산"
+  },
+  {
+   "t": "SAS, 데이터·AI 플랫폼 ‘바이야’로 소버린 AI 시장 공략",
+   "d": "12/08 11:03",
+   "s": "데이터넷",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUbDRwcEdzREdCWF8ycDdZWURUclhkOTBqUFBmcDNxek55N0dXbl9BaDZDUERNMXVwSk5aQnlBMEVLeWszR2J4VlZxblZyU1paM2tlc1kzVTFETF91SnVILXBGZVVqRUlDSTRNWg?oc=5",
+   "tag": "인터넷·소프트웨어"
+  },
+  {
+   "t": "K-유통·소비재 몽골 진출 확대…유통물류 정책회의",
+   "d": "12/03 17:00",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00U01rcFBtd3BYZ0s0M2VXRlg5enBmbFhxUzdTVjZrSEd6WDZzZ2c3SlJqSUJJNXBTaWtYc203d0M3a1o5QVl2U3NQWWtNNFpIdTBYYThpcmF2czDSAWBBVV95cUxNLTZZZ0xWc3ZRWXp3S2h2WkNHVENhQ25qdHBibGJvU1hfV3pLQy1pb1ZHZWU5X3U3aFJ0Q09SSWVwVHpsWkowVzR2UHNkZ1NteXFGbnVUbTdRTllRTktSUkY?oc=5",
+   "tag": "소비재·유통"
   }
  ],
  "flash": [
+  {
+   "t": "[속보] 코스피, 2.36% 하락 마감...5,000선 턱걸이",
+   "d": "15:42",
+   "s": "YTN",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLc2pXNC02aWdPZXJjbXd1YXZJNGsxS3FZa0JTMGwweURyTjY0RUJNZV90NmxKR2FtWXg1d1VfemIybi15bXdKR1JBS2JlYW1DbkFhcXU3NUNyckkyN0dHa01COWlZTmZJMnA5dy0xOA?oc=5"
+  },
   {
    "t": "[속보] 코스피 2.4% 하락 5,010 마감…막판 반등에 5천선 방어",
    "d": "15:40",
@@ -343,5 +349,5 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mc0wwbXpxSTlhM2xkdmxvMGtTQ0JtNnRvMGRQd2lWRjloNDhSSElNRFkwNDJNZnJ4NEZHU0g0djViWEFNcWRuaTJEREVQUi1MQldTRw?oc=5"
   }
  ],
- "ticker": "[속보] 코스피 2.4% 하락 5,010 마감…막판 반등에 5천선 방어 · [속보] 코스피, 2.4% 내린 5010 마감…가까스로 5000피 턱걸이 · [속보] 코스피, 2.36% 내린 5010.04 마감…코스닥은 0.86% 오른 740.52 · [속보] 코스피 121.20p(2.36%) 내린 5010.04(마감)"
+ "ticker": "[속보] 코스피, 2.36% 하락 마감...5,000선 턱걸이 · [속보] 코스피 2.4% 하락 5,010 마감…막판 반등에 5천선 방어 · [속보] 코스피, 2.4% 내린 5010 마감…가까스로 5000피 턱걸이 · [속보] 코스피, 2.36% 내린 5010.04 마감…코스닥은 0.86% 오른 740.52 · [속보] 코스피 121.20p(2.36%) 내린 5010.04(마감)"
 }
