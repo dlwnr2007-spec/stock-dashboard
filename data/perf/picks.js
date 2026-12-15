@@ -1,8 +1,8 @@
 window.PERF = {
- "updated": "2026-12-15 16:14 KST",
+ "updated": "2026-12-15 19:03 KST",
  "summary": {
   "n": 14,
-  "pending": 0,
+  "pending": 1,
   "win_rate": 35.7,
   "avg_open": 0.85,
   "avg_high": 7.71,
@@ -21,6 +21,19 @@ window.PERF = {
   }
  },
  "picks": [
+  {
+   "date": "2026-12-15",
+   "code": "294570",
+   "name": "쿠콘",
+   "sym": "294570.KQ",
+   "close": 35350,
+   "pct": 29.96,
+   "amt_eok": 880,
+   "vol_man": 265,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
   {
    "date": "2026-12-14",
    "code": "0091L0",
