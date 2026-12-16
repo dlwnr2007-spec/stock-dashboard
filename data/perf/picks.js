@@ -1,14 +1,14 @@
 window.PERF = {
- "updated": "2026-12-15 19:03 KST",
+ "updated": "2026-12-16 17:58 KST",
  "summary": {
-  "n": 14,
-  "pending": 1,
-  "win_rate": 35.7,
-  "avg_open": 0.85,
-  "avg_high": 7.71,
-  "avg_low": -8.16,
-  "avg_close": -0.87,
-  "loss_share": 78.6,
+  "n": 15,
+  "pending": 2,
+  "win_rate": 33.3,
+  "avg_open": 1.17,
+  "avg_high": 7.79,
+  "avg_low": -7.85,
+  "avg_close": -0.89,
+  "loss_share": 73.3,
   "best": {
    "name": "한국정보인증",
    "date": "2026-12-04",
@@ -22,6 +22,32 @@ window.PERF = {
  },
  "picks": [
   {
+   "date": "2026-12-16",
+   "code": "345290",
+   "name": "영광와이케이엠씨",
+   "sym": "345290.KQ",
+   "close": 9510,
+   "pct": 29.92,
+   "amt_eok": 1066,
+   "vol_man": 1232,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "008970",
+   "name": "KBI동양철관",
+   "sym": "008970.KS",
+   "close": 1461,
+   "pct": 29.98,
+   "amt_eok": 719,
+   "vol_man": 5264,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-15",
    "code": "294570",
    "name": "쿠콘",
@@ -31,8 +57,14 @@ window.PERF = {
    "amt_eok": 880,
    "vol_man": 265,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-16",
+    "open": 5.66,
+    "high": 8.91,
+    "low": -3.54,
+    "close": -1.13
+   }
   },
   {
    "date": "2026-12-14",
