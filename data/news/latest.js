@@ -3,6 +3,20 @@ window.NEWS = {
  "label": "12/16 장전뉴스",
  "kr": [
   {
+   "t": "17만원대 삼성전자…증권사가 목표주가 60만원 고수한 이유 [칩칩폭폭]",
+   "d": "12/16 11:06",
+   "s": "조세일보",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hbGRiQlZDVnJjZlFuWllab2hqZG12SU4xUDVHc3k1eGhITTZIekhGei1uQklXSG1RanFiWDJUU2x0dzVYQ1p3Q09ZSkN4Y1I4a2NfMDhIaFJSV2Joc0dJ?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "초고수들, 오전장서 삼전닉스 쓸어담아…5% 급락 네카오도 매수",
+   "d": "12/16 11:03",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ETno3LXlIVF9wVE9qMDFZMDdaN1lJWnhDU251WkxENTJMdUR5WDk1S191RGkzWXp6bGFrWG1UTmt3V05QVEd6a0dZdERnSWxjU3pIZGk5d2Vpdw?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "[핫타임] 美 증시 한파에 삼성전자 장중 17만원 밑으로…SK하이닉스도 3% 가까이↓",
    "d": "12/16 10:27",
    "s": "아주경제",
@@ -43,20 +57,6 @@ window.NEWS = {
    "s": "아주경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYSDFfRFF1UmVyNkVxZDkzRDV1a3RtV1ZKQkl4X0lXM1UxT3A5LVQxbVIwT3dpWDFhVEJyYmRmbzZjbkI0eGJ2bmlmSFZ2Zk8xaVJOc0tSUmlUd9IBWEFVX3lxTE00dVBDNXd1TW9XdWkyajUwRzg3ZHh3a1Byazc1THhzN3FMUUI4d1Z1c2xWb0REQUhxeWI4UlFON2FRSFBqZ19BOV9ncTRvdG51N0FNajhQNjI?oc=5",
    "tag": "산업"
-  },
-  {
-   "t": "“외국인 삼전·닉스 이달 6조 팔았다”…20조 버팀목 사라지는 증시, 앞날은",
-   "d": "12/16 08:26",
-   "s": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5McXl1N01kRHpEeUdfS2JaTVFITVJIX0ZDM21WekhJZy1uTDZiaVc5czFIZEI5d1ljcVlwWXM5VmNhMzNHc0JzV1Y3WkpLanJZRHc?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "‘삼전닉스’ 주가 하락에 송영길 “마음이 아프다…레버리지 ETF 도입이 패착”",
-   "d": "12/16 08:26",
-   "s": "서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uZm95N1dQb0o0S1lFT1VmcGpOdnFvRXFXeF90Q2Z6OTMxVldOU0lHV0tMb0t2WVNIQUx6Q085RzhmYUJWZGRSWnlIQm9HeDhoSWfSAVNBVV95cUxQWS11eThZTGwyMzA0NVVCZnptUzluWDVZbGE1b1FMSmhBNVh1ZjViTEszaC1IdDk0QmRaZmFYbDZJOUNFSW83TFAyQ1pwNUZHZ0NSQQ?oc=5",
-   "tag": "반도체"
   }
  ],
  "gl": [
@@ -177,11 +177,11 @@ window.NEWS = {
  ],
  "ind": [
   {
-   "t": "호남권 반도체 클러스터, 전남광주 산업생태계 만들자",
-   "d": "12/16 10:42",
-   "s": "광양경제신문",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90UVNqUk00TlpoZnR2WjZuOGxXVXpVRzhjLUZIN0N6ZU9hTHlaVWFzMFEtbFU3emhQZk52di0wUTQ4RzFFQmJWNFk2NWFLTUdtWlFRUXBMZzI1cFdqT1lzQ3hQSGFhRDFoTFY4?oc=5",
-   "tag": "반도체"
+   "t": "석유화학 위기 돌파구 찾는 여수시… 미래 신산업 위한 국비 948억 확보",
+   "d": "12/16 11:27",
+   "s": "매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIdlV0Tlg3b3RzbUN1cENlWVMyWndBT19aT2NVanNkZ2EtRU0yRHppU2x6OVBBamFvNTNKUlpLQ0daV3pZam00Nll6WjA5UjU2aVdvRzdxd3JoM0lhRGtXb2xSZFg?oc=5",
+   "tag": "화학·소재"
   },
   {
    "t": "임상시험 모집 중단에 의약품 회수까지…제약·바이오업계 잇단 규정 위반",
@@ -205,13 +205,6 @@ window.NEWS = {
    "tag": "바이오·헬스"
   },
   {
-   "t": "로봇산업진흥원-탄소산업진흥원, 로봇·탄소소재 융합 협약",
-   "d": "12/16 08:57",
-   "s": "뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtZ19nSjhIZkFhTkNjUGFrSGd4QWJuc3VfM0ZUQkNrUDVWRjZxSDlnRVdQYTFZNnpoMDZRcjRjbDdiaEFpdGIwWkh2WWcxYmt0eVdyMGdLZE0wY0l0aGVj?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
    "t": "뷰런테크놀로지, CES 2027서 인지 AI 개발 플랫폼 공개",
    "d": "12/16 08:28",
    "s": "데이터넷",
@@ -224,6 +217,13 @@ window.NEWS = {
    "s": "뉴스핌",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVQW1YN1QwcmRSSUxNOGNDd2pWOS1OcjE1OXdOS3YzeGdXR2VhakZCSDE4QklWTHhkdWlVN3ZRbFlsRXFDQzI4NzdSTW8ydzMweVdER3o4My1zN1pJ?oc=5",
    "tag": "금융·지주"
+  },
+  {
+   "t": "[2026 결산-중공업] 잔고로 버틴 조선·방산, 규제·재편 맞은 철강·정유·석화",
+   "d": "12/16 06:00",
+   "s": "뉴스웍스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2bjZ3bjhMZXV6YXd4d2tKNGs0OFhOVXBuRUJCNkt2WmliN00wR1dHeEdmQkNuMVY5aV9oQTJfRGlkUkhpQ0tQUmh4cHg5YU56Z2NMcnB2WThKT0NYRDFvaG5BbmlsS3ZnUmtEVFpad9IBc0FVX3lxTE5QWkZVcjdxOW5jcTEwcTE5WWdCRGFEQy1kSEZ1Mmt5dlJCLVVxNHZQbjFFMG5oZ2ZMcko0d0VFS2NmVENoWjBSUGktbUhNZG9vWmNOcFR4M1RKUnEzLVEwS3lnMTExQlptWm5tTENRczJZbFE?oc=5",
+   "tag": "조선·방산"
   },
   {
    "t": "현대차·기아, 산업통상부·KAMA와 전기차 산업 경쟁력 강화 협력",
@@ -240,18 +240,11 @@ window.NEWS = {
    "tag": "화학·소재"
   },
   {
-   "t": "호남 반도체 산업단지 … 규모 1.7배 더 넓힌다",
-   "d": "12/15 17:43",
+   "t": "SK하이닉스 용인 반도체 현장서 1년 만에 또 정전",
+   "d": "12/15 15:26",
    "s": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DUHh2YkdhM3Q4TWliQ2pKTVF2S19MbElKUzdDVzJkZC0yQ01ydEVnUUxJZFN3aWljbEJvQmhmRmtGZV84X0EtdzlITnF2YzJuRkJobDV3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wSFhPWTlYdG9QTkVDVDJ6S0ZDQXNnanczd2JKempvV1RMWkxnWUNjeUpmcHdmWE9GM2NMcnNRMU9GUlJ6VXZ6Yzh0Zk10b042RDlCaVlR?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "미국 ESS 설치 확대와 설비 발주 재개 맞물려… 배터리 기계주 '시선 이동'",
-   "d": "12/15 17:02",
-   "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JVk0zUm5VZF9RZC1FNEtOX2liWU0xZmxEVDk5NzZBaGF2VGN1a3hEOXNScElvSkwyN3lVZW9VU0dFazAyRzBMOXRyZ3l3aXpWczZnWVhsbGhXNFpLb2VxTEM2RmFPNkhFSDBUVkF6U09ULW_SAXdBVV95cUxOV2l1bkpuNXF4ZmJEcEMya1JsSS1jY0o5cGRqX3JNR003cHBFYWV3Z1Z0TnViRDBsWTlVMEh0MnVwUC1acDdwVE9MZzl0UUlsdlpoVmRCeVBaT3VfTWdzMWN0X1VQcVRoNGI0WGZqbEhnNVFVenlNWQ?oc=5",
-   "tag": "2차전지·ESS"
   },
   {
    "t": "[기획] 수탁법인 선점전 돌입한 금융지주…은행·증권·운용 '원팀' 총력전",
@@ -261,11 +254,18 @@ window.NEWS = {
    "tag": "금융·지주"
   },
   {
-   "t": "석유화학 위기 돌파 나선 여수시... 첨단소재·친환경 신산업 국비 948억 확보",
-   "d": "12/15 13:59",
-   "s": "남도방송",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwS2dJdWJyOVJSUXdEcEVNWi1oMXpSU2FnS3RuOUtuTWg5ZkhPbHJHeHB4RHl5YUx1aFpFQzF2ZE1zbkxjc3lIWTRDaG95cHYxaG1MYS1RZ2J5YjZHdThPb200YVoxTHBxV0hrcg?oc=5",
-   "tag": "화학·소재"
+   "t": "ETRI, 반도체 표준공정 기술 강원TP 이전…지역 반도체 산업 육성 지원",
+   "d": "12/15 12:00",
+   "s": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwUU01eHFTTzRTV3I3azNROW1xT0FwMmo2a1ptS0VnQm1TTHFueFNKOHhGUEVJREZueGlUVUQ2bzhYc3F6T0FBRVBHSW51QQ?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "한국AX산업협회, 로봇·AI 실무 인재 양성 목표 초과 달성… 현장 투입형 교육 운영",
+   "d": "12/15 09:00",
+   "s": "이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNFBRWFBSUnRrckRVQWlybFdidnVySU1qUFlTVTBfcE9YRHdSVVJQTlA5eEhWa2hpVDd4dGtaMFBiM3pac3BiLXQ0WFFqT2l0T1ZNXzQ2VEpUVTF3dDk3VmR1cFg0U3BsQXJqMC1zQzZuQm9sYmFsaGZEYVZ2aGdmWg?oc=5",
+   "tag": "로봇·자동화"
   },
   {
    "t": "한국AX산업협회, ‘로봇 산업전문인력 AI역량강화’ 지원사업 마무리",
@@ -289,6 +289,20 @@ window.NEWS = {
    "tag": "조선·방산"
   },
   {
+   "t": "전기차 부진 넘을 ESS 수요 회복…리튬 가격 반등에 2차전지 밸류체인 재조명",
+   "d": "12/14 15:37",
+   "s": "핀포인트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JNVpjRm0tUHQwOFNrSGRxelB5UDkxcHhBUUVrVU1Fd2xBTXNnU2JJdm82aENVR092RDliQ1FFMWJpOUs0cXdnbG05TG1tM1pVRkh5OG5mem5wMU1pSnUweDB4OU5mZHVlaXJ4M3pGTWNNbkstbVRV0gF3QVVfeXFMTUk1WmNGbS1QdDA4U2tIZHF6UHlQOTFweEFRRWtVTUV3bEFNc2dTYkl2bzZoQ1VHT3ZEOWJDUUUxYmk5SzRxd2dsbTlMbW0zWlVGSHk4bmZ6bnAxTWlKdTB4MHg5TmZkdWVpcngzekZNY01uSy1tVFU?oc=5",
+   "tag": "2차전지·ESS"
+  },
+  {
+   "t": "[유통 레이더] 코스맥스·현대그린푸드·CJ프레시웨이, 경쟁력 강화… 신소재·고령식품 인증·연말 이벤트",
+   "d": "12/14 14:19",
+   "s": "더밸류뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LalZDUEhIZXE1b0c5dHNXeWZWOWhHcWVaWk83VUE5RmxNZW5OVlJCUU1QbTdXaVRwVUQtb3JUMWxSUnJ0T2JSQmMtSmFWR1BJMElSXw?oc=5",
+   "tag": "소비재·유통"
+  },
+  {
    "t": "현대차·기아, 산업통상부, KAMA 전기차 생태계 경쟁력 강화 이행 MOU 체결 | 뉴스 | 현대자동차그룹",
    "d": "12/14 11:00",
    "s": "Hyundai Motor Group",
@@ -300,20 +314,6 @@ window.NEWS = {
    "d": "12/14 09:07",
    "s": "핸드메이커",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nWUVZeWR5M1dJejZwSExmS3h4bGVWUFRScjlhMzlsNkhSbG5YLWY0SzVKd1Q3T21tUEotemtUVlduenVsMkdBTEdISmJfenlYcHd2eDI5b3pfYXo3SUVsYk5yMUpTOHfSAWtBVV95cUxOVGJwS3NlUl8yNEYtQmdsMDNFTlg4VXprSGFZeDdPb2w4NG9xNUNfWEtDU3J6NUd1WnBNV0hMdXlZMVJuU3BjMGxiUmpUeU5sTTlVdHNtOHdJbUMtQldrN2JLX1lTckJ2R0JyVQ?oc=5",
-   "tag": "건설·부동산"
-  },
-  {
-   "t": "풀무원식품, 전문점 맛 담은 외식간편식 브랜드 ‘본격’ 론칭",
-   "d": "12/12 06:30",
-   "s": "내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvNGtQZ3NJRy1wWGRrQ09UTG15dlhINmxwVVNoMGs2RFZjTXdjXzE2Nk0tT3c2VURjN05pWXVvZ0drRDJrTTFQM1J2M2lVbUFmOUNIbFVqMm1YaDZMQVl1WG5fdjcwaWFwcG5Z?oc=5",
-   "tag": "소비재·유통"
-  },
-  {
-   "t": "현대건설, 평택 분양·잠실 재건축 공략",
-   "d": "12/12 06:00",
-   "s": "파이낸셜포스트",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wR20tTVIxZm1qOEdPcXB4eG9PdmJ3MEI4cndaZkxmU3p3cGxvM01BeW00SE5ISnhueG9rc1BFNGtGWkczZVc3QldLWnhVZkJwSFJFTXpwbjdwc1d6MjZYcmZ6Mk1pRlFQYVo2bkR2aWlsQ1Qw?oc=5",
    "tag": "건설·부동산"
   }
  ],
