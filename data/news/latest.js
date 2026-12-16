@@ -10,6 +10,13 @@ window.NEWS = {
    "tag": "반도체"
   },
   {
+   "t": "외국인, 삼성전자·SK하이닉스 2.5조 팔고 반도체 ETF는 샀다",
+   "d": "12/17 08:24",
+   "s": "데이터투자",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tQ25MTnFWNi0zaThvTG9fQ19hRVdydnFYQ0dKTmRFcElxMUNlREp6VlpjRHRQdWlnMjlEZzhSQm85M0w5dW9GUnFaZ0lKMENzWUYwNWRsbjlBV0xpbmxZX0E5RVdEN2xUWi0wejJabGJvcTA?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "[특징주] 美 반도체주 훈풍에 '삼전닉스' 프리마켓서 4~6%대 급등",
    "d": "12/17 08:18",
    "s": "뉴스핌",
@@ -31,6 +38,13 @@ window.NEWS = {
    "tag": "반도체"
   },
   {
+   "t": "삼성전자·SK하이닉스 2.5조 팔았는데 반도체 ETF는 샀다…외국인 매매의 두 얼굴",
+   "d": "12/17 07:30",
+   "s": "데일리25",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00ZHZnbmF1RnNJVHlRWlVsSlpvQXBrSGt5dTI0WnJXTjVNN3BBUlY2eURMamhfSncta2xHM3BONUJCVWFVdDhoR0plaS1jT0ZUbzFFalFvaEN4TnZxNWtFaW01QmVMTWY3S1MwWVZB?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "삼전닉스 동반 반등…삼성전자·SK하이닉스 16일 상승",
    "d": "12/17 06:47",
    "s": "재경일보",
@@ -43,20 +57,6 @@ window.NEWS = {
    "s": "지데일리",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CTUpGcE81anhxUHd2cnEtYWVJdmY0WmJ0dDdNS2FnNng1aU9hWnZzR25BM3ZENGNLQkVBVU1KM19uNktaUjE0THhfMGM3SDhEUTZld3BQYkVWclllMU9iMzM5dU9DYnFfUjJUbg?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "[2026년의 승자와 패자] 누가 돈을 벌었고 누가 가난해졌나",
-   "d": "12/17 03:05",
-   "s": "강릉뉴스",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DNkYtSzVyVlg0LXI1WUp0bzV0d3ktdm5xQXN2OFNJWkhqODcxdVIwb012VVlPTVZSQURjQ09XeE1tMi1FRlgwcTFTOTh3UU1VelBTNl9lM1F2M3Baa1NqYjEyZlBXZTZKTnJqeE1nQQ?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "금융위, 2027년 금융정책 방향 논의…AI 전환·고금리 대응 강화",
-   "d": "12/17 01:54",
-   "s": "뉴스코리아",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XUjRkamhWMnBnZ2lXZGNQY05GZDlJeWcyQTYzMmY3ampxT2htUUw5cmVhLW1ORmsybEh3eXVkd3YxS0czc1FEQk5kQ2dxWXlaRHhCaTZXOFE0eVVRS1JXaUY2QzkxNGluazBhMFp3?oc=5",
-   "tag": "정책"
   }
  ],
  "gl": [
@@ -68,10 +68,24 @@ window.NEWS = {
    "tag": "미국 증시"
   },
   {
+   "t": "뉴욕증시, AI 반도체주 강세에 일제히 상승…마이크론, '애플 계약 훈풍' 7.87%↑",
+   "d": "12/17 07:50",
+   "s": "조세일보",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oMUZ4MHBscDBBZHhxQVFIZ00xSEJMUExlWm1pc3B5Umd4M21HX1hkMXgweUVxUzJGZS0yMFRmU0FaRmdWYktYSVZ5cEZLRVhyVG1qUHhWazVvYXhjNDk0?oc=5",
+   "tag": "미국 증시"
+  },
+  {
    "t": "[오늘의 글로벌마켓] 뉴욕증시, AI 및 반도체 강세 속 3대지수 일제히 상승",
    "d": "12/17 07:46",
    "s": "오피니언뉴스",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2cjROeWlvVUpzZU9pNGp1azFTWFEwNlNQa25pVFFWY0Nyc1FGd1NQV0dna3VnZkpwdUxHdE1PU3hIbV9zMklHc0NWVmxvRXJONnRFbkV5QU1DRkNsV1loaDJnSnp6bEJsaVV4OE1OUWk?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "뉴욕증시, AI 반도체주 반등에 일제히 상승 마감 [굿모닝 마켓]",
+   "d": "12/17 07:46",
+   "s": "SBS Biz",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40aUMxNlVkLTNxaXZEQWN3R0xpbmktV1pod3dQQ3R0blZ2cENVYzJVS3JMQl9QM29ybVJCUnRHaHhDR3BFaG9SQ0x5ZVhodGl5SkMw0gFYQVVfeXFMUGJIZzFybUg5dXRxcmRLT2kwRTVvaGZhTmFCQ0U2S0Q5N1I2OVZnN0pKeXM4RF9SZjlXMjc5V01CQnloeDhPRlJVcm14dUstNWhQblFDcEU2Zw?oc=5",
    "tag": "미국 증시"
   },
   {
@@ -100,20 +114,6 @@ window.NEWS = {
    "d": "12/17 06:56",
    "s": "증권일보",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZbTlkVWlUTVAyS1ZDaDczQVc1cUNUNVFxTnJsR1JpWHdoLW1BSUF5ZmNkaXBVekswVk03ZTJjM3hnSDQtZ0p6Z3Nic3d2QjcyZ2ZqMTRDNXFNOGpSS2VyUQ?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "[뉴욕증시]기술주 급등에 일제히 상승 마감…나스닥 1.48% ↑",
-   "d": "12/17 06:49",
-   "s": "아시아경제",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMRUVyaUgxa1NXR3BNUy14enFGVDhLN2N6VG9ELVZYVTJXbUdzTWdSNGZBdEVYRTUxcTRVQ1ZOZVlzb001Ry12enlZb0FNLXN3cG1mUldHbWNBVVlpM3FTNQ?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "[속보] 뉴욕증시, AI 반도체주 강세에 반등⋯마이크론, 애플 계약 훈풍에 7.87%↑",
-   "d": "12/17 06:40",
-   "s": "데일리안",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSnRuSThuR3RpZDN4U01yNzRQTHJJOGIyNHlqLWR6TzZOUHRoNlRWNXFacUN6M25NNkxVbmdyRDdKZWVVRlQyRlBmb2JuMDluRE1vazFDYmFaVXdUd0lfREREcFBTRFdseGJjYzRVQmphbE5FSXM3T2xELVJuWTlwanRXYkFYdkhsa1hRX18yNTM5S2h3T3NoUDh1c3J2NExDaEJfOV9teVRCelZtVUgyTEw0ZDVKa01KaFEteVN5dTBYVDhJdkVfeWJGVHJtNTUxY2tfcXJxMXNGaGtJTmpaOFYyNHhHaDFhLUktWndNSXRUUmpLZFJOYTNrRHRQUEpCOUFr?oc=5",
    "tag": "미국 증시"
   }
  ],
@@ -177,10 +177,10 @@ window.NEWS = {
  ],
  "ind": [
   {
-   "t": "삼성전자도 TSMC도…美 텍사스로 몰리는 반도체 기업들",
-   "d": "12/17 07:07",
-   "s": "아이뉴스24",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jSmsxS2U1Tll6R0VqaFpoMF9rbDI0Vy03cTlWQThEY29CdEwzbl9sVWpQTUdrUUpmaGpxT2dkOUNXQV9EOUNXSFg4VQ?oc=5",
+   "t": "하이퍼엑셀 이진원 CTO, AI 반도체 산업 발전 유공 부총리 표창",
+   "d": "12/17 08:39",
+   "s": "Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMlA2cXZsRkEwR3ZDdmZ0UWFrN0psRUVGcGZCYWJjYzVCcElYTEJGLVd5YUM1TkFWM2hSTkZmbEhsQV9jWFBJUzk0UnR3Y3BqY3o0YnJwREhtbW1tdXlJNlpyY0FGd0JxWHhTV3RmUkNOSkppcUo3RDFIcF83bWsxcGNn0gGWAUFVX3lxTE1NbGViLWJTODBrdUN2bjhFR0lfc2JLZXdPZzBBRUVONk9PNzhkcDZxSHJVS09md2lfMktzWTY1TFo2anlGNXJFdmdzY0RLRXVBMWpkZV9TNDV3TDFLRm5CcVdMUzNzNTVodmFTa3VDdmZsdlVzTEJSVksyMkQzT1lwY3ZmNHU3RDJ5VWtKYjMtNEQxbUV5QQ?oc=5",
    "tag": "반도체"
   },
   {
@@ -191,10 +191,10 @@ window.NEWS = {
    "tag": "바이오·헬스"
   },
   {
-   "t": "[AZ] 서울대병원과 세포치료제·방사성의약품 임상시험 협력",
-   "d": "12/16 22:21",
-   "s": "뉴스더보이스헬스케어",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sMHhmVFZaR0dzZm9uNlRVWnJhRjJfZ01ObDhNU1RUS3Z2WmRWb2JhU0ttRHVTRHRWU2FsbkNfMTZqSDhLaWlPN1lKZEVUWjk0WGdXZHA4Vkt5TzFMN3JiRXVuQzFya1RKYWFzbmZDcw?oc=5",
+   "t": "미 하원, 바이오시밀러 추가 임상 요구 제한 담은 법안 가결",
+   "d": "12/16 19:09",
+   "s": "메디포뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DY3FoazE0TG50RVZaSzMyR2FpX0RaVVVMTy15RmI3UVR2cmptWkUyb0F6c0MzWmUxbjlUd2dVcGFZRlNmc1hiaE9Lc2pnZ0RTa29vWXhNNXVmNWczN25XMmlxM1Q?oc=5",
    "tag": "바이오·헬스"
   },
   {
@@ -224,13 +224,6 @@ window.NEWS = {
    "s": "내외경제TV",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXYUlEUllNQTVGd051VGFWc0ZXeDBvQ0RfY0FJeXFBUWdERUV3S0VDeW9NQ2FnSGFmbldYQWZQTk0tY0tQaXJORVRqcWlyQ3V6UGJGZXJibUJmdTBfcmdpNVcyNG1Za3A0aHl3?oc=5",
    "tag": "소비재·유통"
-  },
-  {
-   "t": "SK인텔릭스, 웰니스 로봇 나무엑스 AI 플랫폼으로 시스템SW 부문 최우수상 수상",
-   "d": "12/16 15:37",
-   "s": "비즈니스플러스",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55SVRYM0hpcHNrdFpHUGNjTXF4UHltTDJ2MXgxMmt5UElXTThySFFUckUtdHZreW1fZDNCVlllWWplOWsyVmRMWG0tX2RDT0dDZTdZNnFtOXU0aC1NcnJPT3E1SmpQWUd1QmhXZnJ5NA?oc=5",
-   "tag": "인터넷·소프트웨어"
   },
   {
    "t": "SK인텔릭스, 에이전틱 AI 플랫폼 상용화 기술력 인정…'시스템SW 부문' 최우수상",
@@ -275,6 +268,13 @@ window.NEWS = {
    "tag": "자동차"
   },
   {
+   "t": "SK인텔릭스, 나무엑스 AI 플랫폼으로 대한민국 AI·SW기업 경쟁력 대상 최우수상",
+   "d": "12/16 10:13",
+   "s": "뉴스퀘스트",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qalZiVHlYNTdwajRKejdBMnMwQXJxX3gzUU1DTmhsMktoWnBvWWlVbTF2UmdwQWFrLVJmVU1rTVE5ZzhTbjdTdThRS3FuWVFEMTdETEJOaWN2Rm9fNHpfeU1lQ1hKMzBSdHNQN3NJQQ?oc=5",
+   "tag": "인터넷·소프트웨어"
+  },
+  {
    "t": "로봇산업진흥원-탄소산업진흥원, 로봇·탄소소재 융합 협약",
    "d": "12/16 08:57",
    "s": "뉴스1",
@@ -317,13 +317,6 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   }
  ],
- "flash": [
-  {
-   "t": "[속보] 뉴욕증시, AI 반도체주 강세에 반등⋯마이크론, 애플 계약 훈풍에 7.87%↑",
-   "d": "06:40",
-   "s": "데일리안",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSnRuSThuR3RpZDN4U01yNzRQTHJJOGIyNHlqLWR6TzZOUHRoNlRWNXFacUN6M25NNkxVbmdyRDdKZWVVRlQyRlBmb2JuMDluRE1vazFDYmFaVXdUd0lfREREcFBTRFdseGJjYzRVQmphbE5FSXM3T2xELVJuWTlwanRXYkFYdkhsa1hRX18yNTM5S2h3T3NoUDh1c3J2NExDaEJfOV9teVRCelZtVUgyTEw0ZDVKa01KaFEteVN5dTBYVDhJdkVfeWJGVHJtNTUxY2tfcXJxMXNGaGtJTmpaOFYyNHhHaDFhLUktWndNSXRUUmpLZFJOYTNrRHRQUEpCOUFr?oc=5"
-  }
- ],
- "ticker": "[속보] 뉴욕증시, AI 반도체주 강세에 반등⋯마이크론, 애플 계약 훈풍에 7.87%↑"
+ "flash": [],
+ "ticker": "속보 없음"
 };
