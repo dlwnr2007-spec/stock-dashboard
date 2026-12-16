@@ -70,9 +70,9 @@ window.MARKET = {
   },
   {
    "name": "WTI",
-   "val": "78.88",
-   "chg": 2.8,
-   "pct": 3.68,
+   "val": "78.81",
+   "chg": 2.73,
+   "pct": 3.59,
    "sym": "CL=F",
    "date": "12/16 종가",
    "stale": false,
@@ -336,8 +336,8 @@ window.MARKET = {
     "pct": 1.0,
     "vol": 139,
     "amt": 1107,
-    "m": "[특징주] 신한지주·하나금융지주 7%대 급락…시장금리 하락",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaXFhUkp0THd6OGxad05MUzFnZGg0SC11SlJrZUFKZjh5dzlZd2lWZzdyeVVtUGFVLXJkODRyN005cmw1MEN3RDIzRzFqbXdVUkcwN2hIZU9hNUtiWlREYWRVOTFDMjZf?oc=5"
+    "m": "[특징주] 한미 금리 인상에도 은행株 약세…신한지주 5%↓",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rUGNHWmhWTmhJbndhUFBQd1NrYmoycXhSbnhscjV0cDRkVmV1MGNNcW85Rm92MFRTQ1pYVUhrNXJfZXh1Z2N3M1Rlb19INDN3M2wxSWZNWVk3dHhj?oc=5"
    },
    {
     "n": "웹케시",
@@ -386,8 +386,8 @@ window.MARKET = {
     "pct": -11.44,
     "vol": 368,
     "amt": 876,
-    "m": "[오늘의 특징주] 하나금융지주·쿠콘·에이엘로봇",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxelZvUXV4eV9VSDF5MjEzaHQ2MEcxZG5qNEhQNmloX3hsUTdadnF6c2xxU01EMkgxYU1hQVhPQ052X3lYZEZfdkp2TnR6ekJ5aEFzQkItYjBlRW1aWjEzZEl5Vi1xX2c?oc=5"
+    "m": "로봇·보안주에 돈 몰렸다…에이엘로봇 급등 속 종목별 '희비'",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BdVNiZHdYeUloWjRXZU5ZQ2hJazVzSTB1QlJKaXhDcGxjVzlOWkxkbzVsSm5qSldCb2R3N1J1b1BVRUxyTVd0M2FYWXpOLThfbjIyc2FqSFAyTDE2a3ZJcGxBOGNhelhpWkI0VFBMbUNaczjSAXdBVV95cUxOcG1paGJydS1lV0ZZbUp0MUNNUmlrbnhiMjI0RUg5WFFmcTM2VTNOQkZTMWRtUnBDSE5qUG9xMHZuaTRVZzlIZzVqMFpQZVZ1QzBpT01aanUtWlJsNFdrN2pQdU5zdTV6NWx0ZFhEaEFYNnZrZ3Izaw?oc=5"
    },
    {
     "n": "세미파이브",
@@ -436,8 +436,8 @@ window.MARKET = {
     "pct": 6.15,
     "vol": 377,
     "amt": 682,
-    "m": "[특징주] 브릴스, 로봇 테마 동반 강세에 급등…모듈화 플랫폼 전문기업 부각",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85Q1k4REgzS0RCekw4SC1IOFRaWGtwdlR2ZmkwQm9jT0ZBUDh5N2dCWTZIcWpJWGszdk5VejFlOWRUU1JhbzZNR0tnbWgwQXpKNjFUSE1wZlAwMTEwMkNmMTdxSnRNMFVEUUk4VA?oc=5"
+    "m": "브릴스, 코스닥 상장 첫날 150%대 급등",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VbjhDa2NjUkU1UUdEWXJfWHNlaDRyY0FkMEduQ2RxdU9IbC0xV0NsZEVjMFhVeTREdGZrajI3SndNMDVFa1BlNWVmZTAzcVdWbjRIcnV4WElpd21XajRUaUMzXzNmTzQ4?oc=5"
    },
    {
     "n": "카카오",
@@ -456,8 +456,8 @@ window.MARKET = {
     "pct": 0.16,
     "vol": 205,
     "amt": 631,
-    "m": "유가 급락에 항공주 강세…대한항공 7% 급등, 신고가 경신[핫종목]",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xV2h0S1VmWUxxcUpjXzRaTnlseTRyRXZZdnRZMExNYXlaYU5fY2hVVzdWSmVLdTd3NWdXNnBKY3ZNZ2NZdFB3Y3poNzQ5VlZCd0tlZ2MwNTVveTg?oc=5"
+    "m": "국제유가 급락에 날개 단 항공주…대한항공 7%·제주항공 11% 급등",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUZXJSOXp5dkZXN3NqaUZSR29vV3FiM0JrWkstdmJnSzZ4Nk5hYVVnV2RkQ3l6MzN0OC1ySi1kQkZHTGRxSnY1c1ItNFQ4UlFRTmpNbV9yTEZtdw?oc=5"
    },
    {
     "n": "코나아이",
@@ -510,8 +510,8 @@ window.MARKET = {
     "amt": 53,
     "note": "",
     "hist": "20일 내 첫 상한가",
-    "m": "코츠테크놀로지 주가 상한가 이유는? 美 국방부 CMMC 1단계 요건 충족",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wV0tRbVRtNFFrcUhNTWFNeC1KYlhjWWF5dWNSYVVPNTVFTFpiem5zZ0NFSlFpY2djQVpCdzNmR2VOMEdIZTRKWjdQX2ZKRGhJTXRoeERuR084Y0dKLWR5YjdhdmQ4QVJmX3prQjVEWFZ1QQ?oc=5"
+    "m": "코츠테크놀로지, CMMC 자체평가 등록 뒤 상한가",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WZWloVmJWaHd5YnE2NlM0MDFFRzJfUkZRMGt2emhlNVdJaUVmUlVGRWp6THNkdkJxQzVEVm9Id01TT1VHMW1QcG40Z2NUM2dlNHhEX0hkTUFjeEd5aERfZ200NnJCQQ?oc=5"
    },
    {
     "n": "스마트레이더시스템",
@@ -666,8 +666,8 @@ window.MARKET = {
     "amt": 0,
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
-    "m": "서로 최대주주 된 크레오에스지·큐로홀딩스…의결권 묶이고 98%는 담보",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3YzZJTEI3Zmt3V3h4bVAtek1DaXZTWHpHVndhQmRTckxOMFlnWXZnWHBxSVJUMHhhUkF0R3lKdS1qbjV4am9hUXVOTlNicXRsNngxZkl5MmU0UVJNVk15aklwRFZOb2FxWGZR?oc=5"
+    "m": "",
+    "url": ""
    },
    {
     "n": "미래산업",
@@ -835,9 +835,9 @@ window.MARKET = {
    },
    {
     "name": "WTI",
-    "val": "78.88",
-    "chg": 2.8,
-    "pct": 3.68,
+    "val": "78.81",
+    "chg": 2.73,
+    "pct": 3.59,
     "sym": "CL=F",
     "date": "12/16 종가",
     "stale": false,
@@ -845,9 +845,9 @@ window.MARKET = {
    },
    {
     "name": "금",
-    "val": "3,686.50",
-    "chg": -51.6,
-    "pct": -1.38,
+    "val": "3,682.60",
+    "chg": -55.5,
+    "pct": -1.48,
     "sym": "GC=F",
     "date": "12/16 종가",
     "stale": false,
@@ -865,9 +865,9 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "44,019.53",
-    "chg": -214.86,
-    "pct": -0.49,
+    "val": "43,903.03",
+    "chg": -331.36,
+    "pct": -0.75,
     "sym": "BTC-USD",
     "date": "12/16 종가",
     "stale": false,
@@ -1218,8 +1218,8 @@ window.MARKET = {
     {
      "name": "솔라나",
      "sym": "SOL-USD",
-     "price": "54.24",
-     "pct": -1.15,
+     "price": "54.17",
+     "pct": -1.27,
      "date": "12/16",
      "stale": false,
      "bar_date": "2026-12-16"
@@ -1227,8 +1227,8 @@ window.MARKET = {
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,356.15",
-     "pct": -1.7,
+     "price": "1,354.86",
+     "pct": -1.79,
      "date": "12/16",
      "stale": false,
      "bar_date": "2026-12-16"
