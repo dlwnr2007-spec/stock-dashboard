@@ -3,17 +3,17 @@ window.NEWS = {
  "label": "12/17 장전뉴스",
  "kr": [
   {
+   "t": "초고수들, 오전에 반도체 두고 엇갈린 선택…삼성전자 이틀째 사고, SK하이닉스 매도 전환",
+   "d": "12/17 12:23",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRUtoUlRPMzZwTWpkeDBtVzNQU1hFOTF1UGpxRkxnT0c3ekhqTmkwUHdfRDMwODZLaUNpTnQwRGhWdUkybGk2YXRDYmg2TUkya3lTQlkteUdNdw?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "미래에셋증권 수익률 상위 1%, 삼성전자 순매수·SK하이닉스 순매도 1위",
    "d": "12/17 12:02",
    "s": "Traders Union",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0YwNnpPTThDZ0k1cFFGN0RKeDNKT1JjRXA1dzd2REI3bHFQNjZXUkd3bVpKX3MxSHlrZkxnWnhzM0lEV3lCbURiRk15cnhGbVVkaGc1Q0Z2MG1zclExU2xZbVp2M3Naa09NcVp4ZGhRTi1nLXpyS3lRM0Mtc3ZLTlZfNlRTUnVqSWthb3EzODJ1d1U?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "초고수들, 반도체 두고 엇갈린 선택…삼성전자 이틀 연속 사고, SK하이닉스 팔아",
-   "d": "12/17 11:07",
-   "s": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRUtoUlRPMzZwTWpkeDBtVzNQU1hFOTF1UGpxRkxnT0c3ekhqTmkwUHdfRDMwODZLaUNpTnQwRGhWdUkybGk2YXRDYmg2TUkya3lTQlkteUdNdw?oc=5",
    "tag": "반도체"
   },
   {
@@ -45,17 +45,17 @@ window.NEWS = {
    "tag": "반도체"
   },
   {
-   "t": "자사주매입 버팀목 흔들…코스피 수급공백 우려",
-   "d": "12/17 09:43",
-   "s": "kmjournal",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zZmVGTlIxSjVOR3EwNkFLbFotME8weHZyZVlxYURnNWVtUXZfT2RpQVhweHpIZlNrdHdISndNNGNjbFpLYzRDWHUwYkZScTM5UERlS3dnOGk5MF95QzhyWXA1VnFYYmU2RDl3?oc=5",
-   "tag": "반도체"
-  },
-  {
    "t": "다시 힘 받는 삼전·닉스…코스피 1%대 상승에 5100선 회복",
    "d": "12/17 09:42",
    "s": "뉴시스",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fZjQxNi1lRDZOOVdCUnJZNFkwTlkwb1dsSmRKU1p0RTdNRmtzeW92Q0YteEVYTFJWOXBlQzZ4Ykt3ZGFHbzNxUmM3cTkxemIta1JKNjF3cmVxNzJwd3UtatIBeEFVX3lxTE96T1EtYXlsYkF0MmdIdDV1ZUpFSFdJMDVkODhnU3ExMGtydmVzSVRCeHNWdEVVZDUtZ2VWWm5abEtNSmZNaFotclpuVThnSHgwWFFuQzZ4YzhnMWh4VVk3M3YtNmNJZmxKVjdCeDhJU2JVUExoQW94aA?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "코스피 5100선 회복, 반도체주 강세에 1.5% 상승…외국인 10일째 매도",
+   "d": "12/17 09:33",
+   "s": "스페셜타임스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TeDJhOVpXOFI3R0M2UkNqZll0TGsxdHlRdmw4QkFFX2lhaExheTBPRmpMd0RBcXpmY3ZFU2JSd3haUTI1eXpQMmhLUW1ZaldMSkw0T1BLSi00bHliRTFYTEN5OU52QXNmRGV4Ry10UXlSUTQ?oc=5",
    "tag": "반도체"
   }
  ],
@@ -226,6 +226,13 @@ window.NEWS = {
    "tag": "자동차"
   },
   {
+   "t": "[기획] 은행장 품은 신한투자證…수익 다변화 시험대",
+   "d": "12/17 08:57",
+   "s": "한국금융경제신문",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qQ1hRUVJ0OWxfQkQ1MHVEWGp2RGhUdlBpSFBlc1dBWUQ5RTZMa2xkS3lhN1dKMlhidks3bGRXXzY3RV9sdXFEa2Q4VTVyTE9NVHRxMVZ3MzRhaHRhVUF5SXZ6X1ctc29iTS1vRNIBcEFVX3lxTE0wSWlzaVVuc2x3cURmdWNIOXI3Z09XRzJYR0c5NHpOVV9FQnVrVHVidzlrM21fVFZ1UTRyRWFBaXVtUmVGYWIzRGZGNndLM3o0ZTNudFpWeHhiV1ZsenF3VHpXTmVMVHV3WnFhVXZKZFg?oc=5",
+   "tag": "금융·지주"
+  },
+  {
    "t": "하이퍼엑셀 이진원 CTO, AI 반도체 산업 발전 유공 부총리 표창",
    "d": "12/17 08:39",
    "s": "Chosunbiz",
@@ -268,20 +275,6 @@ window.NEWS = {
    "tag": "인터넷·소프트웨어"
   },
   {
-   "t": "양극재부터 분리막까지… 2차전지 소재·부품주 펄펄 끓어 오를까",
-   "d": "12/16 15:04",
-   "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CZ2FrYnVpelVlQUxuQVF5SDJRd1RYM2tVTzVxbnRXUm4yVDlMS1V4b1RCUk40V01hamxvUW1lZ1pWamh1Tzc4aFh5R2Z4ejBuNFNhS2J1c3pESXl5MWVobWZfMUhMMmIyVm42VTYtYzdYdmfSAXdBVV95cUxPRzRDMjZEY2xFMGNlYlNBamVPTTJpYWpfbzNqUXpKWThDUGpyNHV5dUZ1Si00OWpzT1FLbERfazRXbElWNzdTLTE0QzdYdVJsQ3BkZURPVEt4VDJvbktfVEFZaEJFbTNzWWg4QjZPZ0oxR1pWZUoyQQ?oc=5",
-   "tag": "2차전지·ESS"
-  },
-  {
-   "t": "금융지주 자본확충 80% 계열 증권사로… 돈버는 회사 키운다",
-   "d": "12/16 14:17",
-   "s": "IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nSWpoNlNlV3cwV1d0eFQ1b1F1a2trc3NDeHZjNXA0bFhjVnBxT3dnS0NVYlJqem9yUFk3OWZMcXJGcmdrNE9FZjdEeW5uVXZEN1Y2ZWthSEZJMjJfRjhSemJRSHVfSVlQNTBiZVRSU0LSAXRBVV95cUxNemlfaGlTcTBKTmRmamNGS2pxcVc4YWViUHQ3WWpwLVZ5c3NCX3NmSXJ4U0tDZVREOTdmd0drXzBRTjRmUV9pQ3FST0kyaC1Yd1JLclV1Z3dtOXBhQU5QdkRkYl9nVnRsSEVNazZYZmI2OW04Qw?oc=5",
-   "tag": "금융·지주"
-  },
-  {
    "t": "석유화학 위기 돌파구 찾는 여수시… 미래 신산업 위한 국비 948억 확보",
    "d": "12/16 11:27",
    "s": "매일일보",
@@ -315,6 +308,13 @@ window.NEWS = {
    "s": "남도방송",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwS2dJdWJyOVJSUXdEcEVNWi1oMXpSU2FnS3RuOUtuTWg5ZkhPbHJHeHB4RHl5YUx1aFpFQzF2ZE1zbkxjc3lIWTRDaG95cHYxaG1MYS1RZ2J5YjZHdThPb200YVoxTHBxV0hrcg?oc=5",
    "tag": "화학·소재"
+  },
+  {
+   "t": "[전기차 관련주 동향] 12월 2주, ESS와 LFP 확장에 배터리주 강세",
+   "d": "12/14 16:18",
+   "s": "센머니",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51NjVpSDNzUXhESmRDcGJqTFFIQ0ZkeDZyN1d4RkYwWURLbWJZVS1IcERSdTFuWmxUMDdRcEVyZFVWY0lrQU5SUFpYenlzZ1pNWDZ5VjZTUlFyaWRqQXdKQ2VlV2hFZ2VyOVpDTA?oc=5",
+   "tag": "2차전지·ESS"
   }
  ],
  "flash": [],
