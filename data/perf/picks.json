@@ -23,8 +23,14 @@
    "amt_eok": 719,
    "vol_man": 5264,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-17",
+    "open": -1.44,
+    "high": 7.26,
+    "low": -5.75,
+    "close": -3.49
+   }
   },
   {
    "date": "2026-12-15",
