@@ -70,9 +70,9 @@ window.MARKET = {
   },
   {
    "name": "WTI",
-   "val": "80.52",
-   "chg": 2.18,
-   "pct": 2.78,
+   "val": "80.40",
+   "chg": 2.06,
+   "pct": 2.63,
    "sym": "CL=F",
    "date": "12/17 종가",
    "stale": false,
@@ -293,9 +293,9 @@ window.MARKET = {
    },
    {
     "name": "WTI",
-    "val": "80.52",
-    "chg": 2.18,
-    "pct": 2.78,
+    "val": "80.40",
+    "chg": 2.06,
+    "pct": 2.63,
     "sym": "CL=F",
     "date": "12/17 종가",
     "stale": false,
@@ -303,9 +303,9 @@ window.MARKET = {
    },
    {
     "name": "금",
-    "val": "3,713.40",
-    "chg": 74.6,
-    "pct": 2.05,
+    "val": "3,711.60",
+    "chg": 72.8,
+    "pct": 2.0,
     "sym": "GC=F",
     "date": "12/17 종가",
     "stale": false,
@@ -323,9 +323,9 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "45,332.76",
-    "chg": 1344.22,
-    "pct": 3.06,
+    "val": "45,173.86",
+    "chg": 1185.32,
+    "pct": 2.69,
     "sym": "BTC-USD",
     "date": "12/17 종가",
     "stale": false,
@@ -685,17 +685,8 @@ window.MARKET = {
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,456.35",
-     "pct": 7.18,
-     "date": "12/17",
-     "stale": false,
-     "bar_date": "2026-12-17"
-    },
-    {
-     "name": "솔라나",
-     "sym": "SOL-USD",
-     "price": "56.70",
-     "pct": 4.7,
+     "price": "1,451.27",
+     "pct": 6.8,
      "date": "12/17",
      "stale": false,
      "bar_date": "2026-12-17"
@@ -705,6 +696,15 @@ window.MARKET = {
      "sym": "RIOT",
      "price": "17.52",
      "pct": 4.66,
+     "date": "12/17",
+     "stale": false,
+     "bar_date": "2026-12-17"
+    },
+    {
+     "name": "솔라나",
+     "sym": "SOL-USD",
+     "price": "56.53",
+     "pct": 4.39,
      "date": "12/17",
      "stale": false,
      "bar_date": "2026-12-17"
