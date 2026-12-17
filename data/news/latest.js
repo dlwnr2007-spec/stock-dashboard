@@ -3,6 +3,20 @@ window.NEWS = {
  "label": "12/17 장전뉴스",
  "kr": [
   {
+   "t": "미래에셋증권 수익률 상위 1%, 삼성전자 순매수·SK하이닉스 순매도 1위",
+   "d": "12/17 12:02",
+   "s": "Traders Union",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0YwNnpPTThDZ0k1cFFGN0RKeDNKT1JjRXA1dzd2REI3bHFQNjZXUkd3bVpKX3MxSHlrZkxnWnhzM0lEV3lCbURiRk15cnhGbVVkaGc1Q0Z2MG1zclExU2xZbVp2M3Naa09NcVp4ZGhRTi1nLXpyS3lRM0Mtc3ZLTlZfNlRTUnVqSWthb3EzODJ1d1U?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "초고수들, 반도체 두고 엇갈린 선택…삼성전자 이틀 연속 사고, SK하이닉스 팔아",
+   "d": "12/17 11:07",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRUtoUlRPMzZwTWpkeDBtVzNQU1hFOTF1UGpxRkxnT0c3ekhqTmkwUHdfRDMwODZLaUNpTnQwRGhWdUkybGk2YXRDYmg2TUkya3lTQlkteUdNdw?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "삼성전자·SK하이닉스 2조5000억 팔고 반도체 ETF 담은 외국인…왜?",
    "d": "12/17 10:25",
    "s": "용인신문",
@@ -43,20 +57,6 @@ window.NEWS = {
    "s": "뉴시스",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fZjQxNi1lRDZOOVdCUnJZNFkwTlkwb1dsSmRKU1p0RTdNRmtzeW92Q0YteEVYTFJWOXBlQzZ4Ykt3ZGFHbzNxUmM3cTkxemIta1JKNjF3cmVxNzJwd3UtatIBeEFVX3lxTE96T1EtYXlsYkF0MmdIdDV1ZUpFSFdJMDVkODhnU3ExMGtydmVzSVRCeHNWdEVVZDUtZ2VWWm5abEtNSmZNaFotclpuVThnSHgwWFFuQzZ4YzhnMWh4VVk3M3YtNmNJZmxKVjdCeDhJU2JVUExoQW94aA?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "코스피 5100선 회복, 반도체주 강세에 1.5% 상승…외국인 10일째 매도",
-   "d": "12/17 09:33",
-   "s": "스페셜타임스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TeDJhOVpXOFI3R0M2UkNqZll0TGsxdHlRdmw4QkFFX2lhaExheTBPRmpMd0RBcXpmY3ZFU2JSd3haUTI1eXpQMmhLUW1ZaldMSkw0T1BLSi00bHliRTFYTEN5OU52QXNmRGV4Ry10UXlSUTQ?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "삼성전자·SK하이닉스 장 초반 동반 강세…美 반도체주 훈풍",
-   "d": "12/17 09:25",
-   "s": "산경투데이",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPU0JkMG90bXVmSllIT3I3TmRPRTRNbDE4clFYc1IxVWQ3cTZ6R1UzcFQ3cU11V2lGVWxweW1LcXAyQnZpVC01WkRGWS1kbEhpM3hyR1VxUTBGdGxOTUFWMHV5UVA5SUoxaGNUQzVXb3LSAXRBVV95cUxOR2lGLUQ5SkctN3NxRnpIWEMtSW41elNLbmNHN085bG02cVVYbzZsS3gwbXl6NG5RVUhKdkdlZ2dEazFfNVpWY2hpaFRZMF9USkRFaVRfSG1GOVYyUXFuOUQtOEdLY2hReTMzZjB0clJnZTFSbw?oc=5",
-   "tag": "반도체"
   }
  ],
  "gl": [
@@ -71,7 +71,7 @@ window.NEWS = {
    "t": "반도체주 강세 뉴욕 증시 상승 마감...한국 증시는?",
    "d": "12/17 09:03",
    "s": "YTN",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1udW9FUV9XSXVPNXR2LTdtcW84Y3RTRlVjTjk1VzVDQ21JNXZNazdiR0VTNEJoOUhMMm5VQnlDUHctYl8xMnVlQm1xY0FtTkxVLTB1TmJMNHp5bjYya0E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZTFFiYXhQLVZVbWs0ckF6R2ZYTmlINGQybThEaVREQl9ZVE9fdjdxN2haTWhsNDl3Q1dWTzhlX0xCeWp3VDJqbHgzeHFRMmNBNG5ZbmVKQm15THB5UUM0T3J6WnZlbWtqYWRyWUhsNEN6cHhhUmc?oc=5",
    "tag": "미국 증시"
   },
   {
@@ -177,18 +177,39 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "美 바이오시밀러 시장 진입 문턱 낮춘다, 추가 임상 요구 제한",
+   "d": "12/17 12:05",
+   "s": "의약뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XX3ZqcnJHdlJyLU03NWt1Q0Jja3FaNFp4WlVyNDFQblcteXFtcUV0NXZvUzNER0l5a2IwTkFUb1F3S0FMaHM0c2hCYVJTMHFneWpRNHA4YUE1TUVtbDlwRzRNckJCMzA?oc=5",
+   "tag": "바이오·헬스"
+  },
+  {
+   "t": "한국로봇융합연구원 본원 신축 이전…로봇산업 거점 조성",
+   "d": "12/17 11:31",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40VDhsUF9UR01SMXdjaFp5NmZWZ2sxZzhabHRlamUxcmt4MDBqZ0JWMlR6dDFma3Z5TlZuVDJLRUhOMTV3dUx1YXZId0RfM1lFOFNRdi03RnNPZ0XSAWBBVV95cUxOT0tCSEg5ZjdKYnMzeDlkNThnVTFuWkh6VFVHbkhnZGd6eUdIMzlKZEFIanpKT3ktOFlOb2RpZ1p1dWlLSDFWdkQtV0I4WEVSQmhYUTdUUkxzZW4tRHN1Qlc?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
+   "t": "롯데이노베이트, 산업 특화 AI 번역 플랫폼 선보여",
+   "d": "12/17 11:02",
+   "s": "데이터넷",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XYzRtX2p0RW95Y2RJalBoS0U5RS0ySExYM3pNcWpuVmZmQkFsU3ZFRmR5ZDJPZjc3aU1yTkZTQ0hlamV0dWVSNmdheV8ycG1ybXpNZkU3eHdwbjN1bXBfd1ozal9nTjl6cUFpMA?oc=5",
+   "tag": "인터넷·소프트웨어"
+  },
+  {
+   "t": "中 전기차 가격전쟁에 경쟁사도 손잡았다",
+   "d": "12/17 11:00",
+   "s": "서울파이낸스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kbEMtZHA0LUw2VG9sRmdUX0dnZTJGanVIN0hfUm9Sc3FkYVhQekFYQlpRbWQ0MDlhZDhWMXk2SU16R0lrZjJXYjR1VmVMam13My1HSzBLT09aLTJIN1VNR3lyazN4TTZ1N0E?oc=5",
+   "tag": "자동차"
+  },
+  {
    "t": "경기북부·반도체산업 교통망 확충…23개 도로 8조 8천억 원 규모 국가계획 반영",
    "d": "12/17 10:38",
    "s": "경기도뉴스포털",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0swQjFzeEtXMmtlYlBGd1Y5VzFTcExLTTh3ZFk3Zll6dWVEMENzdUNGQmxCX08tcUpPY3ZmSU5lZldzUzI2cklPX0pKMnZhM0RpZUNqNFRkSVhPMy1ib04ySndfaS0xalpPeDhYbHQxMFVoUlJKQVp3Q3VGd2s3ZUtUOU0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1NMcUxiR3B2UjhMcXpqQ0xXRUJPVGNGbWYzNnNxRVNDWjdGVnJHQVNtTC1OQ19lc29Kd1hpWUVDZzNRUTBaYWNhS2Q2UTRlZzU1S3BEZUZYT21uTFJ1NmpDcmoyOV9kM2RuaXVoUUV6bEFmdUtNTjJQWWdPdVBEdUVUZ2Q?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "코오롱베니트, SAS AI 분석 플랫폼 앞세워 파트너와 상생 박차",
-   "d": "12/17 10:32",
-   "s": "데이터넷",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWRFB1WUxZTFJoS0xkWDRlbGowcEFaOUt1eWVXSm5VRjczaWs0clZnRVZjcWxZb0lOWi1mLVNBSXJ3TndsTGNsTjJWaTBnVXZpSEdNdTloQ1Y5UjBQOVVrcWNDZzBrRl8xb19xWg?oc=5",
-   "tag": "인터넷·소프트웨어"
   },
   {
    "t": "[마켓 인사이트] 다시 뜨는 2차전지…2027년 구조적 턴어라운드 가능할까",
@@ -198,25 +219,11 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   },
   {
-   "t": "와이바이오로직스, 글로벌 임상개발 전문가 정헌세 전무 영입",
-   "d": "12/17 09:24",
-   "s": "이머니뉴스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdXRkM2hyOTdWVjhMc25fakp4WllwVmVESHA3UzEzRFV1UGRlUUFzNXhjU0I0MTBJMEY3WGJja095T3hrZk50M2ZSZTZQdXNJME94Y3Fwc2JObmlKcS1xRXpVOUhEUnloWmF5ajJIMl8?oc=5",
-   "tag": "바이오·헬스"
-  },
-  {
-   "t": "[기획] 은행장 품은 신한투자證…수익 다변화 시험대",
-   "d": "12/17 08:57",
-   "s": "한국금융경제신문",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qQ1hRUVJ0OWxfQkQ1MHVEWGp2RGhUdlBpSFBlc1dBWUQ5RTZMa2xkS3lhN1dKMlhidks3bGRXXzY3RV9sdXFEa2Q4VTVyTE9NVHRxMVZ3MzRhaHRhVUF5SXZ6X1ctc29iTS1vRNIBcEFVX3lxTE0wSWlzaVVuc2x3cURmdWNIOXI3Z09XRzJYR0c5NHpOVV9FQnVrVHVidzlrM21fVFZ1UTRyRWFBaXVtUmVGYWIzRGZGNndLM3o0ZTNudFpWeHhiV1ZsenF3VHpXTmVMVHV3WnFhVXZKZFg?oc=5",
-   "tag": "금융·지주"
-  },
-  {
-   "t": "경북 로봇산업 거점 포항, 한국로봇융합연구원 본원 이전·신축",
-   "d": "12/17 08:51",
-   "s": "파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VZUxjR0R3N1B2VTJHdUVPWjZyUVhvVFNqQ05qZTByQlhlZUxUYzN2Mm0teTNnenFVS0p5bjZLRktoNHhGOF9UMWRYR2w3YWtyaE1WYXNMT3NOUQ?oc=5",
-   "tag": "로봇·자동화"
+   "t": "자동차 수출액 2.8% 감소에도 친환경차 선전…전기차 내수 59% 늘어",
+   "d": "12/17 09:16",
+   "s": "스트레이트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03OTJEb1FncDAtb05zcC1EdU1adzZsR3pHczJBaHdXbUVScEJVMTQ4RVFCYlNteVJuNDRkNXNtamkwTVhlbEZjVk5odV9jNFdZY3lRbVRTaXRScktfY0VSMm55SUJtU29CS2g4OWxCNWcxU0XSAXdBVV95cUxPbDN5YjZnYWQtMlQzeXQ4aU1PbmdJVTN2ckhLd0xFOUp0c3VvanRSODhiYzYtWkJ1bW5HUVdIeGVhZmROdDRPbFZhWFktQmxLRjI0TTgxWEdoOHZaTzU2U2hWVUlOQ1drTTF1eENuN21ETFM0djlqbw?oc=5",
+   "tag": "자동차"
   },
   {
    "t": "하이퍼엑셀 이진원 CTO, AI 반도체 산업 발전 유공 부총리 표창",
@@ -268,18 +275,18 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   },
   {
+   "t": "금융지주 자본확충 80% 계열 증권사로… 돈버는 회사 키운다",
+   "d": "12/16 14:17",
+   "s": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nSWpoNlNlV3cwV1d0eFQ1b1F1a2trc3NDeHZjNXA0bFhjVnBxT3dnS0NVYlJqem9yUFk3OWZMcXJGcmdrNE9FZjdEeW5uVXZEN1Y2ZWthSEZJMjJfRjhSemJRSHVfSVlQNTBiZVRSU0LSAXRBVV95cUxNemlfaGlTcTBKTmRmamNGS2pxcVc4YWViUHQ3WWpwLVZ5c3NCX3NmSXJ4U0tDZVREOTdmd0drXzBRTjRmUV9pQ3FST0kyaC1Yd1JLclV1Z3dtOXBhQU5QdkRkYl9nVnRsSEVNazZYZmI2OW04Qw?oc=5",
+   "tag": "금융·지주"
+  },
+  {
    "t": "석유화학 위기 돌파구 찾는 여수시… 미래 신산업 위한 국비 948억 확보",
    "d": "12/16 11:27",
    "s": "매일일보",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIdlV0Tlg3b3RzbUN1cENlWVMyWndBT19aT2NVanNkZ2EtRU0yRHppU2x6OVBBamFvNTNKUlpLQ0daV3pZam00Nll6WjA5UjU2aVdvRzdxd3JoM0lhRGtXb2xSZFg?oc=5",
    "tag": "화학·소재"
-  },
-  {
-   "t": "\"내년 차 사업재편·자율주행 상용화·피지컬AI 확대 주목해야\"",
-   "d": "12/16 11:00",
-   "s": "연합뉴스 한민족센터",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVdXFUcGdsMmhJYUxadkJqb1ZnZEExUjhFSmJ5YzFtaEY4aXJBU3lldGNWRzhjYlI4M0JEeDNFYnQ1NDEtSExMTDNUYzRTVVFmSTBTTFVlTTM1RS1jblZGRzBVdnktMFRUR2xxMVozYVFjZk50?oc=5",
-   "tag": "자동차"
   },
   {
    "t": "로봇산업진흥원-탄소산업진흥원, 로봇·탄소소재 융합 협약",
@@ -308,13 +315,6 @@ window.NEWS = {
    "s": "남도방송",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwS2dJdWJyOVJSUXdEcEVNWi1oMXpSU2FnS3RuOUtuTWg5ZkhPbHJHeHB4RHl5YUx1aFpFQzF2ZE1zbkxjc3lIWTRDaG95cHYxaG1MYS1RZ2J5YjZHdThPb200YVoxTHBxV0hrcg?oc=5",
    "tag": "화학·소재"
-  },
-  {
-   "t": "포스코이앤씨, 고양 풍동 '임대·분양' 투트랙…초기 자금 부담 덜까",
-   "d": "12/14 18:00",
-   "s": "블로터",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03V0t5cUpJMDBZVW5LSlViWlRKYjUwWGdaUXhXdUNXOEpMYnNHcmFWVzVhT2dUMTlOaG1WaVRJYlU0dHdHX3ZDTFZ0TWJmTUs5cUhfd3lPS3hKMGRXTk9udy1YeTM5N2t30gFsQVVfeXFMT3hFdUpCNGZSeUlybXB3XzloS0hHQkN1cUZlT1pJSzF6QVREandPZWZ3NHRHTVpJUjh3a0N2Q3dJdW9xMzI4TXg3enNNeXJqb216OF9ER25Kb2hrZG9BR19KT3MwNHdwdVgtZU1k?oc=5",
-   "tag": "건설·부동산"
   }
  ],
  "flash": [],
