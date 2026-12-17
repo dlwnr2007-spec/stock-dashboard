@@ -1,5 +1,5 @@
 window.MACRO = {
- "updated": "2026-12-17 08:54 KST",
+ "updated": "2026-12-18 08:19 KST",
  "net": [
   {
    "date": "2026-12-02",
@@ -14,11 +14,18 @@ window.MACRO = {
    "walcl": 6696.8,
    "tga": 823.0,
    "rrp": 329.9
+  },
+  {
+   "date": "2026-12-16",
+   "net": 5439.7,
+   "walcl": 6703.6,
+   "tga": 924.4,
+   "rrp": 339.5
   }
  ],
- "net_latest": 5543.9,
- "net_chg4w": 131.3,
- "net_trend": "증가 (2주 누적 중)",
+ "net_latest": 5439.7,
+ "net_chg4w": 27.1,
+ "net_trend": "증가 (3주 누적 중)",
  "real10": {
   "date": null,
   "val": null,
