@@ -3,6 +3,13 @@ window.NEWS = {
  "label": "12/18 장전뉴스",
  "kr": [
   {
+   "t": "내년 정책금융 260조5000억원…5대 중점분야 160조·지방 43%",
+   "d": "12/18 11:41",
+   "s": "알파경제",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vdHBIUWJRRk5jR3pvbDNva2F3TmxJWUY4al9EdTNaaXY3VFBlRE11YUdNb1l0Q0xrUjRqVFdZWmJ5TFJhYmFFNm8zeVg5V04weXhRTzNIckg1dXlTOGRnUVRSenJDWFoyakNzMnZB?oc=5",
+   "tag": "정책"
+  },
+  {
    "t": "정책금융 내년 260.5조…증액분 70%는 벤처·경영애로 해소 지원",
    "d": "12/18 11:27",
    "s": "뉴스투데이",
@@ -50,13 +57,6 @@ window.NEWS = {
    "s": "지데일리",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qWkdJWXBrX0tPSnphTTN6cUV0VVNCT1BqcjBNS0dvNEd1Z1VZTzFfR3F2b0VJWDlKSTh6MmxNSDNRcUpmd1VlRXNpOHZTRVdtTEpSck94VGZYM1B0ejRoeFBjRTdEVHJKeDRpVg?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "내년 정책금융 260.5조 공급⋯5대 전략 분야 160조원 집중",
-   "d": "12/18 11:06",
-   "s": "금융소비자뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MZU5oeHFMM2dXWVBzSC1TUWN0dEU2d29nSFFWdkNGdGNLdldiTDJGMldmZE00N3pxMHNzTi1ISmZGV3dtVnVPVllaUFk2NTBDeXhLRElsLW5YQ3MyYzFqZVF3eERQV0UwdEE?oc=5",
-   "tag": "정책"
   }
  ],
  "gl": [
@@ -147,6 +147,13 @@ window.NEWS = {
    "tag": "금리·환율"
   },
   {
+   "t": "[한주간 주요 경제·암호화폐 일정] 美 FOMC 회의록…-증권플러스",
+   "d": "12/17 16:27",
+   "s": "증권플러스",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yZFBXLUd3TmZxYlpUMXZyUFpHMFlHcldlWXV4WnF0YmJvTTlWOVhtLTVzMDd0bnREbXd6dXg5Qk5qSFRuZ1Frem1RdW5vOUZ3QlBiY0gtOA?oc=5",
+   "tag": "일정"
+  },
+  {
    "t": "원·달러 환율 1,350.0원 마감, 이틀새 27.7원 올라 한 달여 만에 최고…강달러·외국인 순매도 겹쳤다",
    "d": "12/17 09:00",
    "s": "ISSUE ON (이슈온)",
@@ -166,16 +173,16 @@ window.NEWS = {
    "s": "시사저널e",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHWlA1V0E1RE5NTUZNWlhwLUg5MWxtNldkQWpXb3UyYVg4Ym9sWEZLSWNWWW84czlwcFJWRXhtUHlVTFN3M2hIVUFWNkRrYURtOUJmNlNoWVdwQ01lS05lWGRWNkp2THMyXzJnMEprM0g2dw?oc=5",
    "tag": "금리·환율"
-  },
-  {
-   "t": "美 이어 유럽·영국·일본 '금리 인상 슈퍼위크'… 한은만 다른 길?",
-   "d": "12/16 15:01",
-   "s": "한국일보",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vRXU0RlZNVG93aUwzazItaWE2a0hHUkhKbWhadW5GWm5qQ291XzZSeGlNSmtRS3ZzcHo1MDBYRjU2ZE9OT3c4bVBXa1g2VDR0M1V2UWw5SDQxTUVTRFZBaGVheHk2NUZ4OC1uMEVB0gFzQVVfeXFMTmVSdFRPbkN3ZjNzZUFCUldFaTNORXF0T05SU1lTSERXNzkwcG5LMVNvM3RXTkhVQVNTTUpBR0JiTlZRLTcxVXNZMjZFdXhqSnpOUjdHNE1vUl9WN0c5NFQ4LVRubXJPNmdjcG56WklKREI1SQ?oc=5",
-   "tag": "금리·환율"
   }
  ],
  "ind": [
+  {
+   "t": "대우건설, 부산 괴정역 푸르지오 더 센트럴 분양… 29일 1순위 접수",
+   "d": "12/18 11:36",
+   "s": "S저널",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ba1lKZDh0S2Zacmg1QzFLOXU5WUhpOG5WY1l2a21hc2o3MHFBRjhSZGtzRHFrNER5bTFBcHFRZVh3ekR5SWNZd1hNYjJvZE03Y01pQ3VOcVpscjZsR3g0Z2NCUkFlMENCcFJ0cXVB?oc=5",
+   "tag": "건설·부동산"
+  },
   {
    "t": "KTL, 한국AI·로봇산업협회와 로봇 제품 인증체계 고도화 협력",
    "d": "12/18 11:25",
@@ -198,10 +205,17 @@ window.NEWS = {
    "tag": "금융·지주"
   },
   {
-   "t": "한·페루, 조선업 상생모델 구축…방산 연계 중남미 거점 구축",
-   "d": "12/18 09:53",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zakp0UXNiaTB5NE0wVTFNUlpSaDdjNUFpNDJRWFJvUnhPYlRlN2ItT2Y0ZjREMlktb2loZzVHeUtfTUVwd2EyZ3ZKTUxjZ2E5RVVuSGg3NGQ4cWZ2M1FDM9IBYEFVX3lxTE5zakp0UXNiaTB5NE0wVTFNUlpSaDdjNUFpNDJRWFJvUnhPYlRlN2ItT2Y0ZjREMlktb2loZzVHeUtfTUVwd2EyZ3ZKTUxjZ2E5RVVuSGg3NGQ4cWZ2M1FDMw?oc=5",
+   "t": "엄교섭 경기도의원, 반도체산업과 경기교육 발전 성과로 의정상 '2관왕'",
+   "d": "12/18 10:24",
+   "s": "비즈월드",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nS1dTWjF6WVRyLXNCcHNnVVFKSGdRWkNYY3oyUmhLdlBaXzU5SXlhSjlHSkVjYzlRRkdMcDlSbEpiZDVtU19JQVMxdUhlZ1IweF81YnQwaVRCb1Y5TWNMaHV2SXZLUUpVZWc?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "한-페루 경제협력 2.0 가동…조선·방산 중남미 진출 교두보 마련",
+   "d": "12/18 10:05",
+   "s": "전기신문",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nN1ZjYjBudXJaakV2LVJ1bjIzcXI0OUFUQmZaTWY0ZWd0QXFJMVdWS1hWZVlBTWJYellkVFZKNDlvWEY4SHVKaU9vc1cwaTIxajNtQjl6UmFjVTdJb3ZIRlZjTUxmYWF6SlNLWNIBcEFVX3lxTE9xMTJmZlVYUkt4bGVnRzM3UjdZUnRNMXp4c3hmVXVkd3c2QURvLXFGMk1qN09GVThKb3NpaUpmcExiOHN4M1BqQkdkbVh2ZzZzYjVWVURpZTdRWUNQWkhsM3p3TzNadGNEbnlBZ08wWk0?oc=5",
    "tag": "조선·방산"
   },
   {
@@ -233,25 +247,11 @@ window.NEWS = {
    "tag": "조선·방산"
   },
   {
-   "t": "힐스테이트 울산역리버포레, 견본주택 개관…분양 돌입",
-   "d": "12/18 00:00",
-   "s": "경상일보",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Nm15SU1XSGR3UHBPWlEzd1FzSmdZQi1rNVpiMldpc29KUk9QRTl2MHFOZVlzRGFUSHNEWFgtT1R1aHg3ZEhzWEFITGNBWS13cjMwa0FfS0FEZDhqYVBHcEFMdTh0U2pzWS1kRA?oc=5",
-   "tag": "건설·부동산"
-  },
-  {
    "t": "나무AX, ‘대한민국 AI·SW기업 경쟁력 대상’ 최우수상 수상",
    "d": "12/17 16:29",
    "s": "데이터넷",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rdFFPOExid29hdm5fcG9BYXJfTmNYWWdMVjVUZ0lGZ0RFYTRqamZQWklqVjdXa3ZzUzg1LVNkWnhBTllrY1dITEFLQTBDd2pHUUpXQW95V1hsY2lYQ05ZVXpPRHlQY0pIU1M5OA?oc=5",
    "tag": "인터넷·소프트웨어"
-  },
-  {
-   "t": "경기도, ‘반도체 인재포럼·공유대학 성과공유회’…올해 전문인력 300명 양성",
-   "d": "12/17 16:18",
-   "s": "경기도뉴스포털",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN25DRU1EYmRCTUZ0bGYtRkhIZ01HeFVaT1NSd3pqYVFkazFOcDRxdC1XZnRKRUUyM1RVRFRndmxnQ0pLXzRCbUhzU3VXYmVMMVJaWUZwOG1GNTNNZTA0NUlFTTNHZ1RFSUNpZUFDUWNMY21icDN1RHp5Q0drX0w1NDNZeXg?oc=5",
-   "tag": "반도체"
   },
   {
    "t": "[분석] 친환경차, 자동차산업 성장축으로 부상…수출·내수 동반 확대",
