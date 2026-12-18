@@ -1,8 +1,8 @@
 window.PERF = {
- "updated": "2026-12-18 08:18 KST",
+ "updated": "2026-12-18 17:53 KST",
  "summary": {
   "n": 16,
-  "pending": 1,
+  "pending": 2,
   "win_rate": 31.2,
   "avg_open": 1.01,
   "avg_high": 7.75,
@@ -21,6 +21,19 @@ window.PERF = {
   }
  },
  "picks": [
+  {
+   "date": "2026-12-18",
+   "code": "032190",
+   "name": "다우데이타",
+   "sym": "032190.KQ",
+   "close": 24750,
+   "pct": 29.85,
+   "amt_eok": 731,
+   "vol_man": 304,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
   {
    "date": "2026-12-16",
    "code": "345290",
