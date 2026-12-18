@@ -99,7 +99,7 @@ window.NEWS = {
    "t": "뉴욕증시, 기술주 반등에 급등 마감…나스닥 4.1% 올라",
    "d": "12/18 07:45",
    "s": "조세일보",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zRnJ6cDFNZHdIWl83bU1aS1RNTlMxRklRbVBzZ01kM3dNWFdEZWhTZVU2X2pEeFZYOElhSG1WWXZYVGFFcFFlLWMxT19Ca2dwbFZnU2haUFQtQmNxYjJz?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yeHRHNGVSNjFVVk5NbW5xVnpFOTZPRzFfeUlvdURFLUozWGJtRFpJaURieFZLXzU2R2UzMVZZbTRWTHB0alZGeWNjcGQ1TVlWby1nYTlKNG5jblJTVnBRS1ZFNnptZWxiOE5lcnZacw?oc=5",
    "tag": "미국 증시"
   },
   {
@@ -176,6 +176,27 @@ window.NEWS = {
   }
  ],
  "ind": [
+  {
+   "t": "한국AI·로봇산업협회, KTL과 로봇 제품 인증체계 고도화 협력",
+   "d": "12/18 13:08",
+   "s": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Qc1JrY0JrQkFKdEZBOFRyQTN3cGhxZjc0SF9LY1o1ckpXb2ZQMFQ1aHpyQllpR3ZjS1VIaHJFUm0xNEg5cVlyYi1QRDFFUQ?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
+   "t": "석유화학 줄이는 여수산단, 반도체에서 새로운 생존길 찾나",
+   "d": "12/18 13:00",
+   "s": "뉴스후플러스",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUSHk0M043VVIwdlhuT1VwZmdEcVh3WDJndFdRcWF1MEJ5OGRYeGdzWmRfY3FjbmNEV3QyUnVrUkc5YTJ0Y1dUNHVUQnItdTJLV1FSTnc3YUxFbEV2ckNadTh5RWlsWFNKT09KV3lR?oc=5",
+   "tag": "화학·소재"
+  },
+  {
+   "t": "3년 침체 2차전지⋯“전고체 아닌 LFP가 핵심” [찐코노미]",
+   "d": "12/18 12:58",
+   "s": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jQlFsc3J1cTI5ZVIwaWFYbmZSZ3RkT0QtRWVoT3B3cVkzOHl0Tk1sdmlVWGNzOEZvSUpxUTVkaWpOU3pCbHZxcmtJOTJNVnJHS0U3Rg?oc=5",
+   "tag": "2차전지·ESS"
+  },
   {
    "t": "대우건설, 부산 괴정역 푸르지오 더 센트럴 분양… 29일 1순위 접수",
    "d": "12/18 11:36",
@@ -268,13 +289,6 @@ window.NEWS = {
    "tag": "소비재·유통"
   },
   {
-   "t": "한국로봇융합연구원 본원 신축 이전…로봇산업 거점 조성",
-   "d": "12/17 11:31",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40VDhsUF9UR01SMXdjaFp5NmZWZ2sxZzhabHRlamUxcmt4MDBqZ0JWMlR6dDFma3Z5TlZuVDJLRUhOMTV3dUx1YXZId0RfM1lFOFNRdi03RnNPZ0XSAWBBVV95cUxOT0tCSEg5ZjdKYnMzeDlkNThnVTFuWkh6VFVHbkhnZGd6eUdIMzlKZEFIanpKT3ktOFlOb2RpZ1p1dWlLSDFWdkQtV0I4WEVSQmhYUTdUUkxzZW4tRHN1Qlc?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
    "t": "[마켓 인사이트] 다시 뜨는 2차전지…2027년 구조적 턴어라운드 가능할까",
    "d": "12/17 10:00",
    "s": "리더스팩트",
@@ -301,20 +315,6 @@ window.NEWS = {
    "s": "뉴스퀘스트",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qalZiVHlYNTdwajRKejdBMnMwQXJxX3gzUU1DTmhsMktoWnBvWWlVbTF2UmdwQWFrLVJmVU1rTVE5ZzhTbjdTdThRS3FuWVFEMTdETEJOaWN2Rm9fNHpfeU1lQ1hKMzBSdHNQN3NJQQ?oc=5",
    "tag": "인터넷·소프트웨어"
-  },
-  {
-   "t": "석유화학 위기 돌파 나선 여수시... 첨단소재·친환경 신산업 국비 948억 확보",
-   "d": "12/15 13:59",
-   "s": "남도방송",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwS2dJdWJyOVJSUXdEcEVNWi1oMXpSU2FnS3RuOUtuTWg5ZkhPbHJHeHB4RHl5YUx1aFpFQzF2ZE1zbkxjc3lIWTRDaG95cHYxaG1MYS1RZ2J5YjZHdThPb200YVoxTHBxV0hrcg?oc=5",
-   "tag": "화학·소재"
-  },
-  {
-   "t": "[전기차 관련주 동향] 12월 2주, ESS와 LFP 확장에 배터리주 강세",
-   "d": "12/14 16:18",
-   "s": "센머니",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51NjVpSDNzUXhESmRDcGJqTFFIQ0ZkeDZyN1d4RkYwWURLbWJZVS1IcERSdTFuWmxUMDdRcEVyZFVWY0lrQU5SUFpYenlzZ1pNWDZ5VjZTUlFyaWRqQXdKQ2VlV2hFZ2VyOVpDTA?oc=5",
-   "tag": "2차전지·ESS"
   }
  ],
  "flash": [],
