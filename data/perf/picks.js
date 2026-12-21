@@ -1,14 +1,14 @@
 window.PERF = {
- "updated": "2026-12-18 17:53 KST",
+ "updated": "2026-12-21 18:01 KST",
  "summary": {
-  "n": 16,
+  "n": 17,
   "pending": 2,
-  "win_rate": 31.2,
-  "avg_open": 1.01,
-  "avg_high": 7.75,
-  "avg_low": -7.72,
-  "avg_close": -1.05,
-  "loss_share": 75.0,
+  "win_rate": 35.3,
+  "avg_open": 1.16,
+  "avg_high": 7.8,
+  "avg_low": -7.43,
+  "avg_close": -0.91,
+  "loss_share": 70.6,
   "best": {
    "name": "한국정보인증",
    "date": "2026-12-04",
@@ -22,6 +22,19 @@ window.PERF = {
  },
  "picks": [
   {
+   "date": "2026-12-21",
+   "code": "340450",
+   "name": "지씨지놈",
+   "sym": "340450.KQ",
+   "close": 15140,
+   "pct": 29.96,
+   "amt_eok": 843,
+   "vol_man": 596,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-18",
    "code": "032190",
    "name": "다우데이타",
@@ -31,8 +44,14 @@ window.PERF = {
    "amt_eok": 731,
    "vol_man": 304,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-21",
+    "open": 3.64,
+    "high": 8.48,
+    "low": -2.83,
+    "close": 1.41
+   }
   },
   {
    "date": "2026-12-16",

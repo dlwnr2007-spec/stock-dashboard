@@ -1,19 +1,19 @@
 window.MARKET = {
- "updated": "KR 2026-12-18 종가 · US 2026-12-18 종가",
+ "updated": "KR 2026-12-21 종가 · US 2026-12-18 종가",
  "kr_index": [
   {
    "name": "코스피",
-   "val": "5,150.48",
-   "chg": -3.18,
-   "pct": -0.06,
-   "date": "12/18 종가"
+   "val": "5,290.34",
+   "chg": 139.86,
+   "pct": 2.72,
+   "date": "12/21 종가"
   },
   {
    "name": "코스닥",
-   "val": "746.92",
-   "chg": 3.46,
-   "pct": 0.47,
-   "date": "12/18 종가"
+   "val": "759.19",
+   "chg": 12.27,
+   "pct": 1.64,
+   "date": "12/21 종가"
   }
  ],
  "gl_index": [
@@ -82,24 +82,31 @@ window.MARKET = {
  "flow": {
   "unit": "억원",
   "KOSPI": {
-   "bizdate": "20261218",
-   "personal": -2017,
-   "foreign": -2903,
-   "institution": 4220
+   "bizdate": "20261221",
+   "personal": -8639,
+   "foreign": -4794,
+   "institution": 13015
   },
   "KOSDAQ": {
-   "bizdate": "20261218",
-   "personal": -1480,
-   "foreign": 728,
-   "institution": 1051
+   "bizdate": "20261221",
+   "personal": 94,
+   "foreign": -1061,
+   "institution": 1292
   },
   "deposit": {
-   "date": "2026-12-16",
-   "deposit": 879928,
-   "deposit_chg": -17954,
-   "credit": 249674,
-   "credit_chg": 338,
+   "date": "2026-12-17",
+   "deposit": 873128,
+   "deposit_chg": -6800,
+   "credit": 252620,
+   "credit_chg": 2946,
    "history": [
+    {
+     "date": "2026-12-17",
+     "deposit": 873128,
+     "deposit_chg": -6800,
+     "credit": 252620,
+     "credit_chg": 2946
+    },
     {
      "date": "2026-12-16",
      "deposit": 879928,
@@ -162,539 +169,532 @@ window.MARKET = {
      "deposit_chg": 11082,
      "credit": 241953,
      "credit_chg": 335
-    },
-    {
-     "date": "2026-12-03",
-     "deposit": 904695,
-     "deposit_chg": -12457,
-     "credit": 241618,
-     "credit_chg": 595
     }
    ]
   },
   "acc": {
-   "available_days": 12,
+   "available_days": 13,
    "d5": {
     "days": 5,
-    "from": "2026-12-14",
-    "to": "2026-12-18",
+    "from": "2026-12-15",
+    "to": "2026-12-21",
     "sum": {
-     "personal": 15414,
-     "foreign": -44156,
-     "institution": 10944
+     "personal": 6869,
+     "foreign": -50011,
+     "institution": 25251
     }
    },
    "d20": {
-    "days": 12,
+    "days": 13,
     "from": "2026-12-03",
-    "to": "2026-12-18",
+    "to": "2026-12-21",
     "sum": {
-     "personal": 11348,
-     "foreign": -105506,
-     "institution": 11986
+     "personal": 2803,
+     "foreign": -111361,
+     "institution": 26293
     }
    }
   }
  },
- "hist_days": 13,
+ "hist_days": 14,
  "rank": {
   "value": [
    {
-    "n": "SK하이닉스",
-    "sector": "-",
-    "c": 1228000,
-    "pct": 0.33,
-    "vol": 302,
-    "amt": 37041,
-    "m": "[특징주] SK하이닉스, 20조 자사주 매입 종료 앞두고 4%대 하락",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9meUdFOGlhTFFfZUtIM3duclB1WG5nd1EteHVpUmo4eVN1VV9uY1N5dFR3NlZzREc1aEhTNWwyZE1fS2JDUEJkeVNJeVhqQi1xcDM3YnFxZ1ZJV29l?oc=5"
-   },
-   {
     "n": "삼성전자",
     "sector": "-",
-    "c": 178200,
-    "pct": -0.45,
-    "vol": 1725,
-    "amt": 30745,
-    "m": "[특징주] 삼성전자 '리벨리온 투자' 검토 소식에 관련주 급등(종합)",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sYlVPVFlub0NPRDZsdUh0VkxCRUgxdklBTkZPd0lXajN2Z1dDX1VGSWZJN1gyUEVLNjcxMEo4ck5MMWRGRUNrTWppcW9nZVNXakpVNGZ3ZUhUbzTSAWBBVV95cUxQTmJZb2xFTWxBZ0p0SkpGUWY2Y1MyVnFIUHRFTm1GWEhvR3VVUnFHZE9wa2trU0NFNTZ1eWlvWFdJQ1c1dTlGRlVFeXBKOVFGZW5pYUhiTjFfQy0xbkdQRGY?oc=5"
+    "c": 185600,
+    "pct": 4.21,
+    "vol": 1947,
+    "amt": 35530,
+    "m": "삼성전자, 내년 HBM 출하량 '1위' 전망에 4% 급등‥코스피 2%대 상승 마감",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3MVhCQnpZd05KZHRpcWM4SzZ0Y2prSEhzN1hKRmxFOC14VkVSMVpGV1pOQlNwd2FvRm4td3JoM0RwOEpzY2l3b0dfNjRkaXUySFVvM2V2X0pEYzJZeG5mTk9ZVlNoVTU4UzlYcGJuallRV1NKRUHSAXZBVV95cUxQZFFuTHVCdUd4bnVCeGhYUmd3b01nQkVpUUV5Y1VhWUdIRFlfWWhoTUxyZ1VVN1g4U2NjLXNiWVBsSDRwemdPUU9RcHl6WnNobHRCblY2Rm9CakpzbldwSktyRmFHWWdyRE04SWNVVEt1QUR1STJR?oc=5"
    },
    {
-    "n": "다비오",
+    "n": "SK하이닉스",
     "sector": "-",
-    "c": 27850,
-    "pct": 178.5,
-    "vol": 6784,
-    "amt": 16939,
-    "m": "[ET특징주] 다비오, 코스닥 입성 첫날 172% 급등",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mMGJpMnpITXlNTVlRam50WUVwTWU0bzVCbFpFbXBuMUxVYlFyZUNTVWRqYk5ITjRnNzhPdU51c2pXTkxieHZkQ2ZZM0gtZw?oc=5"
+    "c": 1247000,
+    "pct": 1.8,
+    "vol": 223,
+    "amt": 27526,
+    "m": "다시 돌아온 AI 우려…SK하이닉스 주가, 자사주 매입이 떠받칠까",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JdXdOQm5mSVRwTDR6b3pjZFZiQjVENTl0cXF1bjNBeVBrdXNXcmVzMjVaUFZORU9BQU1Yamh0RW54Mmk4M0NHaHYxRXBleVBPQVpRSW01NXh2WUE5ZXRzMFZGcERyVzRNMlI0a1lVU08?oc=5"
+   },
+   {
+    "n": "인터엑스",
+    "sector": "-",
+    "c": 12130,
+    "pct": 51.63,
+    "vol": 4898,
+    "amt": 9244,
+    "m": "'제조 AI' 인터엑스 코스닥 상장 첫날 주가 장중 공모가보다 165% 올라",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VRkpGdnd3a0N5LTJTV1lDRlVJbEhxMjN2SlJDNmFjSDhsR0MwNHJqNWtfWXBvbk43dm00XzZtNU8yOWw1MTFoS2M1bTQzWWR1b0tIZ081dE5GS3JpTzVlYWJBNXNicWluODNzMkdOOTJISGM?oc=5"
    },
    {
     "n": "삼성전자우",
     "sector": "-",
-    "c": 152200,
-    "pct": -0.2,
-    "vol": 439,
-    "amt": 6638,
-    "m": "삼성전자우로 몰린 주식 초고수…하이닉스는 이틀째 매도[주식 초고수는 지금]",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qUGs2XzZDdzdIc2tfdGRNd09SZzcyTTZQcC1IcWZ5SEJJMzAyR3BpNjg1M1JKb21IbGhrRWNpMmpod19kM0pXbWdvWW53WG5uc1HSAVNBVV95cUxQU2hlMFBQLXFUYk95SXhVUW1kWVVSZ1J4dGdjbUVleGt5UUJBWE9yS0NPZVlWTXg0Ni1kTU1wc281cUJEZmNEWkhmc2NFaWtZRTh6VQ?oc=5"
+    "c": 161800,
+    "pct": 6.1,
+    "vol": 483,
+    "amt": 7594,
+    "m": "연말 배당 기대감에 삼성전자우 강세… 배당수익률 따져보니",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzckNaZ2hCVzZpbDFKQkFfMjBvTWdqaFpILTVlcUxYWVdfMF9CRVl2Zl9BbVFvZ1FBZmlaSm5rdlVVZHVsZWxnbG5sbnVTVUtyQWdxWg?oc=5"
    },
    {
     "n": "엔키화이트햇",
     "sector": "-",
-    "c": 78500,
-    "pct": -1.63,
-    "vol": 813,
-    "amt": 6508,
-    "m": "해킹 공포 올라탄 엔키화이트햇…“단기 급등 과도, 실적 달성이 관건”",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEMEFGMW9UTlBBZ3drT0lBcHNZcVdOMVJ6YzVTTG45cHB4ZldVQTNMbF84V1U1TnJLLUZ6THZKU1hRdEs5WEN5LTROZlE0Ri1iVGVuX0U5ejJaNnREUF9OcU1KMA?oc=5"
+    "c": 82300,
+    "pct": 3.13,
+    "vol": 838,
+    "amt": 7429,
+    "m": "[특징주] 사이버보안 기업 엔키화이트햇, 상장 첫날 187% 급등",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWpoeDdjaUNNQlZkTUpDMFFJbzAtcFY4ZUJ3ZGZ0aks1YzZ4THNzWm55WlMwSUFvU291U0dvRkxlX3B6a3RiOTd4bmw0cjYxN18xelRjQVVXeC1nMGdUUHp1akt5cVNCS0NlT243T1pWVHhGMTlxWkp5RDdEdDh4VHZvS3VBMVhD0gGcAUFVX3lxTE5iZE9ydnJDZHdycFc4TjQ0djRwRk0wMkdYOGtYTFo3Q0NTMWhoNGZ2U1ByNmJNUmlRcjVoT3hQaW14Z29SV01QcExTcFN0am9vU2N2dE0yVHRGV0ZMTzhpcVM1RWl0UEJCRVVrXzVROXVjZmpqYTdQeVFFOEVKcWxrSVhKTGtXdFFfVHBsTC1YcWNXMHllR1NtaDV4Sw?oc=5"
+   },
+   {
+    "n": "현대차",
+    "sector": "-",
+    "c": 316500,
+    "pct": 16.15,
+    "vol": 224,
+    "amt": 6801,
+    "m": "돌아온 로봇 기대감…현대차그룹 나란히 강세",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ejhGYUhUWWV5Q3lBV1RJLUJEd2N0YTI2UUtRZ2xpLTBIQUFDdm9NNEk0U09KNzZzOUYtZ2U4bHVWRzZPQzhEU0xRc180TlpwM1dLVEJOUy1nYzlrSEpHVW1IRXZ1NWta0gFuQVVfeXFMTkFqWnF4LTVPVTN0Vk4ybmowdVdtVUxNZlFPQ1ZuUmJrcXJmUW8tZjRjQ2JnMzVJNGNUV1lxWFJqQWFwUXNnRmFPRktaZmd0OW9mV0ZoeGlYcUJRVGpDdjN0X282UHlaUVJHR1ZqaEE?oc=5"
    },
    {
     "n": "안랩",
     "sector": "-",
-    "c": 322000,
-    "pct": 4.55,
-    "vol": 107,
-    "amt": 3377,
-    "m": "안랩, 보안 수요 확대 기대에 급등 [애프터마켓 리뷰]",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CcU1uSmhhVnd5UVNuQ3dLb2tqbDNpalFQeXFMalVjSFdTNUhLRC1tdlZMVjZHN1piZFl0cnRCSVI2RHRlYTF3RXBQUXotUmxGcVAw0gFYQVVfeXFMTUkwMm0ycnpjX3JFX0dNQll2M09TYVE2U0FON2xHUHh6eXo5NUNaSG9PblpER0lqd1EyZ3NBaS1Hd1BBaHowcndkbll5RVNRb1lrVUR6QnA3YQ?oc=5"
-   },
-   {
-    "n": "삼성E&A",
-    "sector": "-",
-    "c": 72200,
-    "pct": 5.56,
-    "vol": 307,
-    "amt": 2203,
-    "m": "[특징주] 삼성E&A, 삼성전자 24조원 수주 기대.. 3%대 '강세'",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONGk3OHc0bUk1WTJQY0V4dVpQd2Z5UDh3SldFekJ3UHJZM012MzJDTm4tdkh0NWtSZFRDOFRQOXFHSzd5eG9LQVlXbWVRc2JGdWdMS2VHbGZhTkZPdlJWUzUzcHc0TktKSHcwVjZfZkY0c095Q1ZieS15Tk9EemlzODZXSWg?oc=5"
-   },
-   {
-    "n": "하나금융지주",
-    "sector": "-",
-    "c": 109000,
-    "pct": 1.96,
-    "vol": 174,
-    "amt": 1909,
-    "m": "[특징주] 신한지주·하나금융지주 7%대 급락…시장금리 하락",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaXFhUkp0THd6OGxad05MUzFnZGg0SC11SlJrZUFKZjh5dzlZd2lWZzdyeVVtUGFVLXJkODRyN005cmw1MEN3RDIzRzFqbXdVUkcwN2hIZU9hNUtiWlREYWRVOTFDMjZf?oc=5"
-   },
-   {
-    "n": "NAVER",
-    "sector": "-",
-    "c": 150600,
-    "pct": 0.94,
-    "vol": 126,
-    "amt": 1904,
-    "m": "",
-    "url": ""
-   },
-   {
-    "n": "LG씨엔에스",
-    "sector": "-",
-    "c": 97300,
-    "pct": -1.22,
-    "vol": 190,
-    "amt": 1857,
-    "m": "[오늘의 특징주] LG씨엔에스·안랩·예스티",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hWU4yMV80dnh3VFlYV1VVeDFmOWNuWTNQYkJwME0zMU9EYzZJUWp3RFdzVXdEQ2c5QWpkR0ltdmRudndQdkdvQjJQb09fejItcEFSMFNrM2dYOUNWRUVpeEVBRGFCZUU?oc=5"
-   },
-   {
-    "n": "두산에너빌리티",
-    "sector": "-",
-    "c": 51100,
-    "pct": 4.71,
-    "vol": 347,
-    "amt": 1767,
-    "m": "두산에너빌리티 3.30% 하락…전날 급등 뒤 방향 전환, 미국 민주당 압승 여파 주목",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UVzFOZEJBdzE0UU9kZG5OMEVHYlBrUnNObnJId1JMaUM0cmUyM1pWZE93Rzg3U3E4WEw0ZjNyODlNekF0c21RVmhVdmZZWUlHV0ltWEVDamJBbDBSWEsxd1p1cw?oc=5"
-   },
-   {
-    "n": "윈스테크넷",
-    "sector": "-",
-    "c": 25050,
-    "pct": 5.7,
-    "vol": 560,
-    "amt": 1426,
-    "m": "특징주, 윈스테크넷-정보보안 테마 상승세에 8.44% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tSTNGai1wdUt2ck8zY1ZmblR5WkZDSFd2cnBpdXNDQVFwd1dvUU1pdndWdEdRSzhLaEtkWm1KSW5acGlSUXNueERNeW1NN3pGREE?oc=5"
-   },
-   {
-    "n": "주성엔지니어링",
-    "sector": "-",
-    "c": 152000,
-    "pct": -1.36,
-    "vol": 88,
-    "amt": 1351,
-    "m": "특징주, 주성엔지니어링-LED장비 테마 상승세에 3.61% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TNEQ5NjZjc0xwNjA2OTQtOUY5WDN6QVc1OWY0Rm00QjBDaVpxNjVHbjFyaTVaeUpQajlfM1dxX1draXQwOGFCVjVQdkRKSHNOVWc?oc=5"
-   },
-   {
-    "n": "SK텔레콤",
-    "sector": "-",
-    "c": 72000,
-    "pct": 0.14,
-    "vol": 180,
-    "amt": 1297,
-    "m": "[특징주] SK텔레콤 '모두의 AI' 참여사 주가 혼조 속 '하락'",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HNFJpVm5UeW8xWFZCblRkR0ZDd2phZUhhbTM5VDJ2M1RSd1RCcjRjamZwSDVjdE02MmRlSnh3Y0twT2pKV2tHdUo3UXZ4Y1NhbUtZdGVoSjFpcnR6RW1rYktzRTA0U2U2ZGtjd0hn?oc=5"
-   },
-   {
-    "n": "우리넷",
-    "sector": "-",
-    "c": 14220,
-    "pct": 25.18,
-    "vol": 796,
-    "amt": 1060,
-    "m": "[특징주] 우리넷, 증권가 양자암호통신 수혜 전망·테마 강세에 13%대 급등",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HY2pFaTBwSmdpNkZqcjJmMnlXcnltczN4d3lROHF6dDhsMmZ1cXZrZTNUb0R5U1NLZWhEY3VETllteVlNa0xWb1o4NnhUX29ad3VvWDdHWXlWbWhCUnZBbk5XakpmbzF2eFE0bQ?oc=5"
-   },
-   {
-    "n": "포스코인터내셔널",
-    "sector": "-",
-    "c": 50100,
-    "pct": 0.8,
-    "vol": 211,
-    "amt": 1055,
-    "m": "[마감분석] 포스코인터내셔널 5만원선 회복 0.80% 상승 마감",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVaVNuQzZHeVVKdWJwczZydlFPWXRtYkRWalJ5SzNpcWpMSWY1ZjEyQ1I0dFF6QlpJc2hyX0VWbmRwN0RfcDc1LTBzQQ?oc=5"
-   },
-   {
-    "n": "삼현",
-    "sector": "-",
-    "c": 80900,
-    "pct": -0.98,
-    "vol": 118,
-    "amt": 985,
-    "m": "[장중수급포착] 삼현철강, 외국인 6일 연속 순매수행진... 주가 +2.08%",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zTUExOFlTSkM4WTVSWV82cXgwajMyRzRpSkJNZ1NCczhCOVB5dWlqVzhnWVBNTlkwTHQ0eEVHcmJiN240bjF0U2U0NWNQZGFyeGJCcmdnX0ZXQlJs?oc=5"
-   },
-   {
-    "n": "에이엘로봇",
-    "sector": "-",
-    "c": 25000,
-    "pct": 13.38,
-    "vol": 382,
-    "amt": 932,
-    "m": "로봇·보안주에 돈 몰렸다…에이엘로봇 급등 속 종목별 '희비'",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BdVNiZHdYeUloWjRXZU5ZQ2hJazVzSTB1QlJKaXhDcGxjVzlOWkxkbzVsSm5qSldCb2R3N1J1b1BVRUxyTVd0M2FYWXpOLThfbjIyc2FqSFAyTDE2a3ZJcGxBOGNhelhpWkI0VFBMbUNaczjSAXdBVV95cUxOcG1paGJydS1lV0ZZbUp0MUNNUmlrbnhiMjI0RUg5WFFmcTM2VTNOQkZTMWRtUnBDSE5qUG9xMHZuaTRVZzlIZzVqMFpQZVZ1QzBpT01aanUtWlJsNFdrN2pQdU5zdTV6NWx0ZFhEaEFYNnZrZ3Izaw?oc=5"
-   },
-   {
-    "n": "지니언스",
-    "sector": "-",
-    "c": 64900,
-    "pct": 0.31,
-    "vol": 133,
-    "amt": 866,
-    "m": "특징주, 지니언스-정보보안 테마 상승세에 7.42% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mZmVEc3FsNkh4ZUxHYkRmcnBKQU1PUTZOVFNQZTh0S0Zwd3o5djM1RWN3T1h2RDlaY19kX1JHWmlwRlBkZVE1TnJTX2xmLU9PeWc?oc=5"
-   },
-   {
-    "n": "삼성중공업",
-    "sector": "-",
-    "c": 15970,
-    "pct": 3.97,
-    "vol": 514,
-    "amt": 821,
-    "m": "[특징주] 삼성중공업, 9천700억 자사주 전량 소각에도 주가 3% 상승 그쳐",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ySndMWjNqejhucVA2OXd4ZmVKMUdXLXVvOFJrbEd0UzQxREowNi1UNm9OOWY1SUF1WUxVNkxiMXBBQ0pWZDZhNTJfS1FWUHFUVldQY19kVVZzT3hIeEExRHdRMVVoR055R3c?oc=5"
-   },
-   {
-    "n": "한컴위드",
-    "sector": "-",
-    "c": 7150,
-    "pct": 9.66,
-    "vol": 1154,
-    "amt": 807,
-    "m": "특징주, 한컴위드-정보보안 테마 상승세에 6.44% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPMWtXbTQ5TXhyUEQxLW9obU9faDgwVFRpVkpoNl9qX05uVlM1SHR1UG43ODlSNDJKZkJwT0trWXJxQkhJMFZaRzdlbmxBakJ3RUE?oc=5"
-   },
-   {
-    "n": "에이비엘바이오",
-    "sector": "-",
-    "c": 52700,
-    "pct": 8.88,
+    "c": 332500,
+    "pct": 2.31,
     "vol": 141,
-    "amt": 741,
-    "m": "특징주, 에이비엘바이오-면역항암제 테마 상승세에 8.06% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aV0NyMndSTnY2ZllrZko2NlVpRkFLcGZVR2NBaThndzA3VGxXa08zVWJmNVRiaHRVR1IteGl2TGhZYkE3TWJTNjA5bzk4LVNlc2c?oc=5"
-   },
-   {
-    "n": "넥스아이",
-    "sector": "-",
-    "c": 5510,
-    "pct": 15.27,
-    "vol": 1338,
-    "amt": 735,
-    "m": "[특징주] 넥스아이, 면역항암제 테마 강세·국가신약개발 우수과제 부각에 15%대 후속 상승",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00ZndVMHZ2TWVOd2Zmd004MDNDTkw3RjZuZDdVU1luRWw3VEN2SnZtcnpmOUtwaFhVQnV0aXFQaEN4Wm03ZEM3OGp6czdaZHhsYkV0MldQMTFTb1BWRm96QmVvdEgyR2Y4dDlyTA?oc=5"
-   },
-   {
-    "n": "다우데이타",
-    "sector": "-",
-    "c": 24750,
-    "pct": 29.85,
-    "vol": 304,
-    "amt": 731,
-    "m": "[ET특징주]다우데이타, 양자보안 사업 협력 보도에 상승세",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aWWhMUEtZa2dnZFlMQVc4NnE0NjktM1ptcVJOSTlELUlkbm93Z2VUQkRCdjJhNWw0TXNucWJlQnR0SHpUemIxWmFwV3dfZw?oc=5"
-   },
-   {
-    "n": "라온시큐어",
-    "sector": "-",
-    "c": 27650,
-    "pct": 1.28,
-    "vol": 235,
-    "amt": 671,
-    "m": "특징주, 라온시큐어-딥페이크(deepfake) 테마 상승세에 9.16% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tenZVWEZ3aHZFa2RkOGg2RGM4Yl9RNERRNmJIWHJma2N5S0h3bkppbDFDaXM2bW1VMS02V3dtbXdueFR4bEs1RThQWkRsQ29kYWc?oc=5"
-   },
-   {
-    "n": "삼미금속",
-    "sector": "-",
-    "c": 8750,
-    "pct": 20.69,
-    "vol": 738,
-    "amt": 622,
-    "m": "[특징주] 삼미금속, 원전 테마 수급 집중에 강세…발전설비 단조품 생산 역량 부각",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1UEgwdFB4RTlOTkliY2RTemE0eldxdWN2ZHBRUk1rZ2tJQ3BHSHIzd0Y4VWdTOTgwX3ZmbVpra3RvcnhXZ2JxdFdkdGUxamFCYU1RSzBmenlIVVpzeG92UXN1RUdzQzBSUkJFYQ?oc=5"
-   },
-   {
-    "n": "영광와이케이엠씨",
-    "sector": "-",
-    "c": 9850,
-    "pct": 3.36,
-    "vol": 619,
-    "amt": 615,
-    "m": "[특징주] 영광와이케이엠씨, 66억 규모 반도체 설비투자 소식에 '상한가’",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wbTRPenZOZjh0S2RiR1VoZEhIaWxJV3lpZFk1aWE2alNrRV9mdjNXZnQ1S2RwTVI0bEJGdHk2cDZ2SGxqdWN4R2hhd0tkaGlpU2V6SmRMRlJKR2tTa3gwYzBvaGQ4R1ZTeWc?oc=5"
-   },
-   {
-    "n": "한국전력",
-    "sector": "-",
-    "c": 26350,
-    "pct": -4.18,
-    "vol": 217,
-    "amt": 573,
-    "m": "국제유가 6% 급락에 웃는 한국전력…장 초반 6%대 강세[종목 NOW]",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DX2E3eEJ6ZW9hNk5xQl91emEzOTRDWUEtNkZGODBGUFYzclpCWFJ5eHpFYTM3V2prYVFOWDJXRFVreWdldVRRQlFyT3kxeGxobDdGeFBkV3ZwZw?oc=5"
-   },
-   {
-    "n": "카카오",
-    "sector": "-",
-    "c": 29400,
-    "pct": 1.55,
-    "vol": 191,
-    "amt": 559,
-    "m": "카카오페이, 애프터마켓서 10%대 급등",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdTBZNmVJREFrTVZpelpoRmVTQ2JNZEtZNzgySmxmUERiX2szeFVvUktMQ091b2ZibXcwNXllTlJKVkpBTmhScDMzaW1xME1mRnN0N2Zjb1JqZUHSAWBBVV95cUxPbURGR3ZMT1JkTGczd2FPeTRVOHlPUFNodE5pRUZkS0ttWS0wYThTbk85dzYwZjVocnQ5eVIyeVV4clViVWJvUjZNOXJTMHlLYk4tZUhnVXlDd3BlZ01oeXQ?oc=5"
-   },
-   {
-    "n": "디앤디파마텍",
-    "sector": "-",
-    "c": 39650,
-    "pct": 6.16,
-    "vol": 143,
-    "amt": 559,
-    "m": "[특징주] 디앤디파마텍, 비만치료제 기술 이전 기대감 속 '상승'",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56Q2o2TnM2UVJNd0hGZ3JRWGtWR0c1b2NMY2hvZ21kTk0tZWNWVG1zY1p0aXFGdnVlTzViVUZFWkVQaHVwbzhWSjNVMUFIWGVXd2hWVHBDUkstaDdhb2t0YzhvU2xBLVctckZlOE53?oc=5"
-   }
-  ],
-  "limit": [
-   {
-    "n": "엠비디",
-    "market": "코스닥",
-    "c": 4745,
-    "pct": 30.0,
-    "vol": 199,
-    "amt": 89,
-    "note": "",
-    "hist": "20일 내 첫 상한가",
-    "m": "[ET특징주] 엠비디, 코스닥 상장 첫날 주가 27% 급락",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jZUlwN0lRWGJHYU5BRHBSVGFpdHAwZTlUUklPNDUwNjNFLVRtN1ZvTDRRMVBkelAyRGxmU3lCcmxsdy1fYXFYYTlROUZwQQ?oc=5"
-   },
-   {
-    "n": "페스카로",
-    "market": "코스닥",
-    "c": 10550,
-    "pct": 29.93,
-    "vol": 482,
-    "amt": 469,
-    "note": "",
-    "hist": "20일 내 첫 상한가",
-    "m": "[특징주] 페스카로, 완성차 사이버보안 프로젝트 논의·보안주 강세에 25%대 급등",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBY2hZZ3FiZlNKd01HTTlna2VxdEZCSHduX2V5SnhwbjNjbWpBWlJ4SVBSMGpId3RMVm5yRTJZSVlqcVgybTV3OXYxbnBXb3VYVTBrdUhTa0JDcWVHUWhERGwxR3VXUE9fZDJpMA?oc=5"
-   },
-   {
-    "n": "풍원정밀",
-    "market": "코스닥",
-    "c": 3910,
-    "pct": 29.9,
-    "vol": 99,
-    "amt": 37,
-    "note": "",
-    "hist": "20일 내 첫 상한가",
-    "m": "[상한가 종목] 다우데이타-풍원정밀 이어 아이엠비디엑스 등 마감",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RTnpmdFhjd1VUeTEtY21rdHBKazVGTFQtOTRiYjhGZ1hPTGx2eWpNRTY2Z2xhbjdFUEVaLVdxNEo1NnZfNVN5NXpMV0taTzFHRDhZQ2RxNGdvcXZIUmhfRmxyNHY5bnY0Y2MybHJOMA?oc=5"
-   },
-   {
-    "n": "대호특수강우",
-    "market": "코스닥",
-    "c": 4390,
-    "pct": 29.88,
-    "vol": 11,
-    "amt": 5,
-    "note": "",
-    "hist": "20일 내 첫 상한가",
-    "m": "대호특수강우 주가, 상한가... 무슨 회사길래?",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yeFhnOWRYVVdlMGlyWTZQbmd0ZEo5cWhCVnpCUGdKRVpZcDFSOUo5V1d1THl3aU9UMGozWnk4bTR2ZzhVLTRkUXJDdHgwbWZWbDFvS0E3bHhhN1hGTWJHSlBuVWN3bWI0ZlE?oc=5"
-   },
-   {
-    "n": "아이엠비디엑스",
-    "market": "코스닥",
-    "c": 2740,
-    "pct": 29.86,
-    "vol": 47,
-    "amt": 12,
-    "note": "",
-    "hist": "20일 내 첫 상한가",
-    "m": "[특징주] 정밀의료 관련주 동반 급등…아이엠비디엑스 20%↑",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UdG9zc1RRbE1KRm0wZFlJS2k1cV9ad05ZNk1Db21PWlE3dVljQ0VISG5qU2JXT2ZFY1J5X1JJUExTN3ltV0NfTTNGQzdfekcycXZ5dWwxREJmUW5n?oc=5"
-   },
-   {
-    "n": "다우데이타",
-    "market": "코스닥",
-    "c": 24750,
-    "pct": 29.85,
-    "vol": 304,
-    "amt": 731,
-    "note": "",
-    "hist": "20일 내 첫 상한가",
-    "m": "[ET특징주]다우데이타, 양자보안 사업 협력 보도에 상승세",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aWWhMUEtZa2dnZFlMQVc4NnE0NjktM1ptcVJOSTlELUlkbm93Z2VUQkRCdjJhNWw0TXNucWJlQnR0SHpUemIxWmFwV3dfZw?oc=5"
+    "amt": 5024,
+    "m": "안랩 주가 5개월 만에 5배 급등, 이유는",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vcUFRQTY4VEhmRDhyS1Vpa01fZGd4Z3hJM3dmNHlsV3FBUDJnd2NYOEtIaDNPZnQ2WjBhT0lfaTJ2NUhvOEdLOXZDY2liVDlXcTc3TE80eDdQeTRtV1JERGszXzMzaGx1N2FpQVB30gFwQVVfeXFMTUpocUFtNXlENm5uWWEzZW54azRhN29QOC1RX05oazI4QUtMYWFiRUVhOFVwRVdVSzVLUlRyckdRVm1ONTlXZUUyQTJnUjQ3MjM3Q2l5ZmZWNG9TRklaRzVlaUZBaUFva3pKQzRJU0R4VA?oc=5"
    },
    {
     "n": "다비오",
-    "market": "코스닥",
-    "c": 27900,
-    "pct": 179.0,
-    "vol": 6784,
-    "amt": 16941,
-    "note": "상한가 미달 · 10%↑ 보충",
-    "hist": "",
+    "sector": "-",
+    "c": 22500,
+    "pct": -19.64,
+    "vol": 1652,
+    "amt": 4530,
     "m": "[ET특징주] 다비오, 코스닥 입성 첫날 172% 급등",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mMGJpMnpITXlNTVlRam50WUVwTWU0bzVCbFpFbXBuMUxVYlFyZUNTVWRqYk5ITjRnNzhPdU51c2pXTkxieHZkQ2ZZM0gtZw?oc=5"
    },
    {
-    "n": "오르비텍",
-    "market": "코스닥",
-    "c": 4770,
-    "pct": 29.27,
-    "vol": 459,
-    "amt": 209,
-    "note": "상한가 미달 · 10%↑ 보충",
-    "hist": "",
-    "m": "[특징주] 오르비텍, 원전주 매수세 유입에 급등…방사선관리·원전해체 역량 부각",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JSVk5dmlnemJvMURpWmJYSWhzTEZuelZ4c3ZFOVRRNDZoN3FpUUdNeUNNcWYwYWxjN0NCZlNFQ3JwczF2WkF1azFQMXRuZnUyTExmeVJCSzdBNDQ1TUtUOXYtWU9PWUZHWEx6cw?oc=5"
+    "n": "LG씨엔에스",
+    "sector": "-",
+    "c": 98600,
+    "pct": 1.44,
+    "vol": 317,
+    "amt": 3173,
+    "m": "AI주식상승확률분석 : LG씨엔에스 (064400) 주가 전망과 상승확률 분석",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JUmZCTVE2N2V0d01aTHozbEdReG5XLUs5aG04OWFxWG5WdmI1RXlkcFM0bTdBQmdsZmJmTzExTUh0QlluQ1FzbmNEYnh6LUJpOTN1WjRLYURzNklCWk9aMQ?oc=5"
    },
    {
-    "n": "우리넷",
-    "market": "코스닥",
-    "c": 14220,
-    "pct": 25.18,
-    "vol": 796,
-    "amt": 1060,
-    "note": "상한가 미달 · 10%↑ 보충",
-    "hist": "",
-    "m": "[특징주] 우리넷, 증권가 양자암호통신 수혜 전망·테마 강세에 13%대 급등",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HY2pFaTBwSmdpNkZqcjJmMnlXcnltczN4d3lROHF6dDhsMmZ1cXZrZTNUb0R5U1NLZWhEY3VETllteVlNa0xWb1o4NnhUX29ad3VvWDdHWXlWbWhCUnZBbk5XakpmbzF2eFE0bQ?oc=5"
+    "n": "드림시큐리티",
+    "sector": "-",
+    "c": 3920,
+    "pct": 9.19,
+    "vol": 5526,
+    "amt": 2349,
+    "m": "[특징주] 금융권 잇단 해킹에 보안株 '드림시큐리티·앤키화이트햇' 강세",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xb1haX2NfMmpGVkxYaWp0QmVBT0NXSDQtSHVXVy1fUUYtRVNtXzF4enVLRVUxaVVMX0RTcVV3UFc5eGMteEt6X1BLSXpBSFYwRF92Z0lwNkZGSUw4?oc=5"
    },
    {
-    "n": "두산2우B",
-    "market": "코스피",
-    "c": 217500,
-    "pct": 23.58,
-    "vol": 1,
-    "amt": 30,
-    "note": "상한가 미달 · 10%↑ 보충",
-    "hist": "",
-    "m": "",
-    "url": ""
+    "n": "엑스게이트",
+    "sector": "-",
+    "c": 32950,
+    "pct": 10.94,
+    "vol": 446,
+    "amt": 1435,
+    "m": "특징주, 엑스게이트-양자암호/양자컴퓨팅 테마 상승세에 7.19% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ta016SmR6ZUVidkpZTWRSSDl1aWFlLTFqVWlZUnc2SzdMZkNkVXJ2WlpnZmIzM18ycTVES1Zhd0s0RHNXem5ueDk0bW00Ykt1b0E?oc=5"
    },
    {
-    "n": "코위버",
-    "market": "코스닥",
-    "c": 9000,
-    "pct": 20.97,
-    "vol": 359,
-    "amt": 307,
-    "note": "상한가 미달 · 10%↑ 보충",
-    "hist": "",
-    "m": "특징주, 코위버-통신장비 테마 상승세에 5.78% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Kb2hIMzlxRVhZb240dkFiM3lYdGdXU05xMWdIWUZGNDVqUFNIb0h4MGhLaXplZG1UdzI1QzVPdFdEWXY0NnhqQVhEYWsxeFFsdVE?oc=5"
+    "n": "지니언스",
+    "sector": "-",
+    "c": 61900,
+    "pct": -4.62,
+    "vol": 212,
+    "amt": 1414,
+    "m": "[장중수급포착] 지니언스, 기관 7일 연속 순매수행진... 주가 +13.00%",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5MnNKTmVNRGhHeFRkZGlYbTNVcXZpQ1RFYnBsdVNHSnI2bzFhVGU4WWxzYTdzMXdPMXh6WWs0bWNKc3hpTlNNbXlYbGRWN0ZoRHNBVFo0Q3E3b1hr?oc=5"
+   },
+   {
+    "n": "페스카로",
+    "sector": "-",
+    "c": 11770,
+    "pct": 11.56,
+    "vol": 1170,
+    "amt": 1403,
+    "m": "특징주, 페스카로-정보보안 테마 상승세에 8.99% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VWHgweUhMaTdlNEFXVXRIc0tNNHd4MVdqZy1faldleUhDZFZkZFE4ZEc1QnJqNXpSZkpfcnYyRktHUTNIczUxWU5ZdktsNHk3YUE?oc=5"
    },
    {
     "n": "삼미금속",
-    "market": "코스닥",
-    "c": 8750,
-    "pct": 20.69,
-    "vol": 738,
-    "amt": 622,
-    "note": "상한가 미달 · 10%↑ 보충",
-    "hist": "",
+    "sector": "-",
+    "c": 10030,
+    "pct": 17.86,
+    "vol": 1370,
+    "amt": 1335,
     "m": "[특징주] 삼미금속, 원전 테마 수급 집중에 강세…발전설비 단조품 생산 역량 부각",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1UEgwdFB4RTlOTkliY2RTemE0eldxdWN2ZHBRUk1rZ2tJQ3BHSHIzd0Y4VWdTOTgwX3ZmbVpra3RvcnhXZ2JxdFdkdGUxamFCYU1RSzBmenlIVVpzeG92UXN1RUdzQzBSUkJFYQ?oc=5"
    },
    {
-    "n": "한샘",
+    "n": "윈스테크넷",
+    "sector": "-",
+    "c": 27400,
+    "pct": 8.95,
+    "vol": 450,
+    "amt": 1252,
+    "m": "",
+    "url": ""
+   },
+   {
+    "n": "삼성E&A",
+    "sector": "-",
+    "c": 72300,
+    "pct": 0.7,
+    "vol": 167,
+    "amt": 1213,
+    "m": "[특징주] 삼성E&A, 삼성전자 24조원 수주 기대.. 3%대 '강세'",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONGk3OHc0bUk1WTJQY0V4dVpQd2Z5UDh3SldFekJ3UHJZM012MzJDTm4tdkh0NWtSZFRDOFRQOXFHSzd5eG9LQVlXbWVRc2JGdWdMS2VHbGZhTkZPdlJWUzUzcHc0TktKSHcwVjZfZkY0c095Q1ZieS15Tk9EemlzODZXSWg?oc=5"
+   },
+   {
+    "n": "라온시큐어",
+    "sector": "-",
+    "c": 25850,
+    "pct": -7.01,
+    "vol": 401,
+    "amt": 1152,
+    "m": "특징주, 라온시큐어-딥페이크(deepfake) 테마 상승세에 9.16% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tenZVWEZ3aHZFa2RkOGg2RGM4Yl9RNERRNmJIWHJma2N5S0h3bkppbDFDaXM2bW1VMS02V3dtbXdueFR4bEs1RThQWkRsQ29kYWc?oc=5"
+   },
+   {
+    "n": "아이씨티케이",
+    "sector": "-",
+    "c": 39550,
+    "pct": 9.1,
+    "vol": 276,
+    "amt": 1075,
+    "m": "[ANDA 포커스] 아이씨티케이, 美 이어 아시아·EU 공략…\"양자보안 사업 확대\"",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qNlQ3OFF2Zm4yLTFJWnpfdVBXc09jOGM3ekdlaHF3ZnUwZnVNUnh2cVduYTBWQmhORS1lSGpEYkNIR3B4SmhnZUwtNndDZWs3SnNEbU9uR05DNEdS?oc=5"
+   },
+   {
+    "n": "프로티나",
+    "sector": "-",
+    "c": 99000,
+    "pct": 18.99,
+    "vol": 108,
+    "amt": 1050,
+    "m": "[모닝 리포트] \"프로티나, AI 바이오파운드리 사업 확대\"",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VbE9tamFBdkpfenAxS3VqWDJwaDJBLTNhREhqT3BvQ2JnT1hfUHZzYlFXWGFtSl9tc08xMkhJN3NjeFRmVXpld29sNGxzQUQ2S1RBa01YeTVZS3du?oc=5"
+   },
+   {
+    "n": "에스피소프트",
+    "sector": "-",
+    "c": 7300,
+    "pct": -1.75,
+    "vol": 1232,
+    "amt": 979,
+    "m": "[특징주] 에스피소프트, 장중 12%대 하락세 지속",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GZTlKTWlvRW1La2NYSjR1NnI3TU5jTFNLWnFHakNfcjZia3p6OXlySF8wSTVsMTMtUlg5V1FSUVRhb0d3VldOQUtHVQ?oc=5"
+   },
+   {
+    "n": "우리넷",
+    "sector": "-",
+    "c": 15280,
+    "pct": 10.09,
+    "vol": 593,
+    "amt": 955,
+    "m": "[특징주] 우리넷, 증권가 양자암호통신 수혜 전망·테마 강세에 13%대 급등",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HY2pFaTBwSmdpNkZqcjJmMnlXcnltczN4d3lROHF6dDhsMmZ1cXZrZTNUb0R5U1NLZWhEY3VETllteVlNa0xWb1o4NnhUX29ad3VvWDdHWXlWbWhCUnZBbk5XakpmbzF2eFE0bQ?oc=5"
+   },
+   {
+    "n": "두산에너빌리티",
+    "sector": "-",
+    "c": 51900,
+    "pct": 2.98,
+    "vol": 171,
+    "amt": 891,
+    "m": "[장중수급포착] 두산에너빌리티, 외국인/기관 동시 순매수… 주가 +6.91%",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEN1M3eXoyS1ZOTHFSOTJyem5BWTkwMHB6RGg0VGNYQzdPVGNnSm5DS01RR2hyM3oyMS0xR2x5cS1mY0tGWHYwb0xPR2p6ZnZKWlZfR2MxR2JKTmNn?oc=5"
+   },
+   {
+    "n": "지씨지놈",
+    "sector": "-",
+    "c": 15140,
+    "pct": 29.96,
+    "vol": 596,
+    "amt": 843,
+    "m": "[바이오 마감 브리핑]유전체·진단주에 매수 집중…마크로젠·지씨지놈 상한가",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KU2V3YVVUUE5nTm5Id0U1a3lxMUJyNUZ5Z3lhQm9GV0FBNlFBeWd3NzdpNlh2WE5PdmJNWjcwUk4zblRCejBSUlRBV05veGVWMi1zNXlPNDJXeDFnenZ1VUstOUxYUUVwaTNmNDhVdGs2QQ?oc=5"
+   },
+   {
+    "n": "쏠리드",
+    "sector": "-",
+    "c": 11120,
+    "pct": 7.75,
+    "vol": 545,
+    "amt": 603,
+    "m": "[여의도 투자본부 2부] 래블업 vs 코난테크놀로지 vs 디앤디파마텍 vs 쏠리드, 공략법은?",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yMHgxX29Udlk5ZC1jU0M2WERlelJNN3RpcFZSRXVEUkI2T2ZfdWV4MUQ2YjkwZWk4aUlTZl9oWWlkVzNabHVzbkpvendiQ3dNLXZrT1JqODgtbll6Q2lhVmJJeXNaMEF10gFuQVVfeXFMTko0a2VOdVFjQXc0UDQycVNReVN6VFkyRFNyUEw5cGE3OUJJTkUtVHRZcl8xU1F0QzRSNUU1aFhKS3VzcWlpeWdTVUJ5MEtpbHlMX2JCcENWcWppeXRWT3pMSmQ0M292cVJrT3gwaFE?oc=5"
+   },
+   {
+    "n": "원익홀딩스",
+    "sector": "-",
+    "c": 31250,
+    "pct": 3.99,
+    "vol": 182,
+    "amt": 566,
+    "m": "[장중수급포착] 원익홀딩스, 외국인/기관 동시 순매수… 주가 +3.83%",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50WkZHRVZZU2tNY2RpOTktY3hHRHRBTVdBRWhGd1k1U1hRNmVtVnhSZUREVUY0N1pGZXlUT0FLOU1mcG1ORDN0T2ZnZ3BJX0hkYklobE04UG9QX0M3?oc=5"
+   },
+   {
+    "n": "대한항공",
+    "sector": "-",
+    "c": 29700,
+    "pct": 0.68,
+    "vol": 185,
+    "amt": 548,
+    "m": "[이슈픽5] 통합 대한항공 17일 출범···운항편 1.5배로 확대",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHWlA1V0E1RE5NTUZNWlhwLUg5MWxtNldkQWpXb3UyYVg4Ym9sWEZLSWNWWW84czlwcFJWRXhtUHlVTFN3M2hIVUFWNkRrYURtOUJmNlNoWVdwQ01lS05lWGRWNkp2THMyXzJnMEprM0g2dw?oc=5"
+   },
+   {
+    "n": "한컴위드",
+    "sector": "-",
+    "c": 6470,
+    "pct": -7.57,
+    "vol": 779,
+    "amt": 545,
+    "m": "특징주, 한컴위드-정보보안 테마 상승세에 6.44% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPMWtXbTQ5TXhyUEQxLW9obU9faDgwVFRpVkpoNl9qX05uVlM1SHR1UG43ODlSNDJKZkJwT0trWXJxQkhJMFZaRzdlbmxBakJ3RUE?oc=5"
+   },
+   {
+    "n": "메타바이오메드",
+    "sector": "-",
+    "c": 5010,
+    "pct": 16.51,
+    "vol": 1061,
+    "amt": 529,
+    "m": "",
+    "url": ""
+   },
+   {
+    "n": "카카오",
+    "sector": "-",
+    "c": 30450,
+    "pct": 4.1,
+    "vol": 166,
+    "amt": 502,
+    "m": "카카오 주가 17만원→3만원…김범수, 요즘 사석서 꺼내는 말",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4b203NGE1Zmh3c2tNTWQyOC1IM3V5NHhBY25LYTV0OWpOdURmek9XSnNwR0MwVXJRaG5iWnUzSU1HMER3M09NaDljQnBia2Ryb0d1NmZ3?oc=5"
+   },
+   {
+    "n": "한국전력",
+    "sector": "-",
+    "c": 27000,
+    "pct": 3.25,
+    "vol": 185,
+    "amt": 501,
+    "m": "[AI프리뷰] 18일 KOVO 수원 한국전력-우리카드전, 충격패 극복해야 하는 한국전력",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tTkZveS1va2RMdTZYZDNwWVpPVGdyck9wVkNqZWs4ZVVVNDI2b1pGbFVOS2YwdTVIaTNiUVdPWC1nZllQVVNEeFB4RDdpM3Zya09ZNEFoeUlsRWNj?oc=5"
+   }
+  ],
+  "limit": [
+   {
+    "n": "토모큐브",
+    "market": "코스닥",
+    "c": 41600,
+    "pct": 30.0,
+    "vol": 56,
+    "amt": 222,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "특징주, 토모큐브-오가노이드 테마 상승세에 6.1% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FcUo1MjlCZ0RHczNHTld2TXNuLV8yMWk3ajZ4cUhKWVB1V1ljR18xOVNidUJ1UFlMQnU5ZUV4ekdDTWpjZ3Jpb3ZSUzZ0bzVHUEE?oc=5"
+   },
+   {
+    "n": "윈팩",
+    "market": "코스닥",
+    "c": 2340,
+    "pct": 30.0,
+    "vol": 139,
+    "amt": 31,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "",
+    "url": ""
+   },
+   {
+    "n": "엠로",
+    "market": "코스닥",
+    "c": 17990,
+    "pct": 29.99,
+    "vol": 30,
+    "amt": 52,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "[장중수급포착] 엠로, 외국인 7일 연속 순매수행진... 주가 +3.01%",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lYkJFSGhucWpzdjhpY1p6T0ZGY0JyY3pQc0dGMDZWaUQ0WmJIbGYwbzE3QlozWFVPYlBBaktrVDdRVFlFMHZVS1c1YUZsNmNIMVI3Qll5eEowMmVs?oc=5"
+   },
+   {
+    "n": "마크로젠",
+    "market": "코스닥",
+    "c": 18990,
+    "pct": 29.98,
+    "vol": 149,
+    "amt": 280,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "[특징주] 비대면 진료 24일 정식 시행.. 마크로젠 '상한가'",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOODdJVHNJX1I4UERaOWVLMktpVW9DQWp6QzBuQ05qZUlwVkt1OVA5RGo2OG1NOEdyVkxJcXhleGFNNDJQOG5KT3Q3MEV4VjZVbFN0eGJjdnp5Z2NlZG8xcFUyWU54ZmhfZHVvd054SWZ3MzBwaU5YNVlUXzZhV2loYW81RDk?oc=5"
+   },
+   {
+    "n": "일양약품우",
     "market": "코스피",
-    "c": 34300,
-    "pct": 20.14,
-    "vol": 24,
-    "amt": 84,
-    "note": "상한가 미달 · 10%↑ 보충",
-    "hist": "",
-    "m": "한샘, 애프터마켓서 10%대 급등",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DT2pDZnlSZjVfZ1A5QW5pbERTVlhWUGlHeFZJdS1qNmJlM2Z0VHJ1eFcwRmRnVG9xZExEXzYtcUZLRlVBRmtwd2VvcklWNTBZM09Ed19IUVBzazDSAWBBVV95cUxPMXhxRDJKNmxNQzRSWW1lU1VydTB2TTRFU0hLd3V3SnFqc29xcTRIdERySEdLeEo5Vy1CeU04OGRrdVJ1SXpRdWY4Vk96UGs4MUZzN1lUY0xrdXJuY0loQ0E?oc=5"
+    "c": 8110,
+    "pct": 29.97,
+    "vol": 2,
+    "amt": 2,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "",
+    "url": ""
+   },
+   {
+    "n": "지씨지놈",
+    "market": "코스닥",
+    "c": 15140,
+    "pct": 29.96,
+    "vol": 596,
+    "amt": 843,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "[바이오 마감 브리핑]유전체·진단주에 매수 집중…마크로젠·지씨지놈 상한가",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KU2V3YVVUUE5nTm5Id0U1a3lxMUJyNUZ5Z3lhQm9GV0FBNlFBeWd3NzdpNlh2WE5PdmJNWjcwUk4zblRCejBSUlRBV05veGVWMi1zNXlPNDJXeDFnenZ1VUstOUxYUUVwaTNmNDhVdGs2QQ?oc=5"
+   },
+   {
+    "n": "큐리오시스",
+    "market": "코스닥",
+    "c": 26250,
+    "pct": 29.95,
+    "vol": 84,
+    "amt": 214,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "큐리오시스 주가, 상한가... 무슨 회사길래?",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92c3N4c0w2c2U1UUZtQVFvVGMtekhQUlpyT3EzdGFQdHN1cXpBYjRKaGg0N1RNckNNMThkYlExdFoxM3NZSGoyZlJoTXAwbDRnZFV6b0Y1bDBXT1VHemlYQXRHdmNfZU94UFE?oc=5"
+   },
+   {
+    "n": "온코크로스",
+    "market": "코스닥",
+    "c": 4795,
+    "pct": 29.95,
+    "vol": 73,
+    "amt": 32,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "특징주, 온코크로스-의료AI 테마 상승세에 9.79% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tYlAyZ2JZbVladDBtd1NmVUNaYzFObHhxdGpXX2hlakNGbkZDSEw4djlENk1xQWp3aFk2eUEtSGdYb0E5aFRpeGhSNXIyaktFNGc?oc=5"
    },
    {
     "n": "온타이드",
     "market": "코스피",
-    "c": 1088,
-    "pct": 19.3,
-    "vol": 6,
-    "amt": 1,
-    "note": "상한가 미달 · 10%↑ 보충",
-    "hist": "",
-    "m": "[분석_상장유지 리스크 ①온타이드] 영업흑자 전환에도 순손실 지속... 수익성 확보와 상장 안정성 제고 필요",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85SG5SZkdfTlIxRWQyXzU3bE41Znd1VWNMV2pONER6ZUp6ZDh1SldfQlJZRzBvRVkzcGwtd0JnVVpzUVltYXFqMXFHV2d3ZHYzR3hWY05EX212dXJ4NkV0VTFiZ3JMby1EbXkyaFF0blrSAXRBVV95cUxNWlNwb20xS3hyUlVPcXZTWGxIcTRQT2JxZnZrRXhnRGU1R0ZnLUp2aEhHMkxKUll0T1lQUjNmWjl3R2FqWUl1TVBETUVVY19WcXN2Y2JWd0xJNU92cjVtbWhVRldOZ2dacHNMUHNZTzVPbHRHUQ?oc=5"
+    "c": 1215,
+    "pct": 29.95,
+    "vol": 17,
+    "amt": 2,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "",
+    "url": ""
+   },
+   {
+    "n": "신풍",
+    "market": "코스피",
+    "c": 1272,
+    "pct": 29.93,
+    "vol": 491,
+    "amt": 57,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "모기 매개 감염병 잡는다…신풍제약 피라맥스의 글로벌 도전",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BYmp6NEtqRU41dHFkeUZBUWthMWJNM04zWVlmVUdNd25Fb21NQTBxWVZPb3R4bS1JSjR5NHIwckhaN3hrZHZ1cnRJaWdoeFNlX084V2FreS1SU21rbDhJQ09oek9iU1JGa3dtR256NUEwWnfSAXdBVV95cUxOUHE3NU9vZ0hlOGctZmh2NlBhX1BLdmN4WjliM2VELWJRV2VacERrTnh1dkdWQXlzN3FYV3ExUW1venZ0Z085VnREeTRkRjhpWjVaenc4cXhLa1duTUFpU3pPcWxIWEdCOXNpc3JaVVQ4bE1yTVJ0VQ?oc=5"
+   },
+   {
+    "n": "아이엠비디엑스",
+    "market": "코스닥",
+    "c": 3560,
+    "pct": 29.93,
+    "vol": 107,
+    "amt": 34,
+    "note": "",
+    "hist": "2일 연속 상한가",
+    "m": "[특징주] 아이엠비디엑스, CT 폐결절 위험도 가르는 혈액분석 기술로 상한가",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDa3ptdUtyb01UckllLTR2VDhGNVdRQm5NZTJfaGl5RVRsa185ZU1KZ0dsdVh2M1RISGFFRzlwNWRyZHdFdEtXWmJmSFh5TzVROTdyR043N1hyaGdFZ1I3THktVE51Zno5SFRHYQ?oc=5"
+   },
+   {
+    "n": "큐리옥스바이오시스템즈",
+    "market": "코스닥",
+    "c": 55800,
+    "pct": 29.92,
+    "vol": 52,
+    "amt": 274,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "큐리옥스바이오시스템즈, 3년치 사업보고서 동시 정정…채권 회수 가능성 재점검 By EBN",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVdEctNGNidS1iV08zQjBDOFRubXV6ZjhMUmJvS0Z0dVUxR0ZzQXlmTGVwNTZrOGt0OE1jaUhLdjZudGlDczBSdDVUVzBlTUdFVS05N1B5QU5RUkNod1NpUTIyQ0ttVFFhN1J2aWI2TnA?oc=5"
+   },
+   {
+    "n": "아리바이오랩",
+    "market": "코스닥",
+    "c": 6040,
+    "pct": 29.89,
+    "vol": 421,
+    "amt": 236,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "",
+    "url": ""
    },
    {
     "n": "지니너스",
     "market": "코스닥",
-    "c": 2170,
-    "pct": 16.73,
-    "vol": 203,
+    "c": 2805,
+    "pct": 29.86,
+    "vol": 348,
+    "amt": 95,
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "“지니너스, 내년 첫 표적 발굴 계약이 주가 모멘텀”",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xNVlrTlVQZUU3WFNtWHQ1T1d0TmhoMlBMcS1wRk5mNnEybllGN0xUTl90Znlld3Uwa3BBOENDUnV4VkJKeVFmdjZXb28yR0c2dG1SVVNsaU9rdw?oc=5"
+   },
+   {
+    "n": "소마젠",
+    "market": "코스닥",
+    "c": 3415,
+    "pct": 29.85,
+    "vol": 131,
     "amt": 43,
-    "note": "상한가 미달 · 10%↑ 보충",
-    "hist": "",
-    "m": "특징주, 지니너스-유전자 치료제/분석 테마 상승세에 17.0% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WeHJMbHNobXNzbm5oTmhtdG9hVnFTT2o2Nmd1QThGdDRMVms5UjJDQW11TFozMDFkb2ZrZUZhRkFVOHo1NkVpUjl4V0VYeW85d1E?oc=5"
+    "note": "",
+    "hist": "20일 내 첫 상한가",
+    "m": "말보다 성과로 증명했다…GC메디아이·소마젠·이엔셀 ↑[바이오맥짚기]",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLWhiaDBBam9hS05HS0R6aEFpM2Y2cVRwOV8yR3FjZU0wU0VIYVlCbkt5N0x1cVkwdndESEhvRVpEdUdtNUVDaDVNOWlIOUpKcko3a1VPQm13Yk82N3Vqb3U4ZVhhUGJLNExFMThyUkxGTnEyZm5ZbVBxeVkzNmtVOA?oc=5"
    }
   ]
  },
  "big": [
   {
-   "n": "다우데이타",
+   "n": "지씨지놈",
    "market": "코스닥",
-   "c": 24750,
-   "pct": 29.85,
-   "vol": 304,
-   "amt": 731,
+   "c": 15140,
+   "pct": 29.96,
+   "vol": 596,
+   "amt": 843,
    "note": "",
    "hist": "20일 내 첫 상한가",
-   "m": "[ET특징주]다우데이타, 양자보안 사업 협력 보도에 상승세",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aWWhMUEtZa2dnZFlMQVc4NnE0NjktM1ptcVJOSTlELUlkbm93Z2VUQkRCdjJhNWw0TXNucWJlQnR0SHpUemIxWmFwV3dfZw?oc=5",
+   "m": "[바이오 마감 브리핑]유전체·진단주에 매수 집중…마크로젠·지씨지놈 상한가",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KU2V3YVVUUE5nTm5Id0U1a3lxMUJyNUZ5Z3lhQm9GV0FBNlFBeWd3NzdpNlh2WE5PdmJNWjcwUk4zblRCejBSUlRBV05veGVWMi1zNXlPNDJXeDFnenZ1VUstOUxYUUVwaTNmNDhVdGs2QQ?oc=5",
    "theme": "재료 미확인",
    "u": true
   }
@@ -708,38 +708,38 @@ window.MARKET = {
   },
   {
    "n": "재료 미확인",
-   "tot": 34,
-   "up": 6,
+   "tot": 83,
+   "up": 16,
    "s": [
     {
-     "n": "다비오",
-     "pct": 179.0,
+     "n": "인터엑스",
+     "pct": 51.63,
      "u": false,
-     "c": 27900
+     "c": 12130
     },
     {
-     "n": "엠비디",
+     "n": "토모큐브",
      "pct": 30.0,
      "u": true,
-     "c": 4745
+     "c": 41600
     },
     {
-     "n": "페스카로",
-     "pct": 29.93,
+     "n": "윈팩",
+     "pct": 30.0,
      "u": true,
-     "c": 10550
+     "c": 2340
     },
     {
-     "n": "풍원정밀",
-     "pct": 29.9,
+     "n": "엠로",
+     "pct": 29.99,
      "u": true,
-     "c": 3910
+     "c": 17990
     },
     {
-     "n": "대호특수강우",
-     "pct": 29.88,
+     "n": "마크로젠",
+     "pct": 29.98,
      "u": true,
-     "c": 4390
+     "c": 18990
     }
    ]
   }
