@@ -3,6 +3,20 @@ window.NEWS = {
  "label": "12/21 장전뉴스",
  "kr": [
   {
+   "t": "삼전·닉스 데자뷔 된 마이크론…바닥 탈출? 추가 하락?",
+   "d": "12/21 13:08",
+   "s": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY0RMTEtnMU9KekpPLVZ2TlllU1N3UkpfU1hDNlUtbC0yaDZRMFpvOHk0VExFZ0VlLTZ2eVZiYTdDa1FaeHVvLUxlbEg0YlF1RDFqR3NRdU5HRi10QzRsMFRTcXBmdlZ4VjZrX1pvYTh3YVM1RXBoR0xjdzhDSk93N081cDM1NUFQRVFN?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "이코노미스트 \"韓, 올해 경제 성적 2위\"…삼성·SK하이닉스 덕",
+   "d": "12/21 12:56",
+   "s": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zcWxEWHVFM3N0b184RlFQZFFUc09XckJWeW5WY1B5bjNBVHlKWG5JQUlpOTNPTktsd1lsVUo4aUNMdDA4c3RWQW8tVTlxVTJ6NEFPWjNyZVRIWEJ1R1ZUZtIBeEFVX3lxTFBiRm9QS0czR3ROX2NqcklJNU1pM3VENlhmOUZ6aXhzekxtLUVvY0U0RDYtTmw1a3Y0enRlbC1nZVhZRk9hX0FXZ1lZZGdZcndlUHkyYnIwQUd5MWFuVTlWa2M3TWVxaWdXeEVQRnh6STRDRnU3ZmhpZA?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "삼성전자·SK하이닉스 선행 PER 2배 수준…과거 평균 저점 밑돌아",
    "d": "12/21 10:38",
    "s": "데이터투자",
@@ -42,20 +56,6 @@ window.NEWS = {
    "d": "12/21 10:22",
    "s": "천지일보",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51SUFSa1VtRU5TQVNScGpHbDVEa2tWa2JuXzhud2RxUnF4ZXMzUXNpb0ZFQnR6MlFwNTMwTU44aEg4cGZoRzVsS0xoTGt1SVpuLWVuV1JjRHhvWWFxM01WdHFhNnBNaTdOUWc?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "7만 전자·20만 닉스? 절대 갈 일 없다, 산수 다시 해라\"…반도체 비관론 손사래",
-   "d": "12/21 09:48",
-   "s": "뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBza0dvSFFxVnhVTkd3SmRBZGFwU1d6X2FTMUlvMmE2YWdiYXhSUlZEYmtWQ204a0NVZU9ZQk5YSFRkeGY1al9lUWc4TFI3QkFIVjBXelNkclRkN0FoRnFyZktR?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "반도체 수출 237% 뛰었는데 삼성전자는 보합…돈은 자동차로 갔습니다",
-   "d": "12/21 09:48",
-   "s": "네이버 프리미엄콘텐츠",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLW81Y2w4YXlxWmI1Nzk1ZHRFYWVLVkdjQ3hxcngzcXBvZnlndHFxdW1TckVrRlpLRlNwQ193MXZoTjVwdDRmTjRhM05lcEZGcTZ4d2FTSXhKNXZMWGRSUW1xRXNFemRmN29LYVBxSnhnOGRrTGw0S0lkVnJFTlRBU0duRjVBU3Y3SVJSMFNFVQ?oc=5",
    "tag": "반도체"
   }
  ],
