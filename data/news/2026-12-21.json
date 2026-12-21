@@ -61,6 +61,13 @@
  ],
  "gl": [
   {
+   "t": "[굿모닝! 글로벌 뉴욕증시] AI주 다시 달린다…앤스로픽 사상 최고·나스닥 3일째 상승",
+   "d": "12/21 08:09",
+   "s": "뉴스퀘스트",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Rc1hjMUJNYkl6X0taWkQ1cXpKMmhwdDF0MW9fQTRwblJ6QjhuVUZzTWdvOEZ0NmxfZWFMaXRCd2tNVDJsbUthT1NmRm5taHIyS1kxdU9IakNkME5NX1RHRmRtYWEtQ2JtTDVrRjJGMA?oc=5",
+   "tag": "미국 증시"
+  },
+  {
    "t": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
    "d": "12/20 06:00",
    "s": "연합뉴스",
@@ -107,13 +114,6 @@
    "d": "12/19 06:11",
    "s": "블록미디어",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82c2hrUkJNeFlrTFNfektIRXB5UWhBRU9WVWlLRFY3bEZtN1c5bEVkNXBaSi1MNU5EczFTLVhwMnlmVjBteHNXR0ZSbUUwV2pSSGpCSnNoWjk?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "뉴욕증시, 3거래일 연속 상승 마감…나스닥 1.92%↑",
-   "d": "12/19 06:09",
-   "s": "블루밍비트",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsREF0RFo3Z3lwNkRwYnBDeEc0RFo3WThnRDhzQ0tocURfNHRwTFRNSzY3U1lucmJ3Nl9UR2FfOThmUjhOODVuY0dVSmhBZEct?oc=5",
    "tag": "미국 증시"
   }
  ],
@@ -177,6 +177,20 @@
  ],
  "ind": [
   {
+   "t": "은행·증권 ETF 주춤한 사이…보험 ETF 독주",
+   "d": "12/21 14:01",
+   "s": "스마트투데이",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxa3JhZTh1am9JcG5NcVZhaXg1elBLVTFjWVcxUHBqV2NOcEdrb2ZZSDAyODhWME9Xd2FpWk05SVNhZWN4V0k3STFtNHpoZl9nNU10bjBVdXBJdWFiUmF3?oc=5",
+   "tag": "금융·지주"
+  },
+  {
+   "t": "여수산단, 반도체클러스터 지정 공모로 석유화학 위기 돌파",
+   "d": "12/21 11:47",
+   "s": "서울신문",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DajB6UEhzR0NwemQ5Y2c5c1hxTmdPdmVaWjZTem9nUE5pVDExSHB4b3hEM2p0TjJNNlBpLUtZUXNRQTdmTThoT0JEdnR3OFRXenB3?oc=5",
+   "tag": "화학·소재"
+  },
+  {
    "t": "제논, NH투자증권 ‘전사 엔터프라이즈 AI 플랫폼’ 구축 사업 수주",
    "d": "12/21 11:35",
    "s": "데이터넷",
@@ -212,10 +226,10 @@
    "tag": "건설·부동산"
   },
   {
-   "t": "[바이오스냅] SK바이오사이언스, 남아공서 RSV 예방항체 임상",
-   "d": "12/21 09:05",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTTGNVWWNES1MxODVjbVlubG0xeVJkcXdVaXpZMEJrVzUwRkVRckJXSnNHQW5iT0dMWDRlaGJKNW1ORG80NWRWTEdCdlFpVnN5X1M1RWxqZWxHRzjSAWBBVV95cUxNTHI3MWhXRTZTdkt0cEJtd0l1d2hNRGd1b1MzbS1xTGk1MlNxYURfWVVLbzRNd1lyWWp5bTdXU1E0NUpva3AwWm5fTzhLaElINkdXaUJ2ZHozeGo5THNYU08?oc=5",
+   "t": "SK바이오사이언스, RSV 예방항체 영아 대상 임상 착수",
+   "d": "12/21 08:42",
+   "s": "히트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XUEc0RE1JWWxtWXdONHNhR0R6M0JLbHBvQUJEQlQ0UTZrUW1sM1FYdW5ILTJINDdzY3k5S1BnbnliODczaklwUDdXNEJ4YkxGUnNPTlQ4RVFUTlpYbUlscWVEWHNlZjl5Tm9j?oc=5",
    "tag": "바이오·헬스"
   },
   {
@@ -224,13 +238,6 @@
    "s": "브릿지경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fMmI5Y015Vkl2T3BJUTdLaW5aMHRKQ294Q1JrZ2dlYncyRFAwcTdmeG1xenBaaE05UmJMOFVJaEhSclBvZjgwZ3htV01oUjZzTjlXeENQMmdCUQ?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "하나증권 “은행주, 주가 하락에 주주환원 매력 부각…JB·BNK금융 선호”",
-   "d": "12/21 07:33",
-   "s": "팝콘뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uMjJEc0M5RzR0X01DMF9SRE5TaUFUZ1pLbHgzY0NfRy1od3dlb3ZBZnFwZklSQkNfRFBWZXA4aVh3cnFXQkNNSEp6U3J2Qi1FN05FS1h1YWNaVGlETm5MdWlST3hmdnAyZGNreVR30gFyQVVfeXFMUG1KOHpNbFpjd2NCRjY5RTFFX3NxNWdMZDVlSFNLMW1RUm1ibE15TEdhdHNaTURFUnZxMWJhSUlmdjZaRTZGdDRERmxuMjJ3Q09BajNzcXBDTDdJM0FPc2hYTjNOMlBYZXBFNlR1aWhiNmRR?oc=5",
-   "tag": "금융·지주"
   },
   {
    "t": "우리투자증권, 우리금융 기업금융의 새 성장축으로",
@@ -294,13 +301,6 @@
    "s": "부산일보",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YR0U0Wm9YeVhNN2RDdG5oVWUxWW9LZERwYzNCTll2bm4zbzN3Q1VNM3ZCcG1wUDQ5TkwyTUQ0XzBVT29NMlEybWE5Ri1BalNhYVJyWnJZU1ZtUUhTTEdaRFg5T2NWMnRPZDgtX2U2Z3lLek1p?oc=5",
    "tag": "조선·방산"
-  },
-  {
-   "t": "석유화학 줄이는 여수산단, 반도체에서 새로운 생존길 찾나",
-   "d": "12/18 13:00",
-   "s": "뉴스후플러스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUSHk0M043VVIwdlhuT1VwZmdEcVh3WDJndFdRcWF1MEJ5OGRYeGdzWmRfY3FjbmNEV3QyUnVrUkc5YTJ0Y1dUNHVUQnItdTJLV1FSTnc3YUxFbEV2ckNadTh5RWlsWFNKT09KV3lR?oc=5",
-   "tag": "화학·소재"
   },
   {
    "t": "3년 침체 2차전지⋯“전고체 아닌 LFP가 핵심” [찐코노미]",
