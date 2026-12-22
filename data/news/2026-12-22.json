@@ -3,6 +3,13 @@
  "label": "12/22 장전뉴스",
  "kr": [
   {
+   "t": "[장중시황] 코스피, 외국인·기관 동반 매도에 5210선 후퇴…반도체주 약세",
+   "d": "12/22 11:00",
+   "s": "브릿지경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sbkk5M1pNZDlrcEEtbTYzeXVpMWh5ajVoTm9mZ2ZzMXFJaDVXVkQ1Q1lta3hDVUNiYzdlbmVNcHo0WUJPZmg4QXJRU1M5Smx6V0k4MkEtOHZ4Zw?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "美 반도체 수출규제 여파…코스피 장 초반 1%대 하락",
    "d": "12/22 10:16",
    "s": "애드뉴스인천",
@@ -50,13 +57,6 @@
    "s": "뉴스핌",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jSG5nb1FfdmR3YUJuV3JjTHdXQnVyU25ibzBmY09uRnpYS29DZ3h4S0YxQUNKVlhsREthMnExUi0ySEtTZ2dMdnBBc2Jja1dKVTBsMjZSOFlTYl9n?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "[위클리오늘] 코스피 2.72% 오른 5290.34 마감···기관 1조2980억 순매수",
-   "d": "12/22 09:25",
-   "s": "위클리오늘",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SNkR6MFV5V2hOOWY4RW4tcnhKb01lMXJGbmg4TlN5VTVGb1pVZ05DYlNMdDNvYXVRRTg2Y3M0WFpNVHFWeWRBZnBsZGZBM3VsZFNBaURvWWswbkN4MjlSSXcxMGlvS1IySG1UdV93?oc=5",
-   "tag": "국내 증시"
   }
  ],
  "gl": [
@@ -177,6 +177,27 @@
  ],
  "ind": [
   {
+   "t": "서영학 여수시장, 한국바스프 찾아 반도체 소재 투자 확대 논의",
+   "d": "12/22 11:28",
+   "s": "남도방송",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mWlNlaVNDTVlNaGdpT2l1blBXblItQzFPbEl5a1ExdTlJNndEMk1ud3U0UnhxSGhYMHNoWGlveVpnbk1iQ19NVWVhLVlnNm13cHY3WGpwTDZvYmw2eTNSMURLTUY0OXpGdVRORg?oc=5",
+   "tag": "화학·소재"
+  },
+  {
+   "t": "의료기기 소프트웨어 공급망부터 위협 탐지까지…쿤텍, AI 공격표면관리 플랫폼 실증",
+   "d": "12/22 11:25",
+   "s": "뉴스탭",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jbVFmUTg1N3N5X2p3Vmd1eFpLX0NuWHVVQWFCaWJQc3pJT09CU2txdkRaYWwzbmRPSUFfVnRDVjg5WWM5QTVPczV5c1BFaUU4TmlhcHJ1WlMxWG9wM2g2R3VQdVpnbm9MamxESA?oc=5",
+   "tag": "인터넷·소프트웨어"
+  },
+  {
+   "t": "한국 석화기업 '고부가 전환' 서두르는데…中 연산 45만톤 규모 신공장 가동",
+   "d": "12/22 11:08",
+   "s": "핀포인트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Eb3k4NmhRQlhjLWJoZVZNS0FTWWJWMEtJYnNjdVpoWlFSc3lIQzlnWFMzQnJSUGhXWlZwc1Z4eUdiMnJtM3AwUWtwb3ZNSmpsaGl3OGgxQ0tWekNCaWttZ0VKRmdnWGMyY3NSZk5GTnpFZGPSAXdBVV95cUxNZ0RjNzdqOEYtSWZOZXFiZ1FhZzVlRlJEMHd5Rm9zVmdWR25ZMWZZajZkOGxvWDRGNjhkS0EzMjJ5R3FhRzEweE9oSVRUUUhSMm9GMm9HaDJZUjk5STR3a0VBeDhoa19VZHRhTURmY21vcmtNUW9jWQ?oc=5",
+   "tag": "화학·소재"
+  },
+  {
    "t": "인하대, 한·일 반도체 산업 현장 연계해 차세대 인재 양성",
    "d": "12/22 10:19",
    "s": "인천뉴스",
@@ -184,18 +205,18 @@
    "tag": "반도체"
   },
   {
-   "t": "SK바이오팜, 방사성의약품 임상 첫 환자 투여",
-   "d": "12/22 10:11",
-   "s": "PRESS9",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MYXVnMUttV21UbHNQemxFajRDam9wdXhBYVZyUFNoZDVuSWRSV1F2eldUSUxjQ2xZbXhERVJxZXI4d0pYbWNKUWY2M240Wnh2WmZFVHlTNlJxS20xWERJMGd1TEJQZw?oc=5",
-   "tag": "바이오·헬스"
-  },
-  {
    "t": "'한화포레나 지제역' 선착순 분양 돌입",
    "d": "12/22 10:09",
    "s": "매일일보",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16bUF1eWxfQXctUU1OSkUtT1loOTlxZ0pOVGhiR2pwU2laWldfZEY1S2cydXlUTlF1Z0RRb2dWLVRTVVFGZVg4Z2FfeEVDTmowaFRlSUJfNE5RM3c5STJQb2tvUzc?oc=5",
    "tag": "건설·부동산"
+  },
+  {
+   "t": "SK바이오팜, 방사성의약품 임상 1상서 첫 환자 투여",
+   "d": "12/22 10:04",
+   "s": "뉴스웍스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiWVh3aDY2ZXVRZk5KcU1peF9uaDZfdHh0ZnVnWng2aEwzcnFGdHliNWdIYkQ3U2FhQjN1eEVWczFkYmtjb3FmNkpMeXJhTE5ocDg2VzUtU2Zsa0NYMUJVVHNLSmxiNnVaRE5MVTlGNNIBc0FVX3lxTE1tRUFlRHVfR3gxcm1BRGk2Wlo5bFp0TFh2S0F6NnZLc1lVZHlIQUF5QWZObmZKWDZWVlBFMkZybm95SVp1VHpzRy03akd3eF9RaGl5djY4TDBtVzBSVjAweEZ0MXRBRUVWQ0lHU0s2bF9MUVU?oc=5",
+   "tag": "바이오·헬스"
   },
   {
    "t": "LG CNS, 가트너 피지컬 AI 보고서에 국내 기업 최초 등재…드론·로봇 산업 확장 주목",
@@ -261,13 +282,6 @@
    "tag": "자동차"
   },
   {
-   "t": "여수시, 석유화학산단에서 반도체 핵심소재 공급기지로 산업 전환 모색",
-   "d": "12/18 17:29",
-   "s": "매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1STDJlMzJvNkxsQjlyWmdKcmdfTjdaNnA5MTMxa1hfVEFzbmhpamNPNjJpTnFXY1Yyam9zNHNFR0tuY0tybWxxakFjdEtLZ19JRmlqNjQ5aEJYbmlQb2JJS1hBeUQ?oc=5",
-   "tag": "화학·소재"
-  },
-  {
    "t": "2차전지 소재주 다시 움직이…POSCO홀딩스·LG화학 거래 집중",
    "d": "12/18 14:57",
    "s": "핀포인트뉴스",
@@ -280,13 +294,6 @@
    "s": "부산일보",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YR0U0Wm9YeVhNN2RDdG5oVWUxWW9LZERwYzNCTll2bm4zbzN3Q1VNM3ZCcG1wUDQ5TkwyTUQ0XzBVT29NMlEybWE5Ri1BalNhYVJyWnJZU1ZtUUhTTEdaRFg5T2NWMnRPZDgtX2U2Z3lLek1p?oc=5",
    "tag": "조선·방산"
-  },
-  {
-   "t": "석유화학 줄이는 여수산단, 반도체에서 새로운 생존길 찾나",
-   "d": "12/18 13:00",
-   "s": "뉴스후플러스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUSHk0M043VVIwdlhuT1VwZmdEcVh3WDJndFdRcWF1MEJ5OGRYeGdzWmRfY3FjbmNEV3QyUnVrUkc5YTJ0Y1dUNHVUQnItdTJLV1FSTnc3YUxFbEV2ckNadTh5RWlsWFNKT09KV3lR?oc=5",
-   "tag": "화학·소재"
   },
   {
    "t": "3년 침체 2차전지⋯“전고체 아닌 LFP가 핵심” [찐코노미]",
@@ -308,13 +315,6 @@
    "s": "내외경제TV",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UMEUtWWxFYTJKdEFvSHhvc1lyQ2U0WEVlOTBsdnFWb2puT1poZGNvVUZxOGJISno1RjFGUld5X3RDTlBPRVpQWWhZRnZfTE5TQ1NCT253S0dJRlg4Q3RrNlgtbFhWTTVKVC1j?oc=5",
    "tag": "소비재·유통"
-  },
-  {
-   "t": "SK인텔릭스, 나무엑스 AI 플랫폼으로 대한민국 AI·SW기업 경쟁력 대상 최우수상",
-   "d": "12/16 10:13",
-   "s": "뉴스퀘스트",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qalZiVHlYNTdwajRKejdBMnMwQXJxX3gzUU1DTmhsMktoWnBvWWlVbTF2UmdwQWFrLVJmVU1rTVE5ZzhTbjdTdThRS3FuWVFEMTdETEJOaWN2Rm9fNHpfeU1lQ1hKMzBSdHNQN3NJQQ?oc=5",
-   "tag": "인터넷·소프트웨어"
   }
  ],
  "flash": [],
