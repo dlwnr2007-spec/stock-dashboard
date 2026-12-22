@@ -1,5 +1,5 @@
 window.MACRO = {
- "updated": "2026-12-22 14:33 KST",
+ "updated": "2026-12-23 08:31 KST",
  "net": [
   {
    "date": "2026-12-02",
