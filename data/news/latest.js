@@ -3,6 +3,41 @@ window.NEWS = {
  "label": "12/22 장전뉴스",
  "kr": [
   {
+   "t": "사상 최대 실적에도 마이크론 주가 뚝 떨어진 사연",
+   "d": "12/22 12:28",
+   "s": "네이버페이 머니스토리",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqdDM4V1hUUkpHQTlHVEhKU1BFZFNVelFTd3ZVYlh2dW1tZXpyQ3plelotSnFRNl9HcS0wRVlKLW8tWmVUOWdzUjNUZFNGd21sOEt0ZE53R2I?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "삼성전자·SK하이닉스 주가 하락…외국인 10거래일간 7조7천억원 순매도 추정",
+   "d": "12/22 11:47",
+   "s": "톱스타뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoTVVjZW1jaFZwOHRzS0VVMVM5Mk5vdTFVQlVBSEszQUgxMXRxQVl5Zy1zcm1pRzhTTDBKMEsweW9YVWVsbEJYb1dJWUFvZlhOVUFhZXM4aTNGbTJ6UnBPMTVDQTZUZHBfS1NrTmhkTzN3QQ?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "코스피, 美 반도체 수출규제 충격에 1.49% 하락…5,210선 후퇴",
+   "d": "12/22 11:41",
+   "s": "산경투데이",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mMlVtVnZ0OFV6aW5vN3djanQ0Q2RTdDd0UFJQdnp0SXM5Vmx1N1hFLXdudUlyM3JMRGxKLXladTRLMUZROGp0UDRwcXZqVWNmdXJncldwUkRpOG9raVdxVFFqVm5feDJNa2tITlNOQXrSAXRBVV95cUxNNlhOR2poTjVEZTVkRTAtakR6WWdHWUNlSGhraEZOYXV1amJMNGhndVVCcUFlOE1Hc0huUGNqUk1nYlNSWUpEaU04N2lZdk5XUGRoNWlTRURnZXF5M2tYTFRtVUJsVDJjZzVHdGFnVGQ0M0dxSQ?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "미국 대중 반도체 규제에 코스피 1.5% 급락…SK하이닉스 4%대 하락",
+   "d": "12/22 11:40",
+   "s": "재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAteW5Xb3Zfa21xS0NWX194SXU3ZmZlZ1pSSF9RTUUxMHpCTkgtdTRlcVR3SDJWN0s1dlgwNGxGbjh3R2Yyck9IeFRfZw?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "SK하이닉스 120만원 선 흔들…美 반도체 수출통제법 핵심 6가지",
+   "d": "12/22 11:05",
+   "s": "재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mMW1TUlNZOTZLazR4YW9SM1BrQUxHR1J4SER6WXNWcWp4bkliX2N4aWZiMDA4bUxnT00wSnUwOGRZMTFNQnNrYVIzSQ?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "[장중시황] 코스피, 외국인·기관 동반 매도에 5210선 후퇴…반도체주 약세",
    "d": "12/22 11:00",
    "s": "브릿지경제",
@@ -21,41 +56,6 @@ window.NEWS = {
    "d": "12/22 09:58",
    "s": "뉴스투데이",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuNGNBU2N3RlFwTHhnRklrYWIya0FlZXRfckRqaXlwLXZEN0JqQ0tjOVZDazBKb2ROTDdrdjNFWE1hZGxZdXNRcFdnbXhtWmxPSUZoY0lBTG9LZTZZcmc?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "[개장시황] 미 반도체 규제에…코스피·삼성전자 하락 출발",
-   "d": "12/22 09:55",
-   "s": "자본시장뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QS2w1clFlc3dOdk4zcmhzRmhsZC1Rd25Fd0VaSmRPZkJjd1RVWjFEa0MwNjVRay1DU29rMmJULXI5Zk52cm9TeVVDMG9YUTlNLW1uRllYSld0aUlYVDBKUDg2alB0T2Fu?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "코스피, 외국인·기관 매도세에 5230선 후퇴···반도체주 약세",
-   "d": "12/22 09:54",
-   "s": "스마트비즈",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FbzU5bXo0TVl2cl85SUgzazF5dFpFZDJLd3lCd0tuZXdzeWl6RVc4UE5kcmd5cFFBck9GbkdlTDBsS2ZsUG1pLUdxOUhLNGJ3MEJUeDlDSzVyRUljZmRKajJWaEt2VjlFQms5bw?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "美 대중 반도체 수출규제 강화에…삼전닉스 나란히 약세",
-   "d": "12/22 09:46",
-   "s": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BWmt5dWE4Y0FaUHdWVEdGTVp4WjZDSnNWaW1FemtQckRrc3p6SmtnaFZOdVJjZzdOMEJyOEJwbXNvWWxTVUdhZXNFVUgxUm5lbklEMG10dEZ1dw?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "[특징주] 삼성전자·SK하이닉스, 美 수출 규제 강화.. 동반 '하락'",
-   "d": "12/22 09:35",
-   "s": "글로벌이코노믹",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3ZwTkFqRlNicDlDQm4wV29nMUJ2UVRDcGdDYW9LVldtSkhBZXZYNWF3UF9mUmEtLWZaeENsVl9hSFFUWHVRNWlwZ2NhQnAtbXlFUE9YdTM5NEJGR3JsTHFKMU1HQjVrUnhCamFjd3YxaWRsOW9JZmV0Y0hvaFBiZ0Judk4?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "[개장시황] 코스피, 반도체 수출 규제 강화·美 국채금리 상승 부담에 약세 출발",
-   "d": "12/22 09:28",
-   "s": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jSG5nb1FfdmR3YUJuV3JjTHdXQnVyU25ibzBmY09uRnpYS29DZ3h4S0YxQUNKVlhsREthMnExUi0ySEtTZ2dMdnBBc2Jja1dKVTBsMjZSOFlTYl9n?oc=5",
    "tag": "반도체"
   }
  ],
@@ -177,6 +177,13 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "FDA, 임상시험 규제 40년만에 대대적 개편 추진",
+   "d": "12/22 12:06",
+   "s": "메디칼업저버",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPelRKZW5LbVA3dEQyaTZoODlRRHM1ZUQzRGpJZ2M0dWxkeWY5VXQ0U2RFUmY2RkRHdUg1d2tXX1RRRWNaVzFoVHFnWWo5dDRHR3JSZzRoYWhvSGYyaEFxS1pkWFNXWmMyaTdN?oc=5",
+   "tag": "바이오·헬스"
+  },
+  {
    "t": "서영학 여수시장, 한국바스프 찾아 반도체 소재 투자 확대 논의",
    "d": "12/22 11:28",
    "s": "남도방송",
@@ -196,6 +203,13 @@ window.NEWS = {
    "s": "핀포인트뉴스",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Eb3k4NmhRQlhjLWJoZVZNS0FTWWJWMEtJYnNjdVpoWlFSc3lIQzlnWFMzQnJSUGhXWlZwc1Z4eUdiMnJtM3AwUWtwb3ZNSmpsaGl3OGgxQ0tWekNCaWttZ0VKRmdnWGMyY3NSZk5GTnpFZGPSAXdBVV95cUxNZ0RjNzdqOEYtSWZOZXFiZ1FhZzVlRlJEMHd5Rm9zVmdWR25ZMWZZajZkOGxvWDRGNjhkS0EzMjJ5R3FhRzEweE9oSVRUUUhSMm9GMm9HaDJZUjk5STR3a0VBeDhoa19VZHRhTURmY21vcmtNUW9jWQ?oc=5",
    "tag": "화학·소재"
+  },
+  {
+   "t": "Worldpanel, 생활·퍼스널케어 4%↑·식품 0.4%↓ 일용소비재 트렌드",
+   "d": "12/22 10:38",
+   "s": "스페셜타임스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VN1dJaFJCTmlKWWt4VXgtVmRBS1NSNW5ReVQxZnpTZUowajVZdktlcndnN1BqNmd3NTRiQzFSNm1CUDNtcDNPamxoWURhUTN4ZW4yNGwtSG1GdFJfZndOdFZNNFJGUkJpWG1GdHZWVUtJZw?oc=5",
+   "tag": "소비재·유통"
   },
   {
    "t": "인하대, 한·일 반도체 산업 현장 연계해 차세대 인재 양성",
@@ -240,18 +254,11 @@ window.NEWS = {
    "tag": "자동차"
   },
   {
-   "t": "올해 로봇 벤처투자 600억 달러 돌파 전망",
-   "d": "12/22 08:10",
-   "s": "로봇신문",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EOFF0M2ZFYXBlMXhhRks4cFFNeDJtWUFLeVEzX2lubGxobDhtVTNQZDE4U3hsR2QwWEFrcTFldmNxdjExZExRSHNrUUlXZTlUbzZIUlN5WF9EcUYwaFd1YkFicmVqdVF3LUxpVA?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
-   "t": "[송년특집] \"항암부터 비만까지\" 세계 학회서 선보인 국내 제약사 신약 임상 - ①",
+   "t": "[2027 생생 車산업 전망] ③ 보조금·보상금 약발 사라진 배터리 업계, ESS가 내년 성적표 가른다",
    "d": "12/22 06:00",
-   "s": "메디칼업저버",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91SXhPNHJILTR3M0ViSGoza09JUGdQeUhMNUlPNHVHdE1UeXg3TEMwUkRvZGFXZ3p5Ml82MHdkTFcybG9ROHV5ZGcwcmFPT08xVVlkdUh0X3EwejZhMWpPZHpxNmlnWS1KZ0tn?oc=5",
-   "tag": "바이오·헬스"
+   "s": "생생비즈플러스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qZGJveDdJeEN0eWEyMTNpcDVIOVhndS1YSXEwbm9JVUZfZUtLLTVqY3daczRCYXZUeXlZMXZnaS1WNklfSUEwdUpTdVUyUENCZ0dmOUdETDZGQnJfVGs0RTFseEMzQmpfNnJsUg?oc=5",
+   "tag": "2차전지·ESS"
   },
   {
    "t": "화순군 반도체 산업 육성 추진 TF, 전문가 초청 교육 실시 > 뉴스",
@@ -259,6 +266,13 @@ window.NEWS = {
    "s": "더코리아",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aSmszZlFvMkJLMUFTaTNPTEk3anREbmlUSS13RkgzeUhUaHkxc0ZVSnRabm95QlZld3NDeFZiaE1CeWNYUWV5MU1naw?oc=5",
    "tag": "반도체"
+  },
+  {
+   "t": "“로봇이 로봇 만든다”…중국, 로봇 경쟁 선두 굳히기 ‘박차’",
+   "d": "12/21 21:36",
+   "s": "KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HeENoV1JPcHZ3enMyWkd3dS1jR19ILWdDc2JkcTM4dHJmT3YwdzZFUDVVdmRjVndZd0hvUENLaHJ5dkVsTDljNllwRjRTaHRUeEpUeVdYOE5sTW8?oc=5",
+   "tag": "로봇·자동화"
   },
   {
    "t": "[2026 금융지주 성적표①] 5.6조 역대급 실적 뒤의 ‘3중 뇌관’…‘1등 금융’ 물려받은 이재근이 받은 무거운 성적표",
@@ -282,13 +296,6 @@ window.NEWS = {
    "tag": "자동차"
   },
   {
-   "t": "2차전지 소재주 다시 움직이…POSCO홀딩스·LG화학 거래 집중",
-   "d": "12/18 14:57",
-   "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DMUR0SHFQaG5ib1RLaEFlY3RzSlJqaUczNmRkdm52Q2RoRkF4X09URGRCa0JEaTJjWGxXaV9qODItelY5Tk9DQW16MFFpYVR5dXB2ak1yLWFsYlQwdVRlTXhtdTFwSEtKM3FRNkNGTVZWck3SAXdBVV95cUxQTUtOb3hvT3I3eTM5aVpaaF9CNXNQX0NEWlVxMTFGRml1bVRKVjgtcUNPVzlCM0RXbk1XUnQ4NUU1WXJCTzdjN0FUV3loMC1oWGRMRzl3d09uRjlDdFBzLWVVNzhfVUFJQ0ZvcUVMR1BoX1VFVi1DRQ?oc=5",
-   "tag": "2차전지·ESS"
-  },
-  {
    "t": "한·페루, ‘조선산업 상생모델’ 구축…방산 수주 연계 중남미 거점 구축",
    "d": "12/18 14:12",
    "s": "부산일보",
@@ -308,13 +315,6 @@ window.NEWS = {
    "s": "전기신문",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nN1ZjYjBudXJaakV2LVJ1bjIzcXI0OUFUQmZaTWY0ZWd0QXFJMVdWS1hWZVlBTWJYellkVFZKNDlvWEY4SHVKaU9vc1cwaTIxajNtQjl6UmFjVTdJb3ZIRlZjTUxmYWF6SlNLWNIBcEFVX3lxTE9xMTJmZlVYUkt4bGVnRzM3UjdZUnRNMXp4c3hmVXVkd3c2QURvLXFGMk1qN09GVThKb3NpaUpmcExiOHN4M1BqQkdkbVh2ZzZzYjVWVURpZTdRWUNQWkhsM3p3TzNadGNEbnlBZ08wWk0?oc=5",
    "tag": "조선·방산"
-  },
-  {
-   "t": "NS홈쇼핑, 건강기능식품 방송 표시·광고 실무교육",
-   "d": "12/17 14:58",
-   "s": "내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UMEUtWWxFYTJKdEFvSHhvc1lyQ2U0WEVlOTBsdnFWb2puT1poZGNvVUZxOGJISno1RjFGUld5X3RDTlBPRVpQWWhZRnZfTE5TQ1NCT253S0dJRlg4Q3RrNlgtbFhWTTVKVC1j?oc=5",
-   "tag": "소비재·유통"
   }
  ],
  "flash": [],
