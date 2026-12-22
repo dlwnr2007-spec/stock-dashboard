@@ -3,10 +3,52 @@ window.NEWS = {
  "label": "12/22 장전뉴스",
  "kr": [
   {
+   "t": "美 반도체 수출규제 여파…코스피 장 초반 1%대 하락",
+   "d": "12/22 10:16",
+   "s": "애드뉴스인천",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVY3djY3p0VXB3WUkzWjd1MjUwS0NPUGh4Zm1xVDRjRjlPbXo4Z21Kb1pJUU5RazZLWWNkemktVVowYW1ISDFuSG5QbTA2bTVEVWlrVVJDSW56UFZRSTFqaXdsTG83cHZOd0Vv?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "코스피, 美 대중 반도체 규제 우려 속 5,230선 후퇴…삼전·하이닉스 동반 약세",
+   "d": "12/22 09:58",
+   "s": "뉴스투데이",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuNGNBU2N3RlFwTHhnRklrYWIya0FlZXRfckRqaXlwLXZEN0JqQ0tjOVZDazBKb2ROTDdrdjNFWE1hZGxZdXNRcFdnbXhtWmxPSUZoY0lBTG9LZTZZcmc?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "[개장시황] 미 반도체 규제에…코스피·삼성전자 하락 출발",
+   "d": "12/22 09:55",
+   "s": "자본시장뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QS2w1clFlc3dOdk4zcmhzRmhsZC1Rd25Fd0VaSmRPZkJjd1RVWjFEa0MwNjVRay1DU29rMmJULXI5Zk52cm9TeVVDMG9YUTlNLW1uRllYSld0aUlYVDBKUDg2alB0T2Fu?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "코스피, 외국인·기관 매도세에 5230선 후퇴···반도체주 약세",
+   "d": "12/22 09:54",
+   "s": "스마트비즈",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FbzU5bXo0TVl2cl85SUgzazF5dFpFZDJLd3lCd0tuZXdzeWl6RVc4UE5kcmd5cFFBck9GbkdlTDBsS2ZsUG1pLUdxOUhLNGJ3MEJUeDlDSzVyRUljZmRKajJWaEt2VjlFQms5bw?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "美 대중 반도체 수출규제 강화에…삼전닉스 나란히 약세",
+   "d": "12/22 09:46",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BWmt5dWE4Y0FaUHdWVEdGTVp4WjZDSnNWaW1FemtQckRrc3p6SmtnaFZOdVJjZzdOMEJyOEJwbXNvWWxTVUdhZXNFVUgxUm5lbklEMG10dEZ1dw?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "[특징주] 삼성전자·SK하이닉스, 美 수출 규제 강화.. 동반 '하락'",
    "d": "12/22 09:35",
    "s": "글로벌이코노믹",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3ZwTkFqRlNicDlDQm4wV29nMUJ2UVRDcGdDYW9LVldtSkhBZXZYNWF3UF9mUmEtLWZaeENsVl9hSFFUWHVRNWlwZ2NhQnAtbXlFUE9YdTM5NEJGR3JsTHFKMU1HQjVrUnhCamFjd3YxaWRsOW9JZmV0Y0hvaFBiZ0Judk4?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "[개장시황] 코스피, 반도체 수출 규제 강화·美 국채금리 상승 부담에 약세 출발",
+   "d": "12/22 09:28",
+   "s": "뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jSG5nb1FfdmR3YUJuV3JjTHdXQnVyU25ibzBmY09uRnpYS29DZ3h4S0YxQUNKVlhsREthMnExUi0ySEtTZ2dMdnBBc2Jja1dKVTBsMjZSOFlTYl9n?oc=5",
    "tag": "반도체"
   },
   {
@@ -15,51 +57,16 @@ window.NEWS = {
    "s": "위클리오늘",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SNkR6MFV5V2hOOWY4RW4tcnhKb01lMXJGbmg4TlN5VTVGb1pVZ05DYlNMdDNvYXVRRTg2Y3M0WFpNVHFWeWRBZnBsZGZBM3VsZFNBaURvWWswbkN4MjlSSXcxMGlvS1IySG1UdV93?oc=5",
    "tag": "국내 증시"
-  },
-  {
-   "t": "코스피, 美 반도체 수출통제 강화에 약세…코스닥도 1%대 하락",
-   "d": "12/22 09:17",
-   "s": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GNkdaNHhnRl9VTW1NRWJqNkI1c3lITjFSaGptZTVITnU0cDIxbTBadVU5T3c5ZExubG1ETTBwbVh3TGJKTklWa1hTRlQ5UmljTVFKU09sZGpfQQ?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "나스닥 2만5000선 회복했는데 반도체주는 약세…삼성전자·SK하이닉스 오늘도 오를까",
-   "d": "12/22 08:54",
-   "s": "데일리25",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PSmU2R1kyWXZqNnYwakFESVBkX3ZJNlljb2k3UDJaZk9YbUtaekd3bFhmWDR0RkpXM055akxZQUtJdmQ4WXRYWWxZc0k2Z2N5LTg5dm9lVDJmYXhPRmw0bTJxZXl3aDY4Z3NQb2R3?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "“53만전자? 18만전자까지 30년?”…전문가가 주목한 지표는",
-   "d": "12/22 08:44",
-   "s": "이데일리",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGdMR3hYNlZZSVNESHo4ZHVIVmYzS2xHbTc1cVBQdVJQM0xiQURzOUlxR082MW5UWWt4akFSSFc4cnNYRlk3OHhfMXdXcU1KRFppUHVSUWhnd0QwY1lONjJhc2k5bHNJWEVmb1p1TEl5aERQM2hYUWhMQndFUTRpVw?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "사상 최대 실적에도 마이크론 주가 뚝 떨어진 사연",
-   "d": "12/22 08:35",
-   "s": "네이버페이 머니스토리",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11cG9OZmluZkFtRkVUS3VNc2V4bktmWHFVczg1Vk84b1lRYVpDX2c4M2FPNGVQOXRVVDd3LURyamJnbmp4c0lfZlVJdG5wVHhkc3c?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "삼성전자 18만원 회복에 30년 걸린다는데…반도체 전문가가 주목한 두 가지 신호",
-   "d": "12/22 08:29",
-   "s": "데일리25",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLRFAzVWxUXzBhVkJOa050MWNFR0k1X244QTlLVjJxNTQwRFJ5WW82cjJZX0tocHhJUUNoU0ZKT0RQczFfd0xTVXlmbEY3VGEzeWRWYzFFRWZWNjNKQ0pGTWNNM0dUWXVVZlBWQWRB?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "[국내증시 전망] 코스피 상승 기대 속 삼성전자·SK하이닉스 주목…환율 1335원",
-   "d": "12/22 07:20",
-   "s": "톱스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pQlhhZmY0UjFEdUlwRDlmVGhEMExGU0c5RVJoM20zM20taGdmVTdENFl1bk01bXl3ckQwVDhYZk51QjA1NTNpSG5QaGktRHdxM3NYYUwxVWhuUnctcGNOLU0wUjh6Q0piLWdaV0wtQjBzZw?oc=5",
-   "tag": "반도체"
   }
  ],
  "gl": [
+  {
+   "t": "[뉴욕 증시] 기술주 나흘 연속 상승에 ‘산타랠리’ 기대 ↑…3대 지수 일제히 상승",
+   "d": "12/22 09:55",
+   "s": "한양경제",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GeDYySmw1cTBRSGZMZjdUWU5xNzU4TG5IUzdSdVFvRXlSMkN6TFZteWpBdHNqdzhZbElkUnZVVFNQSmN6X0RZRVVjU0hiVlBzaXVEQU1pRllEU2VhRDBDUmFKZHM5bTJ6RFFDSHd4Q0VHZw?oc=5",
+   "tag": "미국 증시"
+  },
   {
    "t": "빅테크가 끌어올린 뉴욕증시 나흘째 상승…미국채 10년물 금리는 다시 5%대",
    "d": "12/22 08:49",
@@ -107,13 +114,6 @@ window.NEWS = {
    "d": "12/22 07:16",
    "s": "YTN",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uQnA1T0Z4NWQzX1EycTcyZjlMbUx4ckdKb2tTY3Jfa2M3MjA3N0huRWV6TzFoYkQ3ajM1am5BdHNoSlZhaWRLMDdCU1RpZjRCMnc2Ri1MNWlpMGNGSUE?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "뉴욕증시, 빅테크 강세에 4거래일 상승 마감…나스닥 0.52%↑",
-   "d": "12/22 07:13",
-   "s": "증권일보",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VaXAzOGxSNU1oc0doWGZnMTdJT1UwRGU4dEhKOVlPSU54Mm9YbUs3ekg2WU1ldEpER0Iyc3pDQWl6VGJSS1dYYkJfVnpKUDc5VEkzcHdlU0YtMzUtQjFjRw?oc=5",
    "tag": "미국 증시"
   }
  ],
@@ -177,18 +177,32 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "인하대, 한·일 반도체 산업 현장 연계해 차세대 인재 양성",
+   "d": "12/22 10:19",
+   "s": "인천뉴스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNUlFQl9wbjFlOVJWZXd2WTd5bl9Mekd3ZUF6X0d0VTRHQVVFRGdNVG8taTRPaVNUdmdjOS1XVmNSUjhESHRmNUdGam8xSzZpYW1rejY5NXNqX3ZsQ3VBNjRZUmdzZTdPQjV4dEo5OA?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "SK바이오팜, 방사성의약품 임상 첫 환자 투여",
+   "d": "12/22 10:11",
+   "s": "PRESS9",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MYXVnMUttV21UbHNQemxFajRDam9wdXhBYVZyUFNoZDVuSWRSV1F2eldUSUxjQ2xZbXhERVJxZXI4d0pYbWNKUWY2M240Wnh2WmZFVHlTNlJxS20xWERJMGd1TEJQZw?oc=5",
+   "tag": "바이오·헬스"
+  },
+  {
+   "t": "'한화포레나 지제역' 선착순 분양 돌입",
+   "d": "12/22 10:09",
+   "s": "매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16bUF1eWxfQXctUU1OSkUtT1loOTlxZ0pOVGhiR2pwU2laWldfZEY1S2cydXlUTlF1Z0RRb2dWLVRTVVFGZVg4Z2FfeEVDTmowaFRlSUJfNE5RM3c5STJQb2tvUzc?oc=5",
+   "tag": "건설·부동산"
+  },
+  {
    "t": "LG CNS, 가트너 피지컬 AI 보고서에 국내 기업 최초 등재…드론·로봇 산업 확장 주목",
    "d": "12/22 09:29",
    "s": "드론매거진 뉴스",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YYmtrekVFZnpOT2xGTmVxSW5sNlU2Wk1BT1hpcmdpbzJDek85RDVSTzR1b2VIR3JWaElJUnJIRFRDSzU4SllYNjAxV2xzSDBaN3ZTUU1aTWstUFBtbGJuYzNhbm4?oc=5",
    "tag": "로봇·자동화"
-  },
-  {
-   "t": "SK바이오팜, 방사성의약품 'SKL35501' 첫 환자 투여…임상 1상 본격화",
-   "d": "12/22 09:20",
-   "s": "팜이데일리",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RN19Yc2pjS05waXp3SEt4d3lKV2NkMDc1NjB4RFVKd2JPRXlRS2l2SGtNV1czQy04VDB2NHcwdVRyeV9GWFFGQnhqWE42TkpqWW1EVkJuMWdLNWs1Y20yNEtNS1l3WE1KX1VnVXB3?oc=5",
-   "tag": "바이오·헬스"
   },
   {
    "t": "신한금융, 계열사 수장 교체…풀어야 할 노사 과제는 [이슈 더보기]",
@@ -219,17 +233,10 @@ window.NEWS = {
    "tag": "바이오·헬스"
   },
   {
-   "t": "Stifel이 꼽은 2027년 반도체 산업의 10대 흐름",
-   "d": "12/21 20:32",
-   "s": "Investing.com 한국어",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10U3dQN2EzeXdibmNXZkI0TzY4V3A3UFd4Yng1Tk1rSXhDMTdNNFQzcnNiR0lTVzl1dVFHa01sLU5mVjRqc3UzZE5oTDVtLTc2VGh4bk9FQ20xUjRpWWFXaG1BcmVib3NKcExhVkdpelU?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "교실 벗어나 도쿄로… 경남정보대·경성전자고 기술사관생, 일본 반도체 산업 현장 탐방",
-   "d": "12/21 17:03",
-   "s": "아시아경제",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10OURzRU5JTlVDZDlDVTMxeDB0VDVSdzRMM3dfOXp6WWZRTXh2cnlrYWR3YWNyNlo0NlBuSThtclJnMnJPMGg3TU5kUHNCZ2JJZTVwcFNjWXV3UzJGTVVzcy13?oc=5",
+   "t": "화순군 반도체 산업 육성 추진 TF, 전문가 초청 교육 실시 > 뉴스",
+   "d": "12/22 01:03",
+   "s": "더코리아",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aSmszZlFvMkJLMUFTaTNPTEk3anREbmlUSS13RkgzeUhUaHkxc0ZVSnRabm95QlZld3NDeFZiaE1CeWNYUWV5MU1naw?oc=5",
    "tag": "반도체"
   },
   {
@@ -238,13 +245,6 @@ window.NEWS = {
    "s": "뉴스퀘스트",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IaElTMXZUNkl6eE9hRVJRQjVWaGZub0QwblJ1N25NV0NsUkNLLTkwdXhfRVNYUzBNMjhfbWR4akU3QUVsSmJaWEN2R2JwcmpFOUVLNTZUR09uYV9xM0NROFhCbUVWb2tZcklhVko1QQ?oc=5",
    "tag": "금융·지주"
-  },
-  {
-   "t": "여수산단, 반도체클러스터 지정 공모로 석유화학 위기 돌파",
-   "d": "12/21 11:47",
-   "s": "서울신문",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DajB6UEhzR0NwemQ5Y2c5c1hxTmdPdmVaWjZTem9nUE5pVDExSHB4b3hEM2p0TjJNNlBpLUtZUXNRQTdmTThoT0JEdnR3OFRXenB3?oc=5",
-   "tag": "화학·소재"
   },
   {
    "t": "강남3구 5% vs 강북 54%…내년 서울 아파트 분양 지도 바뀐다",
@@ -259,13 +259,6 @@ window.NEWS = {
    "s": "다나와 자동차",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqNlkzZWFBM2x3ZVdlZGVXOGlOZWNuWTNZbVZCMjYxaUc4b0JxMlVTZmJnS1NzNWh1cVJmOC1raGVCbk1lUDFHbG5hcEV6bGF6UkFfY2NkNm1wMHlZ?oc=5",
    "tag": "자동차"
-  },
-  {
-   "t": "[이번주 청약 길잡이] '남한산성입구역 한신더휴 아르크엘'등 전국 3929가구 분양",
-   "d": "12/20 16:22",
-   "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BVDZUMTM0dHJZdHZJUm85Qmg1ZjB3NEU2ZDIyQ0xIY2s3cmdRbkI3bjlZRFpEeXRUN0JRMXlDcElReWtSU0YyRF9pazhOWk5pSEptU29DRkx0RHNhYVVOUi1xWFlnQU1HNHl3S3F3V28tVDTSAXdBVV95cUxNZGVXdF9zMXNZNVN4eDZiajNyX3F3ZGdvMWhoOFZnTS1IOUVvaEpoWnVxWlVfM0FjblZNRGVBbjh3WTM5Rk1rbVN6UEdPajNCNTNTUjNZUW11RVhoN1lsNkM3amROUnVMWXF0bWVHRUY0Nm5tb3pWTQ?oc=5",
-   "tag": "건설·부동산"
   },
   {
    "t": "여수시, 석유화학산단에서 반도체 핵심소재 공급기지로 산업 전환 모색",
@@ -287,6 +280,13 @@ window.NEWS = {
    "s": "부산일보",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YR0U0Wm9YeVhNN2RDdG5oVWUxWW9LZERwYzNCTll2bm4zbzN3Q1VNM3ZCcG1wUDQ5TkwyTUQ0XzBVT29NMlEybWE5Ri1BalNhYVJyWnJZU1ZtUUhTTEdaRFg5T2NWMnRPZDgtX2U2Z3lLek1p?oc=5",
    "tag": "조선·방산"
+  },
+  {
+   "t": "석유화학 줄이는 여수산단, 반도체에서 새로운 생존길 찾나",
+   "d": "12/18 13:00",
+   "s": "뉴스후플러스",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUSHk0M043VVIwdlhuT1VwZmdEcVh3WDJndFdRcWF1MEJ5OGRYeGdzWmRfY3FjbmNEV3QyUnVrUkc5YTJ0Y1dUNHVUQnItdTJLV1FSTnc3YUxFbEV2ckNadTh5RWlsWFNKT09KV3lR?oc=5",
+   "tag": "화학·소재"
   },
   {
    "t": "3년 침체 2차전지⋯“전고체 아닌 LFP가 핵심” [찐코노미]",
