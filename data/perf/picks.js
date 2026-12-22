@@ -1,14 +1,14 @@
 window.PERF = {
- "updated": "2026-12-21 20:33 KST",
+ "updated": "2026-12-22 17:56 KST",
  "summary": {
-  "n": 17,
+  "n": 18,
   "pending": 2,
-  "win_rate": 35.3,
-  "avg_open": 1.16,
-  "avg_high": 7.8,
-  "avg_low": -7.43,
-  "avg_close": -0.91,
-  "loss_share": 70.6,
+  "win_rate": 38.9,
+  "avg_open": 1.26,
+  "avg_high": 7.85,
+  "avg_low": -7.0,
+  "avg_close": -0.63,
+  "loss_share": 66.7,
   "best": {
    "name": "한국정보인증",
    "date": "2026-12-04",
@@ -22,6 +22,19 @@ window.PERF = {
  },
  "picks": [
   {
+   "date": "2026-12-22",
+   "code": "211270",
+   "name": "AP위성",
+   "sym": "211270.KQ",
+   "close": 13530,
+   "pct": 29.97,
+   "amt_eok": 1419,
+   "vol_man": 1142,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-21",
    "code": "340450",
    "name": "지씨지놈",
@@ -31,8 +44,14 @@ window.PERF = {
    "amt_eok": 843,
    "vol_man": 596,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-22",
+    "open": 2.97,
+    "high": 8.78,
+    "low": 0.26,
+    "close": 4.1
+   }
   },
   {
    "date": "2026-12-18",
