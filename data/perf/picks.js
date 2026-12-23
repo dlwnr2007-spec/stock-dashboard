@@ -1,14 +1,14 @@
 window.PERF = {
- "updated": "2026-12-22 17:56 KST",
+ "updated": "2026-12-23 17:56 KST",
  "summary": {
-  "n": 18,
-  "pending": 2,
-  "win_rate": 38.9,
-  "avg_open": 1.26,
-  "avg_high": 7.85,
-  "avg_low": -7.0,
-  "avg_close": -0.63,
-  "loss_share": 66.7,
+  "n": 19,
+  "pending": 3,
+  "win_rate": 42.1,
+  "avg_open": 1.34,
+  "avg_high": 8.39,
+  "avg_low": -6.63,
+  "avg_close": -0.39,
+  "loss_share": 63.2,
   "best": {
    "name": "한국정보인증",
    "date": "2026-12-04",
@@ -22,6 +22,32 @@ window.PERF = {
  },
  "picks": [
   {
+   "date": "2026-12-23",
+   "code": "480200",
+   "name": "인터엑스",
+   "sym": "480200.KQ",
+   "close": 11770,
+   "pct": 29.91,
+   "amt_eok": 2108,
+   "vol_man": 1943,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
+   "date": "2026-12-23",
+   "code": "229640",
+   "name": "LS에코에너지",
+   "sym": "229640.KS",
+   "close": 51400,
+   "pct": 29.8,
+   "amt_eok": 673,
+   "vol_man": 138,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-22",
    "code": "211270",
    "name": "AP위성",
@@ -31,8 +57,14 @@ window.PERF = {
    "amt_eok": 1419,
    "vol_man": 1142,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-23",
+    "open": 2.66,
+    "high": 18.03,
+    "low": 0.0,
+    "close": 3.92
+   }
   },
   {
    "date": "2026-12-21",

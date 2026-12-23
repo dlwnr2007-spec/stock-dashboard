@@ -1,6 +1,32 @@
 {
  "picks": [
   {
+   "date": "2026-12-23",
+   "code": "480200",
+   "name": "인터엑스",
+   "sym": "480200.KQ",
+   "close": 11770,
+   "pct": 29.91,
+   "amt_eok": 2108,
+   "vol_man": 1943,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
+   "date": "2026-12-23",
+   "code": "229640",
+   "name": "LS에코에너지",
+   "sym": "229640.KS",
+   "close": 51400,
+   "pct": 29.8,
+   "amt_eok": 673,
+   "vol_man": 138,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-22",
    "code": "211270",
    "name": "AP위성",
@@ -10,8 +36,14 @@
    "amt_eok": 1419,
    "vol_man": 1142,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-23",
+    "open": 2.66,
+    "high": 18.03,
+    "low": 0.0,
+    "close": 3.92
+   }
   },
   {
    "date": "2026-12-21",
