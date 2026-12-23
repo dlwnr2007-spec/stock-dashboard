@@ -3,17 +3,17 @@
  "label": "12/23 장전뉴스",
  "kr": [
   {
+   "t": "‘국내 주식부호’ 1위 이재용 39조…방시혁은 ‘반토막’ 2조",
+   "d": "12/23 13:44",
+   "s": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ld3d4Mll2TzhyMEhuQWdfbVA3d1c4azc3ZVhxQ3lleW5iYTFkSEx0V0RfSEpJQldCLUREcW9QRGhwQ05ZYkRNY1NacEVKYmJOTDgzWVhLX2YxV0JyVlBmdlNabFJHNU9pQktUV1cxeDJhZw?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "삼성전자·SK하이닉스, 반도체 호황이 부른 미국의 이중 압박",
    "d": "12/23 12:00",
    "s": "파이낸셜포스트",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02M3ZwbkRYX0U3c2E1eUZnTFNrSEQ2em8yWFpueWNoQkZueUhzUDkzVERKMFE3ZEYzYUY4bkY1ZTd5QV9SX2Zhbkk4YWpSWUM3RldUSEFVbDlXeWRROGlhdnlxZ0VEVU90S0ppNTFzZGwzUGRy?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "‘국내 주식부호’ 1위 삼성 이재용 39조…하이브 방시혁은 ‘반토막’ 2조",
-   "d": "12/23 11:57",
-   "s": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ld3d4Mll2TzhyMEhuQWdfbVA3d1c4azc3ZVhxQ3lleW5iYTFkSEx0V0RfSEpJQldCLUREcW9QRGhwQ05ZYkRNY1NacEVKYmJOTDgzWVhLX2YxV0JyVlBmdlNabFJHNU9pQktUV1cxeDJhZw?oc=5",
    "tag": "반도체"
   },
   {
@@ -61,6 +61,13 @@
  ],
  "gl": [
   {
+   "t": "[굿모닝! 글로벌 뉴욕증시] 美 반도체 규제 강화에 엔비디아 신용 강등…나스닥 1.1%↓",
+   "d": "12/23 08:13",
+   "s": "뉴스퀘스트",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3RUxjYk1vMUdoOWtQT19qbUFCQks1UVF1alpkNmwxN3E1OTBITlJlZThsVUJscWVWdVJzSnpub0RHTFhtLXJLaFNFaXhhS1JDajZQMTZFekJUbXhIMWppQVhZUEVodkxBZzJVcVBYQQ?oc=5",
+   "tag": "미국 증시"
+  },
+  {
    "t": "미 반도체 수출규제에 뉴욕증시 하락…나흘 상승세 마감",
    "d": "12/23 08:08",
    "s": "전남일보|진일보",
@@ -86,13 +93,6 @@
    "d": "12/23 07:42",
    "s": "MBC 뉴스",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWZ6Y2hwR3hNNWw3ZnVCUGYxVkFSNnNXbHJwdFBrcVM4dE9laEoyM1dSR0FkT0hDSl9qOFVlRmhJd3UtTnZZSkVHOGNpWTRuTEQwcDllSE5oSWxFMlRXVk9WZHRHNVhaeTNqV1podmRSY2ZIZnRQbFkzONIBe0FVX3lxTE12cDNidjlRelJRMzRCZGNLZ0lwaFlhcTFEQndrUEd2Z0o4SnRYUXBSUmo2eGFZeEZpSEI4VHI5ZmZhUnB5OURfNmlmbE5ReFFyRDU2MjVzZ0FKaEM1LUp4M29INVFfTk5RSFZxY3VXckVLTWlfeTNEeElsRQ?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "뉴욕증시, 반도체 급락에 나흘 상승 마감…나스닥 1.08% 하락",
-   "d": "12/23 07:39",
-   "s": "국제뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mbnExaDBXaFU1R1FPSnNxbHdDTklkOEw1MWNqUUVCdnllWGZ5T3YxMURSaVdvSlNSR2lWRXpVWWFMWGt2aEVhbjUwNW14SUdCY3JFYU9sd3FHc1RVWng1Y1ZSRjJEeDhSam9MSUJn?oc=5",
    "tag": "미국 증시"
   },
   {
@@ -123,13 +123,6 @@
    "d": "12/23 12:24",
    "s": "폴리뉴스 Polinews",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yU3ZBcm4wMjRIbzdYdjRqcmRRTHJ1RjR3ei1HaDc5Z2JXWVM0M1oyMW1pZVFEb3JPS095M29mcjBoc0k4UVI2OGRQTGJ6aVlEVEEySllVcXUzX09fcUpKcV92QXlVLUpybWFPc2RB?oc=5",
-   "tag": "금리·환율"
-  },
-  {
-   "t": "[매일 금리·환율 브리핑] 12월 22일, 원/달러 환율 6.9원 상승",
-   "d": "12/22 18:00",
-   "s": "데일리팝",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FbkVNZzhiTVpoZDJWSVZPWFl5djg2VWlGQVp6cC1OX1FTYS1SVEF1UHdmQ01LM2ZPYWFnR0ZOLUFSaFZtdlQ4QVpJZ0QtRkJudHU1b09uMUROTjRWMV9kMUZWNjVGVHFw?oc=5",
    "tag": "금리·환율"
   },
   {
@@ -173,22 +166,43 @@
    "s": "KB Think",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55LTgxb3ZSRzV3VWVkUGpPUmlmbXF0U2hTdFR4UHExemRGS0EtbHM1eGxPMkpQd1p5bFhYT1RlaFAwTDlOdExfMkdlZFdUNDhhVmFWbHJCR1FKNFNRYjBacWJyVDE0UnVjWGl3MTZfWndCZw?oc=5",
    "tag": "금리·환율"
+  },
+  {
+   "t": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
+   "d": "12/10 17:00",
+   "s": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zVTQ0VHo4Q3BWMlZFVEFmV21tSE5iSDVkSExKdVVEang1SW5qVFMxM1VwSGZUNG9OcXNqMzNDV0tUUk5nQVAyWVIyWEdBMHNmcHc?oc=5",
+   "tag": "금리·환율"
   }
  ],
  "ind": [
+  {
+   "t": "中 견제하려다 美 반도체 산업까지 타격?... 트럼프 \"우리에게 좋은 일 아니다\"",
+   "d": "12/23 14:26",
+   "s": "한국일보",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uanFFdUdkc2ZwVmQ5MTVfdG01Uy1PQ2NiUnFkUW8wWmZ5QjZhdTZlMV9VRGRYd3A0SUJ0ZkJPaXRsMEw3U2lsYU1PemZXZnJWVmhCSzE2Z2w3YjNhR3d6c1g0OWRfMVI4V0ZMSEZ30gFzQVVfeXFMUHpZbnJfOFY1MU85anBEelpMQmdvdmhlbTduelVaZ0R0dFY5cFZZV2VSUFJUVHVlWU96MnZSRWxKajVnM2NTb1BzeUxBUnJkOTB6UmQ0WnNlX0dwSTdQZ3AyU2Z4cjI5ZUJaTWJyXzFpaU00dw?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "대구 로봇산업에 1.2조 투자협약…정부, 내년 로봇 1400대 공공구매",
+   "d": "12/23 14:20",
+   "s": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuZE5sejkwWjNwU0lqc3ByZ0kzTFBENmhfdG1mUU4ycWtsbFRidldsOTZFTlFROExGZE5PdHUwZWpZUmludUE2SmlSSHNpOHUxZENJT2tFeUZhRmhlaGNFRA?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
+   "t": "브릴스, '올해의 대한민국 로봇기업' 선정",
+   "d": "12/23 13:49",
+   "s": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CREFKT1RzR0lwMEs5OFNDVWJUMFBGUHJERFVieUQ0aW5LNjNKWmVxSE5FNC1uLW8xZDVQV2xORVlOTUZESXQ1SDhaaXVMcEhkdEhxWXlqTmNDVGlTdzdGdNIBeEFVX3lxTFB6dnNKMURuUkthcWk2VTZ2QU1TQnNyc0w5YjVLZ01COGhieS16Q2xhUWpvSjNTN0lrVG5mLUJfampNZEFpZFl1dnREQV80MlZUN01SejA4SEFPSmJ0T1VLNmNMWS1EWTF0OGxQRUx1WFhUemRNd1pDRQ?oc=5",
+   "tag": "로봇·자동화"
+  },
   {
    "t": "[2026년 결산] 금융지주 계열 증권사도 순익 1조원 시대",
    "d": "12/23 13:00",
    "s": "PRESS9",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxYUE3V2hUeEtJVWZOUDQ4QTN2OEE1MjdGeFFkdGUzTXdYYUo3QTVTSGRBekxWMU03cDFJaTZfZmo5c1lsem9BazVadGlIQXFhUVBwaGJNWUNvOVlPbk9Jd2pLMGdRUQ?oc=5",
    "tag": "금융·지주"
-  },
-  {
-   "t": "에머슨, 아시아태평양 시장 성장 전망… 한국은 반도체 산업 주목",
-   "d": "12/23 10:54",
-   "s": "오토뷰",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmS1U3UnZMbjh5VG9rV3A3MUhoMXNtMGsxZ180Z0kzcXJ2VGRwcElXbHlmQVI4cUI2ZmMxQUJCdEJYUUpIMjFvZXB0MnNPam5qcHlYS1BMWVAtMFdQ?oc=5",
-   "tag": "반도체"
   },
   {
    "t": "분양 늘어도 입주는 '먼 미래'…서울 전월세 시장 불안 심화",
@@ -217,13 +231,6 @@
    "s": "팜뉴스",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81WTA2djVRUjM2bmhPemkxY1ZyVUZFOVFPZktfWU92SEF4SGIyNzVmY0NSS3NpcHB3OEdNVjdxdGxJVllmajhkN0p6bWxjZUxZU2NWamFZblVpZ055YlBKNEphcGdOd3Mwc0Vraw?oc=5",
    "tag": "바이오·헬스"
-  },
-  {
-   "t": "평화산업, 산업통상부·대구시와 로봇산업 투자협력 MOU 체결",
-   "d": "12/23 08:51",
-   "s": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03U0dYZHpYeWxRcGduNlVqaFJfVjMxVVY3SFJYZEViRW9ibUVRUTc5QUNnX2tTZVkyLTFBdnNSSlVVWHZSdVBRSHlucGhMSzFXUkNEem5qeVdFVmVp?oc=5",
-   "tag": "로봇·자동화"
   },
   {
    "t": "[2026 방산·조선 10대 뉴스] 방산 신규 수주 주춤, 조선 수익성 개선…글로벌 생산 경쟁 본격화",
@@ -268,6 +275,13 @@
    "tag": "반도체"
   },
   {
+   "t": "한류 넘어 일상 소비재로···독일서 입지 넓히는 K-뷰티·K-푸드",
+   "d": "12/22 16:00",
+   "s": "CCBS뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnejlIa3dNdUNsQXpiQzdzaElBa3pOVkZQZ0dWS0dVVmRQVlFfbWh0Ri0za3YteGZrUTVaLXB2aVJOVmVaSUFZYUZKaFB3ekU?oc=5",
+   "tag": "소비재·유통"
+  },
+  {
    "t": "생산적 금융 332.9조원 공급… 내년엔 지역·중소·벤처 지원 강화",
    "d": "12/22 15:38",
    "s": "한국보험신문",
@@ -275,11 +289,11 @@
    "tag": "금융·지주"
   },
   {
-   "t": "“로봇이 로봇 만든다”…중국, 로봇 경쟁 선두 굳히기 ‘박차’",
-   "d": "12/21 21:36",
-   "s": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HeENoV1JPcHZ3enMyWkd3dS1jR19ILWdDc2JkcTM4dHJmT3YwdzZFUDVVdmRjVndZd0hvUENLaHJ5dkVsTDljNllwRjRTaHRUeEpUeVdYOE5sTW8?oc=5",
-   "tag": "로봇·자동화"
+   "t": "Worldpanel, 생활·퍼스널케어 4%↑·식품 0.4%↓ 일용소비재 트렌드",
+   "d": "12/22 10:38",
+   "s": "스페셜타임스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qV1ZCTTV1VVlYVzdvbXRFUENNSzlWbnQwalJ2d3AtSHpNUjhUc2pZOExucDZncGxteDlxTmFGSFRPZkVSY1ZnZHZacnd5ZGxJUHAtamczb3EycklYLUVwSVhGejM0aS13Ymxzb1ZTcWRLaXc?oc=5",
+   "tag": "소비재·유통"
   },
   {
    "t": "전기차에서 ESS로…K-배터리 성장 축이 바뀐다",
@@ -289,11 +303,11 @@
    "tag": "2차전지·ESS"
   },
   {
-   "t": "제논, NH투자증권 ‘전사 엔터프라이즈 AI 플랫폼’ 구축 사업 수주",
-   "d": "12/21 11:35",
-   "s": "데이터넷",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qTVJsZ242OVVzUDZnLVdXV0UzTUpuSVB2UkRGUFBoWWhTR3JXSTgycC1uVlVBbGZZUnpWakM5RmdmTjE2REE5T1B3dm91UmY4aDN2aFc3OEVqX1kwZENWUjFqcDVaNG1qVGdKZg?oc=5",
-   "tag": "인터넷·소프트웨어"
+   "t": "코트라, '미국 원전ㆍ소형모듈원전 확대 진출 보고서' 발간",
+   "d": "12/21 14:39",
+   "s": "건설이코노미뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Gd0t3OVV4Sk1DR1c4M0hiSGRHbnJzQ0JDRFBNT3hwSk0yeUlJZjRNWGxVWFF5dGJLcjVhQ00tTjZWdDFrVXY4RUItVkw1cGdtenBvdHlkWDhwRGFaX3lPYTlPWWM3UQ?oc=5",
+   "tag": "전력·원전"
   },
   {
    "t": "3년 침체 2차전지⋯“전고체 아닌 LFP가 핵심” [찐코노미]",
@@ -301,20 +315,6 @@
    "s": "이투데이",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jQlFsc3J1cTI5ZVIwaWFYbmZSZ3RkT0QtRWVoT3B3cVkzOHl0Tk1sdmlVWGNzOEZvSUpxUTVkaWpOU3pCbHZxcmtJOTJNVnJHS0U3Rg?oc=5",
    "tag": "2차전지·ESS"
-  },
-  {
-   "t": "SK인텔릭스, 나무엑스 AI 플랫폼으로 대한민국 AI·SW기업 경쟁력 대상 최우수상",
-   "d": "12/16 10:13",
-   "s": "뉴스퀘스트",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qalZiVHlYNTdwajRKejdBMnMwQXJxX3gzUU1DTmhsMktoWnBvWWlVbTF2UmdwQWFrLVJmVU1rTVE5ZzhTbjdTdThRS3FuWVFEMTdETEJOaWN2Rm9fNHpfeU1lQ1hKMzBSdHNQN3NJQQ?oc=5",
-   "tag": "인터넷·소프트웨어"
-  },
-  {
-   "t": "K조선 수주 호황 꺾이나…해양·방산이 돌파구",
-   "d": "12/11 17:00",
-   "s": "뉴스버스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNFhKS1hiLW9oLXBXb19TaDhpWkFCR2FfZS1EYmNMMnB5STZBczZjYjZzRGpUTGZDTDdJZE1qT0wyT0JYaFpYNDNucW9sWk1mSGY1aGRFWHRkVmRsWmdwQS1jc1Z6UzlHM0HSAW5BVV95cUxNcTBzeWJ4WjYtR0cxaDQwOC0zZmR5Sjh0NjJBcl85bVZuU3VfWFBiS3pGVkNZWlFRcVNkTGpjSmc3dXJsUl90dTd1bW9HdUsydnNpdF8tdDI0RUZLWUExTTZuWkRudFBQdXV2QkU1UQ?oc=5",
-   "tag": "조선·방산"
   }
  ],
  "flash": [],
