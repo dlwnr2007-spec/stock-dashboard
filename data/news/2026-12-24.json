@@ -3,6 +3,13 @@
  "label": "12/24 장전뉴스",
  "kr": [
   {
+   "t": "[2026년 ICT 10대 뉴스] AI 로봇이 동료 됐다…산업 지도 바꾼 기술 혁명",
+   "d": "12/24 12:52",
+   "s": "대한데일리",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVdXFnNWFqUkpLTWQzQmZEWmljYnU1bHlORTZRbm1pMUVLQ0VjSXV3dmsxZjB3SlpiTmhkZm5VVDRnMi1oRm1BR3BKOHB4SldYV2tYR1cyT21qTlVTN3FkMWM4M3NPQlBEYnlN?oc=5",
+   "tag": "산업"
+  },
+  {
    "t": "[오전 증시] 2026.12.24｜미 반도체 반등, 코스피 오르고 코스닥 하락",
    "d": "12/24 12:24",
    "s": "www.standingout.kr",
@@ -10,10 +17,10 @@
    "tag": "반도체"
   },
   {
-   "t": "국회, 2030년 말까지 기촉법 연장안 의결",
-   "d": "12/24 11:42",
-   "s": "세이프머니",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lMElIdUhEQnNmd2ZJQnEtVzJrNDdVZ2otNnNma2s5UE9DbzlQQkhNN280bHVYS1BlS3pnbEtKNGpuR01aZzhJMkpHZ0hTVlVLZEpqbk9PMG1fUjEwMHNhY3hjSGFYeUgtVEdXNGtR?oc=5",
+   "t": "'소통할 적임자 맞나'…금감원 노조, 29일부터 안창국 출근 저지 투쟁",
+   "d": "12/24 11:49",
+   "s": "연합인포맥스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZRTNsQUh4X3ctbXFlSlBNcWJoRGc0ejU2LWg2M1RuNlpadUlvR2ZIVmhpZTVmaDZWTFRnanE5V0czNW1sNEpHY1owc0VISmd3WDJJN3ViWTJvcXpieW15UDE1YXhweFRZYktmWkx2US0?oc=5",
    "tag": "정책"
   },
   {
@@ -50,23 +57,9 @@
    "s": "KPI뉴스",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jSkxmcE01MDFXNmlKWVdpVGtERE5GcGVXQUduelIyclhuYkpUa29tNHlxNmJqV2x2Q1pqY2ctU3I2RC1OX001YkZiakhHaHdYbU5nNmZQSdIBU0FVX3lxTE4wbmVTTTU0QmdxYnY0eHF0Mk1PVlhKNENUd2FpYkI3R1VybHdaX0NETE9lS2VnOTZkZWN5Snlua0taTTRPaEtEdTJ2a2pCZmNOckxv?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 장초반 강세",
-   "d": "12/24 09:20",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Z2E4SFRlRjhFX2Z0enl2T3Y4bkdiQ3VudWpxd1o1bENyMUZ5RzlnVkcwcEJKekNPclVuSG93aDJKX2JQYkR5amdPY28zT2tpc0RXRW1NVmt2V0HSAWBBVV95cUxPMXBITU1aa3htUFVNaHBRcmp6ZE1LVzE1WWM5dmE4SlBoS2pyNHY3NkNnMXo2aDhoUjdYM2ZkakdaWnVYNUE4Q1BaLUZyLXZ4cEdKaXRsRXpNRWh5ZTRRZ2g?oc=5",
-   "tag": "반도체"
   }
  ],
  "gl": [
-  {
-   "t": "뉴욕증시, 트럼프 반도체 수출통제법 반대에 기술주 매수세 유입",
-   "d": "12/24 09:50",
-   "s": "세이프머니",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IVVZOMHRyYXk0RlJaNGxraHRydEhNMHRrcnRrcUdvUVlUMTRlS1YtektBV0t6TXhMY1hSQ3N1VTZhbjNDRk00c2ExU1pqdm9UamdMUEhIX2U4a3NDYmoxX0d1bHFLNU5jazFIa3ln?oc=5",
-   "tag": "미국 증시"
-  },
   {
    "t": "뉴욕증시, 기술주 강세에 상승 마감",
    "d": "12/24 08:30",
@@ -114,6 +107,13 @@
    "d": "12/24 07:38",
    "s": "글로벌E",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11elE5NndwaTl2blNkRUNfR19JUy0xWHRFVmx5Wk0zZWF1bkZWZ29oMDlaazVaMk9ZakNWSnNLT1I3VDBKSTFyVTg4cTUwYmV6Rl9jWXlTajNtZl9mdndoalZQdmpVWF9PNExr0gFvQVVfeXFMTXBqV3dPdlNxOEJwZERfOWJMVS1kR2Y2V2hSS0N1OFl5Umd6WjJjNGE0cE5OaktvWTBNazdxM0lBQ2M3aUZPWGpJbGZfckVQZGhRcFNjUldzdkd0TldKdVVqRURDYmhYTUhlTFBwMXhR?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "[뉴욕증시 마감] 반도체주 반등에 일제히 상승…나스닥 1.14%↑",
+   "d": "12/24 07:34",
+   "s": "아주경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lRzgwUjVXY1pGaHl5bEViXzB2eVE2V0YwSVNPM2lZX2ZzZkJqX3JHWmJ3YjMtMkpLOHNEbjMtUVhXQjhZamtZQl9OLTVhcm9pMnJ3TlJDNzdJUQ?oc=5",
    "tag": "미국 증시"
   }
  ],
@@ -177,6 +177,20 @@
  ],
  "ind": [
   {
+   "t": "경기도의회 반도체산업 육성․지원 특별위원회 활동 개시",
+   "d": "12/24 13:37",
+   "s": "서울뉴스통신",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBQks2RG1nNUJMOGFGdlB3NEMzOFFrYmZqeTNSWF92MVAtSUFRMnB4WUYzN3FPSjRTckVFdDM3c3ZLbXBXSjhUR2RvcGtsRHFKYW51Smg5TmQ3VVd0MVVaci1FX1AtdkswVUNJ?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "제논, ‘코스닥’ 입성 ··· “AI 플랫폼 사업 확대·수익성 강화 본격화”",
+   "d": "12/24 12:52",
+   "s": "데이터넷",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55dTEwcEhvV0xoM0JuQU5ydjZ6MjZXOXVfMmk2M2RGS3J1TVR5MS03OE9mNkI1TC0wNFQxZmR1N1puZGI5VXRMNmVmY0k4eGJIUWw1cDFNb2FxcnhMWkRIY2JWR0xqMXlkUVAyeQ?oc=5",
+   "tag": "인터넷·소프트웨어"
+  },
+  {
    "t": "삼진제약·아리바이오, ‘알츠하이머병 치료제 후보물질’ 임상결과 공개",
    "d": "12/24 12:30",
    "s": "중앙일보",
@@ -198,25 +212,18 @@
    "tag": "건설·부동산"
   },
   {
-   "t": "2027 글로벌 반도체 공급망, 美 중심으로 재편…반도체 생산기지 확보 속도",
-   "d": "12/24 11:00",
-   "s": "테크월드",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZnZpc3liSFcwaWtaanFiMXJ6anFrenpvSU85NjJMRlhVZjdoSUJxRGlkTWFtZ01hTGFHd2NQVVpCSnVDMERwVTlCYm9LT0N4Nzdxd0hWSGVQQjRjWUFqN1FMTFY2N0pu?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "은행·증권 넘어 보험으로…금융그룹의 이유 있는 영토 확장",
-   "d": "12/24 10:16",
-   "s": "투데이신문",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91Q3g1VXF0dTYzVVpYMDBSYXB3bU91UmhPOXN6LTREX3NPWnZjeEVGZzU3QmNNeXZjZ09aVXZIdXJUQWd1ZE44TWRFcmt0ejBrX0lKWVRiQWJoNUN5aS05cFpLV0kyQklTSEZR0gFvQVVfeXFMUHFrRU53WHEwWkhVRnY5MTBvck1lMnVqRVlTNFBPVG42cFZ5UGlYZHUzNWd0cDVFaTlUa0xlWF81ZUVVWWhQSXVxbWJvOFo3b0JpZGtwb09kUkVnUGUyV3ZsbUhEbzctUUJVYUkyWVRn?oc=5",
-   "tag": "금융·지주"
-  },
-  {
    "t": "삼진제약·아리바이오, AR1001 임상 3상 결과 공유…전문가 심포지엄 개최",
    "d": "12/24 09:00",
    "s": "MEDI:GATE NEWS",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uaFZLWk10OGRocHFMVFVjU1d6Tlc0Q3ZVck9HM3ZrWUV3WFI4X0daREJURXF4azFkQ2FzVk9mU0tzeXBxWE8za1Y2VUt2UXJvZlhCc05kQQ?oc=5",
    "tag": "바이오·헬스"
+  },
+  {
+   "t": "[인사 ] 하나금융지주ㆍ하나은행",
+   "d": "12/24 08:55",
+   "s": "데일리브리프",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sVG5Oei1fcjlmd3BzRlF1RGFwczl6TUMtckJ0N3RhWGNEVWNENUplVk9DTlpwOW9XQjNmMGlMZFk0TExhOGlRVHM5NHlWc0FUUE1GX1g4XzJMMzVQT2t3aWFqQnZvTnZGT3hueW1R?oc=5",
+   "tag": "금융·지주"
   },
   {
    "t": "[2026 산업결산] 숫자로 본 '2026 조선·방산·항공·해운'",
@@ -303,18 +310,11 @@
    "tag": "소비재·유통"
   },
   {
-   "t": "코트라, '미국 원전ㆍ소형모듈원전 확대 진출 보고서' 발간",
-   "d": "12/21 14:39",
-   "s": "건설이코노미뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Gd0t3OVV4Sk1DR1c4M0hiSGRHbnJzQ0JDRFBNT3hwSk0yeUlJZjRNWGxVWFF5dGJLcjVhQ00tTjZWdDFrVXY4RUItVkw1cGdtenBvdHlkWDhwRGFaX3lPYTlPWWM3UQ?oc=5",
-   "tag": "전력·원전"
-  },
-  {
-   "t": "SK인텔릭스, 나무엑스 AI 플랫폼으로 대한민국 AI·SW기업 경쟁력 대상 최우수상",
-   "d": "12/16 10:13",
-   "s": "뉴스퀘스트",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qalZiVHlYNTdwajRKejdBMnMwQXJxX3gzUU1DTmhsMktoWnBvWWlVbTF2UmdwQWFrLVJmVU1rTVE5ZzhTbjdTdThRS3FuWVFEMTdETEJOaWN2Rm9fNHpfeU1lQ1hKMzBSdHNQN3NJQQ?oc=5",
-   "tag": "인터넷·소프트웨어"
+   "t": "[2027 생생 車산업 전망] ③ 보조금·보상금 약발 사라진 배터리 업계, ESS가 내년 성적표 가른다",
+   "d": "12/22 06:00",
+   "s": "생생비즈플러스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qZGJveDdJeEN0eWEyMTNpcDVIOVhndS1YSXEwbm9JVUZfZUtLLTVqY3daczRCYXZUeXlZMXZnaS1WNklfSUEwdUpTdVUyUENCZ0dmOUdETDZGQnJfVGs0RTFseEMzQmpfNnJsUg?oc=5",
+   "tag": "2차전지·ESS"
   }
  ],
  "flash": [],
