@@ -1,14 +1,14 @@
 window.PERF = {
- "updated": "2026-12-23 21:51 KST",
+ "updated": "2026-12-24 17:57 KST",
  "summary": {
-  "n": 19,
-  "pending": 3,
-  "win_rate": 42.1,
-  "avg_open": 1.34,
-  "avg_high": 8.39,
-  "avg_low": -6.63,
-  "avg_close": -0.39,
-  "loss_share": 63.2,
+  "n": 21,
+  "pending": 1,
+  "win_rate": 38.1,
+  "avg_open": 1.02,
+  "avg_high": 7.74,
+  "avg_low": -7.16,
+  "avg_close": -1.34,
+  "loss_share": 66.7,
   "best": {
    "name": "한국정보인증",
    "date": "2026-12-04",
@@ -31,8 +31,14 @@ window.PERF = {
    "amt_eok": 2108,
    "vol_man": 1943,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-24",
+    "open": 5.35,
+    "high": 11.89,
+    "low": -10.03,
+    "close": -8.24
+   }
   },
   {
    "date": "2026-12-23",
@@ -44,8 +50,14 @@ window.PERF = {
    "amt_eok": 673,
    "vol_man": 138,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-24",
+    "open": -9.34,
+    "high": -8.66,
+    "low": -14.3,
+    "close": -12.45
+   }
   },
   {
    "date": "2026-12-22",

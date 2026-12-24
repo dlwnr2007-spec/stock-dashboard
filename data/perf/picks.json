@@ -10,8 +10,14 @@
    "amt_eok": 2108,
    "vol_man": 1943,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-24",
+    "open": 5.35,
+    "high": 11.89,
+    "low": -10.03,
+    "close": -8.24
+   }
   },
   {
    "date": "2026-12-23",
@@ -23,8 +29,14 @@
    "amt_eok": 673,
    "vol_man": 138,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-24",
+    "open": -9.34,
+    "high": -8.66,
+    "low": -14.3,
+    "close": -12.45
+   }
   },
   {
    "date": "2026-12-22",
