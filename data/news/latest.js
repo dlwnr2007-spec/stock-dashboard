@@ -3,6 +3,13 @@ window.NEWS = {
  "label": "12/24 장전뉴스",
  "kr": [
   {
+   "t": "한투證, 대표 애널리스트 5인 총출동…코스피부터 반도체·방산까지 ‘2027 증시 대전망’",
+   "d": "12/24 14:11",
+   "s": "매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EZTItVkQ5SFdtMTBGcHRGd1p0TEJucUhrcEY5V2FKTy03ZnpGNzdTaGI3eWplSGpKc205amFQVndwUmZ4c3RuSE1oN1A2Z3RFZDQzaGQ2QllOcms5SXp4SXl5Wlo?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "[2026년 ICT 10대 뉴스] AI 로봇이 동료 됐다…산업 지도 바꾼 기술 혁명",
    "d": "12/24 12:52",
    "s": "대한데일리",
@@ -49,13 +56,6 @@ window.NEWS = {
    "d": "12/24 09:59",
    "s": "자본시장뉴스",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JOEx3SlRQQUVaVG1iVlpiUWZmVnpsV2VHbVhONHBrVDlpcDY1UFJTLURHWTYtT0wtZ1ZtUzVTcUVHdkswU3BzeTJ0Y3otdVUzeFR6ck5iUmdNRlR1eVN4X2VGWXdUVkd0?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "한국 무형자산 가치 534% 폭증…삼성전자 63배·SK하이닉스 9배로",
-   "d": "12/24 09:28",
-   "s": "KPI뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jSkxmcE01MDFXNmlKWVdpVGtERE5GcGVXQUduelIyclhuYkpUa29tNHlxNmJqV2x2Q1pqY2ctU3I2RC1OX001YkZiakhHaHdYbU5nNmZQSdIBU0FVX3lxTE4wbmVTTTU0QmdxYnY0eHF0Mk1PVlhKNENUd2FpYkI3R1VybHdaX0NETE9lS2VnOTZkZWN5Snlua0taTTRPaEtEdTJ2a2pCZmNOckxv?oc=5",
    "tag": "반도체"
   }
  ],
@@ -177,11 +177,11 @@ window.NEWS = {
  ],
  "ind": [
   {
-   "t": "경기도의회 반도체산업 육성․지원 특별위원회 활동 개시",
-   "d": "12/24 13:37",
-   "s": "서울뉴스통신",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBQks2RG1nNUJMOGFGdlB3NEMzOFFrYmZqeTNSWF92MVAtSUFRMnB4WUYzN3FPSjRTckVFdDM3c3ZLbXBXSjhUR2RvcGtsRHFKYW51Smg5TmQ3VVd0MVVaci1FX1AtdkswVUNJ?oc=5",
-   "tag": "반도체"
+   "t": "[2026 증시 결산⑦] 반등 힘겨운 이차전지주···ESS 수혜·수익성 따라 주가 차별화",
+   "d": "12/24 14:29",
+   "s": "시사저널e",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3R0l4Y3lBcVBwYmNrSHZRa2NTd2dxZlE0WkthekxTNTdkUkYyZlBrdEhuNUlwR0swcE93T0NPa0QwaTF0TllsT2tFLXEzeDFVblJaNGRkZVRoaXhFbkNjSjJKUjQzWm9jWVJ0ZGJWMzc4d9IBdkFVX3lxTFBLR05NdUNybGdHNGRYVUNxbnViTnh6ZGEtbGgtcjlJZDVlWldoOU9nZERQT1JEaG94dGN0VW5NeXhPam03Mnk3NlpnVnRub0NZOUZvMXpscVNPMHA5SzhYLWJ0Wk1ULXhQWFM1WHRONWwwOXdFdGc?oc=5",
+   "tag": "2차전지·ESS"
   },
   {
    "t": "제논, ‘코스닥’ 입성 ··· “AI 플랫폼 사업 확대·수익성 강화 본격화”",
@@ -261,25 +261,11 @@ window.NEWS = {
    "tag": "자동차"
   },
   {
-   "t": "정밀화학주에 매수세 유입…에스제이켐·와이엠티 '폭풍 매수'",
-   "d": "12/23 15:12",
-   "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpV0pBaHJfM0lwekZrNG04cllveC1xUzlaU1FITHlraGVtOGxLeW9MV2d1X1ZzOXBaYV9LRTdGSUl3X3owUTRWLXJhUmZxQWNyYWQ2eFhuNmVfNkR1MjhRMTJJOThiNG9nWE9HWjZjYmE5RFk?oc=5",
-   "tag": "화학·소재"
-  },
-  {
    "t": "삼양식품, 中 자싱공장 준공…글로벌 생산체제 구축",
    "d": "12/23 14:40",
    "s": "내외경제TV",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaZkxpTXpMSzBYZ3NqMWJNN0dkU0N6U2pRR1J3NUs3ZENlNlZONlVkVzRSWUpGc05SX01MMGdIYWd4Tkc2Q0xBaDNOVlZUZmZjRVZXbGNVQzY4OTNpSnhIa3NhZUt6RjdmdnJv?oc=5",
    "tag": "소비재·유통"
-  },
-  {
-   "t": "에머슨, 아시아 성장 동력으로 한국 반도체 산업 주목",
-   "d": "12/23 12:28",
-   "s": "스타트업엔(StartupN)",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uRWRmWmFGNWJjSDJ0N3N0WFgwQi02cmdYRjI0VU9tTF8wa2tXN0Rfc1VMRmlTMm9TdEJjeDRvbktyOUFsTDhqSWI3VWxwUUlWT3VrbGEweWpzQXhHRDZNS191TGI3UXp10gFsQVVfeXFMUE9YWWx5WUFxazdwVkRmbHo3RnZveFdDNW5NSDk2RFNudUhyRFAzUW5zTGdKdzItMGF0SGRfRG56UUk1UEphVU9mdG5YMlg3NF9IWG9oUFBNS1hsazBybmVkam52VlEyeXNaek9f?oc=5",
-   "tag": "반도체"
   },
   {
    "t": "집은 분양받을 때가 저렴하다’는 말이 나오는 이유",
@@ -303,6 +289,13 @@ window.NEWS = {
    "tag": "화학·소재"
   },
   {
+   "t": "전남광주통합특별시, 여수석유화학산단 반도체 소재 전환 해법 모색",
+   "d": "12/22 16:20",
+   "s": "피디언뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TRTVZRzR4Y2dONTJSbk5SelBLSEJIeTVlY1pBVVJ2bFJuRXIwUXE5Y0hFMDdHWDJGNEQydHJXenVRVE1DVlJzNGt4Z3FBZDVzWlBGR3paS3JlaDZ2?oc=5",
+   "tag": "화학·소재"
+  },
+  {
    "t": "한류 넘어 일상 소비재로···독일서 입지 넓히는 K-뷰티·K-푸드",
    "d": "12/22 16:00",
    "s": "CCBS뉴스",
@@ -310,11 +303,18 @@ window.NEWS = {
    "tag": "소비재·유통"
   },
   {
-   "t": "[2027 생생 車산업 전망] ③ 보조금·보상금 약발 사라진 배터리 업계, ESS가 내년 성적표 가른다",
-   "d": "12/22 06:00",
-   "s": "생생비즈플러스",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qZGJveDdJeEN0eWEyMTNpcDVIOVhndS1YSXEwbm9JVUZfZUtLLTVqY3daczRCYXZUeXlZMXZnaS1WNklfSUEwdUpTdVUyUENCZ0dmOUdETDZGQnJfVGs0RTFseEMzQmpfNnJsUg?oc=5",
+   "t": "전기차에서 ESS로…K-배터리 성장 축이 바뀐다",
+   "d": "12/21 17:00",
+   "s": "리더스팩트",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84dXMySGlJMGFlc1FseEhXN3c5NG8yOG5tV1Qtd05HOEFSc1RhWDdkWGcwYUpOa1NnZ3duSkxId3hIOGxablVyOF9uelR0TGZoSUttcjVTTC1leXZCTVQwUUJocXNFbG5wS25oU0gycw?oc=5",
    "tag": "2차전지·ESS"
+  },
+  {
+   "t": "SK인텔릭스, 나무엑스 AI 플랫폼으로 대한민국 AI·SW기업 경쟁력 대상 최우수상",
+   "d": "12/16 10:13",
+   "s": "뉴스퀘스트",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qalZiVHlYNTdwajRKejdBMnMwQXJxX3gzUU1DTmhsMktoWnBvWWlVbTF2UmdwQWFrLVJmVU1rTVE5ZzhTbjdTdThRS3FuWVFEMTdETEJOaWN2Rm9fNHpfeU1lQ1hKMzBSdHNQN3NJQQ?oc=5",
+   "tag": "인터넷·소프트웨어"
   }
  ],
  "flash": [],
