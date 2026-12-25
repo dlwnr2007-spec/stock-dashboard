@@ -3,6 +3,20 @@ window.NEWS = {
  "label": "12/25 장전뉴스",
  "kr": [
   {
+   "t": "[금융핫이슈] 내년 ‘만스피’ 가능할까…코스피와 삼전닉스 주가를 가를 3대 변수",
+   "d": "12/25 09:01",
+   "s": "펜앤마이크",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55UkRCcDA0VjRBN3RmU0FXWTdUSWtmWEdCYzVJWXdreENKd3oteWxHQ2g0VHl2U0hfbXJpakF2YXc0OFJGWDliYUZrV0szVEpWLUpGYU1oajRQUHZMT2poUzRGakstOWlHazJv0gFvQVVfeXFMTUhyMzE1UEVGZlFrWk45UmFnYVc0OWlYdGViSGp4UzlUR19DcGlKVmZMWXN0OWlaWWF2eUNkLWpFOXVTUGNhRmYybnBIWmFmTmgwTFUyQmVpcmVFa3NTNGNZaU1RWUFLRFlqNi1ocG1v?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스",
+   "d": "12/25 09:00",
+   "s": "디지털데일리",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BdFRCOHRZN0ZWdlVWNzVPcG81c04yX1kzWFJ0Zmd4WlRMb2JuZUtad1cxdGhhOTNEbDlHNFhUT085ZzFJV2Q1NjliRGZRT0NIcnR0UmxFbnMtVEUzZnBNOVRic2o?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "미국증시 산타랠리 첫날 상승…트럼프 반도체 규제에 SK하이닉스 ADR·마이크론 하락",
    "d": "12/25 07:42",
    "s": "톱스타뉴스",
@@ -43,28 +57,35 @@ window.NEWS = {
    "s": "https://www.newscenterkorea.com/",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BT1ZCX19vNU1scGVRdFUwUDNoSTk4SFliVm9qWW12azNZeHV2aElEcUtCSkw2bVY3Mm1odjZCeUhUTmFPVzYwZEIwajVSZTVOaFU4dmFaVWpVYU9JU2pqSmlJX01NUmp1YV8wMmVBTHlyUQ?oc=5",
    "tag": "국내 증시"
-  },
-  {
-   "t": "엔비디아, 中 수출규제에 신용등급 강등까지…삼전닉스 영향은 : 네이버 블로그",
-   "d": "12/24 21:10",
-   "s": "Naver Blog",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOek5oU1lqUkhTSFkyakVUdUVTN2J6Mno4ZHdlQmZNb0RZMXdHcEt4RlhEcndHZWJPVDdXMTlSZXM2STBWNW5CZGZkc2RwUTVCX19Tb0YzX0pHdTc4akZfY1FkSjVxVm92TUpINVlKeUVfb0ZMQjg5djA1SnVINERQY1dia19JMHFRamNNc0NIdw?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "삼성전자·SK하이닉스 주가 2%대 상승…코스피 반등",
-   "d": "12/24 20:21",
-   "s": "재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwRWtrM0F1NF9UOWloaU0zVnY2QmRvZ2xpMldyQVdwQUpnY2lJYkJackp6RFpnaEJLTkctdGR5YWJsWFBhR3ZHS0M2NA?oc=5",
-   "tag": "반도체"
   }
  ],
  "gl": [
   {
+   "t": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감",
+   "d": "12/25 09:21",
+   "s": "연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "트럼프, 반도체 수출 통제법 서명하겠다.",
+   "d": "12/25 08:26",
+   "s": "네이버 프리미엄콘텐츠",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORVljczlpUlVCcGx3TmQtSF9rMm9NNXdwWlc4d1ZwU1poalA5TnVBczZPU2pYWTZpRGc0ZXBYMnJ0dzZhY1RaQW4xR0tTVU9PNElDc1BFM1RqYUtPb0gyeEhPNjE0VlpfVndHQmhrR19vU2t0ZnJrdEwycXBIeFJGdk1BMA?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "‘산타랠리 기대감’ 뉴욕증시, 일제히 상승…엔트로픽 종가 사상 최대 [투자360]",
+   "d": "12/25 08:17",
+   "s": "헤럴드경제",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyYlMyQ2FQNW1XMEc0SEJlR2lNbXJGMDNyY3U5NDdaRlZYMm84STItaWxMWk5NOEFLLTRRSVplTEh5M09hOWxNcHF1ay1MY29KZHVaWU93?oc=5",
+   "tag": "미국 증시"
+  },
+  {
    "t": "뉴욕증시, 일제히 상승 마감…‘산타랠리’ 기대에 다우 0.86%↑",
    "d": "12/25 08:13",
    "s": "공감신문",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VVDM2Zm95VjZRQmR2X2NDNDMwa3FTdklKQWdTeXV5ajNPTExXbWEyZkNhYnRNenRqWmFHQ2RoZzM3a0NBWmNfV1RvbkxLemFybWVOV19mSnJGM05MZVRyWThPZWhIUVE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uZVVCaVVtSDVWWkdhZkZXRjBLN0RjQ3NoekY3ZEhqMnFIVWFGaVhqVnRFZHl5bnFRMW1zSF9ueWxzWXRMZm4tc0xJdlRwR21zaVdwQTA5dXF1RWpJN1E5RE1nd3pQSVFh?oc=5",
    "tag": "미국 증시"
   },
   {
@@ -93,27 +114,6 @@ window.NEWS = {
    "d": "12/25 07:36",
    "s": "오피니언뉴스",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sNjBVV09QQzQ4UGZQc3VjTXhPRm5sZ3VKRnJaTmdsU2ptLUlwaUMyRVlaa282SkRTcUFwdzUwMER0SF95WC02ajgtQ2RkUUVaYmswZmdKcHVQajBFMGhMRDJXbElYMmFvSFFpQ3RCYnM?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "뉴욕증시, 일제히 상승 마감‥반도체주 상승폭 반납",
-   "d": "12/25 07:31",
-   "s": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qekl3MDd4cnZvZ0ctVnE5SlVRa01wNmk3Q2NreXJiTEFYcHEtZ0pSeHhndVRpTEN3SUdvOXQ5RTlENVlGeEZwcXdaeXFyMkpQTVpTQl9ySFhHZ1NUR2VZT0hiWWUtVk0zdnVsTnNvblZIQzJ3c2fSAXZBVV95cUxNZ2stSEpRa2RSQld5ZFp4UlZPN1BJOU03WDRBd3c2YWc1VUN3d3pndXhOQ3gxeU93WkdNYjBQMkV1OHpERjhISmdtYlJJN1lOSjAyTGxqVGxlb2VXQlV1MXlJM2w3NkhwM0pmRFpWS1NxQ3A2blFR?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "뉴욕증시, ‘산타 랠리’ 첫날 일제히 상승… 반도체주는 약세",
-   "d": "12/25 07:28",
-   "s": "Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWljQVpHUWd2bFlHZkF3R1J5TXM4aFN2d1JvZXFDMGJXdzJ0OVpxbDNGZjQ0dVJDYkMtNWV6OTlOTUJEdHB5UnU5d29pM0RZcngydnRGbWd6bG1DUU1SRGo0bXNobl9WanlOMGc0SnkzbHQxS2RKa1JyaGRWaEFZMktQTFI4NndwRFVBcmtSNDNDWHAxUDNMd2RpUk4tUdIBsgFBVV95cUxQbFBWa3hvS0ZDaTJXWFc3anVjdE1PNGtXQ0xCVlFVM01TN2dGNUU4T2VyREpVbnFQWmxtUGswYWdCV19sQUJCQllFZ3N0UmZaWE9fSGFXSHdCLVlPYU5GUVBNVXdyaUJBWjRHSGlSQktVZlozLUtQdTloOUQyV2pySlJ2RlV4dTR3Z0RVRVlZSURmNHRHZ0Z4VkplSThJMkhqcGcwNnFsWHB3NXU1NEF4d1Bn?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "뉴욕증시, 미·중 무역휴전 연장에 상승⋯산타 랠리 기대 [종합]",
-   "d": "12/25 07:25",
-   "s": "이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40SHZTNnlRal95Rnl2dXFiNW13aVNidlVaclptUV9qUy1yVmx4NTd6QWR3bXVBcExGVDNkVERkaUpNdWhnTGgzMTljOVF3elhoUm9HRQ?oc=5",
    "tag": "미국 증시"
   }
  ],
@@ -212,6 +212,13 @@ window.NEWS = {
    "tag": "금융·지주"
   },
   {
+   "t": "중국, 전기차 생태계 핵심 플레이어 부상… 국내 자동차산업 경쟁력 확보 ‘비상’",
+   "d": "12/24 17:47",
+   "s": "다나와 자동차",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQmdxMURvNks5R1dyZUlLSzVUbHR3a1Bld2Y2TTB4YWN1R2c1eks3YnJYN1Ewb1VNRXBWMWhIOVJUUjBkZmFRdGY0endqZkx0YmZjWGJ1MFlYRUlIOHZUd1JUOElocHZsX1FneGZRckVua29wZS1GeGk5QXhtZVo2NEtWWTdyRUE2NWNZTi1NbDMycGZEdkdmUFNsWnY5NHg2eGVnbg?oc=5",
+   "tag": "자동차"
+  },
+  {
    "t": "동부건설, AI반도체 산업시설 수주…플랜트 사업 확대 속도",
    "d": "12/24 17:31",
    "s": "연합인포맥스",
@@ -224,13 +231,6 @@ window.NEWS = {
    "s": "연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VandPZzF5WTV1bFFQblVNNF9JMUN2SmI3QjdXQVowVTR3RmtCWkN1UUZUWHo2T2s3WDdaYkU3anF2Xzd4bDhVWnN5OFNaa09CR3U1SzhvZWh3a2PSAWBBVV95cUxPVnNKM080V21jaFFrekhYRXdER3o0TUdndjZ3b2VKbGc2QmlycUtPTHdDblppandDUnRsSndXUlpLS3FJcWpZNWoydFY5VF9WVG5ZRjN3MDF5MWZzNDNpaUk?oc=5",
    "tag": "금융·지주"
-  },
-  {
-   "t": "미국 트럼프, CAFE 연비 규제 대폭 완화... 자동차 산업 전기차 전환에 제동",
-   "d": "12/24 15:50",
-   "s": "다나와 자동차",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fcHJxTDRmZWd4UG5leTdCaHpScDVmNG9KcWljbjRrQ0tYMVA0MVBrU1ZCUkt5RjhtazNxM3ZoS0hmdHJualQ1R1Z2NG8?oc=5",
-   "tag": "자동차"
   },
   {
    "t": "[2026년 전력·원자력산업 결산] 3대 메가프로젝트로 전력산업 중요성 부각, 대응에 총력전",
@@ -264,14 +264,14 @@ window.NEWS = {
    "t": "[2026 산업결산] 숫자로 본 '2026 조선·방산·항공·해운'",
    "d": "12/24 07:00",
    "s": "아이뉴스24",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zZDU5NWR1X2tmdUFQanZDWFNTbGozMXoxODdHTXhqeVczb3BReWFZSk9SZ1l0Tmowa3g1UlJ5VHZuNnI1WExvUFc1MA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80ZXlCYkhSdmo1RmVSVUJCM1V3eWpTTm9CQWpUXy1HNTlPbHhncGlDVGdVZjdmVUhVa3IwamUwMWpId24zM0hMeTBVSHU?oc=5",
    "tag": "조선·방산"
   },
   {
-   "t": "\"로봇 만들어줘\" 말만 하면… AI가 하루 만에 만들어준다",
-   "d": "12/24 05:46",
-   "s": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUw1NjZvZFZoNVVqOENJRUVySVRrRE00UUhLaUVscDJ2ZjdnbzhQZHBlTlBJbHFCam5EdkdfaHpMODFqRmxhYm1qNFdQTjZWT2lTbng3WUNDWjkxMF9SNjNCRkxfcVRCQ0x1YUpOTllWa0tLWmstbFhIdVZXaGNKYVRTcw?oc=5",
+   "t": "\"내년도 로봇 R&D의 주요 방향은?\"... 박일우 로봇 PD, '올해의 대한민국 로봇 기업' 시상식에서 밝혀",
+   "d": "12/24 01:52",
+   "s": "로봇신문",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLNExlUHMxZmllWFpwc3I5eE9aN2JfSWR1cFVQTHFLTmZWQzBmdVJNVXNzcW9wV3JpT1M0S3VOYzM5OXh4Smg0WTlUMkdyOEtWVHRMVmdtelFvMmRybVVlUnVZWGlhQ05yN2xJTQ?oc=5",
    "tag": "로봇·자동화"
   },
   {
