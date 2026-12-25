@@ -849,9 +849,9 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "49,835.62",
-    "chg": 648.12,
-    "pct": 1.32,
+    "val": "49,861.63",
+    "chg": 674.13,
+    "pct": 1.37,
     "sym": "BTC-USD",
     "date": "12/25 종가",
     "stale": true,
@@ -1202,8 +1202,8 @@ window.MARKET = {
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,586.97",
-     "pct": 1.73,
+     "price": "1,588.45",
+     "pct": 1.82,
      "date": "12/25",
      "stale": true,
      "bar_date": "2026-12-25"
@@ -1220,8 +1220,8 @@ window.MARKET = {
     {
      "name": "솔라나",
      "sym": "SOL-USD",
-     "price": "61.31",
-     "pct": 0.09,
+     "price": "61.35",
+     "pct": 0.15,
      "date": "12/25",
      "stale": true,
      "bar_date": "2026-12-25"
