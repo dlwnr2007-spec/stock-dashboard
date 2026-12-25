@@ -6,7 +6,7 @@ window.NEWS = {
    "t": "반도체 호황에도 웃지 못하는 삼성전자·SK하이닉스···외국인 귀환 관건",
    "d": "12/25 12:17",
    "s": "뉴스웨이",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55b0NDb1VjOE1qY0EzVktxcnZ4LUxMcV9ZWWFuTTl4VWFQX2ZQTE1aRGVXZkZsVThNRXpEaktncGx6aV9TWHZqbDctaWxRNGhHLVJPbXZ3eExSbXJtRldWQTBLOWl1bWlV?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJWDlTeFRYYlJEcHFpNkt5R29NRGNFWUc4YTl1MnlwRk9abm9RQUhkandNLU14R1dxbWFZSUNLU0dFM3BzVzZKazBiWGF4dEtCeVR0clE1bWExT3g0anlXRFk5ZDB0SnIzc0E?oc=5",
    "tag": "반도체"
   },
   {
@@ -18,7 +18,7 @@ window.NEWS = {
   },
   {
    "t": "[금융핫이슈] 내년 ‘만스피’ 가능할까…코스피와 삼전닉스 주가를 가를 3대 변수",
-   "d": "12/25 09:01",
+   "d": "12/25 09:10",
    "s": "펜앤마이크",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55UkRCcDA0VjRBN3RmU0FXWTdUSWtmWEdCYzVJWXdreENKd3oteWxHQ2g0VHl2U0hfbXJpakF2YXc0OFJGWDliYUZrV0szVEpWLUpGYU1oajRQUHZMT2poUzRGakstOWlHazJv0gFvQVVfeXFMTUhyMzE1UEVGZlFrWk45UmFnYVc0OWlYdGViSGp4UzlUR19DcGlKVmZMWXN0OWlaWWF2eUNkLWpFOXVTUGNhRmYybnBIWmFmTmgwTFUyQmVpcmVFa3NTNGNZaU1RWUFLRFlqNi1ocG1v?oc=5",
    "tag": "반도체"
@@ -177,6 +177,13 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "중국 전기차에 흔들리는 세계 자동차 산업",
+   "d": "12/25 14:00",
+   "s": "인터내셔널포커스",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xd09xMm1NSjJyTl9BNFFmaE56Yk5JY3VocFRzTnExZGhtU0pCZWlYZXlGMUM0bktQdkhKOFFEcUVLU2RTY3hfanhpZFVzY3NjR0VIVHFR?oc=5",
+   "tag": "자동차"
+  },
+  {
    "t": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
    "d": "12/25 13:26",
    "s": "매일경제 마켓",
@@ -196,13 +203,6 @@ window.NEWS = {
    "s": "비즈워치",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UVVlzeGZDZFFydDZRV0pveXlmdlZhYXdTWVlQRkpiQXFQS1R0MTJORGpEWmhrTC04YllRRVB0TzByZGhtcVU2bUxncUlLUTNxSkV3cGYyc0JUekhoMUxDSTdPU0QzOWtQWnNJ?oc=5",
    "tag": "금융·지주"
-  },
-  {
-   "t": "“용인 반도체 클러스터를 중심으로 K-반도체 산업생태계 확장해야”",
-   "d": "12/25 10:51",
-   "s": "기호일보",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SLTI3U2hva1J2TW1HdF9mdXFHMXExY3ZIdi1zMHBxU2JuLUN3X2RFazlDa1d0ekxUUkNyNlBwZFAwcnhCY1NPNGVNc2N5WVY0WEVlTXR6U2FQX0I5VHpyZUMyUU9FV0tIQ1EwSXlicw?oc=5",
-   "tag": "반도체"
   },
   {
    "t": "뇌전증 파이프라인 확대·항암제 임상 돌입…SK바이오팜, 매출 다변화 '밑그림'",
@@ -245,20 +245,6 @@ window.NEWS = {
    "s": "인베스트조선",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWllRd2dDUlhZRXRwLTI3aHNmRWlrX0NuTHowd0Z4LWhlNDBZVkNRZ21aY2JqZE5sMEJwRU9fVmMyU1VzcDhyS2FJZlZHQ1VrTmJWU2NqX0k2VU9FN1gzUU5FbXVhWFNITGREb3RFTVZIWm4yZVR0MWF1U3dJSlktN2VEUQ?oc=5",
    "tag": "금융·지주"
-  },
-  {
-   "t": "'줄어든 생산·수출, 커진 전기차' 2월, 자동차 산업 구조적 변화 확인",
-   "d": "12/24 18:09",
-   "s": "다나와 자동차",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mU0pkVEFVbU9hdjQyM1laV3d0UWN3ZFUtYWdzeUJ5c0xZN2tHMlJ1Yi1MdXVGZTg1dXRYdW5COTdXWk1qTy1Udk44N3c?oc=5",
-   "tag": "자동차"
-  },
-  {
-   "t": "동부건설, AI반도체 산업시설 수주…플랜트 사업 확대 속도",
-   "d": "12/24 17:31",
-   "s": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QRnpGTi1Gb0JOZkdDb29FaVdlZVBpa1hQQkprZnA1emUxYkV3TGJjam13dzd2dEg0MFdFT0VqQklvYnIzbnhMeWJ3MkZSQl9XcFhnby1LbVR0OGFnMkt1bkJ1R1E1RVJBNjhLS2dibnU?oc=5",
-   "tag": "반도체"
   },
   {
    "t": "[2026년 전력·원자력산업 결산] 3대 메가프로젝트로 전력산업 중요성 부각, 대응에 총력전",
@@ -315,6 +301,20 @@ window.NEWS = {
    "s": "여수넷통뉴스",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ucUhnYkxBeVh6VnkwSXdUU1h1UkFFb09TT3F0WDY2Q052RnZvdmpoX2xNdldUMjhNeWZQR241NXFyWms2RzRYWHRacHpPNnBMWFpFaVRIa1B0U0FjQ1dVTlZRZVVWUndORmc?oc=5",
    "tag": "화학·소재"
+  },
+  {
+   "t": "강문성 의원, 여수산단 석유화학산업 전환 방향 모색",
+   "d": "12/22 17:45",
+   "s": "일등방송",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jSHFfYjUxNF8tSGU1VGRqY0ZlUE9JdjJhc21LNVl4UjNZN2NvQnlQVUhReXBWSURUSTVydlJKNGhvamt3dUE?oc=5",
+   "tag": "화학·소재"
+  },
+  {
+   "t": "한류 넘어 일상 소비재로···독일서 입지 넓히는 K-뷰티·K-푸드",
+   "d": "12/22 16:00",
+   "s": "CCBS뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnejlIa3dNdUNsQXpiQzdzaElBa3pOVkZQZ0dWS0dVVmRQVlFfbWh0Ri0za3YteGZrUTVaLXB2aVJOVmVaSUFZYUZKaFB3ekU?oc=5",
+   "tag": "소비재·유통"
   }
  ],
  "flash": [],
