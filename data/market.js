@@ -246,8 +246,8 @@ window.MARKET = {
     "pct": 1.61,
     "vol": 342,
     "amt": 5353,
-    "m": "삼성전자우 (005935)",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53dU91a19FVHVwTllOaFVrd19sNWQyZlFsUjhpRE56S0FXdjRLVl9jMDRKYm9mU3lYanJGeGNXMTltaS0wekZTTXpKcw?oc=5"
+    "m": "연말 배당 기대감에 삼성전자우 강세… 배당수익률 따져보니",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzckNaZ2hCVzZpbDFKQkFfMjBvTWdqaFpILTVlcUxYWVdfMF9CRVl2Zl9BbVFvZ1FBZmlaSm5rdlVVZHVsZWxnbG5sbnVTVUtyQWdxWg?oc=5"
    },
    {
     "n": "현대차",
@@ -466,8 +466,8 @@ window.MARKET = {
     "pct": -0.4,
     "vol": 1169,
     "amt": 443,
-    "m": "보안주, 질주 지속...드림시큐리티 20%대 급등",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsMmdBeVhfRDNnQmhVaXVROU1RT3ZtdXptRU0ycjdEcDM4YlI4X0JZaWRaZzJmdmxMRXpvUkRhM1ZQdUl4cXVrUnZSdERBZXY3T3k2bzRHaFpIb1lfMUtr?oc=5"
+    "m": "[특징주] 금융권 잇단 해킹에 보안株 '드림시큐리티·앤키화이트햇' 강세",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xb1haX2NfMmpGVkxYaWp0QmVBT0NXSDQtSHVXVy1fUUYtRVNtXzF4enVLRVUxaVVMX0RTcVV3UFc5eGMteEt6X1BLSXpBSFYwRF92Z0lwNkZGSUw4?oc=5"
    },
    {
     "n": "원익홀딩스",
