@@ -3,6 +3,13 @@ window.NEWS = {
  "label": "12/25 장전뉴스",
  "kr": [
   {
+   "t": "반도체 호황에도 웃지 못하는 삼성전자·SK하이닉스···외국인 귀환 관건",
+   "d": "12/25 12:17",
+   "s": "뉴스웨이",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55b0NDb1VjOE1qY0EzVktxcnZ4LUxMcV9ZWWFuTTl4VWFQX2ZQTE1aRGVXZkZsVThNRXpEaktncGx6aV9TWHZqbDctaWxRNGhHLVJPbXZ3eExSbXJtRldWQTBLOWl1bWlV?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "삼전닉스 주춤할 때 현대차그룹 달렸다…한 달 새 시총 56조 '쑥'",
    "d": "12/25 09:46",
    "s": "이데일리",
@@ -50,16 +57,16 @@ window.NEWS = {
    "s": "자본시장뉴스",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VeWUtenE4M09YXy13NFRtQmd3bWIzZ3p4QTFHWmRuZjQydm5mVE0wNU1FSldVM25kUFNLSGVFM00wcEtDcGVKdVIzTXgxWGFZTWdTYzhIYk93ZFZaVWxjYmc2MTFMalkw?oc=5",
    "tag": "정책"
-  },
-  {
-   "t": "코스피 5,246.43 이틀째 상승 마감…기관 1조5,420억 매수로 외국인 4,100억 매도 방어",
-   "d": "12/24 23:09",
-   "s": "https://www.newscenterkorea.com/",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BT1ZCX19vNU1scGVRdFUwUDNoSTk4SFliVm9qWW12azNZeHV2aElEcUtCSkw2bVY3Mm1odjZCeUhUTmFPVzYwZEIwajVSZTVOaFU4dmFaVWpVYU9JU2pqSmlJX01NUmp1YV8wMmVBTHlyUQ?oc=5",
-   "tag": "국내 증시"
   }
  ],
  "gl": [
+  {
+   "t": "트럼프 반도체 수출통제법 서명 예고에도 뉴욕증시 상승…산타랠리 첫날 순항",
+   "d": "12/25 11:40",
+   "s": "https://www.theconnectmoney.com/",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Icll3UWlKVEE1MEMxcFFPYjJSUHo4MFphR2VmYUJub0x6RzBBbHY4NXFmWC1JWWZ2aXhoMDM4bFB0bExfdm9pUW10MjFTSF9ORk9YcTUtdmhndGNrVElNVw?oc=5",
+   "tag": "미국 증시"
+  },
   {
    "t": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감",
    "d": "12/25 09:37",
@@ -107,13 +114,6 @@ window.NEWS = {
    "d": "12/25 07:39",
    "s": "YTN",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NbUhYWWVQWDkyUEpGZEprOE1ETTBLbUdtb2VvRU1ldk9BVlB6b2pPUTN1RERaS3lBcXl4eFRBcmV6NWpKcW1EMW0xYXoybVNkT2Q5eGRRclA1UVM1WFE?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "뉴욕증시 산타랠리 첫날 상승…다우 5만539, 반도체지수는 0.9% 하락",
-   "d": "12/25 07:38",
-   "s": "ISSUE ON (이슈온)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00NmV6c3FjSmUyZXktWE15Tm14ZUhlYTdFcEdOQ2hKNnJfQ3F0dWh5ZXltUzF5NTdqMnByUG10b0NrMU9tVGJkYU02Sm1Ic1VjaEZLcVdrS2xOOEppTFVNeWtMaG9RaG1ESGln?oc=5",
    "tag": "미국 증시"
   }
  ],
@@ -177,6 +177,13 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "[미리 보는 2027]금융지주, 이자이익에 '축포'…순익 증가폭은 둔화",
+   "d": "12/25 12:00",
+   "s": "비즈워치",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UVVlzeGZDZFFydDZRV0pveXlmdlZhYXdTWVlQRkpiQXFQS1R0MTJORGpEWmhrTC04YllRRVB0TzByZGhtcVU2bUxncUlLUTNxSkV3cGYyc0JUekhoMUxDSTdPU0QzOWtQWnNJ?oc=5",
+   "tag": "금융·지주"
+  },
+  {
    "t": "“용인 반도체 클러스터를 중심으로 K-반도체 산업생태계 확장해야”",
    "d": "12/25 10:51",
    "s": "기호일보",
@@ -191,18 +198,18 @@ window.NEWS = {
    "tag": "바이오·헬스"
   },
   {
+   "t": "“청약통장 필요 없다” 역세권 랜드마크…‘연제갤러리자이’ 선착순 분양 관심",
+   "d": "12/25 09:00",
+   "s": "뉴스로드",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1McnJGTUgwNXZ4UUhtQnFYbnJlNWxDT2JqYmU0UzlQSk1SS2xwOG1OcFY3dTZGLU5tMm9oelF4THFRU3JoSjczb0RwRUFWRmlKcDVsLUlXLVRDSmQ1dG9oaVE4WXpONk9TNlBv0gFvQVVfeXFMTWpDLWJ2WGFuazBtdkZ5LTQ1NzJqbG1xdWxuVm5rNTBlMTN2MGlyc3k3WFBpRTkxUkJXZUZMS1I0SXdlZHZaV2tlZmdQMUo3WU9LcWtHblFveXdDZnpHaFhWLXotc1ZOZjVnRDRwcDhR?oc=5",
+   "tag": "건설·부동산"
+  },
+  {
    "t": "[분양맵] 2026년 마지막 청약…전국 3432가구 공급",
    "d": "12/25 08:00",
    "s": "한스경제",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MdVVYUzhjeFhsSFMtUUdrTWx5RlI1SzB6c3RNcWk4LUNnMkxJWWJYV3FsMTJOZWc4cndaeGxTSWMySTZvdmJDUC1HTFk4OGE1bjdJb0R4NVF0d0ZFejFEdVoteWVreExnb3hn0gFvQVVfeXFMTlYySHpheU5PeXVNVm5MOWctbE95MThUcDJNMmk4cE5QTnp6Y3B4NGJnaGFsam1fWE5zSnk4QXRiOFZ3ZzNnLV81UWg0MEtwaGFZai04dzRJX2VSZWdTYUY0dTU0WXBYQ29WUkdiTWNn?oc=5",
    "tag": "건설·부동산"
-  },
-  {
-   "t": "JPM 2027 앞둔 K-바이오, 승부수는 '임상 데이터'",
-   "d": "12/25 07:09",
-   "s": "뉴스웨이",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qVjkxdnhrNDFqOGpIQWhIWlZZY1hSdGRmQ1psbGlDYmw3cmFlVHFtdU45RnMweHQxZWxJRkZlQlZSRmZYV2pIcEhMOHhhVncteXZNVzhQOTFTZ0FtSHFXTEUzQWlBTlJaYlE?oc=5",
-   "tag": "바이오·헬스"
   },
   {
    "t": "[세계의 지도자들] 왕촨푸와 BYD, 중국 전기차는 어떻게 세계 자동차산업을 뒤흔들었나",
@@ -212,11 +219,25 @@ window.NEWS = {
    "tag": "자동차"
   },
   {
+   "t": "세계 로봇 97% 장악한 中, 핵심기술 수출 막았다",
+   "d": "12/25 00:39",
+   "s": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzZoZkkwRnJWVXp5Xy1HbHhrVzEyREVfbV8tQjN0S2w2VGh2Q0VMTmFwWDJHb2hFRG1KYVF6MGJ6ZEliaWd4Z3NSU0g4bEczaFlfQnh4bEs0Q1FWMnk5Z0F4RDBsMGtxNHY5bUt0TloyeFJ5THB4RnRTWUVwM2RQZkVJdw?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
    "t": "LG전자, 구글과 차량용 AI 협력 강화···인포테인먼트 넘어 SDV 플랫폼 정조준",
    "d": "12/24 19:27",
    "s": "폴리뉴스 Polinews",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wYnd5bTFpUXFYS0lZcVZQQUxIMEZPOEJnNnp1MkhhMVJ6LXh2VDl4amVOZlYyWHNxQldRNlFHMHgwUGJNX011WFY5bDlzaU1zYWt4czYzUS1kM0JmSDBPMDY2THJ1ZGRLVkpYb05R?oc=5",
    "tag": "인터넷·소프트웨어"
+  },
+  {
+   "t": "대구 제조업, 로봇산업으로 체질 개선…피지컬 AI 거점 추진",
+   "d": "12/24 19:26",
+   "s": "폴리뉴스 Polinews",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvSm1uVWx6MGhULVRyUF9kMUxkb0tLSmd2a1JkN2VyUnBteVF5bU5JbHhiN1RBaTE2VWpjV3A5ajNaOTB3SUw3emdCU3RRa2llcXFaUVdRZFBhYnQ2bXBOTE03NVprTUtWWW9wZkFn?oc=5",
+   "tag": "로봇·자동화"
   },
   {
    "t": "KB금융, 70년대생 전면 배치…지주 핵심 인사·증권 IB 대폭 교체",
@@ -226,10 +247,10 @@ window.NEWS = {
    "tag": "금융·지주"
   },
   {
-   "t": "중국, 전기차 생태계 핵심 플레이어 부상… 국내 자동차산업 경쟁력 확보 ‘비상’",
-   "d": "12/24 17:47",
+   "t": "'줄어든 생산·수출, 커진 전기차' 2월, 자동차 산업 구조적 변화 확인",
+   "d": "12/24 18:09",
    "s": "다나와 자동차",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQmdxMURvNks5R1dyZUlLSzVUbHR3a1Bld2Y2TTB4YWN1R2c1eks3YnJYN1Ewb1VNRXBWMWhIOVJUUjBkZmFRdGY0endqZkx0YmZjWGJ1MFlYRUlIOHZUd1JUOElocHZsX1FneGZRckVua29wZS1GeGk5QXhtZVo2NEtWWTdyRUE2NWNZTi1NbDMycGZEdkdmUFNsWnY5NHg2eGVnbg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mU0pkVEFVbU9hdjQyM1laV3d0UWN3ZFUtYWdzeUJ5c0xZN2tHMlJ1Yi1MdXVGZTg1dXRYdW5COTdXWk1qTy1Udk44N3c?oc=5",
    "tag": "자동차"
   },
   {
@@ -238,20 +259,6 @@ window.NEWS = {
    "s": "연합인포맥스",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QRnpGTi1Gb0JOZkdDb29FaVdlZVBpa1hQQkprZnA1emUxYkV3TGJjam13dzd2dEg0MFdFT0VqQklvYnIzbnhMeWJ3MkZSQl9XcFhnby1LbVR0OGFnMkt1bkJ1R1E1RVJBNjhLS2dibnU?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "[인사] KB금융지주·KB국민은행",
-   "d": "12/24 17:29",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VandPZzF5WTV1bFFQblVNNF9JMUN2SmI3QjdXQVowVTR3RmtCWkN1UUZUWHo2T2s3WDdaYkU3anF2Xzd4bDhVWnN5OFNaa09CR3U1SzhvZWh3a2PSAWBBVV95cUxPVnNKM080V21jaFFrekhYRXdER3o0TUdndjZ3b2VKbGc2QmlycUtPTHdDblppandDUnRsSndXUlpLS3FJcWpZNWoydFY5VF9WVG5ZRjN3MDF5MWZzNDNpaUk?oc=5",
-   "tag": "금융·지주"
-  },
-  {
-   "t": "현대건설 디에이치 반포124 갤러리 개관 분양",
-   "d": "12/24 17:27",
-   "s": "뉴스클레임",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SRkZndUs5SGQtTFRlRzBCQVh0RnZzV192RllFYmJOcElJbGVLWFMzU0Zwb18yTjNVNjVycFJLejctQm5TbUNGTHFnTloySjJlYW96Z1lZU0xHZl9WRVdPN3BndDJVd3l2dld6anNEVk3SAXRBVV95cUxPRE9mTURJQ2ZtbXZXNHJHVFJRV3JUU3hSd3lmSjd6YmxEaFU1Q1k4VU1rTkxCRmlCNGprYmpDdm50MkxBZlRfaWdpX194Q1pRTk1nNjFzTTNwdzhJN1pudHFPN2ZOVFI5c1N0WllERHZRMjZTSA?oc=5",
-   "tag": "건설·부동산"
   },
   {
    "t": "[2026년 전력·원자력산업 결산] 3대 메가프로젝트로 전력산업 중요성 부각, 대응에 총력전",
@@ -275,25 +282,18 @@ window.NEWS = {
    "tag": "인터넷·소프트웨어"
   },
   {
+   "t": "삼진제약·아리바이오, AR1001 임상 3상 결과 공유…전문가 심포지엄 개최",
+   "d": "12/24 09:00",
+   "s": "MEDI:GATE NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uaFZLWk10OGRocHFMVFVjU1d6Tlc0Q3ZVck9HM3ZrWUV3WFI4X0daREJURXF4azFkQ2FzVk9mU0tzeXBxWE8za1Y2VUt2UXJvZlhCc05kQQ?oc=5",
+   "tag": "바이오·헬스"
+  },
+  {
    "t": "[2026 산업결산] 숫자로 본 '2026 조선·방산·항공·해운'",
    "d": "12/24 07:00",
    "s": "아이뉴스24",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80ZXlCYkhSdmo1RmVSVUJCM1V3eWpTTm9CQWpUXy1HNTlPbHhncGlDVGdVZjdmVUhVa3IwamUwMWpId24zM0hMeTBVSHU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zZDU5NWR1X2tmdUFQanZDWFNTbGozMXoxODdHTXhqeVczb3BReWFZSk9SZ1l0Tmowa3g1UlJ5VHZuNnI1WExvUFc1MA?oc=5",
    "tag": "조선·방산"
-  },
-  {
-   "t": "\"내년도 로봇 R&D의 주요 방향은?\"... 박일우 로봇 PD, '올해의 대한민국 로봇 기업' 시상식에서 밝혀",
-   "d": "12/24 01:52",
-   "s": "로봇신문",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLNExlUHMxZmllWFpwc3I5eE9aN2JfSWR1cFVQTHFLTmZWQzBmdVJNVXNzcW9wV3JpT1M0S3VOYzM5OXh4Smg0WTlUMkdyOEtWVHRMVmdtelFvMmRybVVlUnVZWGlhQ05yN2xJTQ?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
-   "t": "대구 로봇산업 키운다…1.2조 투자부터 제조현장 보급까지",
-   "d": "12/23 15:43",
-   "s": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBySTFLRGcxWFJjWGRHYWhOUGFHaDdOZEtqYUpONEU0d29maFZpcGdNdGZvdGZUR0c5NFpCaTJoSWZLWVpXNEVzVzVwMjVKOWIzZFM5djFpd3MxeXUyZ2laV2w4QnNBMUgzc3N30gFwQVVfeXFMTXhBd1dZRWkxZ2NFU2tYLW5PZGJoTnpxbTljYTRBV0JBWURITXVwdFJraUZkRUpYd2tQb1RSS3E5YU5YZFFwSFVqeGpCcHVTMDhXLUYwWjZFLW1fRlpGNFBHUTVCQU16TGVyQ2JhbHpWZQ?oc=5",
-   "tag": "로봇·자동화"
   },
   {
    "t": "삼양식품, 中 자싱공장 준공…글로벌 생산체제 구축",
