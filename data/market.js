@@ -246,8 +246,8 @@ window.MARKET = {
     "pct": 1.61,
     "vol": 342,
     "amt": 5353,
-    "m": "연말 배당 기대감에 삼성전자우 강세… 배당수익률 따져보니",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzckNaZ2hCVzZpbDFKQkFfMjBvTWdqaFpILTVlcUxYWVdfMF9CRVl2Zl9BbVFvZ1FBZmlaSm5rdlVVZHVsZWxnbG5sbnVTVUtyQWdxWg?oc=5"
+    "m": "삼성전자우 (005935)",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53dU91a19FVHVwTllOaFVrd19sNWQyZlFsUjhpRE56S0FXdjRLVl9jMDRKYm9mU3lYanJGeGNXMTltaS0wekZTTXpKcw?oc=5"
    },
    {
     "n": "현대차",
@@ -326,8 +326,8 @@ window.MARKET = {
     "pct": 0.12,
     "vol": 1711,
     "amt": 1607,
-    "m": "[특징주] 데스틴파워, 코스닥 입성 첫날 장초반 160%대 급등",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KNkY3LU5ZQzhKUzNZTmpGaF9jSFptOFd6YmpTNk1GMURMRk9tQjBFcWVWZ3BOODB5UXlvMjJ4WlZ6WGVTMVdZNG15OFRlZlBpZUcyMTFjUTNmRFnSAWBBVV95cUxPcFB6M0ZWV1NoejVPQVpMUWlfRE1RRjhMekJOM0ZjRWNpT0c2VHRRSVY5VlZUWjZCeHBxOU9BOVFHOUp3cUV0NVB0WDZnc050ZVpQYzZZWm1sNVNiV3NuTnM?oc=5"
+    "m": "[특징주] 데스틴파워, 코스닥 상장 첫날 179%대 강세",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZko2VUFtakFZbkFfdWNPNVBydjNZLUs4a2xSYmw5VG5PYmtjdUxhdnhQRkN1WHE3aGFtMkJwMTVra3BRLXRDakU0NFBaSTdJdHBUZWNtZnp2OU5LVzdkU1kwbHdTNXVwUFlYZWJGWlY5RngtYi1ZQ1FhemQtVWg0ZEdKd21QS2RI0gGcAUFVX3lxTE1uVUIwZk1laERxcmgwMldqa2JtUXVxVUgxOVpfNE5fMzhhcVItUEpiVDBmRllZRjRhdHYxSUJFa1NlSzlnUkVLbkxQZmFGQ1V1RUtIZ0FkUUYwT2p4TGdHSHN4c3pneUZ6QjBBWHY4WWg2WTFvd1p0TXN1WWJFMW1wbG9ORU9WLXZtWFU4Mnh6T3JKVTFWWWQ3cm5WbA?oc=5"
    },
    {
     "n": "비에이치",
@@ -346,8 +346,8 @@ window.MARKET = {
     "pct": -1.61,
     "vol": 207,
     "amt": 1143,
-    "m": "[특징주] 두산에너빌리티, AI 전력설비 기대에 '급등'.. VI 발동",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNamxHLW5EajRMM1dLLWNUZVZGdmcycHhmdXZ2bF9XekROb0ZNYU9KYzRoVWZ0TmlMSTdkYktUODBNMGpRLU5nSWVvUHZMSU9XanhHOVVyNHZyRU5tNF9BUi13Y29oRnNURUVVaWNZWVVKMTdWdFFqUHVJV2tjc3NLTWU4UQ?oc=5"
+    "m": "[특징주] 두산에너빌리티, 가스터빈 공장 866억원 금융지원 소식에 강세",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55d2dTazg3VzFvNkl2VjNTXzJVVUxlLUo2V3EtaXREOTNsaU83Y3BrQ3hYcEFjcTZNb3hsRllsZzVlX3JCa3BjMk9VYzJPeFoyQ3ZaQy1jcw?oc=5"
    },
    {
     "n": "화신정공",
@@ -436,8 +436,8 @@ window.MARKET = {
     "pct": -19.52,
     "vol": 457,
     "amt": 606,
-    "m": "[특징주] 엠디에스코리아, 코스닥 입성 첫날 공모가 두 배 웃돌아",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YMmRvWkFDYmNScG1kSTZnRkxJbFV6WE1tc0lyeVFxdzZPcUpvMTFTU2dMSFRIVmhndkZBUTFObDFUUDA0dUhFX0lzUWlYb0dMWml5dTNOMW9ISGQzS0E?oc=5"
+    "m": "[특징주] 엠디에스코리아, 코스닥 상장 첫날 28% 상승(종합)",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBbndQQk5DTG9tam0xNUlnOHVuODV4T1NLYmhzeDRaY3l5Z2gyQUtsUURhRVd6cHNtUl83RWJJZG13RElBMGxOak5DSTh6TWJZSkc2TDVySDNVWkXSAWBBVV95cUxNZXlEMlUzX0llT1c2MWZwQkNROFZvbWJoUldNc2JaR1drZ0F5R1lieEhpVHg3VzdKRFNrRC1CSGhlRm1VOHBVUGRSQzhlTjc1YkF5MUJyWXAzUmJCR1JINzk?oc=5"
    },
    {
     "n": "삼표시멘트",
@@ -466,8 +466,8 @@ window.MARKET = {
     "pct": -0.4,
     "vol": 1169,
     "amt": 443,
-    "m": "드림시큐리티 (203650)",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVZXM1OXZ6cVJMZXotYS01cEtUSXJMTDhGb20ycVdiZ2JfTUg3WmFuTDZJX0dpVm5fTzFWYXZ3TVRFTGxqMjd1WkVRbw?oc=5"
+    "m": "보안주, 질주 지속...드림시큐리티 20%대 급등",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsMmdBeVhfRDNnQmhVaXVROU1RT3ZtdXptRU0ycjdEcDM4YlI4X0JZaWRaZzJmdmxMRXpvUkRhM1ZQdUl4cXVrUnZSdERBZXY3T3k2bzRHaFpIb1lfMUtr?oc=5"
    },
    {
     "n": "원익홀딩스",
@@ -496,8 +496,8 @@ window.MARKET = {
     "pct": -9.25,
     "vol": 553,
     "amt": 416,
-    "m": "[특징주] 한컴위드 낙폭 딛고 급반등…양자내성암호 특허",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XbW5JdDJVNTZWS0dnOEp3dmVaZDdseGJvOHZPc0E4cDNFT2F0akdOYWZWMU4tLVNNU2Y2a3hSNUdaaTk0ZF9FTTZIcTJlTmtvREw0TlZtREl4WDNBYUFNSEdiYmpyV2NR?oc=5"
+    "m": "[특징주] 한컴위드, 양자내성암호 웹 보안 특허에 25.86% 급등",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KZklqZk9nYzJ1LXc3Y3YxaXJDaWc3alZUMTFEU1dvQjFwYy04eXNQVXpVTl9aZUY3UmRaSWJkTEhXQ2JrOTNMUEZReDJCT1JQSXZHYk5fTkloQzJEUjVNTi1FbGVFclViVlE?oc=5"
    }
   ],
   "limit": [
@@ -583,7 +583,7 @@ window.MARKET = {
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
     "m": "효성 자회사 진흥기업, 경영권 매각에 장마감 후 10%대 급등 [이런국장 저런주식]",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qSGxwRUhmNEVONFduTFp1c2JYZFR4VWJaQmkycXRpR2lGS0VVZkNmWHBTRzRha1dqNmwwUW5ka2Q5NnA3OFBUM2hpbmlyUEpFSVVHZlRB?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mUEI5T1AxVkRWeF9MWTczd1BvbDdWT0FqWVktcGFRamdVMkNCNmJvdGJwUE1SVW5ZTDRsSnFDcE1pMnpvUFQtNkFJM1l2UHp3MFHSAVNBVV95cUxNc3UybDQ4QXZPdVVtYlV5c1RsbkljYXR2T0lBRHpQVlZXSFdMVGhwZ0d3WU05N290QmZ2ZXhIMnBjNUl0WnlkTDhwYUROazFSUHh5SQ?oc=5"
    },
    {
     "n": "알체라",
@@ -618,8 +618,8 @@ window.MARKET = {
     "amt": 15,
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
-    "m": "[베스트&워스트] 아이오케이이엔엠 99% 급등…다보링크 사법 리스크에 급락",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yLUdLMGdKZ0gwS2ROalFjNm1jT2U5TmhwSDdHbXVWdHp0b2tzTHFGa05PVTdDMHRJUlp6TkZpNzFhM0ZTUmVzdXAzNGYwX3dudEIySw?oc=5"
+    "m": "아이오케이이엔엠, 투자경고종목 주가 추가 상승 시 매매거래정지 예고",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MWFZFUWoyZWJVN3pzajhIYVJlN19ScFJiN0tsbFhfNFFwT2JlUDhaeTNZRjM4UW1COTdtRFNYSHhlcjFvdkNkREN2eHdsYVFBZGlNZ01raG5GeExUU0NyUXZocVJfMWxFUkExZ2UxeHZaUQ?oc=5"
    },
    {
     "n": "아티스트컴퍼니",
@@ -849,13 +849,13 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "49,056.11",
-    "chg": 2057.32,
-    "pct": 4.38,
+    "val": "49,835.62",
+    "chg": 648.12,
+    "pct": 1.32,
     "sym": "BTC-USD",
-    "date": "12/24 종가",
-    "stale": false,
-    "bar_date": "2026-12-24"
+    "date": "12/25 종가",
+    "stale": true,
+    "bar_date": "2026-12-25"
    },
    {
     "name": "VIX",
@@ -1191,15 +1191,6 @@ window.MARKET = {
      "bar_date": "2026-12-24"
     },
     {
-     "name": "솔라나",
-     "sym": "SOL-USD",
-     "price": "61.02",
-     "pct": 3.17,
-     "date": "12/24",
-     "stale": false,
-     "bar_date": "2026-12-24"
-    },
-    {
      "name": "마라 홀딩스",
      "sym": "MARA",
      "price": "4.90",
@@ -1211,11 +1202,11 @@ window.MARKET = {
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,556.66",
-     "pct": 2.14,
-     "date": "12/24",
-     "stale": false,
-     "bar_date": "2026-12-24"
+     "price": "1,586.97",
+     "pct": 1.73,
+     "date": "12/25",
+     "stale": true,
+     "bar_date": "2026-12-25"
     },
     {
      "name": "로빈후드",
@@ -1225,6 +1216,15 @@ window.MARKET = {
      "date": "12/24",
      "stale": false,
      "bar_date": "2026-12-24"
+    },
+    {
+     "name": "솔라나",
+     "sym": "SOL-USD",
+     "price": "61.31",
+     "pct": 0.09,
+     "date": "12/25",
+     "stale": true,
+     "bar_date": "2026-12-25"
     },
     {
      "name": "라이엇 플랫폼",

@@ -170,13 +170,13 @@
    },
    {
     "name": "비트코인",
-    "val": "49,056.11",
-    "chg": 2057.32,
-    "pct": 4.38,
+    "val": "49,835.62",
+    "chg": 648.12,
+    "pct": 1.32,
     "sym": "BTC-USD",
-    "date": "12/24 종가",
-    "stale": false,
-    "bar_date": "2026-12-24"
+    "date": "12/25 종가",
+    "stale": true,
+    "bar_date": "2026-12-25"
    },
    {
     "name": "VIX",
@@ -512,15 +512,6 @@
      "bar_date": "2026-12-24"
     },
     {
-     "name": "솔라나",
-     "sym": "SOL-USD",
-     "price": "61.02",
-     "pct": 3.17,
-     "date": "12/24",
-     "stale": false,
-     "bar_date": "2026-12-24"
-    },
-    {
      "name": "마라 홀딩스",
      "sym": "MARA",
      "price": "4.90",
@@ -532,11 +523,11 @@
     {
      "name": "이더리움",
      "sym": "ETH-USD",
-     "price": "1,556.66",
-     "pct": 2.14,
-     "date": "12/24",
-     "stale": false,
-     "bar_date": "2026-12-24"
+     "price": "1,586.97",
+     "pct": 1.73,
+     "date": "12/25",
+     "stale": true,
+     "bar_date": "2026-12-25"
     },
     {
      "name": "로빈후드",
@@ -546,6 +537,15 @@
      "date": "12/24",
      "stale": false,
      "bar_date": "2026-12-24"
+    },
+    {
+     "name": "솔라나",
+     "sym": "SOL-USD",
+     "price": "61.31",
+     "pct": 0.09,
+     "date": "12/25",
+     "stale": true,
+     "bar_date": "2026-12-25"
     },
     {
      "name": "라이엇 플랫폼",
