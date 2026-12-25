@@ -38,13 +38,6 @@ window.NEWS = {
    "tag": "반도체"
   },
   {
-   "t": "삼성전자·SK하이닉스 주가 더 오를까…기관 이틀 새 1조5000억 가까이 순매수",
-   "d": "12/25 06:51",
-   "s": "데일리25",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0MzBSSHNxVWttSC1kOWZEMFlzZ0V6cnV3U2k2NzdOQWhBZkVuejNaWXd1aENhbXF4aEx6S3R4RVNMQlJLX3FWQUZ6bUtiRjA2UEw1SkJLTS1GdDRSX2hxRDJsbjYtWUJOTFhVVm1R?oc=5",
-   "tag": "반도체"
-  },
-  {
    "t": "금융위 이동훈 금융정책국장 발탁…전임보다 3기수 아래",
    "d": "12/25 06:30",
    "s": "자본시장뉴스",
@@ -57,6 +50,13 @@ window.NEWS = {
    "s": "자본시장뉴스",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VeWUtenE4M09YXy13NFRtQmd3bWIzZ3p4QTFHWmRuZjQydm5mVE0wNU1FSldVM25kUFNLSGVFM00wcEtDcGVKdVIzTXgxWGFZTWdTYzhIYk93ZFZaVWxjYmc2MTFMalkw?oc=5",
    "tag": "정책"
+  },
+  {
+   "t": "코스피 5,246.43 이틀째 상승 마감…기관 1조5,420억 매수로 외국인 4,100억 매도 방어",
+   "d": "12/24 23:09",
+   "s": "https://www.newscenterkorea.com/",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BT1ZCX19vNU1scGVRdFUwUDNoSTk4SFliVm9qWW12azNZeHV2aElEcUtCSkw2bVY3Mm1odjZCeUhUTmFPVzYwZEIwajVSZTVOaFU4dmFaVWpVYU9JU2pqSmlJX01NUmp1YV8wMmVBTHlyUQ?oc=5",
+   "tag": "국내 증시"
   }
  ],
  "gl": [
@@ -177,6 +177,13 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "“용인 반도체 클러스터를 중심으로 K-반도체 산업생태계 확장해야”",
+   "d": "12/25 10:51",
+   "s": "기호일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SLTI3U2hva1J2TW1HdF9mdXFHMXExY3ZIdi1zMHBxU2JuLUN3X2RFazlDa1d0ekxUUkNyNlBwZFAwcnhCY1NPNGVNc2N5WVY0WEVlTXR6U2FQX0I5VHpyZUMyUU9FV0tIQ1EwSXlicw?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "뇌전증 파이프라인 확대·항암제 임상 돌입…SK바이오팜, 매출 다변화 '밑그림'",
    "d": "12/25 10:00",
    "s": "매경헬스",
@@ -219,6 +226,13 @@ window.NEWS = {
    "tag": "금융·지주"
   },
   {
+   "t": "중국, 전기차 생태계 핵심 플레이어 부상… 국내 자동차산업 경쟁력 확보 ‘비상’",
+   "d": "12/24 17:47",
+   "s": "다나와 자동차",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQmdxMURvNks5R1dyZUlLSzVUbHR3a1Bld2Y2TTB4YWN1R2c1eks3YnJYN1Ewb1VNRXBWMWhIOVJUUjBkZmFRdGY0endqZkx0YmZjWGJ1MFlYRUlIOHZUd1JUOElocHZsX1FneGZRckVua29wZS1GeGk5QXhtZVo2NEtWWTdyRUE2NWNZTi1NbDMycGZEdkdmUFNsWnY5NHg2eGVnbg?oc=5",
+   "tag": "자동차"
+  },
+  {
    "t": "동부건설, AI반도체 산업시설 수주…플랜트 사업 확대 속도",
    "d": "12/24 17:31",
    "s": "연합인포맥스",
@@ -247,11 +261,11 @@ window.NEWS = {
    "tag": "전력·원전"
   },
   {
-   "t": "코오롱인더스트리, 친환경 소재 '스펀본드' 앞세워 고부가 전환 가속",
-   "d": "12/24 15:09",
-   "s": "www.ebn.co.kr",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SdENGc3VRRm5uOW8yNHQ0MG9fN0s5Z1lEcnNfNWdhc1JSaGh3Y2lDajFOME1VMUR0MFJ0U0w4eUJfb19ZUjlfZjJpOXFCV1dzenJXQ1o2Uk9FYUJWclFYbGh4UC1tMlJW?oc=5",
-   "tag": "화학·소재"
+   "t": "[2026 증시 결산⑦] 반등 힘겨운 이차전지주···ESS 수혜·수익성 따라 주가 차별화",
+   "d": "12/24 14:29",
+   "s": "시사저널e",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3R0l4Y3lBcVBwYmNrSHZRa2NTd2dxZlE0WkthekxTNTdkUkYyZlBrdEhuNUlwR0swcE93T0NPa0QwaTF0TllsT2tFLXEzeDFVblJaNGRkZVRoaXhFbkNjSjJKUjQzWm9jWVJ0ZGJWMzc4d9IBdkFVX3lxTFBLR05NdUNybGdHNGRYVUNxbnViTnh6ZGEtbGgtcjlJZDVlWldoOU9nZERQT1JEaG94dGN0VW5NeXhPam03Mnk3NlpnVnRub0NZOUZvMXpscVNPMHA5SzhYLWJ0Wk1ULXhQWFM1WHRONWwwOXdFdGc?oc=5",
+   "tag": "2차전지·ESS"
   },
   {
    "t": "제논, ‘코스닥’ 입성 ··· “AI 플랫폼 사업 확대·수익성 강화 본격화”",
@@ -275,13 +289,6 @@ window.NEWS = {
    "tag": "로봇·자동화"
   },
   {
-   "t": "[2026 리와인드] 산업② 관세·전기차 둔화에 달라진 K자동차…현지화부터 로봇까지",
-   "d": "12/23 16:16",
-   "s": "스트레이트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uR3Nodkg3YnRoNGd0M1JkQmx4bWFzTHZkZmE1aDFPTmo2UjhEaGp2MWEzZzFGcFZhUlY3TXdYdFY0SXRWZ3R5RlNNdXBoV2RjZFp4cGtoUmVWM1prU1hvck5GRFVURV9xbUpZcEpMVlVPZ1HSAXdBVV95cUxQd1lpM2d4VzJUX1NuOGh2aU1mbXlvVzFPNWI1VXlCWFpuc3dieG9KSFBWNTNBMWFWZWZ0T3g1YW50Zl9ibXBaVTBFTDhibkZoV3dKc0Q3X2xybU13OF92M0ZleDEwckN3bTFWYVM2VUd2VHpPUVlJQQ?oc=5",
-   "tag": "자동차"
-  },
-  {
    "t": "대구 로봇산업 키운다…1.2조 투자부터 제조현장 보급까지",
    "d": "12/23 15:43",
    "s": "머니투데이",
@@ -294,13 +301,6 @@ window.NEWS = {
    "s": "내외경제TV",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaZkxpTXpMSzBYZ3NqMWJNN0dkU0N6U2pRR1J3NUs3ZENlNlZONlVkVzRSWUpGc05SX01MMGdIYWd4Tkc2Q0xBaDNOVlZUZmZjRVZXbGNVQzY4OTNpSnhIa3NhZUt6RjdmdnJv?oc=5",
    "tag": "소비재·유통"
-  },
-  {
-   "t": "에머슨, 아시아 성장 동력으로 한국 반도체 산업 주목",
-   "d": "12/23 12:28",
-   "s": "스타트업엔(StartupN)",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uRWRmWmFGNWJjSDJ0N3N0WFgwQi02cmdYRjI0VU9tTF8wa2tXN0Rfc1VMRmlTMm9TdEJjeDRvbktyOUFsTDhqSWI3VWxwUUlWT3VrbGEweWpzQXhHRDZNS191TGI3UXp10gFsQVVfeXFMUE9YWWx5WUFxazdwVkRmbHo3RnZveFdDNW5NSDk2RFNudUhyRFAzUW5zTGdKdzItMGF0SGRfRG56UUk1UEphVU9mdG5YMlg3NF9IWG9oUFBNS1hsazBybmVkam52VlEyeXNaek9f?oc=5",
-   "tag": "반도체"
   },
   {
    "t": "[2026 방산·조선 10대 뉴스] 방산 신규 수주 주춤, 조선 수익성 개선…글로벌 생산 경쟁 본격화",
