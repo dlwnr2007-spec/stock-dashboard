@@ -31,13 +31,6 @@
    "tag": "반도체"
   },
   {
-   "t": "미국증시 산타랠리 첫날 상승…트럼프 반도체 규제에 SK하이닉스 ADR·마이크론 하락",
-   "d": "12/25 07:42",
-   "s": "톱스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zSFczcmRXVVp4Uk1NNFdXQlA2RF9NSXU2M1BEbUcxdXdVQ3RKUjAxVmg2eUp0VjdkcUltekQwNGJoejVwT1ZydHVCbEEtek1UenV1RXN3RnljVV9uTlBxYTVGcm55WDhZQktwUmRPMVIzQQ?oc=5",
-   "tag": "반도체"
-  },
-  {
    "t": "[증권시장 10대 뉴스]9000피부터 레버리지 열풍까지…격변의 자본시장",
    "d": "12/25 07:00",
    "s": "PRESS9",
@@ -57,6 +50,13 @@
    "s": "자본시장뉴스",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VeWUtenE4M09YXy13NFRtQmd3bWIzZ3p4QTFHWmRuZjQydm5mVE0wNU1FSldVM25kUFNLSGVFM00wcEtDcGVKdVIzTXgxWGFZTWdTYzhIYk93ZFZaVWxjYmc2MTFMalkw?oc=5",
    "tag": "정책"
+  },
+  {
+   "t": "코스피 5,246.43 이틀째 상승 마감…기관 1조5,420억 매수로 외국인 4,100억 매도 방어",
+   "d": "12/24 23:09",
+   "s": "https://www.newscenterkorea.com/",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BT1ZCX19vNU1scGVRdFUwUDNoSTk4SFliVm9qWW12azNZeHV2aElEcUtCSkw2bVY3Mm1odjZCeUhUTmFPVzYwZEIwajVSZTVOaFU4dmFaVWpVYU9JU2pqSmlJX01NUmp1YV8wMmVBTHlyUQ?oc=5",
+   "tag": "국내 증시"
   }
  ],
  "gl": [
@@ -177,6 +177,20 @@
  ],
  "ind": [
   {
+   "t": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
+   "d": "12/25 13:26",
+   "s": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15ZUdpXzNHRUEwdmhrX29hczh2XzJMV3FzakdYZkpqQVRVSUQ5djFSeUFwQU44SDgxR19tbEE1eFR0bnNWWGJUZGNjSFk2T3pxbVE?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
+   "t": "현대건설, ‘디에이치 반포124’ 갤러리 개관…본격 분양",
+   "d": "12/25 12:53",
+   "s": "BBS불교방송",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yV1pxT3AzZmVPcTF0d2hrV0Q4amY3OGJwX192SnNnaWp5b0RaMmM1YlVGNzhRVkFsMExyRmRYUVdXa2pmY1lDaHZpUl9FeUZFb2paX2JQcHFEYXlYc2U4MlNwT0JDcGlTalhN?oc=5",
+   "tag": "건설·부동산"
+  },
+  {
    "t": "[미리 보는 2027]금융지주, 이자이익에 '축포'…순익 증가폭은 둔화",
    "d": "12/25 12:00",
    "s": "비즈워치",
@@ -205,13 +219,6 @@
    "tag": "건설·부동산"
   },
   {
-   "t": "[분양맵] 2026년 마지막 청약…전국 3432가구 공급",
-   "d": "12/25 08:00",
-   "s": "한스경제",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MdVVYUzhjeFhsSFMtUUdrTWx5RlI1SzB6c3RNcWk4LUNnMkxJWWJYV3FsMTJOZWc4cndaeGxTSWMySTZvdmJDUC1HTFk4OGE1bjdJb0R4NVF0d0ZFejFEdVoteWVreExnb3hn0gFvQVVfeXFMTlYySHpheU5PeXVNVm5MOWctbE95MThUcDJNMmk4cE5QTnp6Y3B4NGJnaGFsam1fWE5zSnk4QXRiOFZ3ZzNnLV81UWg0MEtwaGFZai04dzRJX2VSZWdTYUY0dTU0WXBYQ29WUkdiTWNn?oc=5",
-   "tag": "건설·부동산"
-  },
-  {
    "t": "[세계의 지도자들] 왕촨푸와 BYD, 중국 전기차는 어떻게 세계 자동차산업을 뒤흔들었나",
    "d": "12/25 02:16",
    "s": "강릉뉴스",
@@ -231,13 +238,6 @@
    "s": "폴리뉴스 Polinews",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wYnd5bTFpUXFYS0lZcVZQQUxIMEZPOEJnNnp1MkhhMVJ6LXh2VDl4amVOZlYyWHNxQldRNlFHMHgwUGJNX011WFY5bDlzaU1zYWt4czYzUS1kM0JmSDBPMDY2THJ1ZGRLVkpYb05R?oc=5",
    "tag": "인터넷·소프트웨어"
-  },
-  {
-   "t": "대구 제조업, 로봇산업으로 체질 개선…피지컬 AI 거점 추진",
-   "d": "12/24 19:26",
-   "s": "폴리뉴스 Polinews",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvSm1uVWx6MGhULVRyUF9kMUxkb0tLSmd2a1JkN2VyUnBteVF5bU5JbHhiN1RBaTE2VWpjV3A5ajNaOTB3SUw3emdCU3RRa2llcXFaUVdRZFBhYnQ2bXBOTE03NVprTUtWWW9wZkFn?oc=5",
-   "tag": "로봇·자동화"
   },
   {
    "t": "KB금융, 70년대생 전면 배치…지주 핵심 인사·증권 IB 대폭 교체",
@@ -292,7 +292,7 @@
    "t": "[2026 산업결산] 숫자로 본 '2026 조선·방산·항공·해운'",
    "d": "12/24 07:00",
    "s": "아이뉴스24",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zZDU5NWR1X2tmdUFQanZDWFNTbGozMXoxODdHTXhqeVczb3BReWFZSk9SZ1l0Tmowa3g1UlJ5VHZuNnI1WExvUFc1MA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80ZXlCYkhSdmo1RmVSVUJCM1V3eWpTTm9CQWpUXy1HNTlPbHhncGlDVGdVZjdmVUhVa3IwamUwMWpId24zM0hMeTBVSHU?oc=5",
    "tag": "조선·방산"
   },
   {
