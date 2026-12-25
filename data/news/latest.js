@@ -3,6 +3,13 @@ window.NEWS = {
  "label": "12/25 장전뉴스",
  "kr": [
   {
+   "t": "삼전닉스 주춤할 때 현대차그룹 달렸다…한 달 새 시총 56조 '쑥'",
+   "d": "12/25 09:46",
+   "s": "이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUDBoeDQyOWhnYnEzcWtLUDc4ZnZTUzJMLUp0Yk9CSFhFbmtObzFrcXRjWTZlT3NTRDNrdzNncG9rbEwzdmE2ekprOGVMQlFwVlFiaFV0dFk0aTdLRllEN0IzRE15elgyTUh6R000dEZrMmZhb1pyRTRiTEEtSDVzcQ?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "[금융핫이슈] 내년 ‘만스피’ 가능할까…코스피와 삼전닉스 주가를 가를 3대 변수",
    "d": "12/25 09:01",
    "s": "펜앤마이크",
@@ -50,16 +57,16 @@ window.NEWS = {
    "s": "자본시장뉴스",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VeWUtenE4M09YXy13NFRtQmd3bWIzZ3p4QTFHWmRuZjQydm5mVE0wNU1FSldVM25kUFNLSGVFM00wcEtDcGVKdVIzTXgxWGFZTWdTYzhIYk93ZFZaVWxjYmc2MTFMalkw?oc=5",
    "tag": "정책"
-  },
-  {
-   "t": "코스피 5,246.43 이틀째 상승 마감…기관 1조5,420억 매수로 외국인 4,100억 매도 방어",
-   "d": "12/24 23:09",
-   "s": "https://www.newscenterkorea.com/",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BT1ZCX19vNU1scGVRdFUwUDNoSTk4SFliVm9qWW12azNZeHV2aElEcUtCSkw2bVY3Mm1odjZCeUhUTmFPVzYwZEIwajVSZTVOaFU4dmFaVWpVYU9JU2pqSmlJX01NUmp1YV8wMmVBTHlyUQ?oc=5",
-   "tag": "국내 증시"
   }
  ],
  "gl": [
+  {
+   "t": "[뉴욕 증시] 美中 무역 휴전 연장, 투자심리 개선...뉴욕 3대 지수 동반 상승 마감",
+   "d": "12/25 09:37",
+   "s": "한양경제",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ranhTbmV4X25JUVJ3cWJlV3AyV2dQQXM0RDYzbGRDQVdnQWw0UURJVnV1NGhBRDdsb0JBUjdtRGRCZWY4X3Q1SHd0YXRBLXNBTlozSVM0Qm9RZUlmWndfMHBLemRYbEVGQkJoakRjRVdIUQ?oc=5",
+   "tag": "미국 증시"
+  },
   {
    "t": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감",
    "d": "12/25 09:21",
@@ -107,13 +114,6 @@ window.NEWS = {
    "d": "12/25 07:38",
    "s": "ISSUE ON (이슈온)",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00NmV6c3FjSmUyZXktWE15Tm14ZUhlYTdFcEdOQ2hKNnJfQ3F0dWh5ZXltUzF5NTdqMnByUG10b0NrMU9tVGJkYU02Sm1Ic1VjaEZLcVdrS2xOOEppTFVNeWtMaG9RaG1ESGln?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "[오늘의 글로벌마켓] 뉴욕증시, 산타랠리 지속...3대지수 상승세",
-   "d": "12/25 07:36",
-   "s": "오피니언뉴스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sNjBVV09QQzQ4UGZQc3VjTXhPRm5sZ3VKRnJaTmdsU2ptLUlwaUMyRVlaa282SkRTcUFwdzUwMER0SF95WC02ajgtQ2RkUUVaYmswZmdKcHVQajBFMGhMRDJXbElYMmFvSFFpQ3RCYnM?oc=5",
    "tag": "미국 증시"
   }
  ],
@@ -177,6 +177,13 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "뇌전증 파이프라인 확대·항암제 임상 돌입…SK바이오팜, 매출 다변화 '밑그림'",
+   "d": "12/25 10:00",
+   "s": "매경헬스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5salM5Tm5wNXhiZDhqVjFTN1Y0RUp6a1ZVLUZvV0dvMUNBMVpvTUgwTWJTamVlX18xYVRsM0hzY3lzUG5sOTdrektFVlFmblR0V1lMMl83cy16dE03eHotVUhfM0ZrNXhPSWRIaw?oc=5",
+   "tag": "바이오·헬스"
+  },
+  {
    "t": "[분양맵] 2026년 마지막 청약…전국 3432가구 공급",
    "d": "12/25 08:00",
    "s": "한스경제",
@@ -212,13 +219,6 @@ window.NEWS = {
    "tag": "금융·지주"
   },
   {
-   "t": "중국, 전기차 생태계 핵심 플레이어 부상… 국내 자동차산업 경쟁력 확보 ‘비상’",
-   "d": "12/24 17:47",
-   "s": "다나와 자동차",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQmdxMURvNks5R1dyZUlLSzVUbHR3a1Bld2Y2TTB4YWN1R2c1eks3YnJYN1Ewb1VNRXBWMWhIOVJUUjBkZmFRdGY0endqZkx0YmZjWGJ1MFlYRUlIOHZUd1JUOElocHZsX1FneGZRckVua29wZS1GeGk5QXhtZVo2NEtWWTdyRUE2NWNZTi1NbDMycGZEdkdmUFNsWnY5NHg2eGVnbg?oc=5",
-   "tag": "자동차"
-  },
-  {
    "t": "동부건설, AI반도체 산업시설 수주…플랜트 사업 확대 속도",
    "d": "12/24 17:31",
    "s": "연합인포맥스",
@@ -231,6 +231,13 @@ window.NEWS = {
    "s": "연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VandPZzF5WTV1bFFQblVNNF9JMUN2SmI3QjdXQVowVTR3RmtCWkN1UUZUWHo2T2s3WDdaYkU3anF2Xzd4bDhVWnN5OFNaa09CR3U1SzhvZWh3a2PSAWBBVV95cUxPVnNKM080V21jaFFrekhYRXdER3o0TUdndjZ3b2VKbGc2QmlycUtPTHdDblppandDUnRsSndXUlpLS3FJcWpZNWoydFY5VF9WVG5ZRjN3MDF5MWZzNDNpaUk?oc=5",
    "tag": "금융·지주"
+  },
+  {
+   "t": "현대건설 디에이치 반포124 갤러리 개관 분양",
+   "d": "12/24 17:27",
+   "s": "뉴스클레임",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SRkZndUs5SGQtTFRlRzBCQVh0RnZzV192RllFYmJOcElJbGVLWFMzU0Zwb18yTjNVNjVycFJLejctQm5TbUNGTHFnTloySjJlYW96Z1lZU0xHZl9WRVdPN3BndDJVd3l2dld6anNEVk3SAXRBVV95cUxPRE9mTURJQ2ZtbXZXNHJHVFJRV3JUU3hSd3lmSjd6YmxEaFU1Q1k4VU1rTkxCRmlCNGprYmpDdm50MkxBZlRfaWdpX194Q1pRTk1nNjFzTTNwdzhJN1pudHFPN2ZOVFI5c1N0WllERHZRMjZTSA?oc=5",
+   "tag": "건설·부동산"
   },
   {
    "t": "[2026년 전력·원자력산업 결산] 3대 메가프로젝트로 전력산업 중요성 부각, 대응에 총력전",
@@ -254,13 +261,6 @@ window.NEWS = {
    "tag": "인터넷·소프트웨어"
   },
   {
-   "t": "삼진제약·아리바이오, AR1001 임상 3상 결과 공유…전문가 심포지엄 개최",
-   "d": "12/24 09:00",
-   "s": "MEDI:GATE NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uaFZLWk10OGRocHFMVFVjU1d6Tlc0Q3ZVck9HM3ZrWUV3WFI4X0daREJURXF4azFkQ2FzVk9mU0tzeXBxWE8za1Y2VUt2UXJvZlhCc05kQQ?oc=5",
-   "tag": "바이오·헬스"
-  },
-  {
    "t": "[2026 산업결산] 숫자로 본 '2026 조선·방산·항공·해운'",
    "d": "12/24 07:00",
    "s": "아이뉴스24",
@@ -273,6 +273,13 @@ window.NEWS = {
    "s": "로봇신문",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLNExlUHMxZmllWFpwc3I5eE9aN2JfSWR1cFVQTHFLTmZWQzBmdVJNVXNzcW9wV3JpT1M0S3VOYzM5OXh4Smg0WTlUMkdyOEtWVHRMVmdtelFvMmRybVVlUnVZWGlhQ05yN2xJTQ?oc=5",
    "tag": "로봇·자동화"
+  },
+  {
+   "t": "[2026 리와인드] 산업② 관세·전기차 둔화에 달라진 K자동차…현지화부터 로봇까지",
+   "d": "12/23 16:16",
+   "s": "스트레이트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uR3Nodkg3YnRoNGd0M1JkQmx4bWFzTHZkZmE1aDFPTmo2UjhEaGp2MWEzZzFGcFZhUlY3TXdYdFY0SXRWZ3R5RlNNdXBoV2RjZFp4cGtoUmVWM1prU1hvck5GRFVURV9xbUpZcEpMVlVPZ1HSAXdBVV95cUxQd1lpM2d4VzJUX1NuOGh2aU1mbXlvVzFPNWI1VXlCWFpuc3dieG9KSFBWNTNBMWFWZWZ0T3g1YW50Zl9ibXBaVTBFTDhibkZoV3dKc0Q3X2xybU13OF92M0ZleDEwckN3bTFWYVM2VUd2VHpPUVlJQQ?oc=5",
+   "tag": "자동차"
   },
   {
    "t": "대구 로봇산업 키운다…1.2조 투자부터 제조현장 보급까지",
@@ -296,13 +303,6 @@ window.NEWS = {
    "tag": "반도체"
   },
   {
-   "t": "집은 분양받을 때가 저렴하다’는 말이 나오는 이유",
-   "d": "12/23 11:25",
-   "s": "뉴스로드",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBleGJxOVZIZGFzTmRrSERkekw1VzdlQmZhTU9HRlhHcnZYa0I2Zk9UTDFEZktSVm5ybEdObjZaWWlLRWFERmtYeW14WWtUaDQxY0hlWHczcHFCY1BySXlIdkVCcHRCWG9ORl9B0gFvQVVfeXFMTXRuS2pQWkFwWFM4MjhuN2hIakxtRnJiNk0xSXdYdF9OYTBrYTNZVkFEVXNOYUh1dkFmSk1TVnRsRkdNTi0yaWpKRTFoUzQ2a3BjY19NQmVlS3M3WFFNSVpJT2VqNkd4dnJXOWhLeUMw?oc=5",
-   "tag": "건설·부동산"
-  },
-  {
    "t": "[2026 방산·조선 10대 뉴스] 방산 신규 수주 주춤, 조선 수익성 개선…글로벌 생산 경쟁 본격화",
    "d": "12/23 08:30",
    "s": "폴리뉴스 Polinews",
@@ -317,13 +317,6 @@ window.NEWS = {
    "tag": "화학·소재"
   }
  ],
- "flash": [
-  {
-   "t": "[속보] 뉴욕증시, 산타 랠리 기대감 속 3대 지수 일제히 상승 마감…다우 50,539.15",
-   "d": "07:55",
-   "s": "CBC뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xUHZIT3dmQUROc1ZEcU5vMERmRWd5cFF3ZGFGSTVOQ21ZSHNkT0JXMUxwaTJGRnRWWXFxWlVXdG80b1ZQcHR6aENTN2JkNWJPeG43eUh4OF8yUXZ4eTY5Qk9JVkhQakpn?oc=5"
-  }
- ],
- "ticker": "[속보] 뉴욕증시, 산타 랠리 기대감 속 3대 지수 일제히 상승 마감…다우 50,539.15"
+ "flash": [],
+ "ticker": "속보 없음"
 };
