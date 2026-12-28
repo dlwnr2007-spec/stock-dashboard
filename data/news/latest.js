@@ -3,6 +3,13 @@ window.NEWS = {
  "label": "12/28 장전뉴스",
  "kr": [
   {
+   "t": "美·中 반도체 갈등에 고금리…SK하이닉스·삼성전자, 2027년 주가는? [뉴스Q]",
+   "d": "12/28 11:48",
+   "s": "www.newsq.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52YXFTZ0lyZlRZM1JRb2d0Y3l6dE50akNVRTl3ckEzTk5URkIwZU5KSlRUNTJ1Xy1GSlU3RERrX0JtRlFfdmdFNDFOTDV3Y1c0Wi1pdmxBeHFMUEc2NVdJd3BRTC0yY1h5cEE?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "반도체 77조 투자하고도 40조 배당설…삼성전자, 달라진 현금 창출력",
    "d": "12/28 11:10",
    "s": "뉴스핌",
@@ -49,13 +56,6 @@ window.NEWS = {
    "d": "12/28 09:27",
    "s": "토큰포스트",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mZEdQZGJyRWZpNDJ3LTJuWjN5VGNWUWtlajZRaHcyVGwyOHlwMnM0Um5zNTNVNnRJaDI1MjBKWDNwMU5mR1RGVlNqVk9VS2dDblV5QlZR0gFbQVVfeXFMT1VoYlFDRzJUeU43eDdVMlJTTjdqdEpKM0xPLW85Q0VoWEFGWmdtTjlGT0VKbVhaQ09OM1U5QVo0TlVrUDE4UkZGcjg3eHVjV1FlM1hISVF4Rjg0NA?oc=5",
-   "tag": "정책"
-  },
-  {
-   "t": "금융위, D-테스트베드 우수팀 6곳 시상·내년 데이터 확대 추진",
-   "d": "12/28 09:25",
-   "s": "토큰포스트",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hYnBDRWJyX1Z5Y0JfanNxVnNQNV9UM2NkVndocWp0b2lONWpmT3RIRlFCREpaN255REQ4b2NvVjhZMG5DMlhtTXN4ZnpfaENfdkJEcVd30gFbQVVfeXFMTWdHVnpYbTI2NE9wTE1SSkwtZWVHMktrOXFjLUxFMjJQTGZKYVRCVFJFNHp6Z3M1YkVCLVhhYVAxYXF2Wm5hWE5mdFprWnlPa2V1eTBHLVBKWTB6VQ?oc=5",
    "tag": "정책"
   }
  ],
@@ -177,6 +177,20 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "쿠팡·네이버서 팔면서 자사몰도 키운다…소비재업계 ‘단골 확보’ 경쟁",
+   "d": "12/28 12:31",
+   "s": "일간대한뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93RElIOHBCV0dONTcwUllFdzZ3RkdQUE9jOUsxRGIzNkVsUTVsNVd5NkgzSlZFcXFIV2Z4MEx6ZzhqUkhEOTF5Nk51MlhXeFl4bHhBSEstZjA0VnZ1ZFVMbWVHMk1XUUE?oc=5",
+   "tag": "소비재·유통"
+  },
+  {
+   "t": "조선대, 지역 AI·반도체 산업 미래전략 모색",
+   "d": "12/28 11:54",
+   "s": "대학IN",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwWHpYTjhxRnFjVE5YZWtuejBxLUhIblZuTEdzMXN3Xy1FU2N1RjlHUDJiTWtZZUMzSEpULWhLQ2ZGYUFqY1hIdVJyOEcwOEU5Y0tXcEFZZ2dFVDBlLUsxaVNrczFDWHBXUWx4QdIBcEFVX3lxTE9LeVJORURUT1FlVHZfRmJOcnlGVkR0RkVoS1BCcHpXVV84d1ZzRjhlc2hRQmx1RzBfRi1BUzZLZGczUnJEZ01zVzdmSU90c25KUk5VbmlVSXRsU2k4MkMtUG1fS3BuY3NHbmE2dUpXdzc?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "신한금융, 다시 ‘1등 금융지주’ 노린다",
    "d": "12/28 11:31",
    "s": "스트레이트뉴스",
@@ -198,18 +212,18 @@ window.NEWS = {
    "tag": "화학·소재"
   },
   {
-   "t": "홈플러스 익스프레스, 전국 점포에 신선식품 강화… 81개 상품 패키지 리뉴얼 ‘신선의 제맛’ 적용",
-   "d": "12/28 10:40",
-   "s": "내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RZ3R1bjVwSnlBbWN4bFU4SU5paGsxTE5VOTVGdjhXRjlyeTdMZU9NMzM4dHY5Y2lJeUszTm1rclFSOWpkYUV6QVJvV2NyTkZQMGF4OGRmMzBIVVgtbVZGWFZFSVg0UVBiUk80?oc=5",
-   "tag": "소비재·유통"
-  },
-  {
    "t": "전기차 주춤하니 'ESS'가 구원투수… 배터리 소재株에 다시 돈 몰리나",
    "d": "12/28 10:23",
    "s": "핀포인트뉴스",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jOXg5cjVjLU5pTUkxZzhFenlETy1Wa2tUWHpsVVhvaFVqV0FEQUpHdXZia1J6NG9oUVFWdEtGS2dZd0lndnhXNW9CdHlrbGVyakVYVHdfVnA5dlNCcDViZTB6QUp6MGxVWmg4bHFfUVpCSEnSAXdBVV95cUxQYXpzSkl6ZWdMM3ByaG9obGE2ODBITFFGZlgzWXRNZDVPYWZ0OVQweWs0c091YlFBV0E3NS05UlVNUHFCQmd6aXlTZmYwUzd3WW1lQ1B6LUpQZXpKa2ZEN0ZHMGptWHhTS0JSbEppY2F1d09iV1pRQQ?oc=5",
    "tag": "2차전지·ESS"
+  },
+  {
+   "t": "서울 분양 50% 늘어도…전국 아파트 공급은 되레 '뒷걸음질'",
+   "d": "12/28 09:17",
+   "s": "nbn 시사경제",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nWlRMd0docExOdzVTcHpBdm4wNGxYVXBUQnNyWEllSmduTE51c2lOb3ZMRWRITEZVWEVHY2hJTFdQcnI5cFY0NVRnbndwU1BreXBoUjJWUUt5SzBKaVJMNWJSa1dCeGlSTXc?oc=5",
+   "tag": "건설·부동산"
   },
   {
    "t": "불닭은 세계로, 외국인은 올영으로…국경 허문 K소비재 [2026 유통결산]",
@@ -226,6 +240,13 @@ window.NEWS = {
    "tag": "로봇·자동화"
   },
   {
+   "t": "내년 민간 아파트 분양 18.6만 가구…“공급 회복 판단은 이르다”",
+   "d": "12/28 08:30",
+   "s": "뉴스로드",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vajJaVDZteEtzRmFacFRZazFiWnZEZ0xoX0hPbnVwVU1RSWpCNW43dnBxYUFHNXRwdjJneVljSGhRNEM5XzlhWFBzWmptR3Z1QmhIX01JWFFYT1FTY1dlYWVWMlNzN1dFLVRz0gFvQVVfeXFMT1ZaX1ZOMFV4NlVIdllXZFFNNnVST0hQSnpxMUlqUHN2WGtfOTdMU3RoVE05WndZUEFzMWJCNkdJQUhlLV9KM2FHVHVYSXZMS0h3SWljY0V4VExGVE1pZ1RRLUt1RmcxcXlwNXA1cEpJ?oc=5",
+   "tag": "건설·부동산"
+  },
+  {
    "t": "테슬라가 키운 中 전기차?…美 자동차 산업에 '생존 경고'",
    "d": "12/28 08:24",
    "s": "디지털투데이",
@@ -240,11 +261,11 @@ window.NEWS = {
    "tag": "바이오·헬스"
   },
   {
-   "t": "반도체는 역대 최고, 제조업은 뒷걸음…경기 양극화 심화",
-   "d": "12/28 08:12",
-   "s": "한스경제",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZTDFqU0I4bWF5SnRhOXI0ZHN0c3d0Q29aOFVaSDdxbHNUTlloUmc3c3ZILW00bG1YeHMwT0NHOENJalRkS1RmcFk2OFhtczNFRWVpZnBEdGFtZTRvYjNaYjR5T3VRWU0zbC1Z0gFvQVVfeXFMTWxzc1pwVG5Qa3ZyOFdDU1A3UGZ1QlNkYklDbFRCdDBYcDBGU0FodFZ4MDFfeTE5X3dfSXpjdWpPUGxieDM4czZhOVF3Y0NmdjN1bk1objUtM1dwUWNLWks2dmxhRnRJTXYzNDhVaE40?oc=5",
-   "tag": "반도체"
+   "t": "증권 더하고 보험 품었다…임종룡 회장, 우리금융 ‘수익지도’ 완성 [올해의 CEO-금융지주]",
+   "d": "12/28 06:00",
+   "s": "한국금융신문",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tb0FDMWlmRzJHNU5qaE1NSnh2ejUyeFkyd0M0bmh3eGNWbFNTaUhlTFpOdnBmYURxT1BCZ0RFZ3k1bTR5Z3VGblE4ZlllaEtPZmZBNng1dUFuS3UzTzRCVTFkLTZrYWV3aGRTNUJqUnVEeFVtb0pDanJMWXo?oc=5",
+   "tag": "금융·지주"
   },
   {
    "t": "[열린송현] 반도체 산업, 근로시간 특례 필요하다",
@@ -275,13 +296,6 @@ window.NEWS = {
    "tag": "자동차"
   },
   {
-   "t": "KB금융, 70년대생 전면 배치…지주 핵심 인사·증권 IB 대폭 교체",
-   "d": "12/24 18:38",
-   "s": "인베스트조선",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWllRd2dDUlhZRXRwLTI3aHNmRWlrX0NuTHowd0Z4LWhlNDBZVkNRZ21aY2JqZE5sMEJwRU9fVmMyU1VzcDhyS2FJZlZHQ1VrTmJWU2NqX0k2VU9FN1gzUU5FbXVhWFNITGREb3RFTVZIWm4yZVR0MWF1U3dJSlktN2VEUQ?oc=5",
-   "tag": "금융·지주"
-  },
-  {
    "t": "삼진제약·아리바이오, AR1001 임상 3상 결과 공유…전문가 심포지엄 개최",
    "d": "12/24 09:00",
    "s": "MEDI:GATE NEWS",
@@ -301,20 +315,6 @@ window.NEWS = {
    "s": "뉴스퀘스트",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qalZiVHlYNTdwajRKejdBMnMwQXJxX3gzUU1DTmhsMktoWnBvWWlVbTF2UmdwQWFrLVJmVU1rTVE5ZzhTbjdTdThRS3FuWVFEMTdETEJOaWN2Rm9fNHpfeU1lQ1hKMzBSdHNQN3NJQQ?oc=5",
    "tag": "인터넷·소프트웨어"
-  },
-  {
-   "t": "딥엑스, CES서 로봇 개발 플랫폼·5W급 AI반도체 로드맵 공개",
-   "d": "12/10 17:00",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRbjZ1M2tiSjROdkd3bWpiRGtGVHR2V1I4YjB5X2Y0WDMyb3diMEtldEJBbUZiUjRqdUZqa0JqSHNpaXY3Q1JPWnNqNFkxaUtoTXlmeS14YXdpQUXSAWBBVV95cUxNXy1NNUJ2dldsX1lHSG9nak9FUjZHc1BnVmlNcVUyQ2htMkZWXzlkT3hzODh6WjB6XzZCR2dERWhJX3J5WkFlN19rX2ItbF80YnBhM3VJSVpZdHMyb05tYl8?oc=5",
-   "tag": "인터넷·소프트웨어"
-  },
-  {
-   "t": "[일본 특징주] 도쿄전력, 원전 빼고 민간 주도로 전환...외부 자본 50% 이상 수용",
-   "d": "12/03 17:00",
-   "s": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zSWIwOHNrNVdEbDRNOC1kY0VZSm5oMEtOZmVQa3NQX1VrOHJXc1M0MHJnc2N3UHFDRkhKTGpRUmF5VHNWWUpybUFiaVhOaW93U2VsWGhFYnVFSTdm?oc=5",
-   "tag": "전력·원전"
   }
  ],
  "flash": [],
