@@ -1,8 +1,8 @@
 window.PERF = {
- "updated": "2026-12-26 08:55 KST",
+ "updated": "2026-12-28 18:03 KST",
  "summary": {
   "n": 21,
-  "pending": 1,
+  "pending": 2,
   "win_rate": 38.1,
   "avg_open": 1.02,
   "avg_high": 7.74,
@@ -21,6 +21,19 @@ window.PERF = {
   }
  },
  "picks": [
+  {
+   "date": "2026-12-28",
+   "code": "0158J0",
+   "name": "제논",
+   "sym": "0158J0.KQ",
+   "close": 29700,
+   "pct": 29.98,
+   "amt_eok": 2372,
+   "vol_man": 827,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
   {
    "date": "2026-12-23",
    "code": "480200",

@@ -1,6 +1,19 @@
 {
  "picks": [
   {
+   "date": "2026-12-28",
+   "code": "0158J0",
+   "name": "제논",
+   "sym": "0158J0.KQ",
+   "close": 29700,
+   "pct": 29.98,
+   "amt_eok": 2372,
+   "vol_man": 827,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-23",
    "code": "480200",
    "name": "인터엑스",
