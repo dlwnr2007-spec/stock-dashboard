@@ -3,60 +3,60 @@ window.NEWS = {
  "label": "12/28 장전뉴스",
  "kr": [
   {
-   "t": "금융위, 해약환급금준비금 2031년까지 단계 환입 추진",
-   "d": "12/28 14:35",
-   "s": "토큰포스트",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Eck9hUXVhMjhaYkFkeDRRVV84WVVjVGxfSEVXVXZmVmJmaTc3WG5mQnE2ek90X2hLS1dvWmVIa21ZUTRwdHNNd0tWNl9aT1ZsTFBnalBR0gFbQVVfeXFMUFZSbUc3dWs4ZUVoSzFqUjN4TzZVZU9MOGdacjI2Qk1vOWhaalNkSDIyc0oxMFFxMVcwZnZhMGJrYkpwTDBkVEJ1VFB6V25icW9jUFVRbDRJSGwxTQ?oc=5",
-   "tag": "정책"
-  },
-  {
-   "t": "코스피, 美 반도체 수출 규제 우려에 약세 지속…코스닥 상승 전환",
-   "d": "12/28 14:10",
-   "s": "블루밍비트",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUOWVqN3k3UXVSZnhXN1ZieUk4X0VvQUZfVTlPX0xLanJvUmxwSm02c2NDMlRnTDJQNWFDT0pDbzh0cVF4SjAtS2VtWDlhNFhj?oc=5",
+   "t": "코스피 2% 넘게 급락, 5,130선 마감...삼전·닉스 동반 하락",
+   "d": "12/28 16:10",
+   "s": "M이코노미뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBudHlVbTlEQXRXVWJkc19yQjh2Y1FNWUF1MTlRRFAxSy1jSUhzOGZwaXBSeTRTN3RkTWk4MlNreTM1YUlFdU9yOFVtM3I5SFZyQWI3dUhzYWxsOER6a0pHVldfYVpVUjA?oc=5",
    "tag": "반도체"
   },
   {
-   "t": "삼성전자·SK하이닉스 추가 매수 멈췄다…증권 전문가가 현금 확보한 이유",
-   "d": "12/28 13:00",
-   "s": "데일리25",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xVzBTU3ZoQVlkS0hqWG1BZHlKbGhQQjhHUGZzRVNvYWVXcERPX2REN0F1cG1SbWptWDVsdGNsS3Y3UGl2NlI2aWhZQlNrbFR1X3hlNUtKblNZUURJbmNEUGZqODhwVmtDbHc2Ql9n?oc=5",
-   "tag": "반도체"
+   "t": "미·중 반도체 갈등 우려에 코스피 2% 하락···5130선 마감",
+   "d": "12/28 16:03",
+   "s": "스마트비즈",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDOURNV0JGazNhRVNrYlNLeDRYVlFpc3hNU3lkUlJoTVB1NUE2bERWamc2aHNmSVZZRG9FNDU3VEhSM2dfX3pxOVo3Q1BuVlZQejRtOElUdnFTMWYzVGFMcTFWOENvV0djQjY1Yw?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "美·中 반도체 갈등에 고금리…SK하이닉스·삼성전자, 2027년 주가는? [뉴스Q]",
-   "d": "12/28 11:48",
-   "s": "www.newsq.co.kr",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52YXFTZ0lyZlRZM1JRb2d0Y3l6dE50akNVRTl3ckEzTk5URkIwZU5KSlRUNTJ1Xy1GSlU3RERrX0JtRlFfdmdFNDFOTDV3Y1c0Wi1pdmxBeHFMUEc2NVdJd3BRTC0yY1h5cEE?oc=5",
-   "tag": "반도체"
+   "t": "코스피 2% 하락해 5130선 마감⋯배당 막차에도 짐 싼 개미",
+   "d": "12/28 16:00",
+   "s": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PVFlQZFpVRjdWYkxnQ1VCZE0tZlkzN3UtdnIzS2VPTkw4aTZVaTNMemNGajV3ckZVZDVXTWJ4VnBRSktDekdQOWpRd3RXQ2VHM0c3YlVfVUlNd2VnM0VVRlNiLVBMZUdkWVVkWW5LSU5oUQ?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "코스피, 반도체주 약세에 5,200선 하회…코스닥 상승 전환",
-   "d": "12/28 11:32",
-   "s": "산경투데이",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxM1JZazNOdUN0SXA3RG1qT2dULVRscDNxdUpQdXRTdDl3dmpGV1Yzcm96N1VtaEh6Z0plcDlVd1lLRFpFcnRfTlR6Z3J2WFd0NlZickZYREdjWl9mQ1dYUGVyaWRXc2RwUjFadzFHRDXSAXRBVV95cUxPMDJrbGtyYlVFWFJCdlBjNFo4ZjJpNjRUUENGUWRpQlJJRG9yNEhJQVQzSThrZndONDJVUC1VeHpUa1VJM016NmhCTTNMRmtKNXJkNFU5VzFxbUpYX2xyZ2V2QmdGeXdsdmNmdUYzeC1MblpmaQ?oc=5",
-   "tag": "반도체"
+   "t": "[시황]반도체 투톱 흔들…코스피 2% 급락·5139 마감",
+   "d": "12/28 15:59",
+   "s": "경제타임스",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mU005djJZZ090TUUxaUNWRF9MRVJuVkRhTkd3R0RvZFJQS3hqQmZGMnJTM3M3eGpmMWNoVHA5UC1Qb2JYSzBVNk1TNVc4SjNtWnU4?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "반도체 77조 투자하고도 40조 배당설…삼성전자, 달라진 현금 창출력",
-   "d": "12/28 11:10",
+   "t": "[마감시황] 코스피, 삼성전자·SK하이닉스 약세에 2% 하락…코스닥 강보합",
+   "d": "12/28 15:59",
    "s": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fX3N6bWhoUVNEYnpweEU3b1ZVM01CVXhWTTZ2TWltMU5yQmV3T0JaTHFUWmJZeTRrVmRnbFE4RnlycWN0M3NFVG81R2g2N0w1M3pSY2FPRGJUN1ND?oc=5",
-   "tag": "반도체"
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFS1N4bENFak94eFBDR1J6S3pCSk5xSm43ai1kTUlfNXhoem5GaW9VTFR6M0xfbVRucy1RRUN0dlpXUDY4U0w3QmZGeUpkTkdJRHRLZ2pDTHlqNTd6?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "SK하이닉스 주가 장중 2%대 내려, 미국 '대중 반도체 수출통제법' 발효 임박에 반도체주 약세",
-   "d": "12/28 10:39",
-   "s": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sdnV0SXY3RjVkSjBmbUh5R2QzbzdLbmtPUENBemh6THNoOVVlcXdWZVQ3MGlXZDZNZGkycHk4OWpEejk1QXVkOHExZkxaNjJINWZxeXBDR3JBWlJBaWlIM2RuaXJ5VzlWcG1kUVZYdFQyUk0?oc=5",
-   "tag": "반도체"
+   "t": "[증시-마감] 코스피, 美 반도체 규제에 2% 하락",
+   "d": "12/28 15:58",
+   "s": "연합인포맥스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOZnJsdjJndHl3WV9wcDZtN0lVeHUzRXhCWmNMWmhDYjNYWllIeEtpSXFOOUFZd2JLdncxenRmT0pUT1I5eFdFeDdTSE1jR2hZNkpnUUVHMWxweVpFMFJ6eVFKa2h0d1JmVUhDZ21zOVI?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "[특징주] 삼성전자·SK하이닉스, 美 대중 수출통제 우려.. 동반 '하락'",
-   "d": "12/28 09:43",
-   "s": "글로벌이코노믹",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtpc19uSzgwa05vRkdjTjJzNW9TekozMDdNbm5yeUxyQmR5OVNUV0tnb3V3RXlqWnJCcFhyc3BOVU4tbGFySzlLS1R5MVBnbUpJNDhKdzNIUG1LZDRONU4ydlpWbVllbWstbmJCREZNblVaZE5JWE5iS2EtYVZqa1hlR2M?oc=5",
-   "tag": "반도체"
+   "t": "[마감시황] 美 반도체 수출통제 우려에 코스피 2% 하락…코스닥은 강보합",
+   "d": "12/28 15:56",
+   "s": "아주경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kZUw3UGlSQnFDa05EeWt4SnpCbHZXSV9wMXZqZGNHMkd6NC1obEx4RV81UmwyaG4xOU0zNmdLVWpUbWNPdXJscENKUGVGLUtNZUY0bVF4MGdFUQ?oc=5",
+   "tag": "국내 증시"
+  },
+  {
+   "t": "코스피, 개인 2.2조 '팔자'에 5100선 후퇴 마감",
+   "d": "12/28 15:56",
+   "s": "파이낸셜포스트",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xdGxXR1lQZHZYRzBZaVBPMWx1QmJKVG9pVFE1emxPcWtJQVUySnBpSXkxaFJYNEFCYmVjdnpJZUtvdDFZdXMwZXo0RTZPcFVVNnBPZ3N0c2Jocko0QTFMSDlQR3FzeUd6dVI5b1FOeGtIZlg1?oc=5",
+   "tag": "국내 증시"
   }
  ],
  "gl": [
@@ -187,8 +187,29 @@ window.NEWS = {
    "t": "스마트폰 소프트웨어에 AI 입힌다…모바일 관련주 순환매 확산",
    "d": "12/28 13:11",
    "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsT1g5dkhCNmpnM01vMFczcGl5SGhVczJzR0Npc08yWmFRRUlxWjc0UGlvWGxFWThKWXd1VVJOdUhDeWIwT05VelMteWU4Zy1LX0xXUmtqQ1J4U0E0c2pxTmxJSFo3YlpHZ2cxR0J1S3Q0X00?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsT1g5dkhCNmpnM01vMFczcGl5SGhVczJzR0Npc08yWmFRRUlxWjc0UGlvWGxFWThKWXd1VVJOdUhDeWIwT05VelMteWU4Zy1LX0xXUmtqQ1J4U0E0c2pxTmxJSFo3YlpHZ2cxR0J1S3Q0X03SAXdBVV95cUxPVTBkZUxaVDlYWnhWZDRZWUU1THVrR0g5SXlDRDlHSnlTc0ZHc25iTmJqVi1RVm4yWE5RM0kzRktIQ3YzcTJ6bmNtQlE3UzE3c256NV9CdGVIN2xDSHFXeHl0QTlFR3VTbUgtNmVhcFdJOTRVZUxHVQ?oc=5",
    "tag": "인터넷·소프트웨어"
+  },
+  {
+   "t": "조선대, 지역 AI·반도체 산업 미래전략 모색",
+   "d": "12/28 13:01",
+   "s": "유니메이트 알파",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5RkJfb2FVanBtOXRFY3Awak53NWVzVzNxYlJWUzFWR2hvc29hU3BWb0tyV1E4YVZlYTE3M09vZmQ2VEdjcUhBb182NzljZ3VyaExhbDcxTjFvUVJzWERRa1pTUm50b0VHMFhCSA?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "쿠팡·네이버서 팔면서 자사몰도 키운다…소비재업계 ‘단골 확보’ 경쟁",
+   "d": "12/28 12:31",
+   "s": "일간대한뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93RElIOHBCV0dONTcwUllFdzZ3RkdQUE9jOUsxRGIzNkVsUTVsNVd5NkgzSlZFcXFIV2Z4MEx6ZzhqUkhEOTF5Nk51MlhXeFl4bHhBSEstZjA0VnZ1ZFVMbWVHMk1XUUE?oc=5",
+   "tag": "소비재·유통"
+  },
+  {
+   "t": "내년 산업 기상도, 반도체만 맑음…철강·석화 4년째 흐림",
+   "d": "12/28 12:00",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUC1KNVNZYjRSOGplemc3SXVWM0ttUU40QXI5Z2F5TjNocG80Z0xIc1BmLVpGNUtlUENtQmVjRVUwS1pHdnhacno4VWFiclMwekxFU29vLUZRQnc?oc=5",
+   "tag": "반도체"
   },
   {
    "t": "신한금융, 다시 ‘1등 금융지주’ 노린다",
@@ -198,18 +219,18 @@ window.NEWS = {
    "tag": "금융·지주"
   },
   {
-   "t": "구미 국가산단 반도체·전자 넘어 AI·로봇 산업 특별시 만든다",
-   "d": "12/28 11:21",
-   "s": "대경일보",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4WlVLSGtXcm9aWlRjUkZkZDR1aHNaNEk0Y0NqRmVfaUo2LVNRVC1scFZ4ZG5tWHFia1JDYjdmbm1qdFVuNFpxN0t0a0ZJQzRoQkFaY3E5UzAzcFdleWdOVzdsNGt1a0FF?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
    "t": "중국발 치킨게임 끝물?...금호석유화학·대한유화 수급 싹쓸이 조짐",
    "d": "12/28 10:44",
    "s": "핀포인트뉴스",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40Z2pDUFhxNEpkNGg0b2w3S0c2cEtRLThGWG1rVGFpbTFIVndMcTgxQzRZRFFqR3NuNmlOSGx2TUl6MTJ6bUl3bkMtUmFJRzJ6ZUJBLWdCQ3FJZHNOdTFHc3NLcFZ3akFFSDBHWVNBUVFVaFXSAXdBVV95cUxObDRpM1JQVWtvU2NHRU5TMlRXWHhuVFRqQUVFTlJ0UThEbzVtamozRWVxLU8yTmszbDJmM2FPZFlPYXhrQ1FxbFV3TE9FY3hUcXlJNGFHUWhnYWQtRlZ1Q1RBWjFiYkp5QmxyX3c4bTQ2cXFqX3Vmcw?oc=5",
    "tag": "화학·소재"
+  },
+  {
+   "t": "홈플러스 익스프레스, 전국 점포에 신선식품 강화… 81개 상품 패키지 리뉴얼 ‘신선의 제맛’ 적용",
+   "d": "12/28 10:40",
+   "s": "내외경제TV",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RZ3R1bjVwSnlBbWN4bFU4SU5paGsxTE5VOTVGdjhXRjlyeTdMZU9NMzM4dHY5Y2lJeUszTm1rclFSOWpkYUV6QVJvV2NyTkZQMGF4OGRmMzBIVVgtbVZGWFZFSVg0UVBiUk80?oc=5",
+   "tag": "소비재·유통"
   },
   {
    "t": "전기차 주춤하니 'ESS'가 구원투수… 배터리 소재株에 다시 돈 몰리나",
@@ -224,13 +245,6 @@ window.NEWS = {
    "s": "중부매일",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0dDZvalZvbFJvejd0NlVmUXJxcng1QmhUbHpkdjgyOEFKemxyOEhXSEtaWlVsSm1jMk82VmxLUVZMMkJKNVBNNngtMUg3ZU1odTNSTDJya2NqclE3RkVTSW1Ub2l2SWVYbWfSAW5BVV95cUxQTW95Y3kzZmxwSmFVelZDZk8teFVKOVZwc3BqNldmNzZDSG1BTjdFenVJelF5SVNpQmJwRV9PUjl5WW05Z1VfeUtTQWFYNUQzdTk5aC0tR0hIU2c4N0RYMGlvcUI4VGxJOVg4NkJhZw?oc=5",
    "tag": "건설·부동산"
-  },
-  {
-   "t": "대구시, 미래 로봇산업 경쟁력 확보 위해 산·학·연 역량 결집",
-   "d": "12/28 08:52",
-   "s": "프라임경제",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lQUxnV1o3NmdBRWQyR2VyU0t3ckF6ZlBkMkVRMmZWUm4wNHB4cHRENV9GYlJwdUxIcUNhcnNOMkJYNzN6V1BWZmhTOFJINGVFSjdoMjNwZkw5RFhTTjdBRTFVcWluUlNwRTFlTQ?oc=5",
-   "tag": "로봇·자동화"
   },
   {
    "t": "중국 전기차, 미국 車산업 삼킨다…5500만대 생산능력의 공습",
@@ -252,6 +266,20 @@ window.NEWS = {
    "s": "한국금융신문",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tb0FDMWlmRzJHNU5qaE1NSnh2ejUyeFkyd0M0bmh3eGNWbFNTaUhlTFpOdnBmYURxT1BCZ0RFZ3k1bTR5Z3VGblE4ZlllaEtPZmZBNng1dUFuS3UzTzRCVTFkLTZrYWV3aGRTNUJqUnVEeFVtb0pDanJMWXo?oc=5",
    "tag": "금융·지주"
+  },
+  {
+   "t": "대구시, 피지컬 AI 로봇산업 협의체 출범…국가 R&D 공동 기획",
+   "d": "12/27 14:47",
+   "s": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJMkxMcEtZTzhNNGoxYkVLMGFFZFFreFUxODBUbXB3UFpzaFhNN0xfVHpmeTM0MkNVbDhQdGlqM01Rdzk3S2V3ZkMtQTVLblpCMnc?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
+   "t": "[경제] 베이징시, 휴머노이드 로봇 출하량 '중국 1위'...유니콘 기업 11곳 신규 육성",
+   "d": "12/27 14:16",
+   "s": "내외뉴스통신",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DNGJRN0RtSmZGNWlNeVlLOU1IU1V2MWdQZEc3WnU1emJXclIyUVJEQjhramNsTXNvOHNROFZrc0YxT1lHdldOX3pIcmhKY1lMX2UtVVc5Q0FhN1J2akpMT2pqLWduUGNuSmpwSdIBcEFVX3lxTFBRNXZzbFk3RWsyQml3TFVmNTZEZnVuQVA1T1RPR3FtbEhFMlJ5R1k1ZmNpUDRZQWNrNXlsNmZvREpfME1MNmhEVmRETndvUHJ6WnUteXBic2Zab2JxM0tmUHJWSE42cHFKdndlZndiLS0?oc=5",
+   "tag": "로봇·자동화"
   },
   {
    "t": "여수시, 한국바스프 본사 찾아 반도체 소재산업 육성·기업 지원 논의 > 뉴스",
@@ -287,36 +315,33 @@ window.NEWS = {
    "s": "폴리뉴스 Polinews",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16MmtQckg3VFhxdE5vZmdjdmpaaXZvejFRWGxkMHNXTk9lR0w0UU5oc0doTTlnZ3dURXV3TTRvdFFic1YyYTRKVkJXRTNfczBja2tra2c3MDIySldlckRLenM5X1BfTWNCYnBnQUt3?oc=5",
    "tag": "조선·방산"
-  },
-  {
-   "t": "제논, NH투자증권 ‘전사 엔터프라이즈 AI 플랫폼’ 구축 사업 수주",
-   "d": "12/21 11:35",
-   "s": "데이터넷",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qTVJsZ242OVVzUDZnLVdXV0UzTUpuSVB2UkRGUFBoWWhTR3JXSTgycC1uVlVBbGZZUnpWakM5RmdmTjE2REE5T1B3dm91UmY4aDN2aFc3OEVqX1kwZENWUjFqcDVaNG1qVGdKZg?oc=5",
-   "tag": "인터넷·소프트웨어"
-  },
-  {
-   "t": "[일본 특징주] 도쿄전력, 원전 빼고 민간 주도로 전환...외부 자본 50% 이상 수용",
-   "d": "12/03 17:00",
-   "s": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zSWIwOHNrNVdEbDRNOC1kY0VZSm5oMEtOZmVQa3NQX1VrOHJXc1M0MHJnc2N3UHFDRkhKTGpRUmF5VHNWWUpybUFiaVhOaW93U2VsWGhFYnVFSTdm?oc=5",
-   "tag": "전력·원전"
-  },
-  {
-   "t": "원전·SMR 확대, 전력망 공급망이 성패 가른다",
-   "d": "11/09 17:00",
-   "s": "에너지안전신문",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBRnF1dGkzMzYzeWI3MmRORzl2aUhPLUMxVkZ1RnRncGI5VVRuT3NYc243LUx6dlRHamZFYzNjZ19RUFNYMk53dC1Rb08tMUdWMTJxcVZnaUhSS3N5eHlrcnJESkM?oc=5",
-   "tag": "전력·원전"
-  },
-  {
-   "t": "ESS·폐배터리 규제 손질…이차전지 산업 경쟁력 강화 지원",
-   "d": "11/02 17:00",
-   "s": "대한민국 정책브리핑",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81TnQxa183bUJrMmM5MFVsZk5XbHhGaE1RSWRBc1ZxbHFGOWtiSjFkYmRkc1BHcHB3WHFNeVhfcm5fZmdyWjllR1B2OVVxZ0gyMHFjMmc1bFU5UlZpblI4V1lydEFUS1RiRk5FdA?oc=5",
-   "tag": "2차전지·ESS"
   }
  ],
- "flash": [],
- "ticker": "속보 없음"
+ "flash": [
+  {
+   "t": "[속보] 코스피, 2.05% 내린 5,139선 마감",
+   "d": "15:39",
+   "s": "YTN",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjSndNVkR6N1ZWM09QbnpxaTJ5eWpYaW1vMmg3bklMREM1a0VROW81X0MzaWxwV2Fxa1NRRFA2aG5nRlduQUlXdWx6bHowbUZXNG5xdFNESHVNeFdQVE5kUm52R2V4cFhFbUNQODJCQQ?oc=5"
+  },
+  {
+   "t": "[속보] 美 반도체 수출법 불확실성 여전…코스피 2%하락 마감",
+   "d": "15:36",
+   "s": "edaily.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWXNkT2hxUWhrTVlWUmdoNVk2dzFuTGx3SXB2SU1rUlNzNDRHZXlIeGdIS3h4NGlsNjdSOFpzZXhQMmRQaGpkRktxekZHMXVPRjNWcmRKZTlXWU9LaUc1a196WXdVUG56MnNnUnZJM1huZXVlTVkwcngzbFRfWHY5UA?oc=5"
+  },
+  {
+   "t": "속보 코스피, 2.05% 내린 5139.09 마감",
+   "d": "15:35",
+   "s": "투데이코리아",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43WDUwNEhoY1FkRWJWV3BGUmluUUc0NERHU0xOTVRaVG9uTEZKeEp4Y1VxS3VNT3ZBLVFTQ21tS2dYbWJvZE5xWGJ6enFFeUhHT2lKOEgyTUczVWtCc0ctUGJSX09qaFpUdzZPZmJSRzY?oc=5"
+  },
+  {
+   "t": "[속보] 코스피 107.34p(2.05%) 내린 5139.09(마감)",
+   "d": "15:35",
+   "s": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vSmlkcllnY01BS253Mml5RTZEZjFRMXlPWHBhaGhjTEkyckNudkZ0dDZIX3VNVDJLeUxXSzEwNEtoaHVVS0ZnS0ZTdFBIZ21GLXdaSQ?oc=5"
+  }
+ ],
+ "ticker": "[속보] 코스피, 2.05% 내린 5,139선 마감 · [속보] 美 반도체 수출법 불확실성 여전…코스피 2%하락 마감 · 속보 코스피, 2.05% 내린 5139.09 마감 · [속보] 코스피 107.34p(2.05%) 내린 5139.09(마감)"
 };
