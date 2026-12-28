@@ -3,6 +3,20 @@ window.NEWS = {
  "label": "12/28 장전뉴스",
  "kr": [
   {
+   "t": "반도체 77조 투자하고도 40조 배당설…삼성전자, 달라진 현금 창출력",
+   "d": "12/28 11:10",
+   "s": "뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fX3N6bWhoUVNEYnpweEU3b1ZVM01CVXhWTTZ2TWltMU5yQmV3T0JaTHFUWmJZeTRrVmRnbFE4RnlycWN0M3NFVG81R2g2N0w1M3pSY2FPRGJUN1ND?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "SK하이닉스 주가 장중 2%대 내려, 미국 '대중 반도체 수출통제법' 발효 임박에 반도체주 약세",
+   "d": "12/28 10:39",
+   "s": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sdnV0SXY3RjVkSjBmbUh5R2QzbzdLbmtPUENBemh6THNoOVVlcXdWZVQ3MGlXZDZNZGkycHk4OWpEejk1QXVkOHExZkxaNjJINWZxeXBDR3JBWlJBaWlIM2RuaXJ5VzlWcG1kUVZYdFQyUk0?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "[특징주] 삼성전자·SK하이닉스, 美 대중 수출통제 우려.. 동반 '하락'",
    "d": "12/28 09:43",
    "s": "글로벌이코노믹",
@@ -43,20 +57,6 @@ window.NEWS = {
    "s": "토큰포스트",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hYnBDRWJyX1Z5Y0JfanNxVnNQNV9UM2NkVndocWp0b2lONWpmT3RIRlFCREpaN255REQ4b2NvVjhZMG5DMlhtTXN4ZnpfaENfdkJEcVd30gFbQVVfeXFMTWdHVnpYbTI2NE9wTE1SSkwtZWVHMktrOXFjLUxFMjJQTGZKYVRCVFJFNHp6Z3M1YkVCLVhhYVAxYXF2Wm5hWE5mdFprWnlPa2V1eTBHLVBKWTB6VQ?oc=5",
    "tag": "정책"
-  },
-  {
-   "t": "로봇·AI 상장기업 옥석 가리기…빅웨이브로보틱스·인터엑스 노려라",
-   "d": "12/28 09:19",
-   "s": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oUFNlS24tWGljRjlIeE1peFpscFF4LVgxZGt2dEI5SHZQRkpUOWJDRnE1VzBuOHB1UVVjbzB0bXcyR1E0ZzdFS0stOEVQSFg4aHpGemtvU3gwRUpOQnZNazhQTmEwbjRKZkR1TzkydmdYdTTSAXdBVV95cUxPbk12N05uMS14akMtaGtOSklxSU5VWVAzaGdJR2tuVnpGTUdBYlpwQVI1blVoWmZXUGV1blNXekdLbUFubWhhS2JZSWRpdEZIb1BpQVIxV2dPWUNhdmtuQzVSN2UwMV9ZYy1USWZldmZOMjNmdlE1MA?oc=5",
-   "tag": "산업"
-  },
-  {
-   "t": "[특징주] 삼전·닉스, 미중 반도체 전운에 장초반 1%대 약세",
-   "d": "12/28 09:16",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JSkxkMzhVMDd4eHRMMEJrcXlDQUFxSENRSVZLUFo3SjZFdXMzeG80THpQeU9nMW9MS1Z0RlFuakpsd0VUN0pKWjFVd0QyT1poNkFTREtseTNKeDlNamV5S9IBYEFVX3lxTE5JSkxkMzhVMDd4eHRMMEJrcXlDQUFxSENRSVZLUFo3SjZFdXMzeG80THpQeU9nMW9MS1Z0RlFuakpsd0VUN0pKWjFVd0QyT1poNkFTREtseTNKeDlNamV5Sw?oc=5",
-   "tag": "반도체"
   }
  ],
  "gl": [
@@ -154,13 +154,6 @@ window.NEWS = {
    "tag": "금리·환율"
   },
   {
-   "t": "금값 12년 만에 뚝 떨어졌는데...한국은행은 왜 금을 사들였을까",
-   "d": "12/21 18:04",
-   "s": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUVNY3MwSmt1cmNIM2ZRazRXSkVJaTRHZ2ZJMWhzbllqWmw1YUp1ZWNfT0VZU2Z0QkF5bHA1NlA4TTNVVXpkTTl2QlhwbmFPMmFIN25CWUZPTklWLWE5cGItUkFhRFhaNHdiWlI4UEtJREk0VjFiZ205Tk5aU3RrRnNMbw?oc=5",
-   "tag": "금리·환율"
-  },
-  {
    "t": "2027년 원/달러화 1,300원 내외에서 안정적 흐름... 강달러 하반기 완화 예상",
    "d": "12/19 17:26",
    "s": "CNC NEWS",
@@ -173,9 +166,30 @@ window.NEWS = {
    "s": "뉴데일리 경제",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wT0lhUmU1c0J0dDFUdmN3cTBxZlFyaFMtdE1RaF9Pa0ZTTURmbS1fYWRHdkJrQVJsNHdBME5sQ0ZPR0VfMmhLZXNNUWo1ZlZndS1lX0Vld3NrcFp0MlVGR0dZSFlNWHI2WGh3SkVBSHZzM0J3dzlfbDJlSdIBgAFBVV95cUxOMzNkVE9WTmlqZUl3a2g4WVdJNUgwZ3FVY2d1M3piVV9SLTZIb1FYWkFBbUd1dnFNbFRxVFg1SDJtVkxVM3dPYkd3cEFqRTYtMkNXOVZhbi01QlVYenR6NmUtWWtBQUhUdUhaM1ByY0Yya2FZVkhlVDdvUlFyLVdnUQ?oc=5",
    "tag": "금리·환율"
+  },
+  {
+   "t": "한은, 기준금리 3%로 연속 인상…물가 우려에 긴축 속도(종합)",
+   "d": "12/15 19:42",
+   "s": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrRmhLZmxsR0tsNUxyRWpFVHJLU1U4TzJwbXVsWG82aGtTLU9CY3p6bXU4Um0zODV6UWdNT0FENGFaOFZ2MXVHcGpEb2NxeFpObmc?oc=5",
+   "tag": "금리·환율"
   }
  ],
  "ind": [
+  {
+   "t": "신한금융, 다시 ‘1등 금융지주’ 노린다",
+   "d": "12/28 11:31",
+   "s": "스트레이트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJYVJMdXZBbjNnT1RqNWJOZWV6RWx3WFRCdkxjR2h0V2REMkZhT21UaWdxdElHYV9ZOVl5SmNoYW1uNldFc0dHSkhZVXNqeVNOTUJLZ2wzSWZ4bFlscFRfS2QxOHVwMFdxejJhdFFCRTRHUHPSAXdBVV95cUxNb1JNSnFVMVotTFFyeC1iLVl3TUx5Y0o1b0xFbzEwbFVLY2pIMWd3bHhRZHF5QUxBZ3E1eHpsVVQwNDJEaWxjV2lna1lKY05US2szVUFuUzJsRThScXloMkdqMlRlbUtjSkRTMG5VNkduQjhrVTMyTQ?oc=5",
+   "tag": "금융·지주"
+  },
+  {
+   "t": "구미 국가산단 반도체·전자 넘어 AI·로봇 산업 특별시 만든다",
+   "d": "12/28 11:21",
+   "s": "대경일보",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4WlVLSGtXcm9aWlRjUkZkZDR1aHNaNEk0Y0NqRmVfaUo2LVNRVC1scFZ4ZG5tWHFia1JDYjdmbm1qdFVuNFpxN0t0a0ZJQzRoQkFaY3E5UzAzcFdleWdOVzdsNGt1a0FF?oc=5",
+   "tag": "로봇·자동화"
+  },
   {
    "t": "중국발 치킨게임 끝물?...금호석유화학·대한유화 수급 싹쓸이 조짐",
    "d": "12/28 10:44",
@@ -198,20 +212,6 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   },
   {
-   "t": "대만 반도체에서 배우는 물 재이용…공장 밖에서 안까지 넓혀야",
-   "d": "12/28 10:21",
-   "s": "에너지경제신문",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10MDVOM0VGZW1nbV8xcEh1RGxRRV92YWQ3Ul9sakZIeEt0Y3ROVjh2QldXTERRb3dDTWlQSmhDTXdkQkwxb1dOWkhPMjhkOEJqWEE1RVR6Ul9GX0E?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "서울 분양 50% 늘어도…전국 아파트 공급은 되레 '뒷걸음질'",
-   "d": "12/28 09:17",
-   "s": "nbn 시사경제",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nWlRMd0docExOdzVTcHpBdm4wNGxYVXBUQnNyWEllSmduTE51c2lOb3ZMRWRITEZVWEVHY2hJTFdQcnI5cFY0NVRnbndwU1BreXBoUjJWUUt5SzBKaVJMNWJSa1dCeGlSTXc?oc=5",
-   "tag": "건설·부동산"
-  },
-  {
    "t": "불닭은 세계로, 외국인은 올영으로…국경 허문 K소비재 [2026 유통결산]",
    "d": "12/28 09:00",
    "s": "이투데이",
@@ -226,6 +226,13 @@ window.NEWS = {
    "tag": "로봇·자동화"
   },
   {
+   "t": "테슬라가 키운 中 전기차?…美 자동차 산업에 '생존 경고'",
+   "d": "12/28 08:24",
+   "s": "디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90Z1ZWMG5UMGE5OTBiX2lfNXpldFlDX0dJODhQSDNsTEhQcjJvRE1uU1JQbzB6dGp2MVdSQUJ2M2lsQlMzT2t3QjU0MnFVdUlsbDFYNXBqWXVZWUpiNTdqbktBRmtENXJRM2VDcXlGTHpkWE0?oc=5",
+   "tag": "자동차"
+  },
+  {
    "t": "아이엠바이오로직스, 내년 이중항체 임상 성과 기대-현대차證",
    "d": "12/28 08:12",
    "s": "PRESS9",
@@ -233,32 +240,18 @@ window.NEWS = {
    "tag": "바이오·헬스"
   },
   {
+   "t": "반도체는 역대 최고, 제조업은 뒷걸음…경기 양극화 심화",
+   "d": "12/28 08:12",
+   "s": "한스경제",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZTDFqU0I4bWF5SnRhOXI0ZHN0c3d0Q29aOFVaSDdxbHNUTlloUmc3c3ZILW00bG1YeHMwT0NHOENJalRkS1RmcFk2OFhtczNFRWVpZnBEdGFtZTRvYjNaYjR5T3VRWU0zbC1Z0gFvQVVfeXFMTWxzc1pwVG5Qa3ZyOFdDU1A3UGZ1QlNkYklDbFRCdDBYcDBGU0FodFZ4MDFfeTE5X3dfSXpjdWpPUGxieDM4czZhOVF3Y0NmdjN1bk1objUtM1dwUWNLWks2dmxhRnRJTXYzNDhVaE40?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "[열린송현] 반도체 산업, 근로시간 특례 필요하다",
    "d": "12/28 05:00",
    "s": "서울경제",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2NXFqb0VsZTVZcGxPWUZvVjJJU3hMRVIzOWdCdFVQbEZWMS1YZG1tSmVpeVBpakxDZWxpdGd3SGRLenpRaVlhWjVRQTJMWXA3bFHSAVNBVV95cUxQVFk4QkVYaDFPVWlFcS1tWDBrczFLcFY1OHVzV2hvUUpXcUFQSzR3NWlreWc2MEFZcmNxVFJpU1ZJN3g1cnBMLTZnZlBQNVdlTTI1Yw?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "[기획] 첨단제조로봇, `자동차 및 미래 모빌리티 산업`을 이끈다.",
-   "d": "12/28 01:06",
-   "s": "로봇신문",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWeTc0ZkZveDVzZE8wSFdOOTVCUE1uS0lKUWpHdXZpSDhKSjZheUdBNVNNMnBQaWM2TC1GMnFPMGhZNWRVV3RYSTZGeXkzWmhSaFF4VlRObHkxanJFT2lnOWZtWE9hcU9YdkxZaw?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
-   "t": "[경제 2026년 결산-부동산·건설]호조세 출발 부동산, 고금리에 매수·분양 꽁꽁",
-   "d": "12/28 00:00",
-   "s": "경상일보",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VSmJzdURURWVsTnAwdTdfQXFTbktmMDY3TTVfMXhGUDhYNkVXc1VldzVGRlYxLXNKTzZVX2VXQ1RjN01qdlRSV0RHWXRXUkwweUdzOWpIbzhaRmMtMEpISDVqbHp0QjNIREZGbA?oc=5",
-   "tag": "건설·부동산"
-  },
-  {
-   "t": "[2026 은행 10대뉴스②] 순익 20조 시대…증시 호황과 AI의 명암",
-   "d": "12/27 09:00",
-   "s": "KB Think",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pSWYtYl9CVF9Nb2I5WG9xTDhGdktHdmtZQm9vMEVhNU8waU9nVkxuRHRkUDVyVDZJRHFCbGo2NmNlOHQ1X29VNmtyRDBwdkN3Qy1QRk5hOFdRT0Uzb3RDb3J2UUd0NEpwcHcyd0Q1TjI0Zw?oc=5",
-   "tag": "금융·지주"
   },
   {
    "t": "여수시, 한국바스프 본사 찾아 반도체 소재산업 육성·기업 지원 논의 > 뉴스",
@@ -273,6 +266,13 @@ window.NEWS = {
    "s": "더팩트",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0QmttMjhLejJUcmp5UGZ6eXBRcHBsNDd6NzMtSXdoQ0pEbnB5b0RPbjZrTHkxcG5MRVd4dk13ZWZ6MVJaaEsyTzQ4VW5wOWNCN3YyZEU1MmdpQdIBVEFVX3lxTE9xQm9zN1oyV2dud3BzbTF1XzJYNEI2aEhkUFJ5VUdtU0VQemNDc0diaEtTNUg1YlpYOUg3T2VZZGpWRFdTRXEyS2RvSGZqaWZlcUJLdw?oc=5",
    "tag": "조선·방산"
+  },
+  {
+   "t": "[영상] 전기차 시대 속 자동차 산업의 수직계열 구조 붕괴",
+   "d": "12/25 12:18",
+   "s": "다나와 자동차",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qT0JEZUVJcWNjQl9KU185Q3JDSjdBMWs1OFlXWWdqSE1maXhMMXZBeGxNRjBmYmQxOG82Tk9hTGpLempwckFyQWpwOUtQbVhHVFZxNElnaUt4eEtKYnc?oc=5",
+   "tag": "자동차"
   },
   {
    "t": "KB금융, 70년대생 전면 배치…지주 핵심 인사·증권 IB 대폭 교체",
