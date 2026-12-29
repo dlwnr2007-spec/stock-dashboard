@@ -1,18 +1,18 @@
 window.PERF = {
- "updated": "2026-12-28 18:03 KST",
+ "updated": "2026-12-29 17:57 KST",
  "summary": {
-  "n": 21,
-  "pending": 2,
-  "win_rate": 38.1,
-  "avg_open": 1.02,
-  "avg_high": 7.74,
-  "avg_low": -7.16,
-  "avg_close": -1.34,
-  "loss_share": 66.7,
+  "n": 22,
+  "pending": 4,
+  "win_rate": 40.9,
+  "avg_open": 1.66,
+  "avg_high": 8.75,
+  "avg_low": -6.27,
+  "avg_close": 0.08,
+  "loss_share": 63.6,
   "best": {
-   "name": "한국정보인증",
-   "date": "2026-12-04",
-   "close": 29.93
+   "name": "제논",
+   "date": "2026-12-28",
+   "close": 29.97
   },
   "worst": {
    "name": "코오롱티슈진",
@@ -21,6 +21,45 @@ window.PERF = {
   }
  },
  "picks": [
+  {
+   "date": "2026-12-29",
+   "code": "0158J0",
+   "name": "제논",
+   "sym": "0158J0.KQ",
+   "close": 38600,
+   "pct": 29.97,
+   "amt_eok": 5920,
+   "vol_man": 1597,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
+   "date": "2026-12-29",
+   "code": "178320",
+   "name": "서진시스템",
+   "sym": "178320.KQ",
+   "close": 35150,
+   "pct": 29.94,
+   "amt_eok": 2354,
+   "vol_man": 713,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
+   "date": "2026-12-29",
+   "code": "322000",
+   "name": "HD현대에너지솔루션",
+   "sym": "322000.KS",
+   "close": 111800,
+   "pct": 30.0,
+   "amt_eok": 1210,
+   "vol_man": 115,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
   {
    "date": "2026-12-28",
    "code": "0158J0",
@@ -31,8 +70,14 @@ window.PERF = {
    "amt_eok": 2372,
    "vol_man": 827,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-29",
+    "open": 15.15,
+    "high": 29.97,
+    "low": 12.46,
+    "close": 29.97
+   }
   },
   {
    "date": "2026-12-23",
