@@ -3,6 +3,20 @@ window.NEWS = {
  "label": "12/30 장전뉴스",
  "kr": [
   {
+   "t": "공모주 청약증거금에도 이용료…내년 1분기부터 순차 지급",
+   "d": "12/30 11:09",
+   "s": "서울경제",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GZUVUajk5dkVSTjIzRkgwZlhDMkVwZ2tHX3lZM1MtdEYwcVR3TG9DZ0V2dUhxVmdlcExLWjBpbnVDWUdCUWFzSEtNQ29KU0J5LWfSAVNBVV95cUxPYmpQdWRrR2VhZnRFLS16ejNKNEZNRDZHVC1TcnRKd25uM3lod3pReUJfdGIwaVloUVFGS29tVG9PekpabmtzQkhfTW1HenFRUnVOcw?oc=5",
+   "tag": "정책"
+  },
+  {
+   "t": "SK하이닉스, 폐장일 111만 7,000원으로 밀려…장중 3.46% 하락",
+   "d": "12/30 11:01",
+   "s": "제민일보",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Jd2M0M1JoQkR4aktGNGtkdjJaZFVvb3BSUXJUdGdfTXZQRVE0WFV2VnpsbExGSHFKc1p6YVJfNjFTdEdLdDdZZDdwMXJzTFI4andQT2gyT0xtWkE3Q1RNV2gxU2o1T3M?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "삼성전자 -2.5%인데 코스피 -1.34%…폐장일 이긴 쪽은 따로",
    "d": "12/30 10:25",
    "s": "네이버 프리미엄콘텐츠",
@@ -43,20 +57,6 @@ window.NEWS = {
    "s": "연합인포맥스",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CS1FNc1A5ZGwtLXdmWGZBUUtvbWMxdHhwU0YzY0dvRnY0bzJqZGNiSi1zNXdBbkdDY1lfMnR6Wm1HNGprOTlFb1JuM0VESXNicHFpRHJfWno0Z2lDTmpaQmNxV2toLTFtTlpiaFZnQS3SAXRBVV95cUxQdW5TNW5pVnFBa0pLR2NoODh4Tm41VWwxUHFXLTB6azgwR1J2Mm5wUGpuMXduR2dZUW42bUQ5R3pWSlROTEJpWWFHcThrQVMtb2hVX3JUc055UjdTQUxscEZVTGtFQnU5dW1HcEdsNUhsSFE5ZA?oc=5",
    "tag": "정책"
-  },
-  {
-   "t": "[증시 헤드라인] 삼성전자·SK하이닉스 반등 하루 만에 또 긴장…美 마이크론 4.54% 급락",
-   "d": "12/30 09:51",
-   "s": "데일리25",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14SnVFUm5GQ3czT2dtRkFNYnVMVnh1eUlIT2hiaU9oUVgzcmhiRlR0Tkt1c2N2RFdReGkyZmw5NURUQXpFTThpMlhCMHRZeTNpMFFSdzNFanVPMVo0ODlkaFJuNnhYR0htVm8tUnh3?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "[개장] 美 반도체 부진에 코스피 5200선 이탈… 삼전닉스 동반 하락",
-   "d": "12/30 09:51",
-   "s": "IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T25USWZDUmtIdjRZNm9ubmFVaVVJeVowRXUwb1gtSktEaFRfR2NyYnRLcUU1YjF5TUtHamhrOVVUbDJFTEU3TkJhZHNHVy03MHdUb0FKd3h1TkFTOWJOLS0xd00zN1B0WGsxUC1DWm3SAXRBVV95cUxQemJUNEhjNDNvMW1feWtySUJvcHI3d0dxQlJwR3J4TnF2SDJUWFlpb1g2bDdOdmstaWpNMXE3Y1pBSzRRaXFhU1oyWVFwSFBGUWxjcFE2RGZWQ0lkWDctYmI3cTNNaElpMEpTWHAzVzhkXzl1eg?oc=5",
-   "tag": "반도체"
   }
  ],
  "gl": [
@@ -154,6 +154,13 @@ window.NEWS = {
    "tag": "금리·환율"
   },
   {
+   "t": "AI발 물가 영향에 연준·백악관 시각차···韓 경제 ‘수출 호재·긴축 부담’ 다면화",
+   "d": "12/19 12:04",
+   "s": "시사저널e",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44Rlg5RWlaY0pXTmFmMmZGTW1IU2ppRjNHNWw0LTl4bW5SQVVwXzdyeHpmdl9CUjRxaUdIT3pvRzhjWkloN25BVllrdU0wZi1jZnJJZGRqNERublA5MmwzZlNYeHgtcEtuSzdMVENwZWVxd9IBdkFVX3lxTFBZU3c5eDlQYTNPWlNqNUdBbEVZZGRiMkNYOVBOUURGbmd6ckxwWEpJWUVoZ3pmSDFyUHhVdjdqQnQ5RmotS1Z6SElUNk5sOHlzLWVibFVTY2psSDBCSnlBbE5waWlUQ0o2Z3M4SnV2S2lZU01tMkE?oc=5",
+   "tag": "경제지표"
+  },
+  {
    "t": "美 물가 불안에 환율 1350원 돌파 … 한은의 고금리 처방에 휘는 가계 허리",
    "d": "12/16 17:00",
    "s": "뉴데일리 경제",
@@ -165,13 +172,6 @@ window.NEWS = {
    "d": "12/15 19:42",
    "s": "매일경제 마켓",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrRmhLZmxsR0tsNUxyRWpFVHJLU1U4TzJwbXVsWG82aGtTLU9CY3p6bXU4Um0zODV6UWdNT0FENGFaOFZ2MXVHcGpEb2NxeFpObmc?oc=5",
-   "tag": "금리·환율"
-  },
-  {
-   "t": "신현송, FOMC 후 환율 안정에 한은 '호미질' 효과 묻자 \"어느 정도 작용\"",
-   "d": "12/15 15:37",
-   "s": "KB Think",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55LTgxb3ZSRzV3VWVkUGpPUmlmbXF0U2hTdFR4UHExemRGS0EtbHM1eGxPMkpQd1p5bFhYT1RlaFAwTDlOdExfMkdlZFdUNDhhVmFWbHJCR1FKNFNRYjBacWJyVDE0UnVjWGl3MTZfWndCZw?oc=5",
    "tag": "금리·환율"
   }
  ],
@@ -233,13 +233,6 @@ window.NEWS = {
    "tag": "금융·지주"
   },
   {
-   "t": "미래차 넘어 로봇까지…조지연, 車 부품기업 신산업 진출 지원법 발의",
-   "d": "12/29 19:57",
-   "s": "서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hMlY1Qk9BR280UV9mLWNLXzRsSkd0RWw3Y09GTjFFWTVRRUpFT2pmYklrdEFxbmRGOExRdENlNnk4REFCLXlLNWhrOTNuQld1c3fSAVNBVV95cUxQcWR3VElwcldiYnBWcy1jSkoxNVpOa2FxQzNZVEFCRHlCLW1ZOUphcGhYQVhFUUhaLVFVemVMS0lQYUQ0QmVUeVBYZktzWlh4YjJOQQ?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
    "t": "[병오년을 관통한 10대 뉴스-자동차] 관세에 치이고 중국에 쫓기고…기로에 선 車산업",
    "d": "12/29 19:41",
    "s": "월요신문",
@@ -261,6 +254,13 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   },
   {
+   "t": "위세아이텍·아이엘, 피지컬 AI 데이터 플랫폼 개발 맞손",
+   "d": "12/29 14:50",
+   "s": "데이터넷",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HMlZoOUFsTmtuV3JmTjZlTmhlTVo5WW8wZzlUMklrQW9MNDAwd3M3YmFhS3Q3ZWF1eWRiSHU0SklEeXJvMUl4WWVBc0hMbzBtekl0YWZlVUpXcUZXcFg5Y2hmdU54cXcxS2FqNw?oc=5",
+   "tag": "인터넷·소프트웨어"
+  },
+  {
    "t": "JW중외제약, 2주 1회 투여 비만약 '보팡글루타이드' 임상3상 진입",
    "d": "12/29 14:38",
    "s": "메디칼업저버",
@@ -280,6 +280,13 @@ window.NEWS = {
    "s": "경기일보",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdVIydlFxM1RlVWhaQ19NOUZIUUU0ZXRfX0VDT1pYY0lrd0Zza1drQWRUaXpvdEJLbVBZcGZkN3Y2a29pbEp3cHZ3MUU0MHFSSkhjc29YV3g5SjA?oc=5",
    "tag": "반도체"
+  },
+  {
+   "t": "KB자산운용, CES 2027 앞두고 로봇 산업 안내서 공개",
+   "d": "12/29 09:06",
+   "s": "브릿지경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvdlNMWktVWmhfbG4tYlRZMENNSzNOQ1pfSWh5UXNMcFJNTnBtbGRPdW96ZkxaYWNPcHBHTDRLTDZXYVo1U2dHRVNHZFlTMWM2eUtXYXNleG1LUQ?oc=5",
+   "tag": "로봇·자동화"
   },
   {
    "t": "KB운용, 로봇 산업 설명 콘텐츠북 '알쓸로잡' 공개",
@@ -308,13 +315,6 @@ window.NEWS = {
    "s": "내외경제TV",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RZ3R1bjVwSnlBbWN4bFU4SU5paGsxTE5VOTVGdjhXRjlyeTdMZU9NMzM4dHY5Y2lJeUszTm1rclFSOWpkYUV6QVJvV2NyTkZQMGF4OGRmMzBIVVgtbVZGWFZFSVg0UVBiUk80?oc=5",
    "tag": "소비재·유통"
-  },
-  {
-   "t": "내년 전국 민간아파트 분양 18만6천호…올해보다 3.5% 감소",
-   "d": "12/27 05:55",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENGlCbjNtRkxYeWVlQ2ItRWpDM1E3SG5sNU5mYno1aGJ4eExVcF91a2p1blZqUmJBRFJDUUR2eGhkN0FoYnk5dF91b3FWYVhUUnlVYzNkX28xZ2M?oc=5",
-   "tag": "건설·부동산"
   }
  ],
  "flash": [],
