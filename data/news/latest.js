@@ -3,63 +3,70 @@ window.NEWS = {
  "label": "12/30 장전뉴스",
  "kr": [
   {
-   "t": "삼성전자, 26년 만에 최악의 분기 성적 전망…AI 성장 둔화 우려",
-   "d": "12/30 13:37",
-   "s": "블루밍비트",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JNUpvNl94VVRxTV91Y3ZuUE1LbnRQX1A1LTdaYXZENXlrTTdrZURpaU1zRmV1bmtNSzZyYkZ5bkdDZWxHVzdVaWFOeF8zVDd5?oc=5",
-   "tag": "반도체"
+   "t": "폐장일 코스피 1.16%↓ 마감…연간으론 22.9% 상승",
+   "d": "12/30 15:46",
+   "s": "전남일보|진일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDclRhRVJ6REVrRGJVcTA0NkR2ZTZOUzNmQXFLSk9Pc0RPNHZVS2dQaURpNTRCM3VuczNqdy1COGlrZmRDdnF5ZEhndXpGcDRlQzZDTmpfRlExNEljR3ZIeDhvQUxGaWI3YnhxMVR3RQ?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "삼성전자 목표주가 45만 원서 32만 원으로…신한투자증권, 28.89% 하향",
-   "d": "12/30 13:17",
-   "s": "제민일보",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMc1FfVFhDRkF1NjdUZFZFamtMaUpJVk8xbzl5NFZ2Z0ZrRGtNOHRUVWZlNHdvV0Y0WWNoZUZPSkdNS2RjaFZMejAtbzRJeWd3b3YxWGZWYWpFRTJ6RUZoc1NsZWlSZTg?oc=5",
-   "tag": "반도체"
+   "t": "[마감시황] 코스피, 5100선에서 한 해 마무리…삼전·닉스 2%대 하락",
+   "d": "12/30 15:40",
+   "s": "블록미디어",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kbUoxQVM3V0hLU281cF9ZRWQ0b1kxY2tMdy1TdHd0SW9PX3RZY3c4d2Y5REhsaXNVM21CS2ZndTRDUmd4b3FQYWVLRVE3Z3NSUDNTeGNrRXE?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "[2026 증시 결산]'대박' 반도체 빼곤 대부분 내수株…'최악' K콘텐츠",
-   "d": "12/30 12:51",
-   "s": "아시아경제",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zZ0tXYTdSVHlwa25sRG9wZFdrLVRRUDZuNk9zTnBVUm13azl5cVUtSlJsc0FmTFhvQ1JrNkxQa1o3dnVQY3NGUHpzMHVoQVdZZC11blpIMnpLR19XREhmeEpB?oc=5",
-   "tag": "반도체"
+   "t": "[증시-마감] 코스피, '개인 1조 매수'에도 하락…5,177.80에 2026년 마감",
+   "d": "12/30 15:40",
+   "s": "연합인포맥스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43TmNTa2VKN05Bd3pOSW1RRUhkRENSX25FREZoXzFlX3F2SjRwY2k3M0F0QnlfeHdiSkhjdnNsM2xxamVoa3dHZFJHWlhUTWI0dUYzZ05Zd3g5WVVTN2FibWhLWXdlc2M2WVlJenBVVWk?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "삼성전자·SK하이닉스 목표주가 29~37% 하향…2028년 메모리 둔화 경고",
-   "d": "12/30 11:56",
-   "s": "톱스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oajR5WUdENnJqNG5WX0lpTTYxVVRmTm1XMU1seERmU2VNS2c1VE8wbFIwZDZQS05RemFTNnVpcFRoNURiZUEweWc2S0NMQ2x6NGVoU21NdjQzMW9qdW9VeF93RFZqS3o2NFJRcWdIVnJudw?oc=5",
-   "tag": "반도체"
+   "t": "코스피, 1.16% 내린 5170선 마감",
+   "d": "12/30 15:39",
+   "s": "서울경제TV",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HU3VUNmZqWW9OUmNKSkVtdXNOdUM0b3Y3VjI0NnJ3SzBnRmMzM3FUU1hNNWZqSjhXVVNGYmIteTNlS2JQbFJJN0V2YmRyV0RORjlTbEZnQ05BMDJRR0dRQ3RNdFU?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "공모주 청약증거금에도 이용료…내년 1분기부터 순차 지급",
-   "d": "12/30 11:09",
-   "s": "서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GZUVUajk5dkVSTjIzRkgwZlhDMkVwZ2tHX3lZM1MtdEYwcVR3TG9DZ0V2dUhxVmdlcExLWjBpbnVDWUdCUWFzSEtNQ29KU0J5LWfSAVNBVV95cUxPYmpQdWRrR2VhZnRFLS16ejNKNEZNRDZHVC1TcnRKd25uM3lod3pReUJfdGIwaVloUVFGS29tVG9PekpabmtzQkhfTW1HenFRUnVOcw?oc=5",
-   "tag": "정책"
+   "t": "'마지막 거래일' 코스피, 1%대 하락해 5170선 마감…코스닥은 2%대 상승",
+   "d": "12/30 15:39",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HUl9ZUTdYSVNzQjhZc1V6cXNoOUJDb1l5RzJ4ZzlhMVZkRjRjTWtpMXhaRXY2M1lvaW43alZ4Y0dpY3FncEN2aVUxeW5lS25xQ1dCQkFGekkxZw?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "삼성전자 32만원·하이닉스 190만원...눈높이 ‘뚝’",
-   "d": "12/30 11:08",
-   "s": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54UWFwdEhzZERmQm1vSktKdFJsOHltX2ZuOTJyR3FjWmhkSlNUdzdXUzhSN2x2am9fNEVad3lxVmZfQ2JmSm5mOWlXTHhaRTFNdlF3Rw?oc=5",
-   "tag": "반도체"
+   "t": "코스피, 1.16% 내린 5,177.80에 올해 마감…개인은 1조원 순매수",
+   "d": "12/30 15:39",
+   "s": "연합인포맥스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EYWtUQ09FdEMtNF9JR0xSYnRtQ3pJdFhDVHhUb2EzeXdaOWJweUFfTjBodUpxdEktcFNkclVYNzlYMGZlSW82eWVybU5nem4tZFNpOXI1em5fR0FWUTRKZDlQR3pieFF5R1J6WlRwaHLSAXRBVV95cUxNbmJlcnVEbmlTVHBwNkcwX1FudXRoaFVHLXVFZkhyd2hZbG01dWlXNUJNdVRlZHdTLVNtaWRoN3BvdURXQnRnamJBeTQ3LU55Yks4aHB4SkhnQXhGcnY1TUhaaHFNYjBtLURnN3RjeFoxd3p5NQ?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "SK하이닉스, 폐장일 111만 7,000원으로 밀려…장중 3.46% 하락",
-   "d": "12/30 11:01",
-   "s": "제민일보",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Jd2M0M1JoQkR4aktGNGtkdjJaZFVvb3BSUXJUdGdfTXZQRVE0WFV2VnpsbExGSHFKc1p6YVJfNjFTdEdLdDdZZDdwMXJzTFI4andQT2gyT0xtWkE3Q1RNV2gxU2o1T3M?oc=5",
-   "tag": "반도체"
+   "t": "코스피, 내림세 장 종료..코스닥 상승 마감",
+   "d": "12/30 15:38",
+   "s": "한강타임즈",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xcUdPQllQU1B2QTRKQXZkdUpKUXVOeXhpdDlTdFdXSDdMUkVuc2VzTUVqZlY2a0NaNTNjeEkzVzNRWm9PcG9JN3NBbXBnMEJHdUpvb0l6LWFOVUhCbDhfYk9ILXl6RGFXWDc0?oc=5",
+   "tag": "국내 증시"
   },
   {
-   "t": "삼성전자 -2.5%인데 코스피 -1.34%…폐장일 이긴 쪽은 따로",
-   "d": "12/30 10:25",
-   "s": "네이버 프리미엄콘텐츠",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQnNRbXhFeW5KTW1aN1I1N1JmcHBHbU5memF1NWNCcV8xLTVjRnRZS2ktTjhxbElmaEp0bHpHUi1fOXZvRHBkQXMzbm9tZmdUZkUxQ1dSdmJuQ0lJLUUyZHJSWV93cmR3Ykc0SWFadEF0R1lhVDlNQ2YtWVZKSXFkbnFxWE9iTU1keFpoMk9IZw?oc=5",
-   "tag": "반도체"
+   "t": "코스피, 폐장일 1.16% 하락…5170선 마감",
+   "d": "12/30 15:37",
+   "s": "스트레이트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBQlQtX1BEbXhZMndDeFZobUJTWVlkN1lwblZuSUJBRVlER2p1c3BNX281dUhuMmw3YWp3Wm4yV1NianpzV1VEbEhjVkJ6Y0tzUWRnV1lnUk5vNjIyQ2t5dVRCcmkzaWxaSXNsV3Q4NTI1TEXSAXdBVV95cUxQeGp6UFhoUFBFWkxuN1BsTFdmTVhVbEQ2anptR3JkZ3htdDFUZWIwUlJZTWFZRzJKeGhrbGFwdUdHaGh1UUx6YlhKc002WmRlZDBqMV8wY2VCZkl1a2dHMEVJVVZURzVvcWJtOHJYMDFPNGVwc0Q2cw?oc=5",
+   "tag": "국내 증시"
   }
  ],
  "gl": [
+  {
+   "t": "삼성전자·SK하이닉스, 대외 악재 딛고 상승 마감",
+   "d": "12/30 10:00",
+   "s": "nbn 시사경제",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RMkFqMkVISUdFczlqWm5TLUlIMzA5eHNTNUVyai1UVE1xSWVmYXBvWFBSRFdfY2FDdS1UMmpGNXY1Qkl2RFRxd29WQ21tZmZlMTBkMWVhampWVFlUc0Uyd2tKcDNmNHluZnc?oc=5",
+   "tag": "미국 증시"
+  },
   {
    "t": "국채금리 부담에 뉴욕증시 하락…나스닥 0.6%↓",
    "d": "12/30 08:09",
@@ -108,16 +115,16 @@ window.NEWS = {
    "s": "증권일보",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1USXFaajhHYmtRSWFlcHkwbi1pVzlkemdrWjNnSDIxNEFSMlBCUjVpSFRZc1dxOTU2UVlTMm41bjJxNEJuSms1Vjg1MVRfSUZGaDNjSzZKRWpESjJRc3dxTw?oc=5",
    "tag": "미국 증시"
-  },
-  {
-   "t": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락",
-   "d": "12/30 06:38",
-   "s": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15bnNIVHU5MktselY4YUhULXlrUVdhbk9OYy04WWNySXFmdFVROV8tSlVyQm5uNnNUZnFPS1ZHZHhWeC1JMTBjZHRPZFVCUHZKWWZvMmZsQTZZXzk0LUR5ZVFxYmNFQjQ0LXQzQThhdEU?oc=5",
-   "tag": "미국 증시"
   }
  ],
  "ec": [
+  {
+   "t": "[2026년 결산③] '반도체 호황' 원·달러 환율 변동폭 239원… 롤러코스터 원화강세",
+   "d": "12/30 15:33",
+   "s": "글로벌이코노믹",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjQ1QjcxM3I0YTJtR2JydlZ5cTI3MTc5X25RaDR5QlFnY0JDR0RmNEtuSDdwWTBMZUlxTnN5YjMzQW9obk1WVXVJUmlDTnVON0pUQnR2LVUzSlNWZnh1ZVlnVkZ1WWFOV2V0TVFjc0d1Wk10bWdETVpEa25wX0p2S0JwX1I?oc=5",
+   "tag": "금리·환율"
+  },
   {
    "t": "외환｜원·달러 환율 1300원선 시험대…반도체 달러, 강달러에 맞선다",
    "d": "12/28 21:38",
@@ -154,13 +161,6 @@ window.NEWS = {
    "tag": "금리·환율"
   },
   {
-   "t": "AI발 물가 영향에 연준·백악관 시각차···韓 경제 ‘수출 호재·긴축 부담’ 다면화",
-   "d": "12/19 12:04",
-   "s": "시사저널e",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44Rlg5RWlaY0pXTmFmMmZGTW1IU2ppRjNHNWw0LTl4bW5SQVVwXzdyeHpmdl9CUjRxaUdIT3pvRzhjWkloN25BVllrdU0wZi1jZnJJZGRqNERublA5MmwzZlNYeHgtcEtuSzdMVENwZWVxd9IBdkFVX3lxTFBZU3c5eDlQYTNPWlNqNUdBbEVZZGRiMkNYOVBOUURGbmd6ckxwWEpJWUVoZ3pmSDFyUHhVdjdqQnQ5RmotS1Z6SElUNk5sOHlzLWVibFVTY2psSDBCSnlBbE5waWlUQ0o2Z3M4SnV2S2lZU01tMkE?oc=5",
-   "tag": "경제지표"
-  },
-  {
    "t": "美 물가 불안에 환율 1350원 돌파 … 한은의 고금리 처방에 휘는 가계 허리",
    "d": "12/16 17:00",
    "s": "뉴데일리 경제",
@@ -177,6 +177,20 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "JW중외제약, 비만치료제 보팡글루타이드 임상 3상 승인",
+   "d": "12/30 14:57",
+   "s": "세이프머니",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MLXpoTTR1VG51MmtjbjgtcVBiOTBzVUxiRGhCUGNwOGVRaXBnT21vQnE4c1A5bGNaM3MxV28xR21XY0lNU1BZVUFnOEpmdlpoTkFhYmtFYXFfVms1bktvZmRtcEZudERrTnUyTFp3?oc=5",
+   "tag": "바이오·헬스"
+  },
+  {
+   "t": "유럽 ESS 시장 문 열린다… 애경케미칼·나인테크도 수혜 부각",
+   "d": "12/30 14:32",
+   "s": "핀포인트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IajJnWlA2Q2VzOW9oQnM2UVdNR1FJbXFqbkFCSHRzbGFZcmJaSXJzQ2NqMFpMNEhCczNSUFB4LWwzRXJuU2FDTTNPelpiM3V2LTBiaVJLSC0tbVBQSDBpMURyZXg5cEp4SThqTnZKZUNvSVk?oc=5",
+   "tag": "2차전지·ESS"
+  },
+  {
    "t": "“없어서 못 팔았다”…AI가 바꿔놓은 반도체 산업 [2026 반도체 결산]",
    "d": "12/30 14:31",
    "s": "매일경제",
@@ -191,17 +205,10 @@ window.NEWS = {
    "tag": "인터넷·소프트웨어"
   },
   {
-   "t": "외국인 '2차전지株' 사들인다",
-   "d": "12/30 10:11",
-   "s": "중소기업신문",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50WjlRbHY3LXlDOVJId0lTVzFwS1lGUUtPSGQ4TGFMbjZXUGdxMlM3Mnc4WVV3TWJqNXBTUGlOSTZweGIzLWM5Q2NLSHVLTElDdGpqcjlLdWZ6amhFM0xPaDdvMUphS1hoX05ucXNB?oc=5",
-   "tag": "2차전지·ESS"
-  },
-  {
-   "t": "일본 자동차 산업, 중국 투자 상반기 478억 엔 순회수… 역대 최대 속도",
-   "d": "12/30 09:04",
+   "t": "현대차그룹, 전기차 국내 생산 인프라 대폭 확충",
+   "d": "12/30 10:02",
    "s": "다나와 자동차",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5N2RPdjVwNlFkVVFtNnYxeVp4VzJTaW1JVUFaZlZWMmh0bFFCZ2RfT1Q3UTFXcC1TYU9BUHJxS1BsTjZ3NUg4NUxPZzA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TdDJ2VlZpVlVqRGFIeWg0eEhzenFzQkR5OUd2blBBSk1WTVhmQjR4di15UGJOMDQwQl9vTnY4ZkMtVTNYd1Y5S1laTkpIdEdHcE9qM0JiV2dOV0NtWHc?oc=5",
    "tag": "자동차"
   },
   {
@@ -240,6 +247,13 @@ window.NEWS = {
    "tag": "금융·지주"
   },
   {
+   "t": "[연말특집] 로봇신문이 선정한 ‘2026년 국내 10대 로봇뉴스’",
+   "d": "12/30 00:17",
+   "s": "로봇신문",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yc285RWNOV2FsQWxxeG5hczR1dGpUc3JvQUNxVlNmdmF1bGtCc2h4X3RCZkFRazhjLWtUZHVOY3lHTWFPd29wYlhUaldheFFNb0F4ZE1zeWM4SU9fUDNXY19FNFVrVmFfRUdVZQ?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
    "t": "[병오년을 관통한 10대 뉴스-자동차] 관세에 치이고 중국에 쫓기고…기로에 선 車산업",
    "d": "12/29 19:41",
    "s": "월요신문",
@@ -259,20 +273,6 @@ window.NEWS = {
    "s": "시사저널e",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4ycWdLZUhaaWlBRGJiaTN5Yml6aWtMSmR3dlRFY2R4OHVIVXZWQ0pSWTdRa0Q4UWVWNUxxcXFSaTF5a19KUDNwWnY3OWRzUmdJU2pfQ2JxWHlTcTVkcTFaV19hcjlGalRqcVc4UWJTV2EzQdIBdkFVX3lxTE5tWnU2UWtfcXpybW5CdERkdWJ3eUZwUnZPUU1ESFQ3c2ZMZmcxVmExZHZtai1pVnVCdDJ3OXg2LWNGR09NRHdLM0xPenVTczlkUjZheWtNcm94NUExMmFOV3NhUUNMcEpZN28zeTBTTjJTQ2Z4TXc?oc=5",
    "tag": "2차전지·ESS"
-  },
-  {
-   "t": "JW중외제약, 2주 1회 투여 비만약 '보팡글루타이드' 임상3상 진입",
-   "d": "12/29 14:38",
-   "s": "메디칼업저버",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ublFvVUZKWUJUcXU0YTZrVXNqN19KMmZxYjJZdW45ZTNOWkViTnFjSWxNd3BIWEVkUDZJUVdCMXJ1WEtSaFo3VXRWSXRFRm9JUGpxbDJYWWVsc1BWSGduR2kxQW50ckdYRHdn?oc=5",
-   "tag": "바이오·헬스"
-  },
-  {
-   "t": "KB자산운용, CES 2027 앞두고 로봇 산업 안내서 공개",
-   "d": "12/29 09:06",
-   "s": "브릿지경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvdlNMWktVWmhfbG4tYlRZMENNSzNOQ1pfSWh5UXNMcFJNTnBtbGRPdW96ZkxaYWNPcHBHTDRLTDZXYVo1U2dHRVNHZFlTMWM2eUtXYXNleG1LUQ?oc=5",
-   "tag": "로봇·자동화"
   },
   {
    "t": "KB운용, 로봇 산업 설명 콘텐츠북 '알쓸로잡' 공개",
@@ -317,6 +317,37 @@ window.NEWS = {
    "tag": "건설·부동산"
   }
  ],
- "flash": [],
- "ticker": "속보 없음"
+ "flash": [
+  {
+   "t": "[속보]코스피, AI·반도체 악재 속 5177.80에 올해 장 마감",
+   "d": "15:34",
+   "s": "edaily.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGYwN1hfYWYxVXotTWN4bmZucXpueWRjTlY0TXhGZTdwUWo5aUlGT09rcmVqVkJ3RHd4R1BhNWRERDF0d3F1THNYU21yMUJaUFhtNjRHTjV5TVgtbUh2SUlQVFEyQjA2djdERUFrN2Y1WkFlNndSWi1tRmF0TURTVQ?oc=5"
+  },
+  {
+   "t": "[속보]올해 마지막 거래일 코스피, 60.64포인트(1.16%) 내린 5177.80 마감",
+   "d": "15:34",
+   "s": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lcXBTZWJPV2M2Z0FORVNOYndVM0NsNXMteVFtX0prQnREYktGUVY0NmVtT3h0QUI4aGN2UVZmR3Y0TXEzQVM1bzlSN3FPdDZ0SlNVV3MyNVhtMFNkRDB3X9IBeEFVX3lxTFBnNWF3OHYtQjFBNlc1UVBhTllKZlN4VzU1ODI2RENSUmdQdWxmV0J2YVpOaDQtOU9XTDY1WFdKOUdxU0FrM2NfNEN2VkJJVUplLTVGVFczbnQ3Y1hhNDcxOUU5VVRyTTVzeHVNTVN3SGdyQ0FGRXE1eA?oc=5"
+  },
+  {
+   "t": "[속보] '9000' 찍었던 코스피, 5177.8로 올해 거래 마감",
+   "d": "15:34",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TZnByRWVZWWd0MFhkeVFVNnRudDh5ZlQ5RHMxeWFwZVh6OXhJNU5abXZ2NUMxcy1CbFJMdEE4SG5TMTh2TzBKd2FHcVRqNG9tZjBmSm51aElvZw?oc=5"
+  },
+  {
+   "t": "[속보] 코스피 60.64p(1.16%) 내린 5177.80(마감)",
+   "d": "15:34",
+   "s": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkbnNxaWYzS2JTbzVkTzMxYUMzdUdmS2FKQXJSaVBzdzQ0OEJibGFMTkZVaVFFbDZwOTNQdU80QjBwOWJ0R1lEYXFkaHc0QkEtREtxMg?oc=5"
+  },
+  {
+   "t": "[속보] '9천' 찍었던 코스피, 5,177.8로 올해 거래 마감",
+   "d": "15:31",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nWlhaLWRzOG9SQlhkZ0wzNVExQ25mMGVsMTFNNUNkWGhJOHRDckJXN2Zud3AzMW5Sck9wZGdlZ05yNWQyT0s4STJmNVVIQm82ZVozZFBEbHBtbWfSAWBBVV95cUxPRXhtbEIxMUZBeFNzTEhMUURSZzkwelJLVGQwVndUQzhFb0NWOTJLRlQtLXNwMGprc3B1NnN1Vm5Bd2dtWEYwWUcwb29LbTFrN1p2V1Z2NVBDbHRrcGt2ZWc?oc=5"
+  }
+ ],
+ "ticker": "[속보]코스피, AI·반도체 악재 속 5177.80에 올해 장 마감 · [속보]올해 마지막 거래일 코스피, 60.64포인트(1.16%) 내린 5177.80 마감 · [속보] '9000' 찍었던 코스피, 5177.8로 올해 거래 마감 · [속보] 코스피 60.64p(1.16%) 내린 5177.80(마감) · [속보] '9천' 찍었던 코스피, 5,177.8로 올해 거래 마감"
 };
