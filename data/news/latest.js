@@ -3,6 +3,13 @@ window.NEWS = {
  "label": "12/30 장전뉴스",
  "kr": [
   {
+   "t": "삼성전자 목표주가 45만 원서 32만 원으로…신한투자증권, 28.89% 하향",
+   "d": "12/30 13:17",
+   "s": "제민일보",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMc1FfVFhDRkF1NjdUZFZFamtMaUpJVk8xbzl5NFZ2Z0ZrRGtNOHRUVWZlNHdvV0Y0WWNoZUZPSkdNS2RjaFZMejAtbzRJeWd3b3YxWGZWYWpFRTJ6RUZoc1NsZWlSZTg?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "삼성전자·SK하이닉스 목표주가 29~37% 하향…2028년 메모리 둔화 경고",
    "d": "12/30 11:56",
    "s": "톱스타뉴스",
@@ -49,13 +56,6 @@ window.NEWS = {
    "d": "12/30 10:08",
    "s": "블루밍비트",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnSUxUajVzX2xwLXlnVmQ0STJCUUNwN2dZVXMwX1ZoYXphMTFuYTEteGZEZGdYZ1BhYlp2Ykt1V01vTHgydURkNTI2N0NUX3Fv?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "SK하이닉스 주가 장중 3%대 내려, 미국 반도체주 약세 속 목표주가 하향까지",
-   "d": "12/30 10:04",
-   "s": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHcjZRTUQ3djhTclRUTHhQenk0aTdZMDA2elhQUjhvUTByMzlURG1MbWV1RnAwazBfY0RoVEJ3QjQzWDBESWtDM2IyY1QwZTJuT2RzYkY3eWE3Rmw4WDlPbGtUR0p0Uk5SY0M0TDFVUVV5ZG8?oc=5",
    "tag": "반도체"
   }
  ],
@@ -177,6 +177,13 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "동부건설, SK하이닉스 용인서 3213억원 수주…올해 반도체 산업시설 1조 돌파",
+   "d": "12/30 10:30",
+   "s": "쿠키뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2QXJqUG5STlRKZk15dkxDVy1ETXVHeE5OdXgxNUo5cVByWUhxVG5MSXJTaFRtcXp4QnVCbWNxTC03aGlDdEx1RXV4OHFtV3Npa0dZLUhJX09NWGZLSkhHTXhXMA?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "제논, AI 에이전트 플랫폼 ‘제나’ 연계 ‘퍼스널 에이전트’ 베타 오픈",
    "d": "12/30 10:26",
    "s": "데이터넷",
@@ -187,7 +194,7 @@ window.NEWS = {
    "t": "외국인 '2차전지株' 사들인다",
    "d": "12/30 10:11",
    "s": "중소기업신문",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50WjlRbHY3LXlDOVJId0lTVzFwS1lGUUtPSGQ4TGFMbjZXUGdxMlM3Mnc4WVV3TWJqNXBTUGlOSTZweGIzLWM5Q2NLSHVLTElDdGpqcjlLdWZ6amhFM0xPaDdvMUphS1hoX05ucXNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRaXVZUWdVV3BFbFRodktqQWw4WnVjbklZWkUzLWkxRW45VF9XLW1FaGVTOGZBSHhiQmw3cERDSXczdXBKeFNQMm9acjl3RWVzNnR4RUpZNlhlTklpeF9jX1luUTVwOHhqblU4UA?oc=5",
    "tag": "2차전지·ESS"
   },
   {
@@ -198,25 +205,11 @@ window.NEWS = {
    "tag": "자동차"
   },
   {
-   "t": "여수 석유화학, ‘감산 이후’를 설계해야 산다",
-   "d": "12/30 08:49",
-   "s": "남해안신문",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XWEdZbXV1ZUdJTVVncWhVTlIxWFlLcUxTRm9FSHBnVzZ1WkUzeXplTmczYWMxNmdBSTRCcGhFdk1nWjRpMVU2cjB3TnRlSlNoNkxfb0lPYXdZSm52ak1LNTJzSUhKYkNv?oc=5",
-   "tag": "화학·소재"
-  },
-  {
    "t": "[인사] 신한금융지주·신한은행",
    "d": "12/30 08:47",
    "s": "데일리브리프",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rSWZEUkFwN1pRZmJRYVdYN2hKbERDbm8zSXVVTkwzLXluaXotU2E3dUhuNVVwT29Oa203LVdWX1FUbDBJRkJMdEV2NklzWklrUmd3eFNPZ1JsOGxQMll0ekk1VFdtMFlmQy1NME9n?oc=5",
    "tag": "금융·지주"
-  },
-  {
-   "t": "中 석유화학업계, 고부가 소재 국산화 확대...한국기업 '시험대'",
-   "d": "12/30 08:24",
-   "s": "초이스경제",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sZnA3amVmNl95QVRqbkNhcDMyWFBUWVFqdE1hc0s5ejRzWlhpZ21UZjQ4a2VPdmFfOGFPU3hCc3ZKWnN6RmxjdXZxbUFFOWxJNzJMNkRHSHNkM2VGQ3NweWEwckdVeWV5RHpjOVJtQmLSAXNBVV95cUxPOGNvYl9UM0dtdjRRQ3R3SWFYTktudWVaSHpDNHBLM1BmOWtsN29RbkZzLTd3VEw2NjhELWY2bEo0a0ZBMDZCNEp6SzNuYkYzTFBZMmpiNEdfZmVyUEhfMC00ZTR1MGV1NDM0ZGktWGp4ZUhr?oc=5",
-   "tag": "화학·소재"
   },
   {
    "t": "[中바이오굴기②] 신약 개발 '공장' 된 비결…인재·자본·임상의 선순환",
@@ -254,13 +247,6 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   },
   {
-   "t": "위세아이텍·아이엘, 피지컬 AI 데이터 플랫폼 개발 맞손",
-   "d": "12/29 14:50",
-   "s": "데이터넷",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HMlZoOUFsTmtuV3JmTjZlTmhlTVo5WW8wZzlUMklrQW9MNDAwd3M3YmFhS3Q3ZWF1eWRiSHU0SklEeXJvMUl4WWVBc0hMbzBtekl0YWZlVUpXcUZXcFg5Y2hmdU54cXcxS2FqNw?oc=5",
-   "tag": "인터넷·소프트웨어"
-  },
-  {
    "t": "JW중외제약, 2주 1회 투여 비만약 '보팡글루타이드' 임상3상 진입",
    "d": "12/29 14:38",
    "s": "메디칼업저버",
@@ -268,32 +254,11 @@ window.NEWS = {
    "tag": "바이오·헬스"
   },
   {
-   "t": "현대로템, 해병대용 K2 전차 사업 수주",
-   "d": "12/29 14:18",
-   "s": "오늘경제",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pdW5pQUxEZENmVjJiN0pKdUZhbmc5aEQzZkFqTWFUNnFhaXJLOGxRM1hsc1pUb3E4VUI1cnpUOExNY3JOam1hMTFCdmdtWFVJS2EzQUctc0k3TDBoYWxvakU5OVYyb3dxYXNhR0JYQjJyczQ?oc=5",
+   "t": "[위클리오늘] HJ중공업, 해군 고속정 18척 전량 수주에 협력사 상생까지…조선·방산 경쟁력 강화",
+   "d": "12/28 17:26",
+   "s": "위클리오늘",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HcjFNSFJBek42eWt3SXVYRGRuMnNlb1M4eGp4ZjZmNDU1OGs4YlhFZ0ZRWUNBOXV6OWFlNFJaVEVZVTVGSVNIeWhETFQtandVaTlBbnNEaFBsYVBvQlhaUmpjNnFTOTZNcFM5Yy1n?oc=5",
    "tag": "조선·방산"
-  },
-  {
-   "t": "경기도의회 반도체특위에 여주 빠져…지역 반발 확산",
-   "d": "12/29 11:25",
-   "s": "경기일보",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdVIydlFxM1RlVWhaQ19NOUZIUUU0ZXRfX0VDT1pYY0lrd0Zza1drQWRUaXpvdEJLbVBZcGZkN3Y2a29pbEp3cHZ3MUU0MHFSSkhjc29YV3g5SjA?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "KB자산운용, CES 2027 앞두고 로봇 산업 안내서 공개",
-   "d": "12/29 09:06",
-   "s": "브릿지경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvdlNMWktVWmhfbG4tYlRZMENNSzNOQ1pfSWh5UXNMcFJNTnBtbGRPdW96ZkxaYWNPcHBHTDRLTDZXYVo1U2dHRVNHZFlTMWM2eUtXYXNleG1LUQ?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
-   "t": "KB운용, 로봇 산업 설명 콘텐츠북 '알쓸로잡' 공개",
-   "d": "12/29 08:57",
-   "s": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tQmJIdDJUbm80SjEwcXZLdVNTUk1zQ0J1MlNzanJxb25ZSUFQRW4yQnkwcjNfcUFGZ2haX3lUa0xPNklkSU5uWVk0dUFHN2szVEE?oc=5",
-   "tag": "로봇·자동화"
   },
   {
    "t": "1월 전국 아파트 1만5878세대 분양 예정",
@@ -315,6 +280,41 @@ window.NEWS = {
    "s": "내외경제TV",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RZ3R1bjVwSnlBbWN4bFU4SU5paGsxTE5VOTVGdjhXRjlyeTdMZU9NMzM4dHY5Y2lJeUszTm1rclFSOWpkYUV6QVJvV2NyTkZQMGF4OGRmMzBIVVgtbVZGWFZFSVg0UVBiUk80?oc=5",
    "tag": "소비재·유통"
+  },
+  {
+   "t": "내년 전국 민간아파트 분양 18만6천호…올해보다 3.5% 감소",
+   "d": "12/27 05:55",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENGlCbjNtRkxYeWVlQ2ItRWpDM1E3SG5sNU5mYno1aGJ4eExVcF91a2p1blZqUmJBRFJDUUR2eGhkN0FoYnk5dF91b3FWYVhUUnlVYzNkX28xZ2M?oc=5",
+   "tag": "건설·부동산"
+  },
+  {
+   "t": "[2026 방산·조선 10대 뉴스] 방산 신규 수주 주춤, 조선 수익성 개선…글로벌 생산 경쟁 본격화",
+   "d": "12/23 08:30",
+   "s": "폴리뉴스 Polinews",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16MmtQckg3VFhxdE5vZmdjdmpaaXZvejFRWGxkMHNXTk9lR0w0UU5oc0doTTlnZ3dURXV3TTRvdFFic1YyYTRKVkJXRTNfczBja2tra2c3MDIySldlckRLenM5X1BfTWNCYnBnQUt3?oc=5",
+   "tag": "조선·방산"
+  },
+  {
+   "t": "딥엑스, CES서 로봇 개발 플랫폼·5W급 AI반도체 로드맵 공개",
+   "d": "12/10 17:00",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRbjZ1M2tiSjROdkd3bWpiRGtGVHR2V1I4YjB5X2Y0WDMyb3diMEtldEJBbUZiUjRqdUZqa0JqSHNpaXY3Q1JPWnNqNFkxaUtoTXlmeS14YXdpQUXSAWBBVV95cUxNXy1NNUJ2dldsX1lHSG9nak9FUjZHc1BnVmlNcVUyQ2htMkZWXzlkT3hzODh6WjB6XzZCR2dERWhJX3J5WkFlN19rX2ItbF80YnBhM3VJSVpZdHMyb05tYl8?oc=5",
+   "tag": "인터넷·소프트웨어"
+  },
+  {
+   "t": "[일본 특징주] 도쿄전력, 원전 빼고 민간 주도로 전환...외부 자본 50% 이상 수용",
+   "d": "12/03 17:00",
+   "s": "뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zSWIwOHNrNVdEbDRNOC1kY0VZSm5oMEtOZmVQa3NQX1VrOHJXc1M0MHJnc2N3UHFDRkhKTGpRUmF5VHNWWUpybUFiaVhOaW93U2VsWGhFYnVFSTdm?oc=5",
+   "tag": "전력·원전"
+  },
+  {
+   "t": "원전·SMR 확대, 전력망 공급망이 성패 가른다",
+   "d": "11/09 17:00",
+   "s": "에너지안전신문",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBRnF1dGkzMzYzeWI3MmRORzl2aUhPLUMxVkZ1RnRncGI5VVRuT3NYc243LUx6dlRHamZFYzNjZ19RUFNYMk53dC1Rb08tMUdWMTJxcVZnaUhSS3N5eHlrcnJESkM?oc=5",
+   "tag": "전력·원전"
   }
  ],
  "flash": [],
