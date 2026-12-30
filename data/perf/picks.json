@@ -1,6 +1,19 @@
 {
  "picks": [
   {
+   "date": "2026-12-30",
+   "code": "0158J0",
+   "name": "제논",
+   "sym": "0158J0.KQ",
+   "close": 50100,
+   "pct": 29.79,
+   "amt_eok": 1071,
+   "vol_man": 219,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-29",
    "code": "0158J0",
    "name": "제논",
@@ -10,8 +23,14 @@
    "amt_eok": 5920,
    "vol_man": 1597,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-30",
+    "open": 19.17,
+    "high": 29.79,
+    "low": 18.26,
+    "close": 29.79
+   }
   },
   {
    "date": "2026-12-29",
@@ -23,8 +42,14 @@
    "amt_eok": 2354,
    "vol_man": 713,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-30",
+    "open": -0.43,
+    "high": 8.11,
+    "low": -1.85,
+    "close": 7.97
+   }
   },
   {
    "date": "2026-12-29",
@@ -36,8 +61,14 @@
    "amt_eok": 1210,
    "vol_man": 115,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-30",
+    "open": -2.68,
+    "high": 4.74,
+    "low": -4.29,
+    "close": 1.16
+   }
   },
   {
    "date": "2026-12-28",

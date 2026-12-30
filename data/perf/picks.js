@@ -1,14 +1,14 @@
 window.PERF = {
- "updated": "2026-12-29 17:57 KST",
+ "updated": "2026-12-30 17:55 KST",
  "summary": {
-  "n": 22,
-  "pending": 4,
-  "win_rate": 40.9,
-  "avg_open": 1.66,
-  "avg_high": 8.75,
-  "avg_low": -6.27,
-  "avg_close": 0.08,
-  "loss_share": 63.6,
+  "n": 25,
+  "pending": 2,
+  "win_rate": 48.0,
+  "avg_open": 2.1,
+  "avg_high": 9.41,
+  "avg_low": -5.03,
+  "avg_close": 1.63,
+  "loss_share": 56.0,
   "best": {
    "name": "제논",
    "date": "2026-12-28",
@@ -22,6 +22,19 @@ window.PERF = {
  },
  "picks": [
   {
+   "date": "2026-12-30",
+   "code": "0158J0",
+   "name": "제논",
+   "sym": "0158J0.KQ",
+   "close": 50100,
+   "pct": 29.79,
+   "amt_eok": 1071,
+   "vol_man": 219,
+   "theme": "재료 미확인",
+   "status": "pending",
+   "d1": null
+  },
+  {
    "date": "2026-12-29",
    "code": "0158J0",
    "name": "제논",
@@ -31,8 +44,14 @@ window.PERF = {
    "amt_eok": 5920,
    "vol_man": 1597,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-30",
+    "open": 19.17,
+    "high": 29.79,
+    "low": 18.26,
+    "close": 29.79
+   }
   },
   {
    "date": "2026-12-29",
@@ -44,8 +63,14 @@ window.PERF = {
    "amt_eok": 2354,
    "vol_man": 713,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-30",
+    "open": -0.43,
+    "high": 8.11,
+    "low": -1.85,
+    "close": 7.97
+   }
   },
   {
    "date": "2026-12-29",
@@ -57,8 +82,14 @@ window.PERF = {
    "amt_eok": 1210,
    "vol_man": 115,
    "theme": "재료 미확인",
-   "status": "pending",
-   "d1": null
+   "status": "done",
+   "d1": {
+    "date": "2026-12-30",
+    "open": -2.68,
+    "high": 4.74,
+    "low": -4.29,
+    "close": 1.16
+   }
   },
   {
    "date": "2026-12-28",
