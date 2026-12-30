@@ -3,11 +3,25 @@ window.NEWS = {
  "label": "12/30 장전뉴스",
  "kr": [
   {
+   "t": "삼성전자·SK하이닉스 목표주가 29~37% 하향…2028년 메모리 둔화 경고",
+   "d": "12/30 11:56",
+   "s": "톱스타뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oajR5WUdENnJqNG5WX0lpTTYxVVRmTm1XMU1seERmU2VNS2c1VE8wbFIwZDZQS05RemFTNnVpcFRoNURiZUEweWc2S0NMQ2x6NGVoU21NdjQzMW9qdW9VeF93RFZqS3o2NFJRcWdIVnJudw?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "공모주 청약증거금에도 이용료…내년 1분기부터 순차 지급",
    "d": "12/30 11:09",
    "s": "서울경제",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GZUVUajk5dkVSTjIzRkgwZlhDMkVwZ2tHX3lZM1MtdEYwcVR3TG9DZ0V2dUhxVmdlcExLWjBpbnVDWUdCUWFzSEtNQ29KU0J5LWfSAVNBVV95cUxPYmpQdWRrR2VhZnRFLS16ejNKNEZNRDZHVC1TcnRKd25uM3lod3pReUJfdGIwaVloUVFGS29tVG9PekpabmtzQkhfTW1HenFRUnVOcw?oc=5",
    "tag": "정책"
+  },
+  {
+   "t": "삼성전자 32만원·하이닉스 190만원...눈높이 ‘뚝’",
+   "d": "12/30 11:08",
+   "s": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54UWFwdEhzZERmQm1vSktKdFJsOHltX2ZuOTJyR3FjWmhkSlNUdzdXUzhSN2x2am9fNEVad3lxVmZfQ2JmSm5mOWlXTHhaRTFNdlF3Rw?oc=5",
+   "tag": "반도체"
   },
   {
    "t": "SK하이닉스, 폐장일 111만 7,000원으로 밀려…장중 3.46% 하락",
@@ -43,20 +57,6 @@ window.NEWS = {
    "s": "비즈니스포스트",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHcjZRTUQ3djhTclRUTHhQenk0aTdZMDA2elhQUjhvUTByMzlURG1MbWV1RnAwazBfY0RoVEJ3QjQzWDBESWtDM2IyY1QwZTJuT2RzYkY3eWE3Rmw4WDlPbGtUR0p0Uk5SY0M0TDFVUVV5ZG8?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "삼성전자·SK하이닉스, 대외 악재 딛고 상승 마감",
-   "d": "12/30 10:00",
-   "s": "nbn 시사경제",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RMkFqMkVISUdFczlqWm5TLUlIMzA5eHNTNUVyai1UVE1xSWVmYXBvWFBSRFdfY2FDdS1UMmpGNXY1Qkl2RFRxd29WQ21tZmZlMTBkMWVhampWVFlUc0Uyd2tKcDNmNHluZnc?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "AI 에이전트로 일반상거래 결제한다…금융위, 단계적 실증 추진",
-   "d": "12/30 10:00",
-   "s": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CS1FNc1A5ZGwtLXdmWGZBUUtvbWMxdHhwU0YzY0dvRnY0bzJqZGNiSi1zNXdBbkdDY1lfMnR6Wm1HNGprOTlFb1JuM0VESXNicHFpRHJfWno0Z2lDTmpaQmNxV2toLTFtTlpiaFZnQS3SAXRBVV95cUxQdW5TNW5pVnFBa0pLR2NoODh4Tm41VWwxUHFXLTB6azgwR1J2Mm5wUGpuMXduR2dZUW42bUQ5R3pWSlROTEJpWWFHcThrQVMtb2hVX3JUc055UjdTQUxscEZVTGtFQnU5dW1HcEdsNUhsSFE5ZA?oc=5",
-   "tag": "정책"
   }
  ],
  "gl": [
@@ -187,12 +187,12 @@ window.NEWS = {
    "t": "외국인 '2차전지株' 사들인다",
    "d": "12/30 10:11",
    "s": "중소기업신문",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRaXVZUWdVV3BFbFRodktqQWw4WnVjbklZWkUzLWkxRW45VF9XLW1FaGVTOGZBSHhiQmw3cERDSXczdXBKeFNQMm9acjl3RWVzNnR4RUpZNlhlTklpeF9jX1luUTVwOHhqblU4UA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50WjlRbHY3LXlDOVJId0lTVzFwS1lGUUtPSGQ4TGFMbjZXUGdxMlM3Mnc4WVV3TWJqNXBTUGlOSTZweGIzLWM5Q2NLSHVLTElDdGpqcjlLdWZ6amhFM0xPaDdvMUphS1hoX05ucXNB?oc=5",
    "tag": "2차전지·ESS"
   },
   {
    "t": "일본 자동차 산업, 중국 투자 상반기 478억 엔 순회수… 역대 최대 속도",
-   "d": "12/30 09:03",
+   "d": "12/30 09:04",
    "s": "다나와 자동차",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5N2RPdjVwNlFkVVFtNnYxeVp4VzJTaW1JVUFaZlZWMmh0bFFCZ2RfT1Q3UTFXcC1TYU9BUHJxS1BsTjZ3NUg4NUxPZzA?oc=5",
    "tag": "자동차"
