@@ -3,6 +3,27 @@
  "label": "12/31 장전뉴스",
  "kr": [
   {
+   "t": "삼성전자·SK하이닉스 합산 영업익 1000조원 전망에도 목표주가 하향",
+   "d": "12/31 11:37",
+   "s": "ABC뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pOEFQX0NXRFAxZVVKSEV0SmZyWnJrRWxCLW9aMkoyNGp2SUFxX3Y2ZDZydzlITEpRRzBsMks4Nm1aYkQ3YlZvMkxaTDRaT2t5X3lJTDQxR29pbjJtVVcwTFUwd9IBZ0FVX3lxTE13TjJ2by1HWkNERlpHYjBFV21tTTVHUDNpZXc2Wms1Y1NwenM4bjU0bWFwWTNwZ3d0dFRxSms3dzg3ejZGMFBVbXRPbFpfS0JwOW9objNNX1pwVFg0VFJRVXV6V0hCRXc?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "\"내 주식만 떨어진 게 아니었다\"…코스피 23% 오를 때 10개 중 7개 하락",
+   "d": "12/31 11:06",
+   "s": "산학뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UbHpXV3dKTEFUVDk1NjBITzU4djl1T3JLcmNDRkZFT1RWYV9MR1U5TFRqTU1ldFk4Vkw1VFRva21Zc05IWVl6Vnl5M2tWdUVhNmlZVFRYWUJmSGZyYXZFWUJMU1R4Wm1SU1BF?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "삼전·닉스 실적 우려 커졌지만…새해 주가 반등론 고개",
+   "d": "12/31 11:04",
+   "s": "신아일보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYMjF4eHVuZEh2QUpaOENBUFVlbFFuLVBucmVCcy1sT3Z3M3BnRmJ6S2JoYU81bDRCb3ZCeVpSRHIzNEJLMGZLQXAzdkNwVG9JZWlwZVhFZ0hHRGNQcGdXUFpCT0Q4SjF0YjQ2QnN4dTE?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "코스피, 반도체 부진 속 5177선 마감…코스닥은 상승",
    "d": "12/31 10:29",
    "s": "기독일보",
@@ -35,27 +56,6 @@
    "d": "12/31 08:19",
    "s": "더구루",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zbHZfM1c4Uk9KSUtDQ29VeXpLX3hzOFo0bDRab1JDTG9uWHBwWEhtelhfRW1wODNQWlNRSmJ5N3FMcjRHUTZYTFVMSTNJNzRqbkRmSWlUWE8yOG0xcFE?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "SK하이닉스, ASML 장비 약 69억 달러 구매…애플, 삼성 D램 30% 인상 수용 (12/31)",
-   "d": "12/31 08:16",
-   "s": "네이버 프리미엄콘텐츠",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTFRZMXdaMVRWZTlDWEdaN3U4d1hHYVdYV0JBX1FSd2lsc29objdacklzelJ6OGNoVFFZMmMtZkpMd1lFQ1lFNFdVUmVSR1gtYWF0a1RYSUxiVGU4a2VLOUduOEdQUEdpRlVaQWRuQ0dzeGNuUTZvYjJldUd6YzlFb2Y5Nk1vUXM?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "“그때 팔았어야 했나”…37만전자·300만닉스의 씁쓸한 연말",
-   "d": "12/31 08:14",
-   "s": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ka2pEX3hYVDFHQmtRZmhHZDBGU0pvSU40RXFJbW9FRUl0M2pfek9xS25xbzRBaW5GRE9wR01iempYd3NrblVtakd5ZGpaVHJsQ3c?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "2027년 국내증시 전망…미국 AI 호황이 부른 고금리, 삼성전자·SK하이닉스의 딜레마",
-   "d": "12/31 07:35",
-   "s": "톱스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Cb08zM2UwZnhMaklKeUtGMjlfcThzZWFBdlpyTWdEcVNES3lNTTdLaC1UYXNiRTRLWXozTW5fWmFVcWN3ejhHeHhELXdJbWlxU0R0QWZjbU8tWEZKMzY4SC1ZVWF5OF9mTVJhSHFEZkt0Zw?oc=5",
    "tag": "반도체"
   }
  ],
@@ -177,6 +177,13 @@
  ],
  "ind": [
   {
+   "t": "임상 3상 특화펀드 2000억 결성…바이오 메가펀드 1조 눈앞",
+   "d": "12/31 10:52",
+   "s": "히트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15ZFhTaWFzQmNUQ0hIRWktMHNEUlZDUVdER0M3NFR6c1pPSWJHTVNtdGpBNGVpeFZlMWVEdFYtT0xNWmtkR3NCaktUUk9POXZUak43dWdLM285TlRiQ1Z0VWJvUS1KemVybFk4?oc=5",
+   "tag": "바이오·헬스"
+  },
+  {
    "t": "신약 개발 기업과 임상 환자 연결하는 플랫폼 가동…일라이릴리 등도 활용",
    "d": "12/31 10:45",
    "s": "한국경제",
@@ -219,10 +226,10 @@
    "tag": "조선·방산"
   },
   {
-   "t": "[오토저널] 중국의 자율주행자동차 산업 동향과 전망",
-   "d": "12/31 03:43",
+   "t": "자동차 산업 판도 바꾸는 中 전기차...KAMA, 한국 브랜드 안심할 수 없다",
+   "d": "12/30 20:16",
    "s": "다나와 자동차",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FaEJSNVZxdFptUld0VmxTVG9RRlNyS05nNFRrRWpqZE90OVZZSFpfRC1HX3NPSk5KMVVPUDQ5V3ZmM3pkbzN0ek5ZRm1lNXNMR04ydlYtTXItMDIzM1E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRai10LXNGQ0o5dXhKVFgzZm1DcHI1VWpBamtJc01KQS1YN1dHekNtaDIyUnhtTjFjbm5YdkszeldESjRBd1l0SVFmQ2Z4MlNucGtEeUh0U1NKdkwwSmc?oc=5",
    "tag": "자동차"
   },
   {
@@ -259,13 +266,6 @@
    "s": "남해안신문",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XWEdZbXV1ZUdJTVVncWhVTlIxWFlLcUxTRm9FSHBnVzZ1WkUzeXplTmczYWMxNmdBSTRCcGhFdk1nWjRpMVU2cjB3TnRlSlNoNkxfb0lPYXdZSm52ak1LNTJzSUhKYkNv?oc=5",
    "tag": "화학·소재"
-  },
-  {
-   "t": "[中바이오굴기②] 신약 개발 '공장' 된 비결…인재·자본·임상의 선순환",
-   "d": "12/30 08:00",
-   "s": "뉴스웍스",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFLTU5Z3JvS1R0TDRvNXJvMmlBMExUQU1BWHJKekxBdjJ5bUxTTW9FUUFpSV83MngzN056aHlWQWJYa1dXRjhHZEFEY0lZVG45UWY5bk5WOHpsY1k1V1BDeGlBSnhXcm1vZW9IdzkzMNIBc0FVX3lxTFBuVWE3VnR3Z3RRT3dNYzVkMFZNYnBuNlp4NHNiY3hfa0cxcDdTSUZTYTFwTFlJdjF2Zm5ZOWNRa1hwNFRycXluV2tTc085R3A3OHVyaEtENmNMM3FxTFliREJBTkhyRUpiWmZOeUJIOTFkWUk?oc=5",
-   "tag": "바이오·헬스"
   },
   {
    "t": "[연말특집] 로봇신문이 선정한 ‘2026년 국내 10대 로봇뉴스’",
