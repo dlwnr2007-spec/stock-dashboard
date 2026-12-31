@@ -3,6 +3,27 @@ window.NEWS = {
  "label": "12/31 장전뉴스",
  "kr": [
   {
+   "t": "AI 투자에 달라진 증시 판도…코스피 반도체 독주·코스닥 바이오 약화",
+   "d": "12/31 14:31",
+   "s": "뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ia05LLWNPWWZzYTJCLVpxakxRNHBaSWpGOHpsMmp1dHgzUHcyZ1dRbjB6TUFYUGhFQW5ITWNiOU9Mcl9YQjRLQlpTSHVESHBSUDZlOXRhSXJSd3BN?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "[마켓H] 개미는 반도체 '올인'했는데…수익률은 광통신·보안주가 날았다",
+   "d": "12/31 14:14",
+   "s": "한스경제",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DeENTcEUzZ1RvR2EtWG5lX2otLUpLT2VqYjZmWGw2bjl4TV9ZQWRqRWd1b0x1YURERFRmRjhZYXBpUnhJZ1Rja09DR1luVVRKOUJ5UE85RlBRWlB5N1U1Q1hjdnljRS1UUWZF0gFvQVVfeXFMTnROM1J4QlQ4X3NiUk9mRFFhc3ZVRUhuT0FyX3dIc2RFeXpOLXFpSFlfbHhRRTNCNjJpZ0V1WWVYUkRBQ1BKV3phcEJTdGF3UWhJMDZ3a3VnSVFBNmh1YTBDd2M3U3lyX1EyM0o1UWNF?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "정부 '서학개미 복귀' 세제지원·제약 모두 없애, 국내 증시 장기투자 유인 조성 중요해진다",
+   "d": "12/31 13:30",
+   "s": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzSlZtN2FBY1ZhREdJZC11a1NidDBOZVdyb1lCMzJUYXQ5X051SVRkamY1QThVLTh2TUJPbU1fcm1LQmtIS1QxT2NmbnhKT3kyQ2JaUVdrdGxmNGEwUXVTU2F2d1FsN1QzRVl0ZWlIODhLSjQ?oc=5",
+   "tag": "정책"
+  },
+  {
    "t": "로템 vs LIG, '전투용 로봇개' 진검승부…軍 무인전력 선점 경쟁 본격화",
    "d": "12/31 13:00",
    "s": "매일일보",
@@ -35,27 +56,6 @@ window.NEWS = {
    "d": "12/31 11:06",
    "s": "산학뉴스",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UbHpXV3dKTEFUVDk1NjBITzU4djl1T3JLcmNDRkZFT1RWYV9MR1U5TFRqTU1ldFk4Vkw1VFRva21Zc05IWVl6Vnl5M2tWdUVhNmlZVFRYWUJmSGZyYXZFWUJMU1R4Wm1SU1BF?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "삼전·닉스 실적 우려 커졌지만…새해 주가 반등론 고개",
-   "d": "12/31 11:04",
-   "s": "신아일보",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYMjF4eHVuZEh2QUpaOENBUFVlbFFuLVBucmVCcy1sT3Z3M3BnRmJ6S2JoYU81bDRCb3ZCeVpSRHIzNEJLMGZLQXAzdkNwVG9JZWlwZVhFZ0hHRGNQcGdXUFpCT0Q4SjF0YjQ2QnN4dTE?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "코스피, 반도체 부진 속 5177선 마감…코스닥은 상승",
-   "d": "12/31 10:29",
-   "s": "기독일보",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4WFdHazBEMlNMd2FEQlplRUV2YnJVbmRwWUgtT0dPWk9QQkJHLUFtN0JhcF83ZlNld1JRWXJsbUtLZmtGX09VNGNSVGFFckFOaDhTZFRuNNIBXEFVX3lxTE9ZeTRiVWRsRHFVeTY4NWtXNXowR0Y3dXp1TlRacE9SZER2dzJWYjZqYi1FaU5ObElNUUp6d2dWQUQtcFNYREtXUUctUnBsZHd5MUo3S251Yzg1b2tJ?oc=5",
-   "tag": "국내 증시"
-  },
-  {
-   "t": "“HBM 수요 35배 폭증” 대박 전망 나왔다…처참했던 삼전닉스 주가, 내년엔 대반전 오나? [집중진단]",
-   "d": "12/31 10:14",
-   "s": "SBS Biz",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qdUlrM3hLM0NDb1dhOXBiY3JfTVZUMEZBMlowR2t1UDNUVEcwTEpBTi1UMnk2TmZobS1aSmpHQkliUVprdVZjOXNwX1Z5ZUdhVW1V0gFYQVVfeXFMUE5yYzlCR2ZnTzFLNmxBRU5yNmtwanZsMWRHdkEtcFNES1B5dGU0dEo3NllPZWFkMkVGeExQZnNxYXlUV1kzaTNYSWc3WnRFRnV5UDhFUlpaeA?oc=5",
    "tag": "반도체"
   }
  ],
@@ -296,6 +296,13 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   },
   {
+   "t": "[위클리오늘] HJ중공업, 해군 고속정 18척 전량 수주에 협력사 상생까지…조선·방산 경쟁력 강화",
+   "d": "12/28 17:26",
+   "s": "위클리오늘",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HcjFNSFJBek42eWt3SXVYRGRuMnNlb1M4eGp4ZjZmNDU1OGs4YlhFZ0ZRWUNBOXV6OWFlNFJaVEVZVTVGSVNIeWhETFQtandVaTlBbnNEaFBsYVBvQlhaUmpjNnFTOTZNcFM5Yy1n?oc=5",
+   "tag": "조선·방산"
+  },
+  {
    "t": "1월 전국 아파트 1만5878세대 분양 예정",
    "d": "12/28 14:17",
    "s": "매일일보",
@@ -308,13 +315,6 @@ window.NEWS = {
    "s": "dhns.co.kr",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93RElIOHBCV0dONTcwUllFdzZ3RkdQUE9jOUsxRGIzNkVsUTVsNVd5NkgzSlZFcXFIV2Z4MEx6ZzhqUkhEOTF5Nk51MlhXeFl4bHhBSEstZjA0VnZ1ZFVMbWVHMk1XUUE?oc=5",
    "tag": "소비재·유통"
-  },
-  {
-   "t": "[2026 방산·조선 10대 뉴스] 방산 신규 수주 주춤, 조선 수익성 개선…글로벌 생산 경쟁 본격화",
-   "d": "12/23 08:30",
-   "s": "폴리뉴스 Polinews",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16MmtQckg3VFhxdE5vZmdjdmpaaXZvejFRWGxkMHNXTk9lR0w0UU5oc0doTTlnZ3dURXV3TTRvdFFic1YyYTRKVkJXRTNfczBja2tra2c3MDIySldlckRLenM5X1BfTWNCYnBnQUt3?oc=5",
-   "tag": "조선·방산"
   }
  ],
  "flash": [],
