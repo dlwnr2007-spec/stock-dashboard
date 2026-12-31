@@ -3,6 +3,13 @@
  "label": "12/31 장전뉴스",
  "kr": [
   {
+   "t": "로템 vs LIG, '전투용 로봇개' 진검승부…軍 무인전력 선점 경쟁 본격화",
+   "d": "12/31 13:00",
+   "s": "매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OQzVHNEVyY3FzX1VQbmpwcXlqZVhxSTh0OTM4b0NMZzVLMHgtSFVZNGVrLXNVZml1MDZyOFZDbUVOZXowZ1JvallUZ0RIdlg0R01keEFzSE03bEFJWDRrcUphVVI?oc=5",
+   "tag": "산업"
+  },
+  {
    "t": "반도체의 몰락? 흔들리는 삼성전자와 SK하이닉스",
    "d": "12/31 11:46",
    "s": "한국공공정책신문",
@@ -49,13 +56,6 @@
    "d": "12/31 10:14",
    "s": "SBS Biz",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qdUlrM3hLM0NDb1dhOXBiY3JfTVZUMEZBMlowR2t1UDNUVEcwTEpBTi1UMnk2TmZobS1aSmpHQkliUVprdVZjOXNwX1Z5ZUdhVW1V0gFYQVVfeXFMUE5yYzlCR2ZnTzFLNmxBRU5yNmtwanZsMWRHdkEtcFNES1B5dGU0dEo3NllPZWFkMkVGeExQZnNxYXlUV1kzaTNYSWc3WnRFRnV5UDhFUlpaeA?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "삼성전자·SK하이닉스, 내년 영업익 1000조 전망…목표주가는 하향",
-   "d": "12/31 09:50",
-   "s": "산경투데이",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fOWdVeVczV251R2g4aTY5TFVYRURtVklUSmNMeExGVmxZRVg5M2ZkTUhQN2NFN0xwY2g5RUVrQjBLNDJzcFUxUXhKSmJac1g1UFhDQ2h1UWtzQ1pZUWR6WkdVUGE2YXozTko3VTdlVHnSAXRBVV95cUxQRG5sNVlac2FTUXhoN2ZBZXF2N3BDM0RxTHNxdU12MVRwY2JXTnlkSjNNTVE0TlpKeVZkOWRxUVJ0VVZlRHR3S0ZvNDFsMEF0UDBmRUpuanZrQkRGV2p3MkRqTHNXMW8xLWZrUnZqYnRiZEp1ZA?oc=5",
    "tag": "반도체"
   }
  ],
@@ -199,9 +199,9 @@
   },
   {
    "t": "수입 전기차 두 배 팔렸는데…국내 자동차 산업도 웃었을까",
-   "d": "12/31 10:01",
-   "s": "지피코리아",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53alM0cjhpdlp5aFMtTDdNczlWV2ljSHF4UFRGYmpsOG54LWd6UGtCTHlNWXN2My1zcTIxTWtpd2wzR0NVUkp2QXllN01oeXRfTUdxc0wzU2QyOFJ4eTZLOUxnX0p5cUJBUFHSAW5BVV95cUxONlpaOGwzZDZhbHpWZnZEUE5ncllWWElpUFM2N21GcGplY2UyZFZ2cjVfY053UmVrbnM2MDNZQVQ2QUtLYXE0YXRyZkFWX2hDTE9SaHZqTDFLOC1yemVsakhoYUk5QjU3Qm9pcHFuZw?oc=5",
+   "d": "12/31 10:02",
+   "s": "Daum",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zQ1RJVDhxNnhKblc3dU5VNXR1aVpCdExXQnpwMmpxRlBGOUNwa0E2RUtQYkZhZWdpaHY5WmJDV1Nob3ZNNlE?oc=5",
    "tag": "자동차"
   },
   {
@@ -226,10 +226,10 @@
    "tag": "조선·방산"
   },
   {
-   "t": "자동차 산업 판도 바꾸는 中 전기차...KAMA, 한국 브랜드 안심할 수 없다",
-   "d": "12/30 20:16",
+   "t": "[오토저널] 중국의 자율주행자동차 산업 동향과 전망",
+   "d": "12/31 03:43",
    "s": "다나와 자동차",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRai10LXNGQ0o5dXhKVFgzZm1DcHI1VWpBamtJc01KQS1YN1dHekNtaDIyUnhtTjFjbm5YdkszeldESjRBd1l0SVFmQ2Z4MlNucGtEeUh0U1NKdkwwSmc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FaEJSNVZxdFptUld0VmxTVG9RRlNyS05nNFRrRWpqZE90OVZZSFpfRC1HX3NPSk5KMVVPUDQ5V3ZmM3pkbzN0ek5ZRm1lNXNMR04ydlYtTXItMDIzM1E?oc=5",
    "tag": "자동차"
   },
   {
