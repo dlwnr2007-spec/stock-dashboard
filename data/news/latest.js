@@ -3,6 +3,20 @@ window.NEWS = {
  "label": "12/31 장전뉴스",
  "kr": [
   {
+   "t": "반도체의 몰락? 흔들리는 삼성전자와 SK하이닉스",
+   "d": "12/31 11:46",
+   "s": "한국공공정책신문",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9PeUs0RTlDWXhqZDI4ckZnZUpob1hKZFpvMnRyMk1jMjdUMHRaU0t2T3V0UUNIU0VNcWVMQ3BYbXRqcDE2?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "삼전닉 영업익 1000조 전망에도 '불안'…주가 반등할까",
+   "d": "12/31 11:38",
+   "s": "문화저널21",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81TkFwaGRkLXFEdENaN3JQc25YaW95RXlRaVprRHNOVVVzejRqRHBSbGRBcEE5MTlNWEdrZ0dRamsyeWozTURrS1N4OE82TkJ2eC1MR2hiVVBIRWpSLUF3ZjB1ZW85QVU?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "삼성전자·SK하이닉스 합산 영업익 1000조원 전망에도 목표주가 하향",
    "d": "12/31 11:37",
    "s": "ABC뉴스",
@@ -31,31 +45,17 @@ window.NEWS = {
    "tag": "국내 증시"
   },
   {
+   "t": "“HBM 수요 35배 폭증” 대박 전망 나왔다…처참했던 삼전닉스 주가, 내년엔 대반전 오나? [집중진단]",
+   "d": "12/31 10:14",
+   "s": "SBS Biz",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qdUlrM3hLM0NDb1dhOXBiY3JfTVZUMEZBMlowR2t1UDNUVEcwTEpBTi1UMnk2TmZobS1aSmpHQkliUVprdVZjOXNwX1Z5ZUdhVW1V0gFYQVVfeXFMUE5yYzlCR2ZnTzFLNmxBRU5yNmtwanZsMWRHdkEtcFNES1B5dGU0dEo3NllPZWFkMkVGeExQZnNxYXlUV1kzaTNYSWc3WnRFRnV5UDhFUlpaeA?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "삼성전자·SK하이닉스, 내년 영업익 1000조 전망…목표주가는 하향",
    "d": "12/31 09:50",
    "s": "산경투데이",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fOWdVeVczV251R2g4aTY5TFVYRURtVklUSmNMeExGVmxZRVg5M2ZkTUhQN2NFN0xwY2g5RUVrQjBLNDJzcFUxUXhKSmJac1g1UFhDQ2h1UWtzQ1pZUWR6WkdVUGE2YXozTko3VTdlVHnSAXRBVV95cUxQRG5sNVlac2FTUXhoN2ZBZXF2N3BDM0RxTHNxdU12MVRwY2JXTnlkSjNNTVE0TlpKeVZkOWRxUVJ0VVZlRHR3S0ZvNDFsMEF0UDBmRUpuanZrQkRGV2p3MkRqTHNXMW8xLWZrUnZqYnRiZEp1ZA?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "9천 선 돌파했던 코스피, 올해 마지막 날 5,177.80으로 마감",
-   "d": "12/31 09:24",
-   "s": "내외뉴스통신",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tXzhOTzZFMmcyV2JrVjZGUHQteS1DeE5kek90bXA0SXZTMTkzanVVNFN5YmNWYlAtVF9Ednp1ZTBFVWx0UGhEWjZOTXROVmhpYXAwU1pPY09LLUZGRklOMUJRTVFUU1M5Z25XcNIBcEFVX3lxTFBJbUVrNkxCZHBfWnBZWEwwdnRVdTZFeXlPVjdtWklxcm95YmplX1NNYzVWeVV4QVdEektkcWVyQXRmel85S0VkU2FyTEdnU21CcUF3clRaUEM4LTNZbUhRdXRPUGIwZHk2eHNSWDRPbEQ?oc=5",
-   "tag": "국내 증시"
-  },
-  {
-   "t": "[정책포커스] 금융위, 다가오는 양자시대 질서 있는 양자내성암호 전환...새로운 보안체계 수립",
-   "d": "12/31 09:17",
-   "s": "시사캐스트",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NcHZzX1MwWmpjaTFUc0FlMTNqc0FvYnN3WTdaWG5yaE93Z1FyOXRKV0xfcmxDR3lfTlEyeTF2c1NYY2VrcjRwd3dJLW43QVZxMUdycjNyRVBFa2xZVkJ4T1NLeU5vM2tt?oc=5",
-   "tag": "정책"
-  },
-  {
-   "t": "삼성전자, AI 투자 지속성 우려에 26년 만에 최악의 분기 주가 하락",
-   "d": "12/31 08:19",
-   "s": "더구루",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zbHZfM1c4Uk9KSUtDQ29VeXpLX3hzOFo0bDRab1JDTG9uWHBwWEhtelhfRW1wODNQWlNRSmJ5N3FMcjRHUTZYTFVMSTNJNzRqbkRmSWlUWE8yOG0xcFE?oc=5",
    "tag": "반도체"
   }
  ],
@@ -119,6 +119,13 @@ window.NEWS = {
  ],
  "ec": [
   {
+   "t": "[심층분석] 2027 달러·금리·환율 그리고 한국 경제",
+   "d": "12/31 10:18",
+   "s": "수도시민경제",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91N3JqZXBtSkVYVnVDVkJiOXd0VnhGYnNJekRNeTFFMkxBWTVfbHVOOVE5Z083TmZ4dTZLdnhKVUg4dlRaT0twVzQxVzA0RFBYTEFJ?oc=5",
+   "tag": "금리·환율"
+  },
+  {
    "t": "[2026 경제 결산 ⑩] 고환율 시대의 대한민국…강달러와 금리의 덫에 빠진 한국 경제",
    "d": "12/31 09:34",
    "s": "https://www.climatepol.com/",
@@ -165,13 +172,6 @@ window.NEWS = {
    "d": "12/30 18:45",
    "s": "아주경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LVDhTbndUQUtuM3FVOEZMWGthSFJsZkVXMzBhTDVCdFdOdTNsd2ZOcHhBWGFoSmJmS3FrRl9OZkVZajRJRXlRSU85VVc5Q29sV0RSUVd4WDdVQQ?oc=5",
-   "tag": "금리·환율"
-  },
-  {
-   "t": "[2026년 결산③] '반도체 호황' 원·달러 환율 변동폭 239원… 롤러코스터 원화강세",
-   "d": "12/30 15:33",
-   "s": "글로벌이코노믹",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjQ1QjcxM3I0YTJtR2JydlZ5cTI3MTc5X25RaDR5QlFnY0JDR0RmNEtuSDdwWTBMZUlxTnN5YjMzQW9obk1WVXVJUmlDTnVON0pUQnR2LVUzSlNWZnh1ZVlnVkZ1WWFOV2V0TVFjc0d1Wk10bWdETVpEa25wX0p2S0JwX1I?oc=5",
    "tag": "금리·환율"
   }
  ],
@@ -240,6 +240,13 @@ window.NEWS = {
    "tag": "화학·소재"
   },
   {
+   "t": "임지락 화순군수 \"반도체 산업대전환, 대도약 기회로\"",
+   "d": "12/30 14:32",
+   "s": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iVWZVREdMdG12VjlXcjl4bzROREJWenB3dlh6QkZXVTk3ZTRCT0dndlpJWnJVMDVBZkh6eUR2VC1vb241Wl9RS2dTOHJzSy00Vk1DakpPLXpnY3FtWDBvLdIBeEFVX3lxTE9RUWNrRGtJeEN4a29hZW1faTFxLVNSN21mc2RrWF81b0o4dkI1b2ZuVHpoX2w3OS1meGtqSVo3OXR2YjBEb2lmLUNzclVRSWdaY1JnZkRuVnRsWE5hZWE3YXZQeVNOeldvRDRBODBNQTFHSlgwOUp2Tw?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "“없어서 못 팔았다”…AI가 바꿔놓은 반도체 산업 [2026 반도체 결산]",
    "d": "12/30 14:31",
    "s": "매일경제",
@@ -273,13 +280,6 @@ window.NEWS = {
    "s": "로봇신문",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yc285RWNOV2FsQWxxeG5hczR1dGpUc3JvQUNxVlNmdmF1bGtCc2h4X3RCZkFRazhjLWtUZHVOY3lHTWFPd29wYlhUaldheFFNb0F4ZE1zeWM4SU9fUDNXY19FNFVrVmFfRUdVZQ?oc=5",
    "tag": "로봇·자동화"
-  },
-  {
-   "t": "[fn광장] 반도체산업 지속성장 위한 5가지 조건",
-   "d": "12/29 19:10",
-   "s": "파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hcjZ4RVQ2YlZjTXg1cVVJSzh2ZXRRTUVRcmZ5Qng0WGlOMVpKNlpNNTdPVDJWMTR3S3hlWm9oS04wS0Q0S2JBR3R3NTZ5MFgzUmVPQnFfSTdlQQ?oc=5",
-   "tag": "반도체"
   },
   {
    "t": "[2026결산⑦-2차전지] ESS서 활로 찾은 K배터리···수익성·기술 경쟁력은 과제",
