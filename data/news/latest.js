@@ -3,6 +3,34 @@ window.NEWS = {
  "label": "12/31 장전뉴스",
  "kr": [
   {
+   "t": "SK하이닉스도 저평가 분석…반도체株 새해 반등할까",
+   "d": "12/31 15:27",
+   "s": "핀포인트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Rc3N3R2dRMFRUNlBlZ2g3c3pLeGpTQ25kc19FQnJGRi14M0s3d3ZvckZXUmthY1BQRVhEU05BWVlVbURhS2FzTHJaY00xUmI2QUhsRmpYdXgtcW9kUXZFeXlYaTRFOGhTU0RHWGVvQVJlaWM?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "주가는 고점서 반토막, 판은 뒤집히는 중…삼성전자 'HBM 1위 탈환' 시나리오",
+   "d": "12/31 15:15",
+   "s": "투데이e코노믹",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yX3REcEtZbDhvMXlhSk1kWlFlalZDQzRGdEZfYnhKMjU2cjhuano2WXFzcFdBOFB2RXc3dWtVbzhJcGU2Z0dHRW9RVGFZLVBJVDJPcERBR2xzQ3pmZmJHRXVfcFU2b2c?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "[테크 리포트] 피지컬 AI 시대, 휴머노이드 로봇의 성능을 좌우하는 전력반도체 기술",
+   "d": "12/31 15:00",
+   "s": "테크월드",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNTjdMaVhPRG1wYUp4dFc5cFR3bjdjang1Wk1DYkNHRlJmQXQtVXJsemxpdVNsTXRWOUx3VjN4RUR5Uk5fMUhYZ3Z0UngwbzZQN1ZENXlSZGhJRno4RHRDaUlxSjFaQWR3?oc=5",
+   "tag": "산업"
+  },
+  {
+   "t": "반토막 난 삼성전자·SK하이닉스…그래도 내년엔 반도체?",
+   "d": "12/31 14:48",
+   "s": "세계일보",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DV21VaWljdWlyY0JiNTI1NjU4YUNwMWFWY3d5NmU0THp6R3QzRUxka0NGRGR4Tmw0eHU5UWswblpqWloyZDYzaHNUZUZDbi1PcVFwa0hzTVnSAVdBVV95cUxNNWVvQ2pzZHNTbzROMEtycWt0Y2d1cDJuMVkxR3F2VkRBdkZHd2UxMWR2Uy0wcm5ENWhKMndJdjZYM093WTBrNVRNSTVhV1l1Vlo3QjUxT2s?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "AI 투자에 달라진 증시 판도…코스피 반도체 독주·코스닥 바이오 약화",
    "d": "12/31 14:31",
    "s": "뉴스핌",
@@ -13,7 +41,14 @@ window.NEWS = {
    "t": "[마켓H] 개미는 반도체 '올인'했는데…수익률은 광통신·보안주가 날았다",
    "d": "12/31 14:14",
    "s": "한스경제",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DeENTcEUzZ1RvR2EtWG5lX2otLUpLT2VqYjZmWGw2bjl4TV9ZQWRqRWd1b0x1YURERFRmRjhZYXBpUnhJZ1Rja09DR1luVVRKOUJ5UE85RlBRWlB5N1U1Q1hjdnljRS1UUWZF0gFvQVVfeXFMTnROM1J4QlQ4X3NiUk9mRFFhc3ZVRUhuT0FyX3dIc2RFeXpOLXFpSFlfbHhRRTNCNjJpZ0V1WWVYUkRBQ1BKV3phcEJTdGF3UWhJMDZ3a3VnSVFBNmh1YTBDd2M3U3lyX1EyM0o1UWNF?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DeENTcEUzZ1RvR2EtWG5lX2otLUpLT2VqYjZmWGw2bjl4TV9ZQWRqRWd1b0x1YURERFRmRjhZYXBpUnhJZ1Rja09DR1luVVRKOUJ5UE85RlBRWlB5N1U1Q1hjdnljRS1UUWZF?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "[2027 증시 대전망②] 삼성전자 69만원 vs 27만원, SK하이닉스 400만원 vs 105만원…엇갈린 증권가",
+   "d": "12/31 14:00",
+   "s": "데일리25",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CVWRUOWlRdkw1aUJkeGw5OTA4cng5bXhUaWptODNmN1ZNX1lBTWRJQWtUUkw2QWZPQ3Rtdnl5Mk5nR2lXZXg0YVpPVmYtNUtlR0l6LUJsRGJWSTBQaDVVdUh3REZpbGcxV05zOTV3?oc=5",
    "tag": "반도체"
   },
   {
@@ -22,44 +57,16 @@ window.NEWS = {
    "s": "비즈니스포스트",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzSlZtN2FBY1ZhREdJZC11a1NidDBOZVdyb1lCMzJUYXQ5X051SVRkamY1QThVLTh2TUJPbU1fcm1LQmtIS1QxT2NmbnhKT3kyQ2JaUVdrdGxmNGEwUXVTU2F2d1FsN1QzRVl0ZWlIODhLSjQ?oc=5",
    "tag": "정책"
-  },
-  {
-   "t": "로템 vs LIG, '전투용 로봇개' 진검승부…軍 무인전력 선점 경쟁 본격화",
-   "d": "12/31 13:00",
-   "s": "매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OQzVHNEVyY3FzX1VQbmpwcXlqZVhxSTh0OTM4b0NMZzVLMHgtSFVZNGVrLXNVZml1MDZyOFZDbUVOZXowZ1JvallUZ0RIdlg0R01keEFzSE03bEFJWDRrcUphVVI?oc=5",
-   "tag": "산업"
-  },
-  {
-   "t": "반도체의 몰락? 흔들리는 삼성전자와 SK하이닉스",
-   "d": "12/31 11:46",
-   "s": "한국공공정책신문",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9PeUs0RTlDWXhqZDI4ckZnZUpob1hKZFpvMnRyMk1jMjdUMHRaU0t2T3V0UUNIU0VNcWVMQ3BYbXRqcDE2?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "삼전닉 영업익 1000조 전망에도 '불안'…주가 반등할까",
-   "d": "12/31 11:38",
-   "s": "문화저널21",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81TkFwaGRkLXFEdENaN3JQc25YaW95RXlRaVprRHNOVVVzejRqRHBSbGRBcEE5MTlNWEdrZ0dRamsyeWozTURrS1N4OE82TkJ2eC1MR2hiVVBIRWpSLUF3ZjB1ZW85QVU?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "삼성전자·SK하이닉스 합산 영업익 1000조원 전망에도 목표주가 하향",
-   "d": "12/31 11:37",
-   "s": "ABC뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pOEFQX0NXRFAxZVVKSEV0SmZyWnJrRWxCLW9aMkoyNGp2SUFxX3Y2ZDZydzlITEpRRzBsMks4Nm1aYkQ3YlZvMkxaTDRaT2t5X3lJTDQxR29pbjJtVVcwTFUwd9IBZ0FVX3lxTE13TjJ2by1HWkNERlpHYjBFV21tTTVHUDNpZXc2Wms1Y1NwenM4bjU0bWFwWTNwZ3d0dFRxSms3dzg3ejZGMFBVbXRPbFpfS0JwOW9objNNX1pwVFg0VFJRVXV6V0hCRXc?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "\"내 주식만 떨어진 게 아니었다\"…코스피 23% 오를 때 10개 중 7개 하락",
-   "d": "12/31 11:06",
-   "s": "산학뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UbHpXV3dKTEFUVDk1NjBITzU4djl1T3JLcmNDRkZFT1RWYV9MR1U5TFRqTU1ldFk4Vkw1VFRva21Zc05IWVl6Vnl5M2tWdUVhNmlZVFRYWUJmSGZyYXZFWUJMU1R4Wm1SU1BF?oc=5",
-   "tag": "반도체"
   }
  ],
  "gl": [
+  {
+   "t": "美 증시, 대형 기술주 약세에 3거래일 연속 하락…다우 5만선 붕괴 [뉴욕증시]",
+   "d": "12/31 09:25",
+   "s": "매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DU1BBUmV6aGFBREVsSWNadUxyR283V0hrbDJwS1JuUm04UTN1bzBRSVRNejFzVnFTZFFpX25iMDVHeVQ2SFYzOVVnNmx0N2UzYkpvb3BxWlVfTlk3ZHdMNVV6WUc?oc=5",
+   "tag": "미국 증시"
+  },
   {
    "t": "[뉴욕증시] 다우 5만선 붕괴…연준 빅스텝 거론에 하락",
    "d": "12/31 08:05",
@@ -107,13 +114,6 @@ window.NEWS = {
    "d": "12/31 06:36",
    "s": "머니투데이",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0WHlLenI3eHpEdzNnQVRFSlFrS3IzR3BQWFpJeUxKOVdyU2MzR3dhS2puS2paWUtpX2pPTDBtblU4eVRaal9fV0J3VjNGY1M2NnU0STEySTFpbm1hMlpLTTVnVktjNFVu0gFuQVVfeXFMT3VJRXJteXVPLVd6Nkl0aUdKUFU0OWtDeWZxRlk2THNPem5kdUJZS21hQmVVZko1OG1ZS1huTWZkTjlaazM1Zmh2MnlqTlZuejh5ZXZleEtQUVZ5UnVjLVVMWi1uRHV2ekVSaXlfUGc?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "[뉴욕마감]사흘째 하락…AI 불확실성·추가 긴축에 다우 5만선 붕괴",
-   "d": "12/31 06:35",
-   "s": "뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HdmtlYTRXRDY4ejN6ZWJiSlBTcUJkZ2d1MEtzLVl4ZzNXbFo2TlZDRi1JTXMtUE0tUGJyNW4tbUFFVmNfYWl4RnI0WWlxRGFYU0I2NjlhZXA?oc=5",
    "tag": "미국 증시"
   }
  ],
@@ -205,6 +205,13 @@ window.NEWS = {
    "tag": "자동차"
   },
   {
+   "t": "[2027 달라지는 것] 내년 공공 AI로봇 1400대 보급…로봇산업 육성 '박차'",
+   "d": "12/31 10:00",
+   "s": "뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3MFBCUEwtU2ZPN1J0RFU3Skw4NVRjVVFHVmpyMGNodEY0X3ZVT2NnZ0gwSHYtemw1bHZZLXNkcEhKZGZadFBSMklnQW44a3hfamlyVkF2aHFPV2lJ?oc=5",
+   "tag": "로봇·자동화"
+  },
+  {
    "t": "신한금융, 지주·은행 포용금융 최고책임자 지정",
    "d": "12/31 09:22",
    "s": "뉴스핌",
@@ -254,13 +261,6 @@ window.NEWS = {
    "tag": "반도체"
   },
   {
-   "t": "국내 로봇산업 6.6조로 '쑥'…수출은 역성장",
-   "d": "12/30 14:26",
-   "s": "이데일리",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNako5MHdLWjh5LXlFcjVNMXA3QkpseVdvUDdXYzhKVHVKREgxMGtNOFZDTUZwOXpFMWJ3V0FrQmxPUGFDdFU5em5fNlpNdU5aYUkwT3ZhZzRQVnNjM1g1MTEtRnNSSEd1RTU4dndVVGlGelhzMVRxbW5uVlVUVHdFLQ?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
    "t": "현대건설 ‘힐스테이트 고덕엘리스트’ 분양 中",
    "d": "12/30 14:13",
    "s": "시사오늘",
@@ -275,13 +275,6 @@ window.NEWS = {
    "tag": "화학·소재"
   },
   {
-   "t": "[연말특집] 로봇신문이 선정한 ‘2026년 국내 10대 로봇뉴스’",
-   "d": "12/30 00:17",
-   "s": "로봇신문",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yc285RWNOV2FsQWxxeG5hczR1dGpUc3JvQUNxVlNmdmF1bGtCc2h4X3RCZkFRazhjLWtUZHVOY3lHTWFPd29wYlhUaldheFFNb0F4ZE1zeWM4SU9fUDNXY19FNFVrVmFfRUdVZQ?oc=5",
-   "tag": "로봇·자동화"
-  },
-  {
    "t": "[2026결산⑦-2차전지] ESS서 활로 찾은 K배터리···수익성·기술 경쟁력은 과제",
    "d": "12/29 16:38",
    "s": "시사저널e",
@@ -294,6 +287,13 @@ window.NEWS = {
    "s": "핀포인트뉴스",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYZXNDeHIyQ0hQZFo1bXlNQ2J0MDA4b1BXdmJVMV8wcDJQb21odXNkY0ZSV0I2QWNJODJuWm01ci1DSkFSamhCRWtQNFdFYmtyY3FOVE1sM2VsYWZNd0dTS0dxTUdUbWl2UDdwUW5uXzI3VGM?oc=5",
    "tag": "2차전지·ESS"
+  },
+  {
+   "t": "CES 2027 관전 포인트는…“로봇 손·관절·센서 주목”",
+   "d": "12/29 10:06",
+   "s": "이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVTFfUk9hc1dobm5hb3NBbG1aeUpDNjdJVWRXX00zUnJucnY0SXBWdEwxRzdya0NCUUJabmhTT1hRX0JiN0t5VmFueDNkUk1LQVo4X012c0IxMmpFM0c2WG9CTFZteVc3cno1N0oxcUY1N0Z6ckl4NW5yYkpnU3dpOA?oc=5",
+   "tag": "로봇·자동화"
   },
   {
    "t": "[위클리오늘] HJ중공업, 해군 고속정 18척 전량 수주에 협력사 상생까지…조선·방산 경쟁력 강화",
