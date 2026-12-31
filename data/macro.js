@@ -1,5 +1,5 @@
 window.MACRO = {
- "updated": "2026-12-31 08:31 KST",
+ "updated": "2027-01-01 08:30 KST",
  "net": [
   {
    "date": "2026-12-02",
@@ -28,10 +28,17 @@ window.MACRO = {
    "walcl": 6711.9,
    "tga": 872.5,
    "rrp": 319.8
+  },
+  {
+   "date": "2026-12-30",
+   "net": 5467.1,
+   "walcl": 6704.3,
+   "tga": 925.2,
+   "rrp": 312.0
   }
  ],
- "net_latest": 5519.6,
- "net_chg4w": 107.0,
+ "net_latest": 5467.1,
+ "net_chg4w": 54.5,
  "net_trend": "증가",
  "real10": {
   "date": null,
