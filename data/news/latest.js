@@ -3,6 +3,27 @@ window.NEWS = {
  "label": "12/31 장전뉴스",
  "kr": [
   {
+   "t": "코스피, 반도체 부진 속 5177선 마감…코스닥은 상승",
+   "d": "12/31 10:29",
+   "s": "기독일보",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4WFdHazBEMlNMd2FEQlplRUV2YnJVbmRwWUgtT0dPWk9QQkJHLUFtN0JhcF83ZlNld1JRWXJsbUtLZmtGX09VNGNSVGFFckFOaDhTZFRuNNIBXEFVX3lxTE9ZeTRiVWRsRHFVeTY4NWtXNXowR0Y3dXp1TlRacE9SZER2dzJWYjZqYi1FaU5ObElNUUp6d2dWQUQtcFNYREtXUUctUnBsZHd5MUo3S251Yzg1b2tJ?oc=5",
+   "tag": "국내 증시"
+  },
+  {
+   "t": "삼성전자·SK하이닉스, 내년 영업익 1000조 전망…목표주가는 하향",
+   "d": "12/31 09:50",
+   "s": "산경투데이",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fOWdVeVczV251R2g4aTY5TFVYRURtVklUSmNMeExGVmxZRVg5M2ZkTUhQN2NFN0xwY2g5RUVrQjBLNDJzcFUxUXhKSmJac1g1UFhDQ2h1UWtzQ1pZUWR6WkdVUGE2YXozTko3VTdlVHnSAXRBVV95cUxQRG5sNVlac2FTUXhoN2ZBZXF2N3BDM0RxTHNxdU12MVRwY2JXTnlkSjNNTVE0TlpKeVZkOWRxUVJ0VVZlRHR3S0ZvNDFsMEF0UDBmRUpuanZrQkRGV2p3MkRqTHNXMW8xLWZrUnZqYnRiZEp1ZA?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "9천 선 돌파했던 코스피, 올해 마지막 날 5,177.80으로 마감",
+   "d": "12/31 09:24",
+   "s": "내외뉴스통신",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tXzhOTzZFMmcyV2JrVjZGUHQteS1DeE5kek90bXA0SXZTMTkzanVVNFN5YmNWYlAtVF9Ednp1ZTBFVWx0UGhEWjZOTXROVmhpYXAwU1pPY09LLUZGRklOMUJRTVFUU1M5Z25XcNIBcEFVX3lxTFBJbUVrNkxCZHBfWnBZWEwwdnRVdTZFeXlPVjdtWklxcm95YmplX1NNYzVWeVV4QVdEektkcWVyQXRmel85S0VkU2FyTEdnU21CcUF3clRaUEM4LTNZbUhRdXRPUGIwZHk2eHNSWDRPbEQ?oc=5",
+   "tag": "국내 증시"
+  },
+  {
    "t": "[정책포커스] 금융위, 다가오는 양자시대 질서 있는 양자내성암호 전환...새로운 보안체계 수립",
    "d": "12/31 09:17",
    "s": "시사캐스트",
@@ -36,27 +57,6 @@ window.NEWS = {
    "s": "톱스타뉴스",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Cb08zM2UwZnhMaklKeUtGMjlfcThzZWFBdlpyTWdEcVNES3lNTTdLaC1UYXNiRTRLWXozTW5fWmFVcWN3ejhHeHhELXdJbWlxU0R0QWZjbU8tWEZKMzY4SC1ZVWF5OF9mTVJhSHFEZkt0Zw?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "삼성전자·SK하이닉스 내년 영업익 1천조 전망…목표주가 하향",
-   "d": "12/31 07:22",
-   "s": "재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBeG5DX1l4aERMZ0h6LTFDWW91V01aV2Y2ellYR2xrSGpadEhOdzRYWnAzakZ6emJqbnBTdWFiZ1hpRFliQmczbi1iVQ?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "HBM 수요 35배 커진다는데 낸드 가격은 하락 전망…삼성전자·SK하이닉스의 새해 변수",
-   "d": "12/31 07:10",
-   "s": "데일리25",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZNm04YUVZbENjeHJQNnB6YnBlQVJMZTFmUGtnaVZySlJzT2pVZW9reHI0VVJWRmZTWk10Mm5pSHJ4ajBkTWlFVFNpb05fb0ZhU2tKcGlwel83eHVaUU0zelVOdGJaYVAxTEU0LUtR?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "[2027 증시 전망] ③ 삼전닉스 합산 영업익 1천조 기대…주가 전망은 극과극",
-   "d": "12/31 07:02",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyRm1qeTV0eFJuOHZmY3ExSVg5MDRUME9uUU9scFU5a21sMDBYeTVzX2ZWdEJRTzViX2pnblZ1cTJ1MlZyX3RtY0QxUHg2S0hCdDdTdU5kSGExU3PSAWBBVV95cUxQRHl5cENkUU5WSG54WVZVWnJxdnlVbFUzbnJEbDlVRXEwZEdlVlJXRGVlMVRaVEIwVW9RLUwzcHVsNTRpSUFhdUlWMl82YVZsQnpXeGFCUGpuZTZoRkk3WWY?oc=5",
-   "tag": "반도체"
   }
  ],
  "gl": [
@@ -79,13 +79,6 @@ window.NEWS = {
    "d": "12/31 07:30",
    "s": "아주경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNmJMaTRid2pZSVBva3k2MHBvMmR2YUg5YVRLLWdGdGtUQU1fczdIRnkzNmdqY2kwVk1EcFJzQ3hXb19NeWt6QXFSdjNyemZ5VTRGR3BsSjFodw?oc=5",
-   "tag": "미국 증시"
-  },
-  {
-   "t": "몽고DB 뉴욕 증시서 2%대 상승 마감하며 285달러선 기록",
-   "d": "12/31 07:24",
-   "s": "재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mZVk0UTVWV1FxaDVIb3dOQVN5el9xWXBwT3AtZjNiZE5kWlpaTzRvbGU3VE1CQURnQTBETjBVSE9wdVh6VjZhNVZiVQ?oc=5",
    "tag": "미국 증시"
   },
   {
@@ -114,6 +107,13 @@ window.NEWS = {
    "d": "12/31 06:36",
    "s": "머니투데이",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0WHlLenI3eHpEdzNnQVRFSlFrS3IzR3BQWFpJeUxKOVdyU2MzR3dhS2puS2paWUtpX2pPTDBtblU4eVRaal9fV0J3VjNGY1M2NnU0STEySTFpbm1hMlpLTTVnVktjNFVu0gFuQVVfeXFMT3VJRXJteXVPLVd6Nkl0aUdKUFU0OWtDeWZxRlk2THNPem5kdUJZS21hQmVVZko1OG1ZS1huTWZkTjlaazM1Zmh2MnlqTlZuejh5ZXZleEtQUVZ5UnVjLVVMWi1uRHV2ekVSaXlfUGc?oc=5",
+   "tag": "미국 증시"
+  },
+  {
+   "t": "[뉴욕마감]사흘째 하락…AI 불확실성·추가 긴축에 다우 5만선 붕괴",
+   "d": "12/31 06:35",
+   "s": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HdmtlYTRXRDY4ejN6ZWJiSlBTcUJkZ2d1MEtzLVl4ZzNXbFo2TlZDRi1JTXMtUE0tUGJyNW4tbUFFVmNfYWl4RnI0WWlxRGFYU0I2NjlhZXA?oc=5",
    "tag": "미국 증시"
   }
  ],
@@ -177,6 +177,27 @@ window.NEWS = {
  ],
  "ind": [
   {
+   "t": "신약 개발 기업과 임상 환자 연결하는 플랫폼 가동…일라이릴리 등도 활용",
+   "d": "12/31 10:45",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JUGlQSHVrdnhQYzhEc2w5NnIzajRERUtRWkdfcUdWWnBtaFVGVUxaVTV6eVcwMXhtc040Ym1hM1oxaG1RYnhfc1o0Szg0WExacnN5MUxrbi1FQQ?oc=5",
+   "tag": "바이오·헬스"
+  },
+  {
+   "t": "신한금융그룹, 지주·은행 최고포용금융책임자 지정",
+   "d": "12/31 10:15",
+   "s": "매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41M3VOOWdYM0RqbW02WXN2YlpDZDF2SDBvU3dpNm54V3d3Q05tV1ZWZHR3RjdPYlNzMlQxNF9nSEpRZ00tbTFIVzBnbWVPNUNBNE5tRUo5Mk1lWmUtYkE0djBQbk4?oc=5",
+   "tag": "금융·지주"
+  },
+  {
+   "t": "수입 전기차 두 배 팔렸는데…국내 자동차 산업도 웃었을까",
+   "d": "12/31 10:01",
+   "s": "지피코리아",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53alM0cjhpdlp5aFMtTDdNczlWV2ljSHF4UFRGYmpsOG54LWd6UGtCTHlNWXN2My1zcTIxTWtpd2wzR0NVUkp2QXllN01oeXRfTUdxc0wzU2QyOFJ4eTZLOUxnX0p5cUJBUFHSAW5BVV95cUxONlpaOGwzZDZhbHpWZnZEUE5ncllWWElpUFM2N21GcGplY2UyZFZ2cjVfY053UmVrbnM2MDNZQVQ2QUtLYXE0YXRyZkFWX2hDTE9SaHZqTDFLOC1yemVsakhoYUk5QjU3Qm9pcHFuZw?oc=5",
+   "tag": "자동차"
+  },
+  {
    "t": "신한금융, 지주·은행 포용금융 최고책임자 지정",
    "d": "12/31 09:22",
    "s": "뉴스핌",
@@ -191,13 +212,6 @@ window.NEWS = {
    "tag": "소비재·유통"
   },
   {
-   "t": "[Who Is ?] 김남구 한국투자금융지주 대표이사 회장",
-   "d": "12/31 07:00",
-   "s": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SbDJ4c1N0SWhrM0pDV2t4QmV5SkNQdnJWUDkyejZkMU9wSngtaEY0Q0tlYjFzcDlTYmpPVVBBR1BmZFBqT2JRVGxvOEdhZ29pQkJuZEhtZHlBVDRtR2ZRa0xhamR1c1U2dFJrbThEdXE4UE0?oc=5",
-   "tag": "금융·지주"
-  },
-  {
    "t": "[2026 K-산업 결산 조선·방산⑧] 잘 벌고도 고민 깊었던 K-조선·방산…내년엔 다시 뛴다",
    "d": "12/31 06:42",
    "s": "뉴시안",
@@ -205,18 +219,18 @@ window.NEWS = {
    "tag": "조선·방산"
   },
   {
+   "t": "[오토저널] 중국의 자율주행자동차 산업 동향과 전망",
+   "d": "12/31 03:43",
+   "s": "다나와 자동차",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FaEJSNVZxdFptUld0VmxTVG9RRlNyS05nNFRrRWpqZE90OVZZSFpfRC1HX3NPSk5KMVVPUDQ5V3ZmM3pkbzN0ek5ZRm1lNXNMR04ydlYtTXItMDIzM1E?oc=5",
+   "tag": "자동차"
+  },
+  {
    "t": "LG화학, 중국 정밀화학소재 기업과 반도체 세정 소재사업 협력",
    "d": "12/30 17:20",
    "s": "매일경제 마켓",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByeENxbDBjcC1CT1RvYTZVZ19yMlZ1NFZadGFKTW1tUWdDTjBPZ04xWmVReTBlQXBwbFZUcDN4UElTaXVoQUlUYjFWcEU2ZzlqNUE?oc=5",
    "tag": "화학·소재"
-  },
-  {
-   "t": "고양 창릉에 첫 ‘지분적립형 분양주택’ 나온다…초기 25% 지분만 사서 입주",
-   "d": "12/30 16:23",
-   "s": "뉴스로드",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DYVZsdXNIVzVoYUdQRm8wZS04NV9sa3VpSHFxdHdPeGFvN1JOZVVtS3J6VEtxcVh1eVkzMzBTT2tFYXpwMEMzSFZLYjk5bEE2aHJTcHZ4dDBoRXFjbG9sb1FMUDlxOEpQMzc00gFvQVVfeXFMT2Znb3hQSWZqalVqQWdTYzV4WUFRWHZ3Q2NCNjhaN2tTbEdJRnRjQnJoUkFrZnRrUFBqUnFvQ25QZUl3dk1hX0o2bmZ0R2NDQkdMc3RGcHE5OWg3OEotLWk1LVB5OXZMdDRMWXJWbEtz?oc=5",
-   "tag": "건설·부동산"
   },
   {
    "t": "“없어서 못 팔았다”…AI가 바꿔놓은 반도체 산업 [2026 반도체 결산]",
@@ -240,13 +254,6 @@ window.NEWS = {
    "tag": "건설·부동산"
   },
   {
-   "t": "동부건설, SK하이닉스 용인서 3213억원 수주…올해 반도체 산업시설 1조 돌파",
-   "d": "12/30 10:30",
-   "s": "쿠키뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2QXJqUG5STlRKZk15dkxDVy1ETXVHeE5OdXgxNUo5cVByWUhxVG5MSXJTaFRtcXp4QnVCbWNxTC03aGlDdEx1RXV4OHFtV3Npa0dZLUhJX09NWGZLSkhHTXhXMA?oc=5",
-   "tag": "반도체"
-  },
-  {
    "t": "여수 석유화학, ‘감산 이후’를 설계해야 산다",
    "d": "12/30 08:49",
    "s": "남해안신문",
@@ -268,18 +275,11 @@ window.NEWS = {
    "tag": "로봇·자동화"
   },
   {
-   "t": "[병오년을 관통한 10대 뉴스-자동차] 관세에 치이고 중국에 쫓기고…기로에 선 車산업",
-   "d": "12/29 19:41",
-   "s": "월요신문",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iQUtLWFRucWEyMU5IZDlMcWczbzFsNXdZVzJvQjJaZFhObXJvSUFVbEtHOXYzd05KaTZxT1d5MC1PMFVOZkNxc1RGckdiUzl5Z0tkeUNzNXFFeFpiZ1JkNzlHU3pYelVhcFE?oc=5",
-   "tag": "자동차"
-  },
-  {
-   "t": "중국, 전기차 생태계 핵심 플레이어 부상… 국내 자동차산업 경쟁력 확보 ‘비상’",
-   "d": "12/29 17:57",
-   "s": "다나와 자동차",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FTXN0X3hLRXd5UDF2RHNTMUhqbW1jS3ZxZ2hEemQ0V3Q2MjJqQjc0NHh0UVRSbTJub0ZCcjh6TldOMWROZ2VwdE9hazBpS1lLVmF2S2lVSGRRWURmX2c?oc=5",
-   "tag": "자동차"
+   "t": "[fn광장] 반도체산업 지속성장 위한 5가지 조건",
+   "d": "12/29 19:10",
+   "s": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hcjZ4RVQ2YlZjTXg1cVVJSzh2ZXRRTUVRcmZ5Qng0WGlOMVpKNlpNNTdPVDJWMTR3S3hlWm9oS04wS0Q0S2JBR3R3NTZ5MFgzUmVPQnFfSTdlQQ?oc=5",
+   "tag": "반도체"
   },
   {
    "t": "[2026결산⑦-2차전지] ESS서 활로 찾은 K배터리···수익성·기술 경쟁력은 과제",
@@ -296,11 +296,11 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   },
   {
-   "t": "JW중외제약, 2주 1회 투여 비만약 '보팡글루타이드' 임상3상 진입",
-   "d": "12/29 14:38",
-   "s": "메디칼업저버",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ublFvVUZKWUJUcXU0YTZrVXNqN19KMmZxYjJZdW45ZTNOWkViTnFjSWxNd3BIWEVkUDZJUVdCMXJ1WEtSaFo3VXRWSXRFRm9JUGpxbDJYWWVsc1BWSGduR2kxQW50ckdYRHdn?oc=5",
-   "tag": "바이오·헬스"
+   "t": "1월 전국 아파트 1만5878세대 분양 예정",
+   "d": "12/28 14:17",
+   "s": "매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGcXlWYWhGallvWl9pN01jcTZUcXo4RzdEbUtKdEZST0JDYXRuY2lxVUlPUnNKSHlRZkphcnZVYlRfQmRCbkg5VFExZWk1cV9XNy00dnQtSmJzbXVfMXc2SVJyMmY?oc=5",
+   "tag": "건설·부동산"
   },
   {
    "t": "쿠팡·네이버서 팔면서 자사몰도 키운다…소비재업계 ‘단골 확보’ 경쟁",
