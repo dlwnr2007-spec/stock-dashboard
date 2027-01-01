@@ -3,9 +3,30 @@ window.NEWS = {
  "label": "1/1 장전뉴스",
  "kr": [
   {
+   "t": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
+   "d": "01/01 13:28",
+   "s": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "'4300선 추락' vs '9000선 회복'…새해 코스피 전망 '극과 극'",
+   "d": "01/01 12:45",
+   "s": "금융소비자뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DQjBOWktNbHFzZGw1QkRBeGo1NW1xbFUwemxVV0s3dDViSnFPUVZiUm9MTWQ3eW15S0h0WjN0M1dsOW9Dd0hsMFR6emZqRTFpcG9ydl9FZEhzbTN3c1JPVUhZcEIyM2VFZ3c?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "\"본전만 와도 좋겠다\"…삼전 개미들 주목할 '반등 카드' [강경주의 테크X]",
+   "d": "01/01 09:00",
+   "s": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZMTBQSmh4Mm1Rd3NlbGxsTDRXMzN5MlQxMFl3bHdaYVptZWpneTJmdzVjODlxcUZ6NzJES2s3TUlyMUVxNV9vd3BFNmZNbkduUjM2UjJRdE9fdw?oc=5",
+   "tag": "반도체"
+  },
+  {
    "t": "코스피 22.9% 상승한 5177선 마감…코스닥은 15.8% 하락",
    "d": "01/01 08:00",
-   "s": "www.fetv.co.kr",
+   "s": "FETV",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rVXZJeVdNYjVFSHg0YkxyelRxNko3S2hVX1cwUmlvNjhxcG83UmZxTGFxRmNiY2NmS21iTTBsY1hEdGtTTUtqYTlYT1IwSTlCTE11bnc2U3N0bTdoX2FWLTZ5emtzLWxF?oc=5",
    "tag": "국내 증시"
   },
@@ -24,13 +45,6 @@ window.NEWS = {
    "tag": "정책"
   },
   {
-   "t": "[신년특집] 코스피 9300 다시 갈까…2027년 한국 증시를 좌우할 6대 핵심 변수",
-   "d": "01/01 05:07",
-   "s": "데일리25",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9weC1sTC1tUVNDMkNuQW4zNnBhYkZtZ1hZUXdYdFRRd1NlZkZkcUFqbVhMaldibHdMTUQxTkVWQXJQX2M4R284YnE5dkYyS1RUR2EwQ2pfS3VaUjNfelNNSFdpV1ktcTQyLVBxRTVB?oc=5",
-   "tag": "반도체"
-  },
-  {
    "t": "[오늘의 경제뉴스] 새해 코스피 7,500이냐 4,000이냐…반등 좌우 3대 변수",
    "d": "01/01 02:54",
    "s": "뉴스버스",
@@ -43,81 +57,74 @@ window.NEWS = {
    "s": "이데일리",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcV9zd3l1Rm1WVExBY09NeldwVzEtQTNXdHhnWUdwa0k5Z1p3VHkxU2ZkektERVdhTFJsR3g0YzBENktiWnNEV09KOW83dUVOTnY1TVNmY3B0MkE3STdacVZGODdiSE5hSG5hYV8wVk92aTJXM0RVWkJ4UC1uNTg2Mg?oc=5",
    "tag": "반도체"
-  },
-  {
-   "t": "삼성전자·SK하이닉스 주가 전망…영업이익 1000조원에도 반토막 난 이유는",
-   "d": "12/31 20:57",
-   "s": "톱스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SME4yLTMtUXFDbmhfMDVWMVVuOU5XR1BpNmtiNS1tclJlR0ZTOFJGVTM5Y0FmeTRVX2hMLVBwU2FNMWlPV1ZtTDlnNVdkVTRrT2tLWWpzR0ZEMTZ1dXZDVThTcHpYdXhFU1l0R3RVQ2dkUQ?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "[2027 증시 대전망⑤] 코스피서 262조원 팔아치운 외국인…새해에는 돌아올까",
-   "d": "12/31 18:00",
-   "s": "데일리25",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4XzFJNFZISUdybEd5ZGxFdlZRb2g1Z0pId1VOT1RleWVaT19hbTNCeHhKWmpEZFQ0dGxBbVFfcW9TaHcwbktnemhnM3ZITlJDRXNJN3dxR2dNZmctUDhUWXI3ZmNCWnk1MHhGNVpB?oc=5",
-   "tag": "반도체"
   }
  ],
  "gl": [
   {
-   "t": "‘산타랠리’ 대신 이란·관세·금리 ‘삼중 악재’…뉴욕증시, 우울한 폐장 [투자360]",
-   "d": "01/01 08:24",
-   "s": "헤럴드경제",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZZ3hkb2hwNzJMODFOeC1MZE0wX1hyZUhuek5MT2o5dU16a0tyNjI5emUwY1dxQW0wT09iSE9jUlJua1VtNlJfY2xZMDA2a3owNHJIR1l4Yw?oc=5",
+   "t": "美 뉴욕증시, 폐장날까지 나흘연속 하락 마감",
+   "d": "01/01 10:29",
+   "s": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rSEU4YjlhZkNmQkNCQUZldUs5UDVEYWhnUlFiMlpXX202T1VMQjhYTXZuYVBkVGRvWUpROWxkbnNCbVJtaklEVV96Nms2QQ?oc=5",
    "tag": "미국 증시"
   },
   {
-   "t": "뉴욕증시, 나흘 연속 하락으로 한 해 마감…엔비디아 연간 27.7% 급락",
-   "d": "01/01 08:16",
-   "s": "국제뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwel95WjNPdHRLLXV4V0NiSjV6XzdOc0xILVdOTDRSbFc5aDBJellEYWRnX09QM3hxbnkwSDA0Z0duX3Rtbm9jV2tMR3pldXJOc24tUm96ZHM4cFVXNXR0Y3U5RWhucUszQlFYNktn?oc=5",
+   "t": "[해외시황] 뉴욕증시, 이란·관세·고금리 '겹악재'에 2026년 하락 마감…나스닥 0.96%↓",
+   "d": "01/01 10:05",
+   "s": "프라임경제",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BWUhPRjRRQ0oyWmFKSWd1aTZXVHF0MldsNnowdEFvbWFsdU9iMU9DTG8xTmxDNjhKOXRRUU9XZlVHZ2hwR2FkUUlUZEdwVFU1OERYSVlGOXpKcTd5QWRhZTFvOWNqRV9Uak9sWA?oc=5",
    "tag": "미국 증시"
   },
   {
-   "t": "뉴욕 증시, 산타 없이 마감…나흘 연속 ‘하락’",
-   "d": "01/01 08:11",
-   "s": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WaGNBQWdKclViMktIU0haeHc4d0RoUGZGd25uUFRickwtNlUyOFpWTFZ1X3pjZ1FtWENjSkZ6eHdlVUNhWU5Ld044dl95djNaaDN4LUd4Vk9PRU0?oc=5",
+   "t": "뉴욕｜뉴욕증시 4일째 하락 마감…S&P 연간 6.1% 그쳐",
+   "d": "01/01 09:53",
+   "s": "OBC 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RZmRHMzZIdnJyNU1zbmkzb3o3OVBLMUdIQjNMTGlEWUw1X3ltb2gtNUlnQ0VwZ0lDUzNvYWNSSWt3NGp3NDhnZUkzNl9LWWJBVlVwNXNxeE5NMS1yVFlLem1la2tVNVVKa2c?oc=5",
    "tag": "미국 증시"
   },
   {
-   "t": "유가·구리 급등에 뉴욕증시 나흘째 하락…S&P500 2026년 6.14% 상승 마감",
-   "d": "01/01 08:05",
-   "s": "www.theconnectmoney.com",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CRFM2NzBPUzJYZ1FlN0hXZ1hEbnE5cjBaNGZvd2dnMHBnNl82VklVN2lHbHpha2xsQXBZd1Baak9sMjZQV25JYWZhc09JZ2tYb2hMVExMSGc0ak9aWXAxVA?oc=5",
+   "t": "[뉴욕증시 주간결산] 연말 나흘 연속 하락…S&P500 주간 2.2%↓, 올해 6.1% 상승으로 마감",
+   "d": "01/01 09:34",
+   "s": "더페어",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9La04wVWRkZHl6TUNfNWE0TGp3NjVncE1idUEtcWw4bnlvRUZucXBiS2ZmaGZjTUJqSDExaDg0Zmo3V2VnS20tczB3eXhXS1lGa2hDb0FhUkZmT2wwZzZlSVhOdEVfRE0zQTNCazdNWVfSAXRBVV95cUxPb0FDX2xHZzBCZG1lRDBIMlEwc0thcHAwMlpWUC1jZEd2RjdLalhoa3hfN1JubUtZZ2R5ZGx3dVdHdlF0RzNndHJUUlFPZ1czNFpBN2NOcVNrZWpTb3RlczRuNTdOa1RkUk5LblVIMnQzOVRfbA?oc=5",
    "tag": "미국 증시"
   },
   {
-   "t": "3대 지수 나흘 연속 하락 마감…나스닥 0.96%↓ [뉴욕증시 브리핑]",
-   "d": "01/01 07:51",
-   "s": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HX3BZeG5CQjkzX3ZTYjNzNXQ4SHpfMF9FeWxzNl9jbXNDaUJyWnE1SXd3N0c4cnlNUzRJV3NJWThpTkg0aldKM202U2QwdGxsZnowNklvRDczZw?oc=5",
+   "t": "[뉴욕증시] 다우지수 4거래일째 약세…유가·금리 급등 탓",
+   "d": "01/01 09:22",
+   "s": "자본시장뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDV3RES0hRakc1YW9hWkxwY2FUNlpXMm41UGNreHNlVUpBODBSSHVLeHVneUFrZS1abzVSU3JQUTZPUUZ1MlFmdzA2aXhJWTZLZkFlSHJVMDdlUlEwLUhIS1Y0MmFNNno1?oc=5",
    "tag": "미국 증시"
   },
   {
-   "t": "산타 없이 끝난 올해 뉴욕증시…나흘연속 하락(종합)",
-   "d": "01/01 07:29",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzY3dYTkM3S1Uxd1JObmUzSXdHdTdQNGREcHpjTW00M3Q0RnFRQ2NETk5DVHhBakxQN0h1S1hlNGNILWFUbTI1bG9kVXdZQ1FuWGszOWxrRDVETUU?oc=5",
+   "t": "뉴욕증시, 중동·관세·고금리 악재에 30년 만에 최악 연말 마감",
+   "d": "01/01 09:08",
+   "s": "산경투데이",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wcUFBNFJDZERyVEQzNjFXai1jZUQwWmtraDAxanpfc0p2OU9nZzJMbkloWE5YNk1JVmRma3NCaDUwZldRSnlHeU5TbG4yQUFlSnpHbjRTY2pSTjlCM0NIbGVFSkQzUUY0WENRUnVRdlrSAXRBVV95cUxQMVM3TDdfdEZEZXZFZ3U5SVIyYm1HMmtucExnbnA2TU03bnRrM3F2N0N3WWFuNDc5UWUxMENXbjBVN1hKaDEweGp3RWpiN2hXdEpPUDk3ZktoUFVoVExiVGhpTmZiVDI0RzlERlpyUHpOb3AyVA?oc=5",
    "tag": "미국 증시"
   },
   {
-   "t": "[오늘의 글로벌마켓] 뉴욕증시, 유가 및 국채금리 급등 속 3대지수 하락세",
-   "d": "01/01 07:08",
-   "s": "오피니언뉴스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzVHI1S2EzMGo1NnE5Z2ZpSVBZVDVHeXhwRkpfRng4QnptWllsRWRZcFZrQVdQM0V3V1o0OTNpZmRRcUloZ0Z4Y1N4ZVMydVQyVlhROXh4UUZWaWs3bHBaR25XQi15YUhZYXgySXc3SFE?oc=5",
+   "t": "산타 없이 끝난 2026년 뉴욕 증시, 연말 최종 거래일 기준 30년 만에 최저로 하락 마감",
+   "d": "01/01 09:07",
+   "s": "YTN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DVmRNOVdNdW5VbkluOWJYdmI5MThLOTM2R19WYUNXWmdlU2t6YVlwQWlrWl9DNENOam9Yb2JublJkemRZMFg3cmVRUUdNTC1FOFRkY0NaR25OcGozYUE?oc=5",
    "tag": "미국 증시"
   },
   {
-   "t": "뉴욕증시, 4일 연속 하락 마감…2022년 이후 최저 상승률",
-   "d": "01/01 06:52",
-   "s": "파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pdGpxM2tpRVdOd3IxaHgzZGNGQ3lZZjFxRng4ODNFQkRPU201TjVmYTZ3RDItZGtZeGdQMkxqQUdyM0JCR3hfcGJxVDdKUHljdDQ4TWRSTmt0QQ?oc=5",
+   "t": "뉴욕증시 3대 지수 주가 4일 연속 하락 마감",
+   "d": "01/01 09:00",
+   "s": "재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtbkVPOW1ZRXdfZEV4cWIwQzNET0p1NnA2bEE5WS1hckgzZFZCSEVCRWtJb2VRZlUyY0tEWmQ1c3dhRTF0dDQzbkJ5SQ?oc=5",
    "tag": "미국 증시"
   }
  ],
  "ec": [
+  {
+   "t": "경제 헤드라인(12/31): 이란 추가 공습 검토 보도와 미국 구리 관세로 유가·금리가 올랐지만, 원·달러 환율은 1,325.9원으로 내렸습니다",
+   "d": "01/01 11:42",
+   "s": "네이버 프리미엄콘텐츠",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3VYV2V0dzU0NU52Wmx2NEh1c25jRnVaYXUzdXpnNkVjWUljZzU4TEFLVlRKaFh1cTd3X25HSE4wX2YzTnA1LWcxYmdtZ19uSGhBSnEtZkZKVkVyUXJNT1VKNG5FYXJaUURobXFvcHJ0VFduREQzU1JONm81VzQwUkhndFVhSEUwamJRY2hfV2NZSmxVaUFvRmNiaw?oc=5",
+   "tag": "금리·환율"
+  },
   {
    "t": "원화 강세 이어질까…금융지주 회장들 환율 1300원대 전망",
    "d": "01/01 06:30",
@@ -166,29 +173,43 @@ window.NEWS = {
    "s": "신아일보",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14a1VjNFJNZVE3RnZ2RVZfNUJDVGpVNTFhaVVwRTFHaUFRbi16YlNsQi1RdGtCczdNQVZRM1FhbUFRSElLUDVOc0tsVnozRUU3a3BRWjZXU2pLZk10MWZ3eFZES2pmQ0x3cWs0ZTI5cEc?oc=5",
    "tag": "금리·환율"
-  },
-  {
-   "t": "[2026년 한국 경제 뒤흔든 7대 사건] 금융위기 이후 최고 찍은 원·달러 환율...하반기 1300원대로",
-   "d": "12/31 06:00",
-   "s": "신아일보",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaVE5zWFBHOVpOMU45RG5HVUlkZGNIZ1V4NzdGakdHQ0dTQ1Zjck5QZ3lQSTE0WTN4Y3ZWVTRINDBhai1fRkU5clFNVXAtOVIydDhtZkZYSl96ZWstUjJDLWo3NnVtZ0wwTFAteGNvTW0?oc=5",
-   "tag": "금리·환율"
   }
  ],
  "ind": [
+  {
+   "t": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
+   "d": "01/01 11:14",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wZTkyVjlEZ0l3U3NSdi1QempUTUdOYS1PQ1lGc0FFYVNPRHliNGFvTFNCbXZ2OG1uRzRQbHo0Qy1aSGJYSGxxbGZhN3JvbmJDLXdDS0FmM0I4Um_SAWBBVV95cUxNY3FibVhSOTdUNUhtSURaZXBlel9Rbi13TThDbzZiX21YUDcyOUxvMFR6NWVMM2hObm5Keld5LWJJemE2VU03ZWxuaHpuSEdyTWtPX2ZGWndON0Zfa01mTkQ?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "'코로나 팬데믹'도 전기차 시장 성장 막지 못해",
+   "d": "01/01 11:03",
+   "s": "다나와 자동차",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmdEtPZERWLU52TFAyVWNPdHVmdjIwMDlzWF9XLUR2VnVRU1pnT1RERjRBaEZpaTI0ZU9vRjViMVVBWEo2b054WHdxUmloM2lvZWN6a3NaTmtmbXQ5Y3c?oc=5",
+   "tag": "자동차"
+  },
+  {
+   "t": "[특집/2027년 산업별 전망 ① 반도체] AI 대전환에 반도체 산업 성장세 지속 전망…한국 경제 재도약 견인한다",
+   "d": "01/01 09:00",
+   "s": "코리아포스트 한글판",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nWW1xcUZCZ3ZRRklQQThHak9NVGNaZnZrUkNubG9OYUZIRUgyZ0QwdjNvOXQ1MFhFWXhKblBBN1VXRFE3RmNJS2JKYlJ1bTRrdVJWeTY2TE9vbjZKT2ZKZHY2bXFWeXFwckM4WFBB?oc=5",
+   "tag": "반도체"
+  },
+  {
+   "t": "[2027 포워드] 금융(상) 은행 밖에서 성장동력 찾는 4대 금융지주",
+   "d": "01/01 07:01",
+   "s": "스트레이트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6NGh2UFFmb0Jxdnk2d240Z29xVm1NUjg0UWVZMS12YWRqWHplWDg1QmZPMXpyWERPUDRaUkNveGc4SmQyTHlVdFpUZVBsUkliamZPNU5OcnRCdlh6U3EtOGxQX211Q0hhUkFyeFpOMkRhdlnSAXdBVV95cUxORGpfNkZLUEVkaXlZbFBjdGRMdVRYWFNOemRwX1I1TW83TFI3bExZOGRoTGwxaDNRTHRwWUl1blo4X1NYOC14aWdtZmktSXJBOUlMNlVITFZXQk9CaUVhQUwxcTZTR3RsSzg3SlVhN0VOWV9zdXNNYw?oc=5",
+   "tag": "금융·지주"
+  },
   {
    "t": "“로봇산업은 이제 제조업… 자금력 갖춘 삼성전자 승산 있다”",
    "d": "01/01 07:00",
    "s": "주간동아",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ielRsM3owODEteG0zTTRVMllsb09aazhUWGhhYUZwdHNuaWRabEpKUGV0RDFrZnQ0SG1wbEF4Yk01LXUyTnBWNVJYNExMLUZQdHhCYnhjWjc4cXQ5Uk96cmd4TWRjUVQ4?oc=5",
    "tag": "로봇·자동화"
-  },
-  {
-   "t": "중국, 전기차 생태계 핵심 플레이어 부상… 국내 자동차산업 경쟁력 확보 ‘비상’",
-   "d": "12/31 22:32",
-   "s": "다나와 자동차",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzbzhVN2w2cjE2dGVwNkhtbVk4WkN0OWtUdklHNFJadDVpTzh0c29FaHRFYkhkM0xvVDkzZjREdU82aUxFclJHSVViVGVqQVVPN0dscUlBT3pGMjZMX2c?oc=5",
-   "tag": "자동차"
   },
   {
    "t": "[2026 제약·바이오 10대 뉴스] 약가 인하에 임상 실패…신약으로 버텼다",
@@ -205,25 +226,18 @@ window.NEWS = {
    "tag": "건설·부동산"
   },
   {
-   "t": "JW중외제약, ‘보팡글루타이드’ 비만 국내 임상 3상 IND 승인",
-   "d": "12/31 14:23",
-   "s": "한국의약통신",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oVnhuNGNpeHBYZ012MHFjZU5BaS0xZ0Vhd2RfUHpMbUtNdlpmb0dMT3VqQXNrLUNHa21qdC1mVXp0UWVxdHNJUzZhMXgyNWIzWXVfR3pQdmkzMlprS0lsZTJjYVU2UnBDNDZj?oc=5",
-   "tag": "바이오·헬스"
-  },
-  {
-   "t": "수입 전기차 두 배 팔렸는데…국내 자동차 산업도 웃었을까",
-   "d": "12/31 10:02",
-   "s": "Daum",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zQ1RJVDhxNnhKblc3dU5VNXR1aVpCdExXQnpwMmpxRlBGOUNwa0E2RUtQYkZhZWdpaHY5WmJDV1Nob3ZNNlE?oc=5",
-   "tag": "자동차"
-  },
-  {
    "t": "[2027 달라지는 것] 내년 공공 AI로봇 1400대 보급…로봇산업 육성 '박차'",
    "d": "12/31 10:00",
    "s": "뉴스핌",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3MFBCUEwtU2ZPN1J0RFU3Skw4NVRjVVFHVmpyMGNodEY0X3ZVT2NnZ0gwSHYtemw1bHZZLXNkcEhKZGZadFBSMklnQW44a3hfamlyVkF2aHFPV2lJ?oc=5",
    "tag": "로봇·자동화"
+  },
+  {
+   "t": "신한금융, 지주·은행 포용금융 최고책임자 지정",
+   "d": "12/31 09:22",
+   "s": "뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81MWNwenF6U0RtelRlNmRGQ04wamlTanRDVU1WSnhCSE1MYVF6ajU5RVNPTjRwb01XQXZtSWJEU1lOMFFfTTNvM09qRTRvR1VBLUF4WE1pdkdIczJ2?oc=5",
+   "tag": "금융·지주"
   },
   {
    "t": "[2026 유통 결산 ㊤] ‘조 단위 과징금’ 철퇴와 ‘120억 달러’ 수출 축포… 2026 식품·주류, 극단의 교차",
@@ -233,18 +247,11 @@ window.NEWS = {
    "tag": "소비재·유통"
   },
   {
-   "t": "임지락 화순군수 \"반도체 산업대전환, 대도약 기회로\"",
-   "d": "12/30 14:32",
-   "s": "뉴시스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iVWZVREdMdG12VjlXcjl4bzROREJWenB3dlh6QkZXVTk3ZTRCT0dndlpJWnJVMDVBZkh6eUR2VC1vb241Wl9RS2dTOHJzSy00Vk1DakpPLXpnY3FtWDBvLdIBeEFVX3lxTE9RUWNrRGtJeEN4a29hZW1faTFxLVNSN21mc2RrWF81b0o4dkI1b2ZuVHpoX2w3OS1meGtqSVo3OXR2YjBEb2lmLUNzclVRSWdaY1JnZkRuVnRsWE5hZWE3YXZQeVNOeldvRDRBODBNQTFHSlgwOUp2Tw?oc=5",
-   "tag": "반도체"
-  },
-  {
-   "t": "“없어서 못 팔았다”…AI가 바꿔놓은 반도체 산업 [2026 반도체 결산]",
-   "d": "12/30 14:31",
-   "s": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zQjVNRmdKRHdsZTkxQkFPZkt3VndPYmtIa0lmYlNRaEsxbjhjNXpMaW5RZklSNVIyMnlWbTZpZmMwMmdIcXMyclBUWWh2T3lIWkNwUGdB?oc=5",
-   "tag": "반도체"
+   "t": "[2026 K-산업 결산 조선·방산⑧] 잘 벌고도 고민 깊었던 K-조선·방산…내년엔 다시 뛴다",
+   "d": "12/31 06:42",
+   "s": "뉴시안",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHXy0tZG9qa1E2LUd5V2lBVTQ5bzR6c1hWaEJPVzIyWFYwbmNjRk9CNHhTSndJZUJXMnFpTldJMGFoWkZtN3A5bkFDd0s2bTR4dG9NOGdqY2RyeDBQUEREMl92cnhYQmg0eUhPXw?oc=5",
+   "tag": "조선·방산"
   },
   {
    "t": "현대건설 ‘힐스테이트 고덕엘리스트’ 분양 中",
@@ -252,6 +259,27 @@ window.NEWS = {
    "s": "시사오늘",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aUm1QMGxjLVIyZTF6V0Zpa1dBOERjNWVOTEhCSHkxeklxejh6bDZyVGJSLWZadll0TnpCVVhJWWZXYm9xZGNYZmdOSmFTY0FLN3FkZEtfSHNUUWw0aWxOb0s2MndfT0M3Rnpr?oc=5",
    "tag": "건설·부동산"
+  },
+  {
+   "t": "여수 석유화학, ‘감산 이후’를 설계해야 산다",
+   "d": "12/30 08:49",
+   "s": "남해안신문",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XWEdZbXV1ZUdJTVVncWhVTlIxWFlLcUxTRm9FSHBnVzZ1WkUzeXplTmczYWMxNmdBSTRCcGhFdk1nWjRpMVU2cjB3TnRlSlNoNkxfb0lPYXdZSm52ak1LNTJzSUhKYkNv?oc=5",
+   "tag": "화학·소재"
+  },
+  {
+   "t": "[中바이오굴기②] 신약 개발 '공장' 된 비결…인재·자본·임상의 선순환",
+   "d": "12/30 08:00",
+   "s": "뉴스웍스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFLTU5Z3JvS1R0TDRvNXJvMmlBMExUQU1BWHJKekxBdjJ5bUxTTW9FUUFpSV83MngzN056aHlWQWJYa1dXRjhHZEFEY0lZVG45UWY5bk5WOHpsY1k1V1BDeGlBSnhXcm1vZW9IdzkzMNIBc0FVX3lxTFBuVWE3VnR3Z3RRT3dNYzVkMFZNYnBuNlp4NHNiY3hfa0cxcDdTSUZTYTFwTFlJdjF2Zm5ZOWNRa1hwNFRycXluV2tTc085R3A3OHVyaEtENmNMM3FxTFliREJBTkhyRUpiWmZOeUJIOTFkWUk?oc=5",
+   "tag": "바이오·헬스"
+  },
+  {
+   "t": "[병오년을 관통한 10대 뉴스-자동차] 관세에 치이고 중국에 쫓기고…기로에 선 車산업",
+   "d": "12/29 19:41",
+   "s": "월요신문",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iQUtLWFRucWEyMU5IZDlMcWczbzFsNXdZVzJvQjJaZFhObXJvSUFVbEtHOXYzd05KaTZxT1d5MC1PMFVOZkNxc1RGckdiUzl5Z0tkeUNzNXFFeFpiZ1JkNzlHU3pYelVhcFE?oc=5",
+   "tag": "자동차"
   },
   {
    "t": "[2026결산⑦-2차전지] ESS서 활로 찾은 K배터리···수익성·기술 경쟁력은 과제",
@@ -268,39 +296,25 @@ window.NEWS = {
    "tag": "2차전지·ESS"
   },
   {
+   "t": "현대로템, 해병대용 K2 전차 사업 수주",
+   "d": "12/29 14:18",
+   "s": "오늘경제",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pdW5pQUxEZENmVjJiN0pKdUZhbmc5aEQzZkFqTWFUNnFhaXJLOGxRM1hsc1pUb3E4VUI1cnpUOExNY3JOam1hMTFCdmdtWFVJS2EzQUctc0k3TDBoYWxvakU5OVYyb3dxYXNhR0JYQjJyczQ?oc=5",
+   "tag": "조선·방산"
+  },
+  {
+   "t": "[신년인터뷰] 서영학 여수시장 \"석유화학 위기 넘어 산업 대전환\"",
+   "d": "12/28 11:19",
+   "s": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvQzRsNWIzM1JRcTFpX1ZSdWNBX0pMM0xpaWtCR1lOUWlnLWRkNEhNaXY0cnpxaDhHdERubGhXRVE3VnJzZTB2c2lGbjFHenFiQ01McFg5RUl5ZVnSAWBBVV95cUxQcHVSQ1BYODJkWmlCT0gxaUdBdy1EN20zZHkyYnhSVUlBY3JneGY0YWFnRWlMdEFIZFRzYlZaZmVTbWU3NW85cjBONVlIU2M4aTZTM0FFU0dZMFQxcmdjVFA?oc=5",
+   "tag": "화학·소재"
+  },
+  {
    "t": "불닭은 세계로, 외국인은 올영으로…국경 허문 K소비재 [2026 유통결산]",
    "d": "12/28 09:00",
    "s": "이투데이",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwTkJ3T2hmeVdXUmRkMmlfYzlDOWliRWQyUHU0SFl4ZmFYZDZNZFlyeXRkM1h5MmYtRFJRY3ZDbDV2bURXdEZBcHNFeGRZZnRpRlhkNQ?oc=5",
    "tag": "소비재·유통"
-  },
-  {
-   "t": "SK인텔릭스, 나무엑스 AI 플랫폼으로 대한민국 AI·SW기업 경쟁력 대상 최우수상",
-   "d": "12/16 10:13",
-   "s": "뉴스퀘스트",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qalZiVHlYNTdwajRKejdBMnMwQXJxX3gzUU1DTmhsMktoWnBvWWlVbTF2UmdwQWFrLVJmVU1rTVE5ZzhTbjdTdThRS3FuWVFEMTdETEJOaWN2Rm9fNHpfeU1lQ1hKMzBSdHNQN3NJQQ?oc=5",
-   "tag": "인터넷·소프트웨어"
-  },
-  {
-   "t": "딥엑스, CES서 로봇 개발 플랫폼·5W급 AI반도체 로드맵 공개",
-   "d": "12/10 17:00",
-   "s": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRbjZ1M2tiSjROdkd3bWpiRGtGVHR2V1I4YjB5X2Y0WDMyb3diMEtldEJBbUZiUjRqdUZqa0JqSHNpaXY3Q1JPWnNqNFkxaUtoTXlmeS14YXdpQUXSAWBBVV95cUxNXy1NNUJ2dldsX1lHSG9nak9FUjZHc1BnVmlNcVUyQ2htMkZWXzlkT3hzODh6WjB6XzZCR2dERWhJX3J5WkFlN19rX2ItbF80YnBhM3VJSVpZdHMyb05tYl8?oc=5",
-   "tag": "인터넷·소프트웨어"
-  },
-  {
-   "t": "[일본 특징주] 도쿄전력, 원전 빼고 민간 주도로 전환...외부 자본 50% 이상 수용",
-   "d": "12/03 17:00",
-   "s": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zSWIwOHNrNVdEbDRNOC1kY0VZSm5oMEtOZmVQa3NQX1VrOHJXc1M0MHJnc2N3UHFDRkhKTGpRUmF5VHNWWUpybUFiaVhOaW93U2VsWGhFYnVFSTdm?oc=5",
-   "tag": "전력·원전"
-  },
-  {
-   "t": "원전·SMR 확대, 전력망 공급망이 성패 가른다",
-   "d": "11/09 17:00",
-   "s": "에너지안전신문",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBRnF1dGkzMzYzeWI3MmRORzl2aUhPLUMxVkZ1RnRncGI5VVRuT3NYc243LUx6dlRHamZFYzNjZ19RUFNYMk53dC1Rb08tMUdWMTJxcVZnaUhSS3N5eHlrcnJESkM?oc=5",
-   "tag": "전력·원전"
   }
  ],
  "flash": [],
