@@ -206,8 +206,8 @@ window.MARKET = {
     "pct": -2.42,
     "vol": 154,
     "amt": 17255,
-    "m": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 약세 여파에 3%대 하락",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91cTlsbUlJb0JMQkpPNUh5SlFRdjdSc2JnRkNJQ1dzbVRRbHBxRE1HM1RHNzRROTNFblYwNVdCXzlabGFLQl96V1RSdWtqWEYtU0h5M1Z0NDA3NU04?oc=5"
+    "m": "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82ckRXeVdzR2xDRTIta09KMEFiS1lKV2g0ekRCZGZ3UWxicnFOZ1hLaVl6a0ItcksxTV83bGV4a0ZMWHJxaDEyWENGSTVZQQ?oc=5"
    },
    {
     "n": "지니언스",
@@ -296,8 +296,8 @@ window.MARKET = {
     "pct": 24.16,
     "vol": 2517,
     "amt": 2021,
-    "m": "[마감분석] 한컴위드, 24% 급등하며 8,470원에 거래 마쳐",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5selBLMUNqWUlrWGljcGVSanJtbDg1dGNmbzk1WHJLZEFZNk03OXZ4ZWxoM1R3WC1NT0ZMRWo2VnF0Zi15QjdiMWpVMA?oc=5"
+    "m": "[장중수급포착] 한컴위드, 외국인/기관 동시 순매수… 주가 +13.56%",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNcFk4RDNlR0ZpUktteldyUUNNOWdiRmJTX2hyX2tSNVZpZndLMkxfeDFnVFllOWpYdmpLSTJFV1NhbHI2VmxscFJNczh6MnFhT3ZreUpJQUdvZzB3?oc=5"
    },
    {
     "n": "다비오",
@@ -356,8 +356,8 @@ window.MARKET = {
     "pct": 6.67,
     "vol": 1149,
     "amt": 1241,
-    "m": "특징주, 한국정보인증-스테이블코인 테마 상승세에 6.66% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JUnlDWGpJbGJjcXl1bVJaV2daQmd2dVBvTGphcExwR1YyZXBRXzNhRmNrb2c2Q3FHb2VDQ2ptMHNBd1dtOUlHaUpWeFVrY0xaelE?oc=5"
+    "m": "한국정보인증 주가, 급등세... 왜?",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHdTdjRkFCOFh3a0JmUWNnbWI4WllETDh6dEpGR29ULWdNMk9EekdCbUhoU21IVGZHLWh2ODlyRnpZUFhsZm5JclRzcktUTzdoWW1PNFZGaEVvaS1nM3ducFZick4tZHBUVXc?oc=5"
    },
    {
     "n": "한화솔루션",
@@ -416,8 +416,8 @@ window.MARKET = {
     "pct": 10.63,
     "vol": 360,
     "amt": 1025,
-    "m": "로봇·AI 상장기업 옥석 가리기…빅웨이브로보틱스·인터엑스 노려라",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oUFNlS24tWGljRjlIeE1peFpscFF4LVgxZGt2dEI5SHZQRkpUOWJDRnE1VzBuOHB1UVVjbzB0bXcyR1E0ZzdFS0stOEVQSFg4aHpGemtvU3gwRUpOQnZNazhQTmEwbjRKZkR1TzkydmdYdTQ?oc=5"
+    "m": "씽크풀 : 빅웨이브로보틱스(0035S0)눌릴때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략.",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13OFpFNURRWWh3Qk55ZUt3a2ZoTFVYS0N6aWVDbG1iQkloSDZqRk5WbnI3V1RCWXRPd0dZWWlNQklNVk1mS0xzOEdKTFpod21xWHpVU3NEMzJpLS1G?oc=5"
    },
    {
     "n": "라온시큐어",
@@ -436,8 +436,8 @@ window.MARKET = {
     "pct": 0.36,
     "vol": 147,
     "amt": 818,
-    "m": "배당락일 반등한 코스피…두산에너빌리티, 하루 만에 강세 전환",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfY2hyN2xwbnliNzgwNnUtOUx6dFp6VUZSZnR2MEhrZmxwTTZfTHZXN1VJcjI4R0hsalVEVDR4aFFPSGU4bUFESzBUOW4xNno2cm5GS01wVXJIMVh6ckFYLUJEUGNBWDJO?oc=5"
+    "m": "[특징주] 두산에너빌리티, AI 전력설비 기대에 '급등'.. VI 발동",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNamxHLW5EajRMM1dLLWNUZVZGdmcycHhmdXZ2bF9XekROb0ZNYU9KYzRoVWZ0TmlMSTdkYktUODBNMGpRLU5nSWVvUHZMSU9XanhHOVVyNHZyRU5tNF9BUi13Y29oRnNURUVVaWNZWVVKMTdWdFFqUHVJV2tjc3NLTWU4UQ?oc=5"
    },
    {
     "n": "스피어",
@@ -560,8 +560,8 @@ window.MARKET = {
     "amt": 273,
     "note": "",
     "hist": "최근 20일 3회 상한가",
-    "m": "[바이오 마감 브리핑]CDMO·CRO·의료AI 동반 강세…바이넥스·소마젠 상한가",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yR0hMRzc2RjY3Mm5QYzdqWWVCVUpFOEFwRFdWVDh0WG9uN1JWdVhrMldacXNGUzFkT0VGX0dfSTNpc1AyUW84WWVUOUxwQUF3aDBiMWJSVGhFc3pCZ2pFTGlTclNPQWtRSktkQ1FuNUpRQQ?oc=5"
+    "m": "메타·구글 ‘가상세포’ 수혜 기대 소마젠 급등…삼천당·펩트론도 상승[바이오 맥짚기]",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53eU5vZnRrWUY0WXRpc2lVOWlMbFFWdHZKel9RRkJxSFVPdVZWRHFEdUtnVmFBSFFhdF9fOUZGN0JKd0ZHUWlWV2tXbTNGZHNncGdUSlppdFJ1ZWlJX3c1S1lIdUtRWWhfbDE5TG13?oc=5"
    },
    {
     "n": "바이오톡스텍",
@@ -572,8 +572,8 @@ window.MARKET = {
     "amt": 93,
     "note": "",
     "hist": "최근 20일 2회 상한가",
-    "m": "바이오톡스텍 주가, 급등세... 무슨 회사길래?",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xNG16MVhtTEFGM2oxeEFCUmZUOU5yQm1mMUNiNjJyUmRNY2cwWUhfYllqYkx6TzBfMVVuM2YwbkhWZ2JnZUZBVi15RkQyeEFmRWhnREl0RmhNLU9NUmdqUlNaX2d2NXliUVE?oc=5"
+    "m": "[장중수급포착] 바이오톡스텍, 외국인/기관 동시 순매수… 주가 +19.24%",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15UUR4Y1M0VzVINXN0YkN2WWVCTVpwZFRSOFpOSjJueXNqVWRMQTlaUEFrMjEtc3FzOVpETlNUbVhpNmdCQmhHQ1JqVE9xUWdPUnJVeWhVUzdZb2VC?oc=5"
    },
    {
     "n": "뉴온",
@@ -632,8 +632,8 @@ window.MARKET = {
     "amt": 2021,
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
-    "m": "[마감분석] 한컴위드, 24% 급등하며 8,470원에 거래 마쳐",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5selBLMUNqWUlrWGljcGVSanJtbDg1dGNmbzk1WHJLZEFZNk03OXZ4ZWxoM1R3WC1NT0ZMRWo2VnF0Zi15QjdiMWpVMA?oc=5"
+    "m": "[장중수급포착] 한컴위드, 외국인/기관 동시 순매수… 주가 +13.56%",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNcFk4RDNlR0ZpUktteldyUUNNOWdiRmJTX2hyX2tSNVZpZndLMkxfeDFnVFllOWpYdmpLSTJFV1NhbHI2VmxscFJNczh6MnFhT3ZreUpJQUdvZzB3?oc=5"
    },
    {
     "n": "네오사피엔스",
@@ -668,8 +668,8 @@ window.MARKET = {
     "amt": 410,
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
-    "m": "[특징주] 엠로 장중 22%대 급등 2만원선 돌파",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zeExobUZxNE9aRjNwLWYyQ054SVk5al8wUFpNV3duN3hKZ00wSHduNDNQQmYyY1hva2c5LXpURVJ3YTVyUnNHejc5OA?oc=5"
+    "m": "[특징주] 엠로 장중 23%대 급등 2만원선 돌파",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEQ29pRnp4dmlsQVJVZEhGWWNpN0M3U0J6N3liaG9VaWJBWG5mQWpFZEh0UDRCM243cWVTSFVZc3lGTUFqUWNSWEpxNA?oc=5"
    }
   ]
  },
