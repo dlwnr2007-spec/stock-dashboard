@@ -60,9 +60,9 @@ window.MARKET = {
   },
   {
    "name": "달러인덱스",
-   "val": "107.45",
-   "chg": 0.45,
-   "pct": 0.42,
+   "val": "107.44",
+   "chg": 0.44,
+   "pct": 0.41,
    "sym": "DX-Y.NYB",
    "date": "12/31 종가",
    "stale": false,
@@ -206,8 +206,8 @@ window.MARKET = {
     "pct": -2.42,
     "vol": 154,
     "amt": 17255,
-    "m": "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82ckRXeVdzR2xDRTIta09KMEFiS1lKV2g0ekRCZGZ3UWxicnFOZ1hLaVl6a0ItcksxTV83bGV4a0ZMWHJxaDEyWENGSTVZQQ?oc=5"
+    "m": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 약세 여파에 3%대 하락",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91cTlsbUlJb0JMQkpPNUh5SlFRdjdSc2JnRkNJQ1dzbVRRbHBxRE1HM1RHNzRROTNFblYwNVdCXzlabGFLQl96V1RSdWtqWEYtU0h5M1Z0NDA3NU04?oc=5"
    },
    {
     "n": "지니언스",
@@ -296,8 +296,8 @@ window.MARKET = {
     "pct": 24.16,
     "vol": 2517,
     "amt": 2021,
-    "m": "[장중수급포착] 한컴위드, 외국인/기관 동시 순매수… 주가 +13.56%",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNcFk4RDNlR0ZpUktteldyUUNNOWdiRmJTX2hyX2tSNVZpZndLMkxfeDFnVFllOWpYdmpLSTJFV1NhbHI2VmxscFJNczh6MnFhT3ZreUpJQUdvZzB3?oc=5"
+    "m": "[마감분석] 한컴위드, 24% 급등하며 8,470원에 거래 마쳐",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5selBLMUNqWUlrWGljcGVSanJtbDg1dGNmbzk1WHJLZEFZNk03OXZ4ZWxoM1R3WC1NT0ZMRWo2VnF0Zi15QjdiMWpVMA?oc=5"
    },
    {
     "n": "다비오",
@@ -356,8 +356,8 @@ window.MARKET = {
     "pct": 6.67,
     "vol": 1149,
     "amt": 1241,
-    "m": "한국정보인증 주가, 급등세... 왜?",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHdTdjRkFCOFh3a0JmUWNnbWI4WllETDh6dEpGR29ULWdNMk9EekdCbUhoU21IVGZHLWh2ODlyRnpZUFhsZm5JclRzcktUTzdoWW1PNFZGaEVvaS1nM3ducFZick4tZHBUVXc?oc=5"
+    "m": "특징주, 한국정보인증-스테이블코인 테마 상승세에 6.66% ↑",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JUnlDWGpJbGJjcXl1bVJaV2daQmd2dVBvTGphcExwR1YyZXBRXzNhRmNrb2c2Q3FHb2VDQ2ptMHNBd1dtOUlHaUpWeFVrY0xaelE?oc=5"
    },
    {
     "n": "한화솔루션",
@@ -436,8 +436,8 @@ window.MARKET = {
     "pct": 0.36,
     "vol": 147,
     "amt": 818,
-    "m": "[특징주] 두산에너빌리티, AI 전력설비 기대에 '급등'.. VI 발동",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNamxHLW5EajRMM1dLLWNUZVZGdmcycHhmdXZ2bF9XekROb0ZNYU9KYzRoVWZ0TmlMSTdkYktUODBNMGpRLU5nSWVvUHZMSU9XanhHOVVyNHZyRU5tNF9BUi13Y29oRnNURUVVaWNZWVVKMTdWdFFqUHVJV2tjc3NLTWU4UQ?oc=5"
+    "m": "배당락일 반등한 코스피…두산에너빌리티, 하루 만에 강세 전환",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfY2hyN2xwbnliNzgwNnUtOUx6dFp6VUZSZnR2MEhrZmxwTTZfTHZXN1VJcjI4R0hsalVEVDR4aFFPSGU4bUFESzBUOW4xNno2cm5GS01wVXJIMVh6ckFYLUJEUGNBWDJO?oc=5"
    },
    {
     "n": "스피어",
@@ -446,8 +446,8 @@ window.MARKET = {
     "pct": 1.12,
     "vol": 234,
     "amt": 734,
-    "m": "특징주, 스피어-스페이스X(SpaceX) 테마 상승세에 5.66% ↑",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LTmtpcVV1VExzei1aUGFwMkk5Z3YwNXBQWGhybWFSMHdjMW9XbVQyYXRLQXExaktsZFE4VElhX2VJeEZqMnRlNGhhcHlRSjc0Vnc?oc=5"
+    "m": "[장중수급포착] 스피어, 외국인/기관 동시 순매수… 주가 +1.49%",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ybmo2eFlTcDBiNmdnVGZ5eHlTaWV1ZWxVdl96Y09zdHNaZUFPR0RxRVdtZFdVblh0RFQwRFhLLUJ5V2d1ZDlhWUNFWUdGYzVSNXdZMndGb3FURnFw?oc=5"
    },
    {
     "n": "KH바텍",
@@ -572,8 +572,8 @@ window.MARKET = {
     "amt": 93,
     "note": "",
     "hist": "최근 20일 2회 상한가",
-    "m": "[장중수급포착] 바이오톡스텍, 외국인/기관 동시 순매수… 주가 +19.24%",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15UUR4Y1M0VzVINXN0YkN2WWVCTVpwZFRSOFpOSjJueXNqVWRMQTlaUEFrMjEtc3FzOVpETlNUbVhpNmdCQmhHQ1JqVE9xUWdPUnJVeWhVUzdZb2VC?oc=5"
+    "m": "바이오톡스텍 주가, 급등세... 무슨 회사길래?",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xNG16MVhtTEFGM2oxeEFCUmZUOU5yQm1mMUNiNjJyUmRNY2cwWUhfYllqYkx6TzBfMVVuM2YwbkhWZ2JnZUZBVi15RkQyeEFmRWhnREl0RmhNLU9NUmdqUlNaX2d2NXliUVE?oc=5"
    },
    {
     "n": "뉴온",
@@ -632,8 +632,8 @@ window.MARKET = {
     "amt": 2021,
     "note": "상한가 미달 · 10%↑ 보충",
     "hist": "",
-    "m": "[장중수급포착] 한컴위드, 외국인/기관 동시 순매수… 주가 +13.56%",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNcFk4RDNlR0ZpUktteldyUUNNOWdiRmJTX2hyX2tSNVZpZndLMkxfeDFnVFllOWpYdmpLSTJFV1NhbHI2VmxscFJNczh6MnFhT3ZreUpJQUdvZzB3?oc=5"
+    "m": "[마감분석] 한컴위드, 24% 급등하며 8,470원에 거래 마쳐",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5selBLMUNqWUlrWGljcGVSanJtbDg1dGNmbzk1WHJLZEFZNk03OXZ4ZWxoM1R3WC1NT0ZMRWo2VnF0Zi15QjdiMWpVMA?oc=5"
    },
    {
     "n": "네오사피엔스",
@@ -814,9 +814,9 @@ window.MARKET = {
    },
    {
     "name": "달러인덱스",
-    "val": "107.45",
-    "chg": 0.45,
-    "pct": 0.42,
+    "val": "107.44",
+    "chg": 0.44,
+    "pct": 0.41,
     "sym": "DX-Y.NYB",
     "date": "12/31 종가",
     "stale": false,
@@ -834,13 +834,13 @@ window.MARKET = {
    },
    {
     "name": "비트코인",
-    "val": "49,191.56",
-    "chg": -746.64,
-    "pct": -1.5,
+    "val": "47,280.87",
+    "chg": -2042.32,
+    "pct": -4.14,
     "sym": "BTC-USD",
-    "date": "12/31 종가",
-    "stale": false,
-    "bar_date": "2026-12-31"
+    "date": "1/2 종가",
+    "stale": true,
+    "bar_date": "2027-01-02"
    },
    {
     "name": "VIX",
@@ -1185,15 +1185,6 @@ window.MARKET = {
      "bar_date": "2026-12-31"
     },
     {
-     "name": "이더리움",
-     "sym": "ETH-USD",
-     "price": "1,594.38",
-     "pct": -0.01,
-     "date": "12/31",
-     "stale": false,
-     "bar_date": "2026-12-31"
-    },
-    {
      "name": "마라 홀딩스",
      "sym": "MARA",
      "price": "4.46",
@@ -1214,11 +1205,20 @@ window.MARKET = {
     {
      "name": "솔라나",
      "sym": "SOL-USD",
-     "price": "59.60",
-     "pct": -1.27,
-     "date": "12/31",
-     "stale": false,
-     "bar_date": "2026-12-31"
+     "price": "57.94",
+     "pct": -3.05,
+     "date": "1/2",
+     "stale": true,
+     "bar_date": "2027-01-02"
+    },
+    {
+     "name": "이더리움",
+     "sym": "ETH-USD",
+     "price": "1,545.00",
+     "pct": -3.29,
+     "date": "1/2",
+     "stale": true,
+     "bar_date": "2027-01-02"
     }
    ],
    "AI 소프트웨어": [
